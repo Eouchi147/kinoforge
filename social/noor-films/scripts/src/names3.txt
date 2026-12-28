@@ -17,7 +17,7 @@ Just you, and the plates. | أنت والصحون فقط.
 There is a Name for that moment. | لتلك اللحظة اسم.
 
 @pic the zoom goes into the round drain of the sink and comes out over a city at night, where kitchen windows switch on one by one and write the Name
-@say الشَّكُورُ | the One Who Thanks
+@silent الشَّكُورُ | the One Who Thanks
 The One Who thanks you. | الذي يشكر لعباده أعمالهم.
 He takes something small, and gives back something huge. | يقبل القليل، ويعطي عليه الكثير.
 
@@ -39,9 +39,9 @@ came to them from God. | جاءهم من عند الله.
 
 @pic a dusty road seen from above, one thorny branch lying across it; a hand lifts it to the side, and the road goes on into the distance
 And the Prophet, peace be upon him, told of a man | وحدّث النبي ﷺ عن رجل
-who found a thorny branch on the road, and moved it. | وجد غصن شوك على الطريق فأخّره.
+The man found a thorny branch on the road, and moved it. | وجد الرجل غصن شوك في الطريق فأخّره.
 That is the whole story. One branch. | هذه القصة كلها: غصن واحد.
-God thanked him, and forgave him. | فشكر الله له، فغفر له.
+God thanked that man, and forgave him. | فشكر الله للرجل فغفر له.
 
 @pic back out of the road into the wet kitchen floor, up to the rack: forty clean plates drying in a row under the same bulb
 Do the last plates for Him. | اغسل ما بقي من الصحون لوجه الله.
@@ -64,7 +64,7 @@ It fills the whole wall, and you get smaller. | تملأ الجدار كله، �
 There is a Name for that moment. | لتلك اللحظة اسم.
 
 @pic into the black shadow on the wall: it is an office tower at night, whole floors light up and write the Name from the ground to the roof
-@say الْكَبِيرُ | the Great
+@silent الْكَبِيرُ | the Great
 The Great. Greater than everything. | الكبير، الذي هو أكبر من كل شيء.
 
 @pic pulling back from the tower until it is a matchbox, the city a rug, the coast a thread; a red lamp blinks on top of one small minaret
@@ -81,12 +81,12 @@ Much praise to Him, and glory, morning and evening. | والحمد لله كثي
 
 @pic the row of sandals again, dust turning in the daylight from the open door
 The Prophet asked: who said those words? | فقال النبي ﷺ: من القائل كلمة كذا وكذا؟
-I did, said the man. We do not even know his name. | قال رجل: أنا يا رسول الله. ولا نعرف حتى اسمه.
+A man said: I did. We do not even know his name. | قال رجل: أنا. ونحن لا نعرف حتى اسمه.
 
 @pic straight up from the open courtyard into the wide empty morning, clouds sliding apart in the wind
 Those words amazed me, said the Prophet. | فقال النبي ﷺ: عجبت لها،
 The gates of heaven were opened for them. | فُتحت لها أبواب السماء.
-A friend who heard that never stopped saying them. | قال ابن عمر: فما تركتهنّ منذ سمعته يقول ذلك.
+Ibn Umar, who heard that, never stopped saying them. | وابن عمر، الذي سمع ذلك، ما تركهنّ أبدًا.
 
 @pic down again through the clouds to the roofs of a town in the first grey of morning, one small minaret among the chimneys
 Before sunrise, somebody will call it over the roofs again. | وقبل شروق الشمس، سينادي بها أحدهم من جديد فوق البيوت:
@@ -115,7 +115,7 @@ You know that look, even if you have no farm. | أنت تعرف تلك النظ�
 There is a Name for that moment. | لتلك اللحظة اسم.
 
 @pic out of the crack to a farm valley at night; the windows of far farmhouses light up along the hills and write the Name
-@say الْكَرِيمُ | the Generous
+@silent الْكَرِيمُ | the Generous
 The Generous. His giving never runs out. | الكريم، الذي لا ينفد عطاؤه.
 
 @pic through a farmhouse window into a plain mosque of mud and palm trunks, dust on the floor, hard white daylight in the open door
@@ -130,11 +130,11 @@ And it rained, and rained. | ونزل المطر، وظلّ ينزل.
 
 @pic water sheets off palm leaves, a mud wall softens and slides, a goat stands on a roof
 For a whole week. The next Friday, a man stood up: | أسبوعًا كاملًا، حتى الجمعة الأخرى، فقام رجل فقال:
-our houses are falling down, our animals are drowning! | تهدّم البناء، وغرق المال، فادعُ الله لنا!
+the man said: our houses are falling down, our animals are drowning! | وقال: تهدّم البناء وغرق المال!
 
 @pic from above, a ring of rain falls on the hills all around, and in the middle of the ring the wet roofs of a small town lie dry under open sky
-He raised his hands again: God, around us, and not on us. | فرفع يديه فقال: اللهم حوالينا ولا علينا.
-Wherever he pointed, the clouds opened. | فما أشار إلى ناحية من السحاب إلا انفرجت.
+The Prophet raised his hands again: God, around us, and not on us. | فرفع النبي ﷺ يديه: اللهم حوالينا ولا علينا.
+Wherever the Prophet pointed, the clouds opened. | فما يشير النبي ﷺ إلى ناحية إلا انفرجت.
 
 @pic a dry valley fills from one end to the other, brown water carrying leaves, moving towards us
 And one valley kept running for a month. | وسال الوادي شهرًا.
@@ -167,7 +167,7 @@ The answer is on the next desk. | والجواب على الطاولة المج�
 There is a Name for that moment. | لتلك اللحظة اسم.
 
 @pic through the high window of the hall to a school at night, its classroom windows light up floor by floor and write the Name
-@say الرَّقِيبُ | the One Who Watches Over
+@silent الرَّقِيبُ | the One Who Watches Over
 The One Who watches over you. Nothing is hidden from Him. | الحافظ الذي لا يغيب عنه شيء.
 
 @pic into one dark classroom window and out over dry hills in hard daylight, a flock of sheep spread over the slope, a wooden staff leaning on a rock
@@ -213,7 +213,7 @@ You did not take it. You cannot prove it. | لم تأخذه، ولا دليل ع
 There is a Name for that moment. | لتلك اللحظة اسم.
 
 @pic into the black gap of the empty drawer: a city of dark towers, windows light up in answer to each other and write the Name
-@say الْمُجِيبُ | the One Who Answers
+@silent الْمُجِيبُ | the One Who Answers
 The One Who answers when you call. | الذي يجيب من دعاه.
 
 @pic through one window onto open desert, black goat hair tents in a ring, their ropes tight in the wind
@@ -279,15 +279,15 @@ you have put a fence around something very wide. | لقد تحجّرت واسع�
 Wide. In Arabic, it is the word of this very Name. | واسعًا: إنها الكلمة نفسها في هذا الاسم.
 
 @pic the pebbles of the floor very close, a small dark patch spreads between them; at the edge of the picture the straw mats are suddenly empty
-Soon after, the same man urinated on the floor of the mosque. | ولم يلبث الرجل أن بال في المسجد!
-People rushed at him. | فأسرع إليه الناس.
+Soon after, that same man from the desert urinated on the floor of the mosque. | وبعد قليل بال ذلك الأعرابي نفسه في المسجد.
+People rushed at the man. | فثار الناس إلى الأعرابي.
 
 @pic a wooden bucket tips over, clean water runs across the pebbles, and the patch is gone
 Pour a bucket of water over it, said the Prophet. | فقال النبي ﷺ: أهريقوا على بوله دلوًا من ماء.
 You were sent to make things easy, not hard. | إنما بُعثتم ميسّرين، ولم تُبعثوا معسّرين.
 
 @pic the fence of sticks lies flat, the water has carried it over; the wet sand opens into a sea, the sea into a night full of windows
-He had asked for no mercy for them. Now he needed theirs. | دعا ألّا يُرحموا، وها هو يحتاج إلى رحمتهم.
+The man had asked for no mercy for them. Now he needed theirs. | لم يطلب لهم الرجل رحمة، والآن احتاج إلى رحمتهم.
 God says in the Qur'an: My mercy reaches everything. | ويقول الله في القرآن: ورحمتي وسعت كل شيء.
 
 @pic the platform again, the next train standing there with its doors open and one free seat by the window
@@ -312,7 +312,7 @@ why did God make us, if this is what we do? | لماذا خلقنا الله، �
 There is a Name for that question. | لهذا السؤال اسم.
 
 @pic into the white dot: it is one lit window far away in a black city, others join it and write the Name
-@say الْحَكِيمُ | the Wise
+@silent الْحَكِيمُ | the Wise
 The Wise. He puts everything where it belongs, for a reason. | الحكيم، يضع كل شيء في موضعه، لحكمة.
 
 @pic up out of the city to the whole earth without a single lamp on it: dark land, bare coasts, clouds, moonlight on empty water
@@ -323,10 +323,10 @@ They asked: someone who will spill blood in it? | قالوا: أتجعل فيه�
 
 @pic a slow drift along an empty shore, no footprint on the sand
 It was an honest question, say the scholars. | كان سؤال من يريد أن يفهم، كما قال المفسّرون.
-He said: I know what you do not know. | قال: إني أعلم ما لا تعلمون.
+God said to the angels: I know what you do not know. | قال الله للملائكة: إني أعلم ما لا تعلمون.
 
 @pic the same shore filled with footprints, hundreds, large and small, going in every direction; the wave comes and cannot take them all
-And in the end, they told Him: | وفي النهاية قالوا:
+And in the end, the angels told God: | وفي النهاية قالت الملائكة لله:
 we know only what You taught us. | سبحانك لا علم لنا إلا ما علّمتنا.
 You are the Knowing, the Wise. | إنك أنت العليم الحكيم.
 
@@ -337,7 +337,7 @@ and God asks them, though He knows: | فيسألهم الله وهو أعلم:
 how did you leave My servants? | كيف تركتم عبادي؟
 
 @pic one lit window after another across the sleeping city, each with a worn prayer mat on the floor and nobody shown
-We left them praying, they say. | فيقولون: تركناهم وهم يصلّون،
+The angels say: we left them praying. | تقول الملائكة: تركناهم وهم يصلّون،
 And when we came, they were praying. | وأتيناهم وهم يصلّون.
 
 Some scholars said: this is part of what the angels did not know. | قال بعض العلماء: هذا من الذي لم تكن الملائكة تعلمه.
@@ -365,7 +365,7 @@ And now you do not know what to believe. | والآن لا تدري ماذا ت�
 There is a Name for that. | لهذا اسم.
 
 @pic along the thin line on the screen until it is a street at night; the blue screens in the houses go dark, and plain yellow windows light up and write the Name
-@say الْحَقُّ | the Truth
+@silent الْحَقُّ | the Truth
 The Truth. He is real, and His word is true. | الحق. وجوده حق، وقوله حق، ووعده حق.
 
 @pic into one yellow window: a dry reed pen beside a line of old Arabic ink on a scrap of skin, sand blowing slowly over the edge
@@ -379,13 +379,13 @@ The money. The machine. Even the voice you love. | المال، والآلة، �
 
 @pic the dune becomes the dark roofs of an old mud brick town, all windows black, stars above, one jug of water on a step
 At night, the Prophet used to stand up and pray. | وكان النبي ﷺ إذا قام من الليل يصلّي،
-And he named what is real, one by one: | عدّ ما هو حق، واحدًا بعد واحد:
+And the Prophet named what is real, one by one. He told God: | وكان النبي ﷺ يسمّي ما هو حقّ، فيقول لله:
 You are the Truth. Your promise is true. | أنت الحق، ووعدك الحق،
 Meeting You is true. Your word is true. | ولقاؤك حق، وقولك حق،
 Paradise is true, and the Fire is true. | والجنة حق، والنار حق.
 
 @pic the surface of the water in the jug, very still, stars in it
-Then he asked God to forgive him | ثم سأل الله أن يغفر له
+Then the Prophet asked God to forgive him | ثم سأل النبي ﷺ ربّه أن يغفر له
 for what he hid, and what he showed. | ما أسرّ وما أعلن.
 
 @pic a staircase in the dark house, a night lamp at the top, a door open by a hand's width, a blanket half on the floor
@@ -433,7 +433,7 @@ Those words were already old. | وكانت تلك الكلمات قديمة.
 Abraham said them when he was thrown into the fire. | قالها إبراهيم عليه السلام حين أُلقي في النار.
 
 @pic morning, the same footprints, now coming home to a town gate
-And those wounded men came home. No harm had touched them. | وعاد أولئك الجرحى لم يمسسهم سوء.
+And those seventy wounded men came home. No harm had touched them. | ورجع أولئك السبعون لم يمسسهم سوء.
 They had leaned on God, and they had also walked. | لقد توكّلوا على الله، ومشوا أيضًا.
 
 @pic the form again, a friend's first name now on the line, the pen lying beside it
@@ -458,7 +458,7 @@ And you feel so weak. | وأنت تشعر بضعف شديد.
 There is a Name for that moment. | لتلك اللحظة اسم.
 
 @pic into one black coffee cup, which is a night sky in a storm; under it the shutters of a town bang open and the lit windows write the Name
-@say الْقَوِيُّ | the Strong
+@silent الْقَوِيُّ | the Strong
 The Strong. Your strength runs out. His does not. | القويّ. قوّتك تنفد، وقوّته لا تنفد.
 
 @pic a deep trench outside a dark town, tent cloth cracking in the wind, far away the many small fires of an army
@@ -467,20 +467,20 @@ An army stood outside the Prophet's city. | وجيش على أبواب مدين�
 Hearts, says the Qur'an, had reached the throats. | يقول القرآن: وبلغت القلوب الحناجر.
 
 @pic a clay lamp in the wind, its flame lying flat; it almost dies three times
-He asked, peace be upon him: who will bring me news of them? | قال النبي ﷺ: ألا رجل يأتيني بخبر القوم،
+The Prophet asked, peace be upon him: who will bring me news of that army? | قال النبي ﷺ: ألا رجل يأتيني بخبر القوم؟
 God will put him with me on the Day of Judgement. | جعله الله معي يوم القيامة؟
-Nobody answered. He asked again. And again. | فسكتوا جميعًا. ثم قالها ثانية، وثالثة.
+Nobody answered. The Prophet asked again. And again. | فلم يجب أحد، فأعادها النبي ﷺ مرّة بعد مرّة،
 And these were brave men. | وكانوا رجالًا شجعانًا.
 
 @pic a gap in the tent cloth, black night outside; the camera goes through it, over stiff frozen grass
-So he called one of them by name. | فدعا واحدًا منهم باسمه.
-The man told it later: I had to get up. | قال الرجل بعد ذلك: فلم أجد بدًّا أن أقوم.
+So the Prophet called one of them by name: Hudhayfah. | فقال النبي ﷺ: قم يا حذيفة.
+Hudhayfah told it later: I had to get up. | قال حذيفة بعد ذلك: فلم أجد بدًّا من أن أقوم.
 I walked out, and it was like walking in a warm bath. | فمضيت كأنما أمشي في حمّام دافئ.
 
 @pic the fires of the camp up close, embers, a pot hanging still; then the same way back, frost under the camera
-He went right up to their fires, and came back. | بلغ نيرانهم، ثم رجع بالخبر.
-Only then did he feel the cold. | وعندها فقط أحسّ بالبرد.
-The Prophet put a cloak over him, and he slept until morning. | فغطّاه النبي ﷺ بعباءة، فنام حتى أصبح.
+Hudhayfah went right up to the enemy's fires, and came back. | وصل حذيفة إلى نيران العدوّ ورجع.
+Only then did Hudhayfah feel the cold. | وعندها فقط شعر حذيفة بالبرد.
+The Prophet put a cloak over Hudhayfah, and he slept until morning. | فألبسه النبي ﷺ عباءة، فنام حذيفة حتى الصباح.
 
 @pic a great wind rolls over the camp, pots tip over, tents fly, the fires go out one after another until the plain is empty
 God sent a wind, and that army left with nothing. | وأرسل الله ريحًا، فرجع ذلك الجيش خائبًا.
@@ -488,7 +488,7 @@ The verse about it ends with this Name. | والآية التي تحكي ذلك 
 
 @pic the meeting table again, one chair now empty, the paper gone, the door still moving
 You do not have to feel strong to stand up. | لا يلزم أن تشعر بالقوة لكي تقوم.
-For him, the warmth came on the way. | فقد جاءه الدفء في الطريق.
+For Hudhayfah, the warmth came on the way. | وحذيفة جاءه الدفء وهو في الطريق.
 
 === names-hayy | Al-Hayy, the Ever Living | The Names | names
 src Qur'an 25:58: rely on the Ever Living, Who does not die
@@ -506,7 +506,7 @@ You will never call it. You will never delete it. | لن تتّصل به، ول�
 There is a Name for that. | لهذا اسم.
 
 @pic into the small round letter beside the name: it is a lit window; around it, in a sleeping city, others light up and write the Name
-@say الْحَيُّ | the Ever Living
+@silent الْحَيُّ | the Ever Living
 The Ever Living. Everyone else dies one day. He does not. | الحيّ الذي لا يموت، وكل من سواه يموت.
 
 @pic through the window to an old town of low mud houses, midday, every door open and the street empty
@@ -561,22 +561,22 @@ Everything stands because of Him. He needs nothing. | به يقوم كل شيء�
 @pic a lit window becomes the moon over a desert road; camels kneel, blankets are spread on the sand, no people in sight
 One night on the road, people asked for a rest. | في ليلة سفر، قال بعض الناس: لو نزلنا للراحة يا رسول الله.
 The Prophet, peace be upon him, was afraid they would miss the prayer. | قال النبي ﷺ: أخاف أن تناموا عن الصلاة.
-One man said: I will wake you. | فقال رجل: أنا أوقظكم.
+Bilal said: I will wake you. | قال بلال: أنا أوقظكم.
 
 @pic a camel saddle set down on the sand, a water skin beside it, on screen the name Bilal; above it the stars move
-So they all lay down. He leaned back against his camel. | فاضطجعوا، وأسند ظهره إلى راحلته،
-And his eyes won. | فغلبته عيناه.
+So they all lay down. Bilal leaned back against his camel. | فاضطجعوا، وأسند بلال ظهره إلى راحلته،
+And Bilal fell asleep. | فغلبته عيناه فنام.
 
 @pic the first edge of the sun comes over the desert onto blankets that do not move
 The sun was coming up when the Prophet woke. | فاستيقظ النبي ﷺ وقد طلع حاجب الشمس.
-What happened to your promise? he asked. | فقال: أين ما قلت؟
-Never, said the man, did such a sleep fall on me. | قال: ما أُلقيت عليّ نومة مثلها قطّ.
+The Prophet asked Bilal: what happened to your promise? | قال النبي ﷺ: يا بلال، أين ما قلتَ؟
+Never, said Bilal, did such a sleep fall on me. | قال بلال: ما أُلقيت عليّ نومة مثلها قطّ.
 
 @pic a sandy hill in the early light, dew on a blanket, the rope of a kneeling camel pulls tight as it begins to rise
 God took your souls when He wanted, said the Prophet, | فقال النبي ﷺ: إن الله قبض أرواحكم حين شاء،
 and gave them back when He wanted. | وردّها عليكم حين شاء.
-Now get up, and call the people to prayer. | قم فأذّن بالناس بالصلاة.
-He gave the job to the man who had slept. | فكلّف بالأذان ذلك الذي غلبه النوم.
+Now get up, Bilal, and call the people to prayer. | قم يا بلال فأذّن بالناس بالصلاة.
+The Prophet gave the job to Bilal, the man who had slept. | فأعطى النبي ﷺ المهمّة لبلال، الذي نام.
 
 @pic from the sunlit sand up and up to the dark side of the earth, thousands of small lamps where people are still awake
 There is One no sleep ever takes. | وهناك واحد لا يأخذه النوم أبدًا.
@@ -617,16 +617,16 @@ The Prophet, peace be upon him, said: | قال النبي ﷺ:
 there was God, and nothing was before Him. | كان الله ولم يكن شيء قبله.
 
 @pic the knot of the rope at the door slips, slowly; the rope end slides over the threshold and is gone
-A man was sitting there, listening to this. | وكان في المجلس رجل يستمع.
-Then somebody called: your camel has run away! | فناداه أحدهم: أدرك ناقتك فقد ذهبت!
-He ran out after her. | فانطلق يطلبها.
+A man named Imran was sitting there, listening to this. | كان عمران بن حصين جالسًا يستمع.
+Then somebody called: Imran, your camel has run away! | فناداه أحدهم: يا عمران، ذهبت ناقتك!
+Imran ran out after her. | فانطلق عمران يطلبها.
 
 @pic a white hot plain, the camel a trembling dot behind the water of a mirage
-She was already far behind the shimmer of the heat. | فإذا السراب ينقطع دونها.
-He said: by God, I wish she had gone, and I had stayed. | قال: وايم الله، لوددت أنها قد ذهبت ولم أقم.
+The camel was already far behind the shimmer of the heat. | فإذا الناقة بعيدة وراء السراب.
+Imran said: by God, I wish she had gone, and I had stayed. | قال عمران: وايم الله لوددت أنها ذهبت ولم أقم.
 
 @pic the dot becomes one star above a flat roof, bedding on the roof, a clay lamp being put out
-The answer goes on, in a prayer the Prophet taught for bedtime: | وللجواب بقيّة، في دعاء علّمه النبي ﷺ أصحابه عند النوم:
+The answer goes on, in a prayer the Prophet taught for bedtime. We say to God: | ويكتمل الجواب في دعاء علّمه النبي ﷺ قبل النوم. نقول لله:
 You are the First. Nothing is before You. | أنت الأول فليس قبلك شيء،
 You are the Last. Nothing is after You. | وأنت الآخر فليس بعدك شيء.
 
@@ -702,7 +702,7 @@ He walks past it every morning. So do you. | يمرّ به كل صباح، وأ�
 There is a Name for that. | لهذا اسم.
 
 @pic up the wall and over its edge to a street of dark houses; windows light up one after another and write the Name
-@say الْعَفُوُّ | the One Who Erases
+@silent الْعَفُوُّ | the One Who Erases
 The One Who wipes sins away. | الذي يمحو الذنوب ويتجاوز عنها.
 
 @pic one line of footprints over a high dune; wind moves the sand, and print after print closes until the slope is smooth
@@ -717,10 +717,10 @@ On this day, you did this. On that day, that. | عملتَ يوم كذا وكذ�
 He says yes. He cannot deny it. | فيقول: نعم. لا يستطيع أن ينكر.
 
 @pic the far end of the long paper is still rolled up, thick and heavy; we move towards the roll
-And he is afraid that the big ones will come next. | وهو مشفق من كبار ذنوبه أن تُعرض عليه.
+And the man is afraid that his big sins will come next. | والرجل يخاف أن تأتي بعدها الذنوب الكبيرة.
 
 @pic the paper blows over, and its other side is clean and green with small leaves where the lines had been
-Then he is told: | فيقال له:
+Then the man is told: | ثم يقال للرجل:
 for every bad deed, you have a good one in its place. | فإن لك مكان كل سيئة حسنة.
 And the man says: my Lord, | فيقول: ربّ،
 I did other things. I do not see them here! | قد عملتُ أشياء لا أراها ها هنا!
@@ -729,7 +729,7 @@ I did other things. I do not see them here! | قد عملتُ أشياء لا أ
 The Prophet laughed until his back teeth showed. | فضحك النبي ﷺ حتى بدت نواجذه.
 
 @pic the drops become stars over a quiet house, one window lit, a prayer mat by it
-His wife asked him what to say on the best night of the year. | وسألته زوجته: ما أقول في ليلة القدر؟
+The Prophet's wife Aishah asked him what to say on the best night of the year. | سألت عائشة، زوجة النبي ﷺ: ماذا أقول في ليلة القدر؟
 God, You pardon, You love to pardon, so pardon me. | قال: قولي: اللهم إنك عفوّ تحبّ العفو فاعفُ عنّي.
 It fits any night. | وهو دعاء يصلح لكل ليلة.
 
@@ -757,21 +757,21 @@ There is a Name for that. | لهذا اسم.
 The One Who shows the way, and brings you to it. | الذي يدلّ على الطريق، ويوصل إليه.
 
 @pic through one window to a mountain pass at night, wind, a small tent of dark wool, a fire stone struck again and again that gives no spark
-A man was once lost with his family. | ضلّ رجل الطريق يومًا ومعه أهله.
+Moses was once lost with his family. | ضلّ موسى الطريق يومًا ومعه أهله،
 At night, in the cold. | في الليل، وفي البرد.
-Then, far away, he saw a fire. | ثم رأى نارًا من بعيد.
+Then, far away, Moses saw a fire. | ثم رأى موسى نارًا من بعيد.
 
 @pic a tiny orange point far away on the opposite slope; the camera leaves the tent, follows a stony path downhill, and looks at the ground, not at the fire
-Wait here, he told them. | فقال لأهله: امكثوا،
+Moses told his family: wait here. | قال موسى لأهله: امكثوا.
 Maybe I can bring you a flame, | لعلّي آتيكم منها بقبس،
 or find someone there who knows the road. | أو أجد على النار هدى.
-That was all he wanted. Directions. | هذا كل ما أراده: من يدلّه على الطريق.
+That was all Moses wanted. Directions. | هذا كلّ ما أراده موسى: أن يهتدي إلى الطريق.
 
 @pic a wide empty valley floor at night, grey stones, nothing shining, nobody there; far behind us the small tent is a dark dot
-He came to the fire. And he was called by name: | فلما أتاها نودي:
+Moses came to the fire. And God called him by name: | فلمّا أتاها ناداه الله باسمه:
 O Moses. I am your Lord. | يا موسى، إني أنا ربك.
-He went out to ask for a road. | خرج يسأل عن طريق،
-He came back a prophet of God. | فعاد نبيًّا من أنبياء الله.
+Moses went out to ask for a road. | خرج موسى يسأل عن طريق،
+Moses came back a prophet of God. | فرجع موسى نبيًّا.
 
 @pic the stones of the valley arrange into a straight old road that runs to the horizon
 The Qur'an's word for directions here is guidance. | وكلمة القرآن هنا: هدى.

@@ -28,6 +28,7 @@ def parse(p):
         elif l.startswith('# '): d.setdefault('chapters', []).append([len([b for b in d['beats'] if b]), l[2:]])
         elif l.startswith('@verse'): d.setdefault('verses', []).append({'after': len([b for b in d['beats'] if b]) - 1, **verse(l.split()[1])})
         elif l.startswith('@say '): a, b = l[5:].split(' | '); d['beats'][-1].append([b, a, 'say'])  # said by the Arabic speaker, the narrator hands over just before
+        elif l.startswith('@silent '): a, b = l[8:].split(' | '); d['beats'][-1].append([b, a, 'silent'])  # written on the screen only
         elif l.startswith('@'): d.setdefault('notes', []).append([len([b for b in d['beats'] if b]), l[1:]])
         elif not l: d['beats'].append([]) if d['beats'][-1] else None
         else: a, b = [x.strip() for x in l.split(' | ')]; assert not re.search('[—–]|\\.\\.\\.|…', a), l; d['beats'][-1].append([a, b])

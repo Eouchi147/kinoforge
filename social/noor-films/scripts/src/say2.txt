@@ -127,8 +127,8 @@ cap Would you have come back?
 tags Islam Shahada Muslim LearnArabic Courage
 page /begin
 @pic a traveller's stick, a small bag and a water skin lie scattered on the stones of an empty courtyard, one strap torn; the morning light moves over them, and the stick stands up again; a small paper label reads Abu Dharr
-They beat him for saying one sentence. | ضربوه لأنه قال جملة واحدة.
-The next morning he came back, and said it again. | وفي صباح الغد رجع، وقالها مرة أخرى.
+In Makkah, people beat a man named Abu Dharr for saying one sentence. | في مكة ضرب الناس رجلًا اسمه أبو ذرّ من أجل جملة واحدة.
+The next morning Abu Dharr came back, and said it again. | وفي الصباح التالي عاد أبو ذرّ وقالها مرّة أخرى.
 This one. | هذه الجملة:
 @say أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ | I bear witness: no god but God, and Muhammad is the messenger of God
 
@@ -148,13 +148,13 @@ It becomes a promise when your heart means it. | وتصير عهدًا حين ي
 @pause 3
 
 @pic a line of footprints alone crosses a map of sand from far away to a small model of old Makkah, stops at a door, and does not turn back
-He had come to Makkah alone, | كان قد جاء إلى مكة وحده
+Abu Dharr had come to Makkah alone, | جاء أبو ذرّ إلى مكة وحده
 to find the Prophet, peace be upon him. | يبحث عن النبي ﷺ.
-Keep this quiet, the Prophet told him. Go home. | فقال له النبي ﷺ: «اكتم هذا الأمر، وارجع إلى بلدك».
-He went to the mosque instead, and shouted it. | لكنه ذهب إلى المسجد، ونادى بها بأعلى صوته.
+The Prophet told Abu Dharr: keep this quiet. Go home. | قال النبي ﷺ لأبي ذرّ: اكتم هذا الأمر وارجع إلى بلدك.
+Abu Dharr went to the mosque instead, and shouted it. | لكنّ أبا ذرّ ذهب إلى المسجد وصاح بها.
 
 @pic the stick and the water skin lean together against a wall; beside them the wooden chair, still empty, its seat turned towards us
-Nobody could make him stop. | لم يستطع أحد أن يُسكته.
+Nobody could make Abu Dharr stop. | لم يستطع أحد أن يمنع أبا ذرّ،
 And nobody can make you start. | ولا أحد يستطيع أن يُكرهك عليها.
 
 === say-ramadan | How to say Ramadan | Say It Right | say
@@ -209,9 +209,9 @@ tags Islam Eid EidMubarak Arabic LearnArabic
 page /eid
 @pic a long low table made of one plank, empty; a cloth unrolls along it by itself, and bread, fruit and small bowls made of felt drop softly onto it from above
 This word is in the Qur'an only once. | هذه الكلمة في القرآن مرة واحدة فقط.
-And the one who says it is Jesus. | والذي قالها هو عيسى عليه السلام.
-His friends wanted a table of food from the sky. | أراد الحواريون مائدة من السماء.
-So he prayed for it. Let it be for us, he said, | فدعا ربه أن تكون لهم
+And the one who says it is Prophet Jesus. | والذي يقولها هو عيسى عليه السلام.
+The friends of Jesus wanted a table of food from the sky. | طلب الحواريّون مائدة من السماء،
+So Jesus prayed for it. Let it be for us, he said, | فدعا عيسى ربّه أن تكون لهم
 @say عِيدْ | a feast
 
 @pic a little red first aid box and a packet of seeds stand side by side; the box is pushed off the table, the seeds stay and sprout
@@ -406,11 +406,11 @@ page /words
 A man once told the Prophet, peace be upon him: | قال رجل للنبي ﷺ:
 it is what God wills, and what you will. | «ما شاء الله وشئت».
 Most leaders would have liked that. | كثير من القادة كان سيعجبهم هذا.
-He said: you have made an equal for God. | فقال: «جعلت لله ندًّا،
+The Prophet said: you have made an equal for God. | قال النبي ﷺ: أجعلتني لله ندًّا؟
 It is what God alone wills. | ما شاء الله وحده».
 
 @pic the shiny block is lifted out and put away in a drawer; the three dark blocks stand straight again
-He took himself out of the sentence. This is what was left. | أخرج نفسه من الجملة، فبقي هذا:
+The Prophet took himself out of the sentence. This is what was left. | أخرج النبي ﷺ نفسه من الجملة، فبقي هذا.
 @say مَا شَاءَ اللهُ | what God has willed
 
 @pic the three blocks move apart, and each one opens in its own way: the first is hollow and wide, the second long, with a little gate at its end
@@ -469,9 +469,9 @@ One night, a son was born to the Prophet, peace be upon him. | قال النبي
 He said: I have named him after my father, Abraham. | فسمّيته باسم أبي إبراهيم».
 
 @pic the beads of the three names roll out of their boxes and are strung on one single thread
-There were many centuries between them. | كانت بينهما قرون طويلة.
-And still, he said: my father. | ومع ذلك قال: أبي.
-He also said: the prophets are brothers. | وقال أيضًا: «الأنبياء إخوة».
+There were many centuries between Abraham and Muhammad. | كانت بين إبراهيم ومحمد ﷺ قرون كثيرة،
+And still, Muhammad said: my father. | ومع ذلك قال محمد ﷺ: أبي.
+The Prophet also said: the prophets are brothers. | وقال النبي ﷺ أيضًا: الأنبياء إخوة،
 Different mothers, and one religion. | «أمّهاتهم شتّى، ودينهم واحد».
 
 @pic the finished string is hung on a nail beside a family's coats
@@ -641,10 +641,10 @@ And one chapter begins with the letter alone. | وسورة كاملة تبدأ �
 @verse 50:1
 
 @pic a round clay bread oven between two low walls, flat loaves on its rim; next to it a long row of small stones, and every seventh one is turned over; a small paper label reads Umm Hisham
-One woman shared a bread oven | كانت امرأة تشترك في تنّور واحد
+One woman of Madinah, Umm Hisham, shared a bread oven | كانت امرأة في المدينة، اسمها أمّ هشام، تخبز في تنّور واحد
 with the house of the Prophet, peace be upon him. | مع بيت النبي ﷺ.
-She knew that whole chapter by heart. | وكانت تحفظ تلك السورة كلها.
-She had learned it from his own mouth, | ما أخذتها إلا عن لسانه،
+Umm Hisham knew that whole chapter by heart. | وكانت أمّ هشام تحفظ السورة كلّها.
+She had learned it from the Prophet's own mouth, | أخذتها من فم النبي ﷺ،
 Friday after Friday. | وهو يقرؤها كل جمعة إذا خطب الناس.
 
 @pic the bronze bead, worn bright, lies in the open palm of an unnamed child; the sandwich has one bite taken out of it
@@ -764,19 +764,19 @@ Now all of it, while the house is quiet. | والآن كلها معًا، وال
 @pause 3
 
 @pic a small low bed with a folded blanket, a doorway with the curtain moving; nobody is in the room
-The Prophet, peace be upon him, had a daughter | كانت للنبي ﷺ ابنة
-whose little boy was dying. | يحتضر ولدها الصغير.
-He sent her this. | فأرسل إليها:
+A daughter of the Prophet, peace be upon him, | كانت إحدى بنات النبي ﷺ
+had a little boy who was dying. | لها ابن صغير يموت،
+The Prophet sent his daughter these words. | فأرسل النبي ﷺ إليها:
 @say إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى | what He took is His, and what He gave is His
 
 @pic a small clay cup on the linen cloth, full to the very edge; it trembles, and one drop runs over
-She sent for him again. So he went. | فأرسلت إليه تقسم عليه ليأتينّها، فقام.
-They gave him the child, | ودُفع إليه الصبي،
+His daughter sent for him again. So the Prophet went. | فأرسلت ابنته إليه مرّة أخرى، فذهب النبي ﷺ.
+They gave the Prophet the child, | ودُفع الصبيّ إلى النبي ﷺ،
 and his eyes filled with tears. | ففاضت عيناه.
-A friend asked him: what is this? | فسأله أحد أصحابه: ما هذا؟
-He said: this is mercy. | قال: «هذه رحمة
+A friend asked the Prophet: what is this? | فسأله أحد أصحابه: ما هذا؟
+The Prophet said: this is mercy. | قال النبي ﷺ: هذه رحمة
 God put it in the hearts of His servants. | جعلها الله في قلوب عباده».
 
 @pic the four stones held together in a closed hand, on a knee, beside another person's hand
 You can say the words, and cry. | لك أن تقول الكلمات، وأن تبكي.
-He did both. | لقد فعل الأمرين.
+The Prophet did both. | وقد فعل النبي ﷺ الاثنين.

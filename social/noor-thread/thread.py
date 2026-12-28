@@ -2,7 +2,7 @@
 The film file (films/<name>.py) lays the work on one big cloth: things (shapes filled with thread, roads, letters) with the time they are sewn, and the camera's way over them.
 Every stitch is a real little thread: round, twisted, with silk's shine along it, a shadow on the cloth and on its neighbours. A stitch once sewn stays; the light belongs to the room.
 Films with a narrator take their times from Talk (script file and takes). Stitches can be pulled out again (unpick), pieces of cloth can move before they lie still (piece, move), and a needle can lead the thread (lead)."""
-import sys, subprocess, pathlib, importlib.util, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
+import re, sys, subprocess, pathlib, importlib.util, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from PIL import Image, ImageDraw, ImageFont
 H = pathlib.Path(__file__).parent; FPS = 30; W, Hh = 1080, 1920; f32 = np.float32; rng = np.random.default_rng(4); cv2.setNumThreads(2)
 ease = lambda x: (lambda x: x * x * x * (x * (6 * x - 15) + 10))(np.clip(x, 0, 1)); hexa = lambda s: np.array([int(s[i:i + 2], 16) for i in (1, 3, 5)], f32)
@@ -247,12 +247,16 @@ class Work:
             p = np.array([np.interp(g, d, q[:, 0]), np.interp(g, d, q[:, 1])]); e = np.array([np.interp(g + 6, d, q[:, 0]), np.interp(g + 6, d, q[:, 1])]) - p; a = np.arctan2(e[1], e[0]) + (1 if i % 2 else -1) * r.uniform(.7, 1.1); t = t0 + inv(g / d[-1]) * (t1 - t0); k = L * r.uniform(.8, 1.15) * (1 - .35 * g / d[-1])
             if bud and i % 4 == 3: b = p + np.array([np.cos(a), np.sin(a)]) * k * .8; s.row([p, b], col, t, t + .15, 14, -5, 5); s.knots([b + np.array([np.cos(j * 1.257), np.sin(j * 1.257)]) * 13 for j in range(5)], bud, t + .15, t + .3, 17); s.knots([b], '#f1d27a', t + .3, t + .32, 14)
             else: s.leaf(*p, a, k, leafc[i % len(leafc)], t, t + .35, blend=leafc[(i + 1) % len(leafc)])
-    def words(s, T, i, xy, size, col, t0=None, t1=None, col2=None, wide=880, ar=True, k=.84, gap=.42, anchor='m', w=4.6):
+    def words(s, T, i, xy, size, col, t0=None, t1=None, col2=None, wide=880, ar=True, k=.84, gap=.42, anchor='m', w=4.6, low=None):
         """the narrator's line (or lines) number i, sewn while it is said, English with the Arabic below; returns where it ends. The words come from the script, so a correction there is sewn too"""
         I = [i] if isinstance(i, int) else list(i); en, a = ' '.join(T.L[j][2] for j in I), ' '.join(T.L[j][3] for j in I); t0 = T.L[I[0]][0] if t0 is None else t0; t1 = T.L[I[-1]][1] - .1 if t1 is None else t1; T.sewn |= {T.map[j] for j in I}
         if COVER and I[0] == int(sys.argv[6] if len(sys.argv) > 6 else 0): en, size, ar, t1 = COVER, int(size * float(sys.argv[5] if len(sys.argv) > 5 else 1.75)), False, min(t1, max(t0, 0) + 1.2)  # the cover: its few words, large, in the place of the first line
-        E, z = fit(en, size, wide); s.text('|'.join(E), xy, z, col, t0, t0 + (t1 - t0) * (.72 if ar else 1), anchor=anchor, w=w); y = xy[1] + z * 1.12 * (len(E) - 1)
-        if ar: A, za = fit(a.strip('.،,'), int(size * k), wide, True); y += z * gap + za * 1.05; s.text('|'.join(A), (xy[0], y), za, col2 or col, t0 + (t1 - t0) * .30, t1, ar=True, anchor=anchor); y += za * 1.45 * (len(A) - 1)
+        for q in np.arange(1, .4, -.04):  # low: the words end above this line, so that they never lie over what is sewn below them
+            E, z = fit(en, int(size * q), wide); y = y1 = xy[1] + z * 1.12 * (len(E) - 1); end = y + z * .28
+            if ar: A, za = fit(a.strip('.،,'), int(size * k * q), wide, True); y1 = y + z * gap + za * 1.05; y = y1 + za * 1.45 * (len(A) - 1); end = y + za * .5
+            if low is None or end <= low: break
+        s.text('|'.join(E), xy, z, col, t0, t0 + (t1 - t0) * (.72 if ar else 1), anchor=anchor, w=w)
+        if ar: s.text('|'.join(A), (xy[0], y1), za, col2 or col, t0 + (t1 - t0) * .30, t1, ar=True, anchor=anchor)
         return y
 
 def rect(a, h): return Shape(a, h).poly([(0, 0), (a, 0), (a, h), (0, h)], False).m
@@ -277,8 +281,8 @@ def piece(m, col, sew=None, weave='felt', bevel=1.):
 class Talk:
     """when each line is said: L = [start, end, English, Arabic, beat], from the narrator's takes where they exist, else guessed at 2.45 words a second; B = where each beat starts. hold: seconds of quiet after a beat; was: how many lines each beat had when the film was built, so a line added or dropped later moves nothing else"""
     def __init__(s, film, was, t=.35, gap=.42, hold={}):
-        import json, sys as y; y.path.insert(0, str(H / '../noor-films/scripts/src')); from make import parse
-        d = next(x for x in parse(H / '../noor-films/scripts/src/thread.txt') if x['id'] == film); s.L, s.B, s.W, s.sewn, s.clips, s.film = [], [], [], set(), [], film
+        import json
+        d = json.load(open(H / f'../noor-films/scripts/{film}.json', encoding='utf-8')); s.L, s.B, s.W, s.sewn, s.clips, s.film = [], [], [], set(), [], film
         for b, ls in enumerate(d['beats']):
             n = [len(l[0].split()) for l in ls]; k = sum(n); f = sorted((H / '../noor-voices/takes').glob(f'{film}-f{b:02d}__*.json')); s.B.append(t)
             if f: j = json.load(open(f[0])); h = [w[0] for w in j['words']] or [0]; end = min(j['duration'], (j['words'] or [[0, j['duration']]])[-1][1] + .3); ws = h if len(h) == k else [h[min(len(h) - 1, round(i * (len(h) - 1) / max(1, k - 1)))] for i in range(k)]; s.clips.append((f[0].name[:-5], round(t, 3)))
@@ -341,6 +345,10 @@ def ending(img, t, t0, dark=False):
     img = cv2.GaussianBlur(img, (0, 0), .1 + 7 * e); img = img * (1 - .62 * e) if not dark else img * (1 - .66 * e) + np.array([240, 231, 210], f32) * .66 * e; h, v = LOGO.shape[:2]; y, x = 830, (W - v) // 2; g = ((LOGO[..., 0] > 170) & (LOGO[..., 2] < 120))[..., None]; c = LOGO[..., :3] * g + ink * (1 - g); m = LOGO[..., 3:] / 255 * e; img[y:y + h, x:x + v] = img[y:y + h, x:x + v] * (1 - m) + c * m
     f = lettering(48, weight=560); l = Image.new('L', (W, 96)); ImageDraw.Draw(l).text((W / 2, 48), 'noorcodex.com', font=f, fill=255, anchor='mm'); m = np.array(l, f32)[..., None] / 255 * e; q = np.s_[1072:1168]; img[q] = img[q] * (1 - m) + ink * m; return img
 _sub = {}
+def english(d, x, y, l, z):
+    """one printed English line, centred; the Arabic honorific after "the Prophet" comes from the Arabic font"""
+    f, g, P = lettering(z, weight=600), lettering(z * 1.05, True), re.split('(\ufdfa)', l); n = [(g if p == '\ufdfa' else f).getlength(p) for p in P]; x -= sum(n) / 2
+    for p, w in zip(P, n): d.text((x, y + (z * .10 if p == '\ufdfa' else 0)), p, font=g if p == '\ufdfa' else f, fill=255, anchor='lm'); x += w
 def subtitle(img, t, T, ink='#2b2430', y=1408, t1=1e9):
     if COVER: return img
     """the lines that are not sewn, printed small and quiet low on the picture, English and Arabic; the cloth goes calm behind them"""
@@ -348,8 +356,9 @@ def subtitle(img, t, T, ink='#2b2430', y=1408, t1=1e9):
         b = min(b + .10, t1, T.R[i + 1][0] - .07 if i + 1 < len(T.R) else 1e9)
         if i in T.sewn or not a - .06 <= t < b: continue
         if i not in _sub:
+            if 'peace be upon' not in en + (T.R[i + 1][2][:14] if i + 1 < len(T.R) else ''): en = re.sub("([Tt]he Prophet(?:'s)?)(?! Muhammad)(?![a-z])", '\\1 \ufdfa', en)
             E, z = fit(en, 50, 800, most=2); A, za = fit(ar, 48, 800, True, 2); m = Image.new('L', (W, 330)); d = ImageDraw.Draw(m); q = 44
-            for l in E: d.text((W / 2 - 10, q), l, font=lettering(z, weight=600), fill=255, anchor='mm'); q += z * 1.18
+            for l in E: english(d, W / 2 - 10, q, l, z); q += z * 1.18
             q += 12
             for l in A: d.text((W / 2 - 10, q), l, font=lettering(za, True), fill=215, anchor='mm', direction='rtl', language='ar'); q += za * 1.36
             m = np.array(m, f32) / 255; k = np.clip(cv2.GaussianBlur(cv2.dilate(m, np.ones((41, 71), np.uint8)), (0, 0), 24), 0, 1); _sub.clear(); _sub[i] = m[..., None], k[..., None], 172 - q if len(E) + len(A) > 2 else 0

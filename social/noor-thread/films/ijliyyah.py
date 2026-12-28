@@ -8,7 +8,7 @@ def sat(P, col, t0, t1, ang=0., blend=None, th=6.4, most=64, edge=True, on=None)
 def box(x, y, a, h, *k, **q): sat([(x, y), (x + a, y), (x + a, y + h), (x, y + h)], *k, **q)
 # ---- 1 the empty page and its one line
 sheet = piece(rect(2240, 2860), CREAM, None, 'linen', .5); w.move(lambda t: w.put(sheet, 1400, 1580, 1, .004, 1.6), -9, -8.5, True); w.at(-8.4, lambda: np.copyto(w.bare, w.C))  # what is unpicked on the page shows the page
-w.trail([(1980, 1000), (1400, 1006), (840, 1000)], BRASS, -.6, 1.7, 9); w.words(T, 0, (1400, 560), 132, INK, t0=-2.2, t1=T.L[0][1] + .1, col2=BROWN, wide=1360, k=.78)
+w.trail([(1980, 1000), (1400, 1006), (840, 1000)], BRASS, -.6, 1.7, 9); w.words(T, 0, (1400, 500), 132, INK, t0=-2.2, t1=T.L[0][1] + .1, col2=BROWN, wide=1360, k=.78)
 t = T(1) - .4; r = np.random.default_rng(5)
 for f in (0, 1):  # shelves of lying books grow up on both sides
     y = 3000; n = 0

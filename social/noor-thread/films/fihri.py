@@ -7,7 +7,7 @@ def poly(P): P = np.array(P, float); o = P.min(0); return Shape(*(P.max(0) - o))
 def sat(P, col, t0, t1, ang=0., blend=None, th=6.4, most=64, edge=True, on=None): m, o = poly(P); (on or w).fill(m, o, col, t0, t1, ang, th, most, blend=blend, edge=edge)
 def box(x, y, a, h, *k, **q): sat([(x, y), (x + a, y), (x + a, y + h), (x, y + h)], *k, **q)
 # ---- 1 seven sheets, faster and faster; and a knot
-w.words(T, 0, (1400, 226), 104, CREAM, t0=-2.4, t1=1.6, col2=TURQ2, wide=1500, k=.8); SH = [(430 + 647 * i, 620) for i in range(4)] + [(753 + 647 * i, 1240) for i in range(3)]; tt = [-4.2, -1.8, .4, 2.5, 4.3, 5.6, 6.7, 7.5]; f_ = (T(2, .7) - 0) / 7.5; tt = [q * (f_ if q > 0 else 1) for q in tt]
+w.words(T, 0, (1400, 210), 104, CREAM, t0=-2.4, t1=1.6, col2=TURQ2, wide=1500, k=.8, low=560); SH = [(430 + 647 * i, 620) for i in range(4)] + [(753 + 647 * i, 1240) for i in range(3)]; tt = [-4.2, -1.8, .4, 2.5, 4.3, 5.6, 6.7, 7.5]; f_ = (T(2, .7) - 0) / 7.5; tt = [q * (f_ if q > 0 else 1) for q in tt]
 for i, (x, y) in enumerate(SH):
     a, b = tt[i], tt[i + 1]; box(x - 220, y, 440, 540, PAPER, a - .5, a + (b - a) * .35, 0, '#efe0bb', 7, 84)
     for j in range(5): c = a + (b - a) * (.30 + .14 * j); w.text(HAD[j % 2], (x, y + 76 + 98 * j), 44, INK, c, c + (b - a) * .14, ar=True, w=3.2)

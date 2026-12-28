@@ -8,7 +8,7 @@ def poly(P): P = np.array(P, float); o = P.min(0); return Shape(*(P.max(0) - o))
 def sat(P, col, t0, t1, ang=0., blend=None, th=6.4, most=64, edge=True, on=None): m, o = poly(P); (on or w).fill(m, o, col, t0, t1, ang, th, most, blend=blend, edge=edge)
 def box(x, y, a, h, *k, **q): sat([(x, y), (x + a, y), (x + a, y + h), (x, y + h)], *k, **q)
 # ---- 1 columns, too many and too heavy
-w.words(T, 0, (1400, 230), 112, CREAM, t0=-2.4, t1=1.5, col2=GOLD2, wide=1240, k=.8); COL = []; order = [3, 2, 4, 1, 5, 0, 6]
+w.words(T, 0, (1400, 210), 112, CREAM, t0=-2.4, t1=1.5, col2=GOLD2, wide=1300, k=.8, low=600); COL = []; order = [3, 2, 4, 1, 5, 0, 6]
 for n, k in enumerate(order):
     x = 1400 + 372 * (k - 3); t = -3.2 + n * 1.35; d = 2.6; a = w.now()
     sat([(x - 118, 612), (x + 118, 612), (x + 96, 690), (x + 66, 760), (x - 66, 760), (x - 96, 690)], GOLD2, t, t + d * .16, 0, GOLD, 7, 80); [w.row([(x + 26 * j, 752), (x + 40 * j, 622)], (TURQ, RED)[abs(j) % 2], t + d * .14, t + d * .2, 22, -7, 9) for j in (-2, -1, 0, 1, 2)]
@@ -27,8 +27,8 @@ w.move(river, T(4) - .4, 1e9, False)
 KN = 130
 for i in range(7):
     x = 620 + 260 * i; t = T(6) - .3 + .14 * i; w.row([(x, 2040 + KN), (x, 2190 + KN)], '#6b4a34', t, t + .3, 24, -8, 24); w.knots([(x, 2034 + KN)], GOLD3, t + .2, t + .3, 40); w.knots([(x, 2198 + KN)], GOLD3, t + .3, t + .35, 34); sat([(x + a_, b_ + KN) for a_, b_ in ((-15, 2206), (15, 2206), (18, 2290), (70, 2380), (74, 2460), (26, 2540), (30, 2460), (18, 2394), (-24, 2310))], GREY, t + .3, t + .8, .5, GREY2, 6, 60)
-w.trail([(x, y + KN) for x, y in ((300, 2330), (620, 2312), (880, 2326), (1140, 2312), (1400, 2326), (1660, 2312), (1920, 2326), (2180, 2312), (2520, 2330))], WHITE, T(7) - .1, T(7, .95), 17); w.words(T, 7, (1400, 2782), 120, WHITE, t0=T(7), t1=T.L[7][1] + .3, col2=WHITE, wide=1500, k=.86)
-w.text('Asiyah', (1400, 3130), 160, WHITE2, T(8, .1), T(8, .9)); w.text('آسية', (1270, 3318), 150, WHITE2, T(8, .7), T(9, .2), ar=True); w.text('عليها السلام', (1580, 3314), 80, WHITE2, T(9, .1), T(9, .6), ar=True)
+w.trail([(x, y + KN) for x, y in ((300, 2330), (620, 2312), (880, 2326), (1140, 2312), (1400, 2326), (1660, 2312), (1920, 2326), (2180, 2312), (2520, 2330))], WHITE, T(7) - .1, T(7, .95), 17); w.words(T, 7, (1400, 2790), 112, WHITE, t0=T(7), t1=T.L[7][1] + .3, col2=WHITE, wide=1640, k=.86)
+w.text('Asiyah', (1400, 3096), 150, WHITE2, T(8, .1), T(8, .9)); w.text('آسية', (1270, 3256), 140, WHITE2, T(8, .7), T(9, .2), ar=True); w.text('عليها السلام', (1580, 3252), 76, WHITE2, T(9, .1), T(9, .6), ar=True)
 # ---- 3 two threads part
 w.trail([(2520, 2330 + KN), (2660, 2760), (2600, 3170), (2100, 3390), (1420, 3420)], WHITE, T(9, .3), T(10) - .1, 14, False); t = T(10)
 for j in range(6): w.row(curve([(1400 - 20 * j, 3440 + 16 * j), (1080 - 16 * j, 3560 + 22 * j), (720 - 10 * j, 3700 + 28 * j), (470, 3880 + 36 * j), (20, 4010 + 40 * j)])[::8], (GOLD, GOLD2, GOLD3)[j % 3], T(11) - .2 + .06 * j, T(11, .9) + .06 * j, 34, -12, 20)

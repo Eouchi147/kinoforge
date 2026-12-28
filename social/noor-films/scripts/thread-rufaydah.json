@@ -1,5 +1,5 @@
 {
-"title": "Take him to her tent",
+"title": "Rufaydah and the tent for the wounded",
 "series": "The Thread",
 "layout": "thread",
 "size": [
@@ -15,16 +15,16 @@
 "beats": [
 [
 [
-"An arrow hit him in the arm.",
-"أصابه سهم في ذراعه."
+"An arrow hit a man named Sa'd in the arm.",
+"أصاب سهمٌ سعدًا في ذراعه."
 ],
 [
 "It opened the great vein.",
 "فقطع عرقًا كبيرًا."
 ],
 [
-"He was the leader of his people.",
-"وكان سيّد قومه."
+"Sa'd was the leader of his people.",
+"وكان سعد سيّد قومه."
 ],
 [
 "So where do you take him?",
@@ -37,8 +37,8 @@
 "لم يكن في المدينة مستشفى."
 ],
 [
-"It had a woman with a tent.",
-"كانت فيها امرأة لها خيمة."
+"It had a woman named Rufaydah, with a tent.",
+"كانت فيها امرأة اسمها رفيدة، لها خيمة."
 ],
 [
 "The early books say the Prophet told them,",
@@ -55,8 +55,8 @@
 ],
 [
 [
-"Her tent stood in the mosque itself.",
-"وكانت خيمتها في المسجد نفسه."
+"Rufaydah's tent stood in the mosque itself.",
+"وكانت خيمة رفيدة في المسجد نفسه."
 ],
 [
 "She treated the wounded there.",
@@ -73,8 +73,8 @@
 ],
 [
 [
-"In the evening he passed, and asked:",
-"وكان إذا مرّ به في المساء قال:"
+"In the evening the Prophet came by, and asked Sa'd:",
+"وكان النبي ﷺ إذا مرّ بسعد في المساء قال:"
 ],
 [
 "how are you this evening?",
@@ -87,8 +87,8 @@
 ],
 [
 [
-"Then the wound opened again, and he died.",
-"ثم انفجر الجرح، فمات."
+"Then the wound opened again, and Sa'd died.",
+"ثم انفجر الجرح، فمات سعد."
 ],
 [
 "Even the best hands cannot save everyone.",
@@ -97,8 +97,8 @@
 ],
 [
 [
-"The old books give her only a few lines.",
-"لا تذكرها الكتب القديمة إلا في سطور قليلة."
+"The old books give Rufaydah only a few lines.",
+"لا تذكر الكتب القديمة رفيدة إلا في سطور قليلة."
 ],
 [
 "One of them says:",
@@ -124,10 +124,10 @@
 ]
 ]
 ],
-"cover": "She had a tent",
+"cover": "Rufaydah healed them in her tent",
 "caption": [
-"An arrow opened the great vein of his arm.",
-"The city had no hospital. It had a woman with a tent.",
+"An arrow opened the great vein in Sa'd's arm. The city had no hospital.",
+"It had Rufaydah, a woman with a tent, who cared for the wounded for God.",
 "Who sat beside you when you were ill?"
 ],
 "tags": [

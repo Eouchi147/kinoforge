@@ -17,7 +17,7 @@ STORY = {  # who or where a Story film is about: people look for the name, the t
     'wind': 'The people of Aad', 'zakariya': 'The story of Prophet Zechariah'}
 def write(f):
     out = f'{H}/drafts/{f}.txt'
-    if os.path.exists(out) or os.path.exists(f'{H}/captions/{f}.txt'): return print('kept', f)
+    if (os.path.exists(out) and '-new' not in sys.argv) or os.path.exists(f'{H}/captions/{f}.txt'): return print('kept', f)
     d = json.load(open(f'{S}{f}.json')); b = f.split('-', 1)[1]; n = N[f if f in N else b if b in N else 'n-' + b]; yt, c, tags = MORE.get(f) or (d['title'], d['caption'], ' '.join(d['tags']))
     c = [x.strip() for x in c]; m = re.match(r'(.*?)\s*More at noorcodex\.com$', c[-1]); src = ''
     if m: src = m[1].strip(); c = c[:-1]
@@ -30,4 +30,4 @@ def write(f):
     rec = {WHO.get(r[0].split('-')[0], 'Ali al-Hudhaify') for r in n['rec']}; ser = {'كلمة': 'Kalima, in Arabic'}.get(d['series'], d['series'])
     s = f"series: {ser}\ntitle: {d['title'] if d.get('lang') != 'ar' else W}\nyoutube: {yt}\napproved: no\nday: 2027-04-01\nseconds: {n['total']}\n" + (f"reciter: {' and '.join(sorted(rec))}\n" if rec else '') + f"tags: {tags}\n[short]\n{short}\n[text]\n{text}\n[youtube]\n{y}\n"
     assert len(yt) < 90 and len(short) < 380 and not re.search('[\u2013\u2014]|\\.\\.\\.|\u2026', s), (f, len(yt), len(short)); open(out, 'w').write(s); print('wrote', f, len(yt), len(short), len(text))
-for f in sys.argv[1:]: write(f)
+for f in sys.argv[1:]: f == '-new' or write(f)  # -new: again from a corrected script

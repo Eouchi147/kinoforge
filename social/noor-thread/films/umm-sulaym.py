@@ -10,7 +10,7 @@ for i, a in enumerate(A):
     if i % 2 == 0: st += [[*ea(a - .02, q), *ea(a + .035, q + z), 10, *hexa(GOLD2) * rn.uniform(.96, 1.04), 2.3] for q, z in ((-52, 8), (-52, -6), (52, -8), (52, 6))]
     if i % 14 == 7: st += [[*(ea(a, 0) + [0, 0]), 0, 0, 34, *hexa((ROSE, '#2f7f6a')[(i // 14) % 2]), -2.]] + [[*ea(a + .035 * np.cos(u) * 1.0, 24 * np.sin(u)), 0, 0, 9, *hexa(GOLD2), -1.] for u in np.linspace(0, 6.283, 9)[:-1]]
 b0 = w.now(); w.add(st, -4.2, 1.1); b1 = w.now(); p0, p1 = T(2) - .1, T.L[2][1] + .7; w.unpick(b0, b1, p0, p1)
-w.words(T, 0, (1400, 270), 112, OLIVE, t0=-1.8, t1=1.7, col2=BROWN, wide=1140); w.lamp(1240, 760, 260, lambda t: .55 * np.exp(-((t - 1.5) / .35) ** 2), '#fff0c0')
+w.words(T, 0, (1400, 190), 112, OLIVE, t0=-1.8, t1=1.7, col2=BROWN, wide=1240, low=622); w.lamp(1240, 760, 260, lambda t: .55 * np.exp(-((t - 1.5) / .35) ** 2), '#fff0c0')
 # ---- 2 the thread that was pulled out makes an empty box
 FR, IN, LID = [(1050, 2090), (1750, 2090), (1722, 2440), (1078, 2440)], [(1050, 2090), (1750, 2090), (1664, 1950), (1136, 1950)], [(1136, 1950), (1664, 1950), (1720, 1700), (1080, 1700)]
 def poly(P): P = np.array(P, float); o = P.min(0); return Shape(*(P.max(0) - o)).poly(P - o, False).m, o - 4

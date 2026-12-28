@@ -1,5 +1,5 @@
 {
-"title": "All we have is one line",
+"title": "The astrolabe maker we know from one line",
 "series": "The Thread",
 "layout": "thread",
 "size": [
@@ -14,8 +14,8 @@
 "beats": [
 [
 [
-"We know one line about her. One.",
-"لا نعرف عنها إلا سطرًا واحدًا."
+"We know one line about this woman. One.",
+"لا نعرف عن هذه المرأة إلا سطرًا واحدًا."
 ]
 ],
 [
@@ -56,8 +56,8 @@
 "كتب اسم رجل."
 ],
 [
-"And under it: his daughter.",
-"وكتب تحته: ابنته."
+"And under it: his daughter, al-Ijliyyah.",
+"وكتب تحته: ابنته العجلية."
 ],
 [
 "She learned from her father's own master.",
@@ -113,10 +113,10 @@
 ]
 ]
 ],
-"cover": "One line in a book",
+"cover": "We know one line about her",
 "caption": [
-"One line in a thousand year old book.",
-"No first name. No birthday. No face.",
+"A thousand years ago, a book in Baghdad listed the makers of astrolabes, the instruments that show the sky.",
+"One of them was a woman. The book gives her one line, and not even her first name.",
 "Whose name should not be lost in your family?"
 ],
 "tags": [
