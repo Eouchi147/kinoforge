@@ -30,7 +30,7 @@ def town(b, K):
 V('town', 'town', ((-1.6, -5.2, 10.6), (.3, 6.2, 0)), ((.6, -4.6, 10.0), (.4, 6.2, 0)), (32, 32))
 @stage
 def moons(b, K):
-    slab(K, .82, 20, 6, (0, -2), bump=(4, .4, .02)); h = house(K, (0, 0, 0), 5.4, 2.55, 3, doorat=0, wins=((-1.5, 1.55), (1.5, 1.55)), seed=3); purse(K, (.72, -.34, 0), .4, 1.9); sunlight(K, 232, 40, fill=.06); eye = (0, -5.6, 4.2)
+    slab(K, .82, 20, 6, (0, -2), bump=(4, .4, .02)); [house(K, (x, y, 0), w, h, 3, doorat=d, wins=ws, seed=i) for i, (x, y, w, h, d, ws) in enumerate(((-2.35, .1, 2.3, 2.2, .45, ((-.55, 1.45),)), (.05, .5, 2.2, 2.75, -.3, ((.6, 1.75),)), (2.45, 0, 2.4, 2.35, .1, ((-.72, 1.5), (.85, 1.5)))))]; sunlight(K, 232, 40, fill=.06); eye = (0, -5.6, 4.2)
     return dict(m=[moon(K, ((c - 1.5) * 2.3, 4, 8.1 - r * 2.15), .84, min(1, (r * 4 + c + .8) / 11), eye) for r in range(3) for c in range(4)])
 @moves
 def mv_moons(T, K, k, u): [setattr(o, 'hide_render', u * k['secs'] < .3 + i * .30) for i, o in enumerate(T['m'])]

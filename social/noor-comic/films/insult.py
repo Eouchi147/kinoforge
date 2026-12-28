@@ -70,7 +70,7 @@ def mv_creep(T, K, k, u): write(T, k, u, .6, .30)
 V('creep', 'creep', ((.0, -1.35, 1.50), (.0, .30, .02)), ((.0, -1.20, 1.40), (.0, .28, .02)), (32, 32), spot='hot')
 @stage
 def calm(b, K):
-    slab(K, .84, 12, 12, bump=(5, .4, .02)); tea(K, (-.05, .30, 0), 6, .85); bubble(K, (.10, .80, .98), .84, .60, None); g = np.random.default_rng(5)
+    slab(K, .84, 12, 12, bump=(5, .4, .02)); tea(K, (-.05, .30, 0), 6, .85); mud(K, 'clay', (12, .3, .78), (0, 2.6, 0), .66); g = np.random.default_rng(5)
     for i in range(26): x, y = g.uniform(-1.3, 1.3), g.uniform(-1.1, 1.6); a = g.random() * 3; L = g.uniform(.05, .16); abs(x + .05) < .42 and abs(y - .3) < .42 or tube(K, [(x + L * q * math.cos(a), y + L * q * math.sin(a) + .02 * math.sin(q * 6), .012) for q in np.linspace(-1, 1, 5)], .011, tone(K, 'scrawl', .02), 'scrawl', sharp=True)
     sunlight(K, 214, 40, fill=.10)
 V('calm', 'calm', ((.05, -1.65, 1.15), (.0, .35, .62)), ((.04, -1.95, 1.25), (.0, .35, .64)), (34, 34), hz=.36)
