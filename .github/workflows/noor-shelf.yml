@@ -1,10 +1,11 @@
 # Puts the films Sam approved on the shelf Sam made for them (the release noor-videos), then the list the website posts from. It never makes, changes or removes a release.
 # Push files into social/noor-launch/shelf/ (films and covers) and social/noor-launch/manifest.json. A film whose silent picture is in the release already only needs its sound: shelf/<film>.m4a and shelf/join.json (see join.py). Afterwards take the films out of the tree again.
+# private.json = [{id, video}]: videos the website puts on YouTube as private, only to see whether somebody claims the recitation in them. Never posted.
 name: noor-shelf
 on:
   push:
     branches: ['claude/project-thread-wvf1ax']
-    paths: ['social/noor-launch/shelf/**', 'social/noor-launch/manifest.json', 'social/noor-launch/join.py']
+    paths: ['social/noor-launch/shelf/**', 'social/noor-launch/manifest.json', 'social/noor-launch/private.json', 'social/noor-launch/join.py']
 permissions: { contents: write }
 concurrency: { group: noor-shelf }
 jobs:
@@ -50,4 +51,4 @@ jobs:
                   ok = 100e3 < n < (49e6 if k == 'video' else 8e6); bad += not ok and r['approved']; print('ok ' if ok else 'BAD', n, r[k])
           raise SystemExit(bad and 'a film or a cover is missing or too big: the list was not changed')
           P
-          gh release upload noor-videos manifest.json --clobber; gh release view noor-videos --json assets --jq '.assets[]|.name+" "+(.size|tostring)'
+          gh release upload noor-videos manifest.json --clobber; [ -f private.json ] && gh release upload noor-videos private.json --clobber; gh release view noor-videos --json assets --jq '.assets[]|.name+" "+(.size|tostring)'

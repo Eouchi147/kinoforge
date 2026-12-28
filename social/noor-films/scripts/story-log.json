@@ -1,7 +1,7 @@
 {
 "title": "A thousand coins inside a log",
 "series": "The Story",
-"layout": "story",
+"layout": "tale",
 "size": [
 1080,
 1920
@@ -13,161 +13,129 @@
 "beats": [
 [
 [
-"He threw a thousand gold coins into the sea.",
-"رمى ألف دينار في البحر."
+"A man put a thousand gold coins into a piece of wood, and threw it into the sea.",
+"وضع رجل ألف دينار في خشبة، ورماها في البحر."
 ],
 [
-"He was paying a debt.",
-"كان يسدّد دَينًا."
+"He wanted to pay his debt.",
+"كان يريد أن يسدّد دَينه."
 ]
 ],
 [
 [
-"He had asked a man for a loan.",
-"كان قد طلب من رجل أن يقرضه ألف دينار."
+"The Prophet Muhammad, peace be upon him, told us this story.",
+"حكى لنا النبي محمد ﷺ هذه القصة."
 ],
 [
-"Bring me witnesses, the man said.",
-"قال: ائتني بالشهداء."
-],
-[
-"God is enough as a witness.",
-"قال: كفى بالله شهيدًا."
-],
-[
-"You are right, the man said. And he gave him the money.",
-"قال: صدقت. ودفع إليه المال."
+"It happened long ago, among the Children of Israel.",
+"وقعت قديمًا في بني إسرائيل."
 ]
 ],
 [
 [
-"He crossed the sea, and did his work.",
-"فعبر البحر، وقضى حاجته."
+"One man needed a thousand gold coins. We will call him the borrower.",
+"احتاج رجل إلى ألف دينار، نسمّيه المدين."
 ],
 [
-"The day to pay came near.",
-"ثم اقترب يوم السداد."
-],
-[
-"He looked for a boat. No boat.",
-"فالتمس مركبًا، فلم يجد."
+"He asked another man for the money. We will call him the lender.",
+"فطلبها من رجل آخر، نسمّيه صاحب المال."
 ]
 ],
 [
 [
-"So he took a piece of wood, and cut a hole in it.",
-"فأخذ خشبة فنقرها،"
+"The lender said: bring me a witness.",
+"قال صاحب المال: ائتني بشاهد."
 ],
 [
-"He put in the coins, and a letter, and closed it.",
-"وأدخل فيها ألف دينار وصحيفة إلى صاحبه، ثم أغلقها."
+"The borrower said: God is enough as a witness. And the lender gave him the money.",
+"قال المدين: كفى بالله شهيدًا. فأعطاه صاحب المال المال."
 ]
 ],
 [
 [
-"God, he said, You know that I borrowed this.",
-"قال: اللهم إنك تعلم أني كنت تسلّفت ألف دينار."
+"The borrower crossed the sea, and did his work.",
+"عبر المدين البحر وقضى حاجته."
 ],
 [
-"He asked for a witness, and he accepted You.",
-"سألني شهيدًا، فقلت: كفى بالله شهيدًا، فرضي بك."
-],
-[
-"I tried to find a boat, and I could not.",
-"وإني جهدت أن أجد مركبًا فلم أقدر."
-],
-[
-"So I leave it with You.",
-"وإني أستودعكها."
-],
-[
-"And he threw it in.",
-"فرمى بها في البحر."
+"Then the day came to pay the money back.",
+"ثم جاء يوم السداد."
 ]
 ],
 [
 [
-"Then he went on looking for a boat.",
-"ثم مضى يبحث عن مركب."
+"The borrower looked for a boat, to go back to the lender.",
+"بحث المدين عن مركب يعود به إلى صاحب المال."
+],
+[
+"There was no boat.",
+"فلم يجد مركبًا."
 ]
 ],
 [
 [
-"On the other shore, the lender looked out to sea.",
-"وعلى الشاطئ الآخر، خرج صاحب المال ينظر:"
+"So the borrower took a piece of wood, and cut a hole in it.",
+"فأخذ المدين خشبة وحفر فيها."
 ],
 [
-"maybe a ship had come with his money.",
-"لعلّ مركبًا قد جاء بماله."
-],
-[
-"No ship. Only a piece of wood.",
-"لا مركب. خشبة فقط."
-],
-[
-"Good for the fire at home.",
-"فأخذها لأهله حطبًا."
+"He put the thousand coins inside, with a letter, and closed it.",
+"ووضع فيها ألف دينار ورسالة، ثم أغلقها."
 ]
 ],
 [
 [
-"He sawed it open. Gold. And a letter.",
-"فلما نشرها، وجد المال والصحيفة."
+"The borrower prayed: God, You were my witness, and I cannot find a boat.",
+"ودعا المدين: اللهم كنتَ أنت الشاهد، ولم أجد مركبًا."
+],
+[
+"I leave this money with You. And he threw the wood into the sea.",
+"وإني أستودعك هذا المال. ثم رمى الخشبة في البحر."
 ]
 ],
 [
 [
-"Then the borrower came, with another thousand coins.",
-"ثم قدم المدين بألف دينار أخرى،"
+"On the other side of the sea, the lender was looking for a boat with his money.",
+"وعلى الشاطئ الآخر كان صاحب المال ينتظر مركبًا يحمل ماله."
 ],
 [
-"I tried and tried, he said. This was the first boat.",
-"وقال: والله ما وجدت مركبًا قبل الذي أتيت فيه."
+"He only found a piece of wood, and took it home for the fire.",
+"فلم يجد إلا خشبة، فأخذها إلى بيته حطبًا."
 ]
 ],
 [
 [
-"The lender asked: did you send me anything?",
-"قال صاحب المال: هل كنت بعثت إليّ بشيء؟"
+"At home, the lender cut the wood open.",
+"وفي البيت نشر صاحب المال الخشبة."
 ],
 [
-"I told you, he said. There was no boat.",
-"قال: أخبرك أني لم أجد مركبًا."
-],
-[
-"About the wood, he said nothing.",
-"أما الخشبة، فلم يقل عنها شيئًا."
+"Inside were his thousand coins, and the letter.",
+"فوجد فيها ماله والرسالة."
 ]
 ],
 [
 [
-"God has delivered what you sent in the wood.",
-"قال: فإن الله قد أدّى عنك الذي بعثت في الخشبة،"
+"Later, the borrower came by boat, with another thousand coins.",
+"ثم جاء المدين في مركب، ومعه ألف دينار أخرى."
 ],
 [
-"Take your coins home.",
-"فانصرف بالألف الدينار راشدًا."
+"The lender told him: God has already brought me what you sent in the wood.",
+"فقال له صاحب المال: قد أدّى الله عنك الذي بعثت في الخشبة."
 ]
 ],
 [
 [
-"One man was ready to pay twice.",
-"رجل كان مستعدًّا أن يدفع مرتين."
+"The borrower was ready to pay twice. The lender did not want to be paid twice.",
+"كان المدين مستعدًّا أن يدفع مرّتين، وأبى صاحب المال أن يأخذ مرّتين."
 ],
 [
-"The other refused to be paid twice.",
-"ورجل أبى أن يأخذ مرتين."
-],
-[
-"Between them, a whole sea, and a witness they both trusted.",
-"وبينهما بحر كامل، وشاهد رضيا به كلاهما."
+"Both of them knew that God was watching.",
+"وكلاهما كان يعلم أن الله يراه."
 ]
 ]
 ],
 "cover": "He mailed it by sea",
 "caption": [
-"A debt to pay, a sea in the way, and no boat.",
-"So he made a hole in a piece of wood.",
+"A man owed a thousand gold coins, and he could not find a boat.",
+"So he put the coins inside a piece of wood, and gave it to the sea.",
 "Would you have sent the money twice?"
 ],
 "tags": [
@@ -178,54 +146,5 @@
 "Stories"
 ],
 "page": "/good-life",
-"notes": [
-[
-0,
-"pic Grey sea at the edge of night. A rough piece of wood hits the water with a heavy splash, sinks, comes up, and starts to drift out."
-],
-[
-1,
-"pic Two stools and a small table with a pile of coins. On the wall behind it, an old sea chart."
-],
-[
-2,
-"pic A dotted line sails across the chart to the far shore. Then a calendar of scratches on wood: one mark left."
-],
-[
-3,
-"pic An engraving of a carpenter's bench: a drill turns in a log, coins drop in one by one, a folded letter after them, then warm pitch closes the hole."
-],
-[
-4,
-"pic The beach. The log lies where the waves reach it. Each wave pulls it a little."
-],
-[
-5,
-"pic Night sea on the old chart. The log is a tiny dot that no line guides."
-],
-[
-6,
-"pic The other shore in morning light. Empty horizon. The log rolls in with the foam and stops."
-],
-[
-7,
-"pic A saw goes through the wood beside a cold fireplace. It stops with a different sound. Coins pour over the sawdust, and the letter."
-],
-[
-8,
-"pic A boat at last, small, at the harbour wall. A second bag of coins lands on the same small table."
-],
-[
-9,
-"pic The table from above. The new bag of coins stands alone in the light. At the dark end, under a cloth, the shape of a log."
-],
-[
-10,
-"pic The cloth is pulled away: the sawn log, and beside it the letter, open. The new bag is pushed back across the table."
-],
-[
-11,
-"pic The two shores on the chart, far apart, and the calm sea between them."
-]
-]
+"notes": []
 }
