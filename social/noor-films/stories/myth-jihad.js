@@ -8,7 +8,7 @@ export default A=>{const K=kit(A),{T,g,cl,sm,out,back,mix,rad,C,rnd,tex,M,box,ca
  // the stone on the slope
  {const m=grp('s');X.sand(m,'#EBC08A');const a=14*rad,sl=G_(m);const w=new T.Shape();w.moveTo(-2.7,0);w.lineTo(2.7,1.32);w.lineTo(2.7,0);w.closePath();ex(w,2.6,M('#D79A62'),sl,0,-.02,-1.3,.02);const o=m.userData.o=G_(m);X.rock(o,0,0,.82,'#8A7A6E');const p=m.userData.p=G_(m);limb([[-1.55,.62,0],[-.8,.32,0],[-.05,.16,0]],[.055,.065,.06],M('#6B3420'),p);X.rock(m,-1.02,.05,.24,'#A08A78').position.y+=.38}
  // the Qur'an open at its line
- {const m=grp('q');m.userData.b=X.quran(m,['وَجَٰهِدْهُم بِهِۦ','جِهَادًا كَبِيرًا'],'سورة الفرقان','#1F6E68',104,230);m.userData.b.userData.open(1)}
+ {const m=grp('q');m.userData.b=X.quran(m,['جِهَادًا'],'سورة الفرقان','#1F6E68',190,300);m.userData.b.userData.open(1)}
  // spears on a wall, one place empty
  const spear=(p,l=2.5)=>{const o=G_(p);rod([0,0,0],[0,l,0],.026,M('#8A4B2C'),o);const s=new T.Shape();s.moveTo(0,.42);s.quadraticCurveTo(.10,.16,.05,0);s.lineTo(-.05,0);s.quadraticCurveTo(-.10,.16,0,.42);ex(s,.022,steel(),o,0,l,-.011,.006);cyl(.034,.034,.10,gold(),o,0,l-.03,0,20);return o};
  {const m=grp('w');X.sand(m,'#E9C08A');box(9,2.0,.4,M('#D79A62'),0,1.0,-1.3,m);box(9.1,.14,.5,M('#C98A54'),0,2.05,-1.3,m);for(let i=0;i<9;i++)if(i!=5){const o=spear(m);o.position.set((i-4)*.42,0,-.45);o.rotation.x=-.24}for(let i=0;i<2;i++)flatOn(cyl(.05,.05,.006,M('#B98450'),m,.42+(i?.0:.0),.006,-.45,20))}

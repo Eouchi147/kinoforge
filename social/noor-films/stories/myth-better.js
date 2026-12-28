@@ -7,7 +7,7 @@ export default A=>{const K=kit(A),{T,g,cl,sm,out,back,mix,rad,C,rnd,tex,M,box,ca
  const chairs=(u)=>{const m=G.ch.userData,r=rnd(5);m.c.forEach((o,i)=>o.visible=i!=2||u>=.5);m.t.visible=u<.5;m.f.visible=u>0;for(let i=0;i<90;i++){const a=r()*6.283,x=(r()-.5)*.6,y=.3+r()*1.2,z=(r()-.5)*.5,q=cl(u*1.7-r()*.5),Y=Math.max(.012,y-q*q*2.2);m.f.userData.put(i,x*(1+q*1.5),Y,z+.05+q*.5*Math.cos(a),a+q*5*(Y>.02),1,Y>.02?a+q*9:-Math.PI/2,0)}};
  // two pairs on one scale
  {const m=grp('sc');const s=m.userData.b=X.balance(m);X.sandals(s.userData.h[0],0,.06,Math.PI,'#22356F','#F2B53C',1.35);const p=X.sandals(s.userData.h[1],0,.06,Math.PI,'#A5402A','#F1E3C2',1.35)}
- {const m=grp('q');m.userData.b=X.quran(m,['إِنَّآ أَنزَلْنَٰهُ','قُرْءَٰنًا عَرَبِيًّۭا','لَّعَلَّكُمْ تَعْقِلُونَ'],'سورة يوسف',OL,100,215)}
+ {const m=grp('q');m.userData.b=X.quran(m,['عَرَبِيًّۭا'],'سورة يوسف',OL,190,300)}
  // the plain of tents
  {const m=grp('mina');X.sand(m,'#EBC38C');const g_=proto(o=>X.tent(o,0,0,1,0,'#FFF8E8','#7A4326')),q=many(m,g_,190),r=rnd(3);let i=0;for(let z=0;z<19;z++)for(let x=0;x<10;x++)q.userData.put(i++,(x-4.5)*1.55+(z%2)*.7+(r()-.5)*.2,0,1.5-z*1.75+(r()-.5)*.2,(r()-.5)*.16,.62)}
  const CH=[-1.95,0,-.5,1.95,1.55,.4];
