@@ -1,0 +1,491 @@
+{
+ "texts": {
+  "kalima-falaq-f00-v3": {
+   "text": "ضَعْ نَوَاةَ تَمْرٍ فِي كَفِّكَ. صُلْبَةٌ، مُغْلَقَةٌ، كَأَنَّهَا حَجَرٌ.",
+   "said": "ضع نواة تمر في كفّك. صلبة، مغلقة، كأنها حجر.",
+   "lang": "ar"
+  },
+  "kalima-falaq-f00-v4": {
+   "text": "ضَعْ نَوَاةَ تَمْرٍ فِي كَفِّكَ. صُلْبَةٌ، مُغْلَقَةٌ، كَأَنَّهَا حَجَرٌ.",
+   "said": "ضَع في كفِّكَ نَواةَ تَمر: صُلبة، مُغلَقة، كأنّها حَجَر.",
+   "lang": "ar"
+  },
+  "say-inna-f02-v1": {
+   "text": "لِلَّهِ",
+   "said": "لله",
+   "lang": "ar"
+  },
+  "say-inna-f02-v2": {
+   "text": "لِلَّهِ",
+   "said": "لِلّٰهِ.",
+   "lang": "ar"
+  },
+  "say-inna-f02-v3": {
+   "text": "لِلَّهِ",
+   "said": "للَّه.",
+   "lang": "ar"
+  },
+  "say-ramadan-f03-v1": {
+   "text": "رَمَضَانْ",
+   "said": "رمضان",
+   "lang": "ar"
+  },
+  "say-ramadan-f03-v2": {
+   "text": "رَمَضَانْ",
+   "said": "رَمَضان.",
+   "lang": "ar"
+  },
+  "say-eid-f01-v1": {
+   "text": "عِيدْ",
+   "said": "عيد",
+   "lang": "ar"
+  },
+  "say-eid-f01-v2": {
+   "text": "عِيدْ",
+   "said": "عِيد.",
+   "lang": "ar"
+  },
+  "say-ha-f01-v1": {
+   "text": "حَ. حَ.",
+   "said": "حَ، حَ.",
+   "lang": "ar"
+  },
+  "say-ha-f01-v2": {
+   "text": "حَ. حَ.",
+   "said": "حا. حا.",
+   "lang": "ar"
+  },
+  "say-ha-f04-v1": {
+   "text": "الْحَرَمْ. الْهَرَمْ.",
+   "said": "الحَرَم. الهَرَم.",
+   "lang": "ar"
+  },
+  "say-ha-f04-v2": {
+   "text": "الْحَرَمْ. الْهَرَمْ.",
+   "said": "اَلْحَرَمُ. اَلْهَرَمُ.",
+   "lang": "ar"
+  },
+  "say-ibrahim-f03-v1": {
+   "text": "عِيسَى",
+   "said": "عيسى",
+   "lang": "ar"
+  },
+  "say-ibrahim-f03-v2": {
+   "text": "عِيسَى",
+   "said": "عِيسى.",
+   "lang": "ar"
+  },
+  "say-ibrahim-f08-v1": {
+   "text": "عِي. عِيسَى.",
+   "said": "عِي، عِيسى.",
+   "lang": "ar"
+  },
+  "say-ibrahim-f08-v2": {
+   "text": "عِي. عِيسَى.",
+   "said": "عي. عيسى.",
+   "lang": "ar"
+  },
+  "say-khadijah-f03-v1": {
+   "text": "خَ. خَدِيجَة.",
+   "said": "خَ، خديجة.",
+   "lang": "ar"
+  },
+  "say-khadijah-f03-v2": {
+   "text": "خَ. خَدِيجَة.",
+   "said": "خا. خديجة.",
+   "lang": "ar"
+  },
+  "say-mashallah-f04-v1": {
+   "text": "مَا. شَاءَ. اللهُ.",
+   "said": "ما، شاءَ، الله.",
+   "lang": "ar"
+  },
+  "say-mashallah-f04-v2": {
+   "text": "مَا. شَاءَ. اللهُ.",
+   "said": "ما. شاء. الله.",
+   "lang": "ar"
+  },
+  "say-mashallah-f06-v1": {
+   "text": "شَاءَ",
+   "said": "شاءَ",
+   "lang": "ar"
+  },
+  "say-mashallah-f06-v2": {
+   "text": "شَاءَ",
+   "said": "شاء.",
+   "lang": "ar"
+  },
+  "say-mashallah-f12-v1": {
+   "text": "مَا شَاءَ اللهُ",
+   "said": "ما شاء الله",
+   "lang": "ar"
+  },
+  "say-mashallah-f12-v2": {
+   "text": "مَا شَاءَ اللهُ",
+   "said": "ما شاءَ الله.",
+   "lang": "ar"
+  },
+  "say-qaf-f01-v1": {
+   "text": "قُلْ. كُلْ.",
+   "said": "قُل. كُل.",
+   "lang": "ar"
+  },
+  "say-qaf-f01-v2": {
+   "text": "قُلْ. كُلْ.",
+   "said": "قُلْ، كُلْ.",
+   "lang": "ar"
+  },
+  "say-qaf-f04-v1": {
+   "text": "قَ. قَ.",
+   "said": "قَ، قَ.",
+   "lang": "ar"
+  },
+  "say-qaf-f04-v2": {
+   "text": "قَ. قَ.",
+   "said": "قا. قا.",
+   "lang": "ar"
+  },
+  "say-qaf-f09-v1": {
+   "text": "قُلْ",
+   "said": "قُل",
+   "lang": "ar"
+  },
+  "say-qaf-f09-v2": {
+   "text": "قُلْ",
+   "said": "قُلْ.",
+   "lang": "ar"
+  },
+  "say-ramadan-f05-v1": {
+   "text": "ضَا. رَمَضَانْ.",
+   "said": "ضا. رمضان.",
+   "lang": "ar"
+  },
+  "say-ramadan-f05-v2": {
+   "text": "ضَا. رَمَضَانْ.",
+   "said": "ضَا، رَمَضان.",
+   "lang": "ar"
+  },
+  "say-ramadan-f07-v1": {
+   "text": "رَ. مَ. ضَانْ.",
+   "said": "رَ، مَ، ضان.",
+   "lang": "ar"
+  },
+  "say-ramadan-f07-v2": {
+   "text": "رَ. مَ. ضَانْ.",
+   "said": "را. ما. ضان.",
+   "lang": "ar"
+  },
+  "say-salah-f01-v1": {
+   "text": "الصَّلَاة",
+   "said": "الصلاة",
+   "lang": "ar"
+  },
+  "say-salah-f01-v2": {
+   "text": "الصَّلَاة",
+   "said": "الصَّلاة.",
+   "lang": "ar"
+  },
+  "say-salah-f03-v1": {
+   "text": "صَ. صَلَاة.",
+   "said": "صَ، صلاة.",
+   "lang": "ar"
+  },
+  "say-salah-f03-v2": {
+   "text": "صَ. صَلَاة.",
+   "said": "صا. صلاة.",
+   "lang": "ar"
+  },
+  "say-subhanallah-f01-v1": {
+   "text": "سُبْحَانَ اللهِ",
+   "said": "سبحان الله",
+   "lang": "ar"
+  },
+  "say-subhanallah-f01-v2": {
+   "text": "سُبْحَانَ اللهِ",
+   "said": "سُبحانَ الله.",
+   "lang": "ar"
+  },
+  "say-subhanallah-f04-v1": {
+   "text": "حَا. سُبْحَانَ",
+   "said": "حا، سُبحان",
+   "lang": "ar"
+  },
+  "say-subhanallah-f04-v2": {
+   "text": "حَا. سُبْحَانَ",
+   "said": "حا. سبحان.",
+   "lang": "ar"
+  },
+  "say-ayn-f03-v3": {
+   "text": "عَ. عَ.",
+   "said": "عا. عا.",
+   "lang": "ar"
+  },
+  "say-ayn-f03-v4": {
+   "text": "عَ. عَ.",
+   "said": "عَ، عَ.",
+   "lang": "ar"
+  },
+  "say-dad-f01-v3": {
+   "text": "لُغَةُ الضَّادْ",
+   "said": "لغة الضاد",
+   "lang": "ar"
+  },
+  "say-dad-f01-v4": {
+   "text": "لُغَةُ الضَّادْ",
+   "said": "لُغَةُ الضّاد.",
+   "lang": "ar"
+  },
+  "say-dad-f04-v3": {
+   "text": "ضَ. ضَادْ.",
+   "said": "ضا. ضاد.",
+   "lang": "ar"
+  },
+  "say-dad-f04-v4": {
+   "text": "ضَ. ضَادْ.",
+   "said": "ضَ، ضاد.",
+   "lang": "ar"
+  },
+  "say-dad-f07-v3": {
+   "text": "ضَلَّ. دَلَّ.",
+   "said": "ضَلّ. دَلّ.",
+   "lang": "ar"
+  },
+  "say-dad-f07-v4": {
+   "text": "ضَلَّ. دَلَّ.",
+   "said": "ضلَّ، دلَّ.",
+   "lang": "ar"
+  },
+  "thread-zubaydah-ar-v3": {
+   "text": "زُبَيْدَةُ",
+   "said": "زبيدة",
+   "lang": "ar"
+  },
+  "thread-zubaydah-ar-v4": {
+   "text": "زُبَيْدَةُ",
+   "said": "زُبَيدة.",
+   "lang": "ar"
+  }
+ },
+ "voices": {
+  "weston": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "weston",
+   "format": "pcm",
+   "pcm_rate": 44100
+  }
+ },
+ "do": [
+  [
+   "weston",
+   "kalima-falaq-f00-v3"
+  ],
+  [
+   "weston",
+   "kalima-falaq-f00-v4"
+  ],
+  [
+   "weston",
+   "say-inna-f02-v1"
+  ],
+  [
+   "weston",
+   "say-inna-f02-v2"
+  ],
+  [
+   "weston",
+   "say-inna-f02-v3"
+  ],
+  [
+   "weston",
+   "say-ramadan-f03-v1"
+  ],
+  [
+   "weston",
+   "say-ramadan-f03-v2"
+  ],
+  [
+   "weston",
+   "say-eid-f01-v1"
+  ],
+  [
+   "weston",
+   "say-eid-f01-v2"
+  ],
+  [
+   "weston",
+   "say-ha-f01-v1"
+  ],
+  [
+   "weston",
+   "say-ha-f01-v2"
+  ],
+  [
+   "weston",
+   "say-ha-f04-v1"
+  ],
+  [
+   "weston",
+   "say-ha-f04-v2"
+  ],
+  [
+   "weston",
+   "say-ibrahim-f03-v1"
+  ],
+  [
+   "weston",
+   "say-ibrahim-f03-v2"
+  ],
+  [
+   "weston",
+   "say-ibrahim-f08-v1"
+  ],
+  [
+   "weston",
+   "say-ibrahim-f08-v2"
+  ],
+  [
+   "weston",
+   "say-khadijah-f03-v1"
+  ],
+  [
+   "weston",
+   "say-khadijah-f03-v2"
+  ],
+  [
+   "weston",
+   "say-mashallah-f04-v1"
+  ],
+  [
+   "weston",
+   "say-mashallah-f04-v2"
+  ],
+  [
+   "weston",
+   "say-mashallah-f06-v1"
+  ],
+  [
+   "weston",
+   "say-mashallah-f06-v2"
+  ],
+  [
+   "weston",
+   "say-mashallah-f12-v1"
+  ],
+  [
+   "weston",
+   "say-mashallah-f12-v2"
+  ],
+  [
+   "weston",
+   "say-qaf-f01-v1"
+  ],
+  [
+   "weston",
+   "say-qaf-f01-v2"
+  ],
+  [
+   "weston",
+   "say-qaf-f04-v1"
+  ],
+  [
+   "weston",
+   "say-qaf-f04-v2"
+  ],
+  [
+   "weston",
+   "say-qaf-f09-v1"
+  ],
+  [
+   "weston",
+   "say-qaf-f09-v2"
+  ],
+  [
+   "weston",
+   "say-ramadan-f05-v1"
+  ],
+  [
+   "weston",
+   "say-ramadan-f05-v2"
+  ],
+  [
+   "weston",
+   "say-ramadan-f07-v1"
+  ],
+  [
+   "weston",
+   "say-ramadan-f07-v2"
+  ],
+  [
+   "weston",
+   "say-salah-f01-v1"
+  ],
+  [
+   "weston",
+   "say-salah-f01-v2"
+  ],
+  [
+   "weston",
+   "say-salah-f03-v1"
+  ],
+  [
+   "weston",
+   "say-salah-f03-v2"
+  ],
+  [
+   "weston",
+   "say-subhanallah-f01-v1"
+  ],
+  [
+   "weston",
+   "say-subhanallah-f01-v2"
+  ],
+  [
+   "weston",
+   "say-subhanallah-f04-v1"
+  ],
+  [
+   "weston",
+   "say-subhanallah-f04-v2"
+  ],
+  [
+   "weston",
+   "say-ayn-f03-v3"
+  ],
+  [
+   "weston",
+   "say-ayn-f03-v4"
+  ],
+  [
+   "weston",
+   "say-dad-f01-v3"
+  ],
+  [
+   "weston",
+   "say-dad-f01-v4"
+  ],
+  [
+   "weston",
+   "say-dad-f04-v3"
+  ],
+  [
+   "weston",
+   "say-dad-f04-v4"
+  ],
+  [
+   "weston",
+   "say-dad-f07-v3"
+  ],
+  [
+   "weston",
+   "say-dad-f07-v4"
+  ],
+  [
+   "weston",
+   "thread-zubaydah-ar-v3"
+  ],
+  [
+   "weston",
+   "thread-zubaydah-ar-v4"
+  ]
+ ]
+}
