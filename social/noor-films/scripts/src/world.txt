@@ -159,7 +159,7 @@ cap What would you build in the middle?
 tags Islam Baghdad History Algebra Cities
 page /places
 @pic Night on a dark table. A thin line of real fire runs over the ground and closes into a perfect circle.
-In 762, builders drew the plan of Baghdad on the ground with fire. | في عام 762 رُسمت خطّة بغداد على الأرض بالنار.
+In 762, they drew a city with fire. | في عام 762، رسموا مدينة بالنار.
 
 @pic The fire dies, and out of its ash a round wall rises, brick by tiny brick, small lamps along the top.
 A perfect circle, two kilometres wide. | دائرة كاملة، عرضها كيلومتران.
@@ -171,7 +171,7 @@ Four gates, for four roads. | أربع بوابات لأربع طرق.
 In the middle, a mosque. | وفي وسطها مسجد.
 
 @pic A lit window in a small house of books. On the sill, a page with squares drawn on it, ink still wet.
-Here, a man named al-Khwarizmi wrote the book that named algebra. | هنا كتب الخوارزمي الكتاب الذي سمّى علم الجبر.
+Here, a man wrote the book that named algebra. | هنا كُتب الكتاب الذي أعطى الجبر اسمه.
 
 @pic The lamps go out one by one. Wind takes the walls away as sand, until the table is bare and only a faint ring is left.
 Today, nothing of it is left above the ground. | اليوم لم يبقَ منها شيء فوق الأرض.
@@ -262,8 +262,8 @@ src Ibn Taghribirdi, al-Manhal al-Safi, written in the same years: his son goes 
 src MacTutor History of Mathematics, University of St Andrews, Ulugh Beg: a year of 365 days, 5 hours, 49 minutes and 15 seconds (the true value is about half a minute shorter)
 src Noor library, entry ulugh-beg-catalogue-1437: 1,018 stars, the arc found again in 1908
 cover A king and one missing minute
-cap His grandfather took cities. He took measurements.
-cap He got the year right to the minute. He did not see his own son coming.
+cap King Ulugh Beg's grandfather took cities. Ulugh Beg measured the sky.
+cap He got the length of the year right, to less than a minute. He did not see his own son coming.
 cap What do you want people to find of you?
 tags Islam Samarkand Astronomy Stars History
 page /places
