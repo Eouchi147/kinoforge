@@ -1,7 +1,7 @@
 {
 "title": "The gold nobody wanted",
 "series": "The Story",
-"layout": "story",
+"layout": "tale",
 "size": [
 1080,
 1920
@@ -14,48 +14,66 @@
 "beats": [
 [
 [
-"Two men are arguing about a jar of gold.",
-"رجلان يختصمان في جرّة ذهب."
+"Two men went to court over a jar of gold.",
+"ذهب رجلان إلى القاضي بسبب جرّة ذهب."
 ],
 [
-"Each one wants the other to take it.",
-"وكلٌّ منهما يريد أن يأخذها الآخر."
+"Each of them said: please, give it to the other man.",
+"وكلّ منهما يقول: أعطها لصاحبي."
 ]
 ],
 [
 [
-"The Prophet, peace be upon him, told their story.",
-"حكى النبي ﷺ قصّتهما."
+"The Prophet Muhammad, peace be upon him, told us this story.",
+"حكى لنا النبي محمد ﷺ هذه القصة."
 ],
 [
-"One of them had bought a piece of land from the other.",
-"اشترى أحدهما من الآخر أرضًا،"
-],
-[
-"And in that land he found a jar full of gold.",
-"فوجد في أرضه جرّة فيها ذهب."
+"It happened long ago.",
+"وقعت قديمًا."
 ]
 ],
 [
 [
-"He could have covered it up, and said nothing.",
-"كان يستطيع أن يردّ عليها التراب ويسكت."
+"One man bought a piece of land. He is the buyer.",
+"اشترى رجل قطعة أرض. هذا هو المشتري."
+],
+[
+"The other man sold it to him. He is the seller.",
+"وباعها له رجل آخر. هذا هو البائع."
 ]
 ],
 [
 [
-"He went back to the seller. Take your gold, he said.",
-"فرجع إلى البائع وقال: خذ ذهبك مني."
+"One day, the buyer was digging in his new land.",
+"وذات يوم كان المشتري يحفر في أرضه الجديدة،"
 ],
 [
-"I bought the land from you. I did not buy the gold.",
-"إنما اشتريت منك الأرض، ولم أبتع منك الذهب."
+"He found a clay jar. It was full of gold.",
+"فوجد جرّة من فخّار مملوءة بالذهب."
 ]
 ],
 [
 [
-"And the seller said: no.",
-"فقال البائع: لا."
+"The buyer took the jar to the seller's house.",
+"فحمل المشتري الجرّة إلى بيت البائع."
+],
+[
+"The buyer said: this gold is yours.",
+"قال المشتري: خذ ذهبك مني."
+],
+[
+"I paid you for the land, not for the gold.",
+"إنما اشتريت منك الأرض، ولم أشترِ منك الذهب."
+]
+],
+[
+[
+"But the seller did not want it.",
+"لكنّ البائع لم يُرده."
+],
+[
+"The seller said: no, the gold is yours.",
+"قال البائع: لا، الذهب لك."
 ],
 [
 "I sold you the land, and everything in it.",
@@ -64,70 +82,68 @@
 ],
 [
 [
-"They could not agree. So they went to a judge.",
-"فلم يتّفقا، فتحاكما إلى رجل."
+"So the buyer and the seller went to a judge together.",
+"فذهب المشتري والبائع معًا إلى قاضٍ."
 ],
 [
-"Most people tell a judge: he took what is mine.",
-"معظم الناس يقولون للقاضي: أخذ حقّي."
-],
-[
-"These two said: he will not take what is his.",
-"أما هذان فقالا: لا يريد أن يأخذ حقّه."
+"Both of them told the judge: I will not take this gold.",
+"وقال كلّ منهما للقاضي: لن آخذ هذا الذهب."
 ]
 ],
 [
 [
-"The judge did not ask who was right.",
-"لم يسأل القاضي أيّهما المحقّ."
+"The judge asked them one question.",
+"فسألهما القاضي سؤالًا واحدًا:"
 ],
 [
-"He asked: do you have children?",
-"بل سأل: ألكما ولد؟"
-],
-[
-"One said: I have a boy.",
-"قال أحدهما: لي غلام."
-],
-[
-"The other said: I have a girl.",
-"وقال الآخر: لي جارية، أي بنت."
+"Do you have children?",
+"ألكما أولاد؟"
 ]
 ],
 [
 [
-"Then let them marry, he said.",
-"قال: أنكحوا الغلام الجارية."
+"One of the two men had a son.",
+"كان لأحد الرجلين ابن."
 ],
 [
-"Spend the gold on them. And give some of it away.",
-"وأنفقوا على أنفسهما منه، وتصدّقا."
+"The other man had a daughter.",
+"وكان للآخر ابنة."
 ]
 ],
 [
 [
-"So the gold that nobody wanted",
-"وهكذا، الذهب الذي لم يُرده أحد"
+"The judge said: let the son marry the daughter.",
+"قال القاضي: زوّجوا الابن من الابنة."
 ],
 [
-"became a wedding, and a gift to the poor.",
-"صار عرسًا وصدقة."
+"Spend the gold on the two of them, and give some of it to the poor.",
+"وأنفقوا عليهما من الذهب، وتصدّقوا منه."
 ]
 ],
 [
 [
-"Some people marry for gold.",
-"من الناس من يتزوّج من أجل الذهب."
+"The buyer was honest. The seller was honest.",
+"كان المشتري أمينًا، وكان البائع أمينًا."
 ],
 [
-"These two married because nobody would take it.",
-"أما هذان فتزوّجا لأن أحدًا لم يُرد أن يأخذه."
+"And the gold became a gift, for a new family and for the poor.",
+"فصار الذهب عطاءً لأسرة جديدة وللفقراء."
+]
+],
+[
+[
+"If something is not yours, give it back, even when nobody is looking.",
+"ما ليس لك فردّه إلى صاحبه، ولو لم يرك أحد."
+],
+[
+"If you found that jar, what would you do?",
+"لو وجدت أنت تلك الجرّة، فماذا كنت تفعل؟"
 ]
 ]
 ],
-"cover": "Please take my gold",
+"cover": "Nobody wanted the gold",
 "caption": [
-"Two men went to a judge about a jar of gold. Each one said: it is his.",
+"Two men went to a judge about a jar of gold. Each one said: it belongs to the other man.",
 "The judge asked only one question.",
 "When did you last see people argue like this?"
 ],
@@ -139,46 +155,5 @@
 "Stories"
 ],
 "page": "/good-life",
-"notes": [
-[
-0,
-"pic A clay jar full of gold on a plain table, exactly in the middle. It is pushed to the left. Then to the right. Then to the left again."
-],
-[
-1,
-"pic An old land map with a wax seal. A field on it opens like a drawer: brown earth, a spade, and the round shoulder of a jar."
-],
-[
-2,
-"pic The jar half out of the ground. An empty field all around, no house, no road. The earth beside it is soft enough to cover it again."
-],
-[
-3,
-"pic Footprints cross the map from one house to the other, deep ones, from someone carrying a weight."
-],
-[
-4,
-"pic A door opens a hand wide. The jar is set down on the threshold. It is set back outside. The door closes."
-],
-[
-5,
-"pic A long photograph of a waiting bench before a judge: bundles of papers, torn contracts, half of a broken key. At the end of the bench stands the jar."
-],
-[
-6,
-"pic Scales on the judge's table. The jar stands next to them. Nobody puts it on the scales."
-],
-[
-7,
-"pic Two plain cups move toward each other over the same table. Gold thread, bread, a new key, and a small bowl for charity are placed around the jar."
-],
-[
-8,
-"pic Evening. A paper house with one lit window on the piece of land where the jar was found. In front of the poor man's door, a bowl, full."
-],
-[
-9,
-"pic The empty jar on the window sill of the lit house. Somebody has put a green branch in it."
-]
-]
+"notes": []
 }

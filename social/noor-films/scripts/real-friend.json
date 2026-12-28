@@ -18,8 +18,8 @@
 "شمّ سترتك."
 ],
 [
-"It knows who you sat with tonight.",
-"إنها تعرف مع من جلستَ الليلة."
+"The smell shows who you sat with tonight.",
+"الرائحة تدلّ على من جلستَ معه الليلة."
 ]
 ],
 [
@@ -34,12 +34,12 @@
 ],
 [
 [
-"The first one sells perfume.",
-"الأول عنده المسك."
+"The first man sells perfume.",
+"الأوّل يبيع المسك."
 ],
 [
-"Maybe he gives you a little. Maybe you buy some.",
-"قد يعطيك منه، وقد تشتري."
+"Maybe the perfume seller gives you a little. Maybe you buy some.",
+"ربما أعطاك بائع المسك قليلًا، وربما اشتريتَ منه."
 ],
 [
 "Maybe you get nothing.",
@@ -52,8 +52,8 @@
 ],
 [
 [
-"The second one blows on a fire.",
-"والثاني ينفخ في النار."
+"The second man is a blacksmith. He blows on a fire.",
+"والثاني حدّاد ينفخ في النار."
 ],
 [
 "One spark, and there is a hole in your clothes.",
@@ -66,8 +66,8 @@
 ],
 [
 [
-"He may make you laugh. He may even love you.",
-"ربما يُضحكك، وربما يحبّك أيضًا."
+"A bad friend may make you laugh. He may even love you.",
+"صديق السوء قد يُضحكك، وقد يحبّك."
 ],
 [
 "But he is standing next to a fire.",
