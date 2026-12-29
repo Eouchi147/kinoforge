@@ -1,7 +1,7 @@
 {
 "film": "days-7",
 "fps": 24,
-"frames": 2380,
+"frames": 2018,
 "fade": 10,
 "shots": [
 {
@@ -12,216 +12,216 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 118
+"frames": 96
 },
 {
 "line": "Makkah and Madinah",
 "set": "town",
 "scene": "makkah",
 "shot": 15,
-"at": 4.697826086956521,
+"at": 3.794,
 "pos": 330,
-"first": 108,
-"frames": 38
+"first": 86,
+"frames": 44
 },
 {
 "line": "Angels stand",
 "set": "road",
 "scene": "omens2",
 "shot": 1,
-"at": 5.869826086956521,
+"at": 5.197,
 "pos": 330,
-"first": 136,
-"frames": 99
+"first": 120,
+"frames": 94
 },
 {
 "line": "So the",
 "set": "camp",
 "scene": "omens2",
 "shot": 2,
-"at": 9.583304347826086,
+"at": 8.697000000000001,
 "pos": 330,
-"first": 225,
-"frames": 123
+"first": 204,
+"frames": 101
 },
 {
 "line": "And everybody inside",
 "set": "gate",
 "scene": "omens2",
 "shot": 18,
-"at": 14.281130434782607,
+"at": 12.512,
 "pos": 330,
-"first": 338,
-"frames": 88
+"first": 295,
+"frames": 95
 },
 {
 "line": "Then one",
 "set": "open",
 "scene": "omens2",
 "shot": 19,
-"at": 17.55982608695652,
+"at": 16.055,
 "pos": 330,
-"first": 416,
-"frames": 134
+"first": 380,
+"frames": 86
 },
 {
 "line": "Alone",
 "set": "alone",
 "scene": "omens2",
 "shot": 3,
-"at": 22.692434782608693,
+"at": 19.221,
 "pos": 330,
-"first": 540,
-"frames": 36
+"first": 456,
+"frames": 32
 },
 {
 "line": "The Prophet",
 "set": "omens2:104",
 "scene": "omens2",
 "shot": 104,
-"at": 23.801434782608695,
+"at": 20.121,
 "pos": 330,
-"first": 566,
-"frames": 152
+"first": 478,
+"frames": 102
 },
 {
 "line": "The young",
 "set": "stand",
 "scene": "omens2",
 "shot": 5,
-"at": 29.68882608695652,
+"at": 23.957,
 "pos": 330,
-"first": 708,
-"frames": 112
+"first": 570,
+"frames": 70
 },
 {
 "line": "I know you",
 "set": "feet",
 "scene": "omens2",
 "shot": 6,
-"at": 33.95186956521739,
+"at": 26.453,
 "pos": 330,
-"first": 810,
-"frames": 43
+"first": 630,
+"frames": 38
 },
 {
 "line": "You are the one",
 "set": "omens2:105",
 "scene": "omens2",
 "shot": 105,
-"at": 35.31286956521739,
+"at": 27.625999999999998,
 "pos": 330,
-"first": 843,
-"frames": 81
+"first": 658,
+"frames": 85
 },
 {
 "line": "The deceiver turns",
 "set": "crowd",
 "scene": "omens2",
 "shot": 7,
-"at": 38.27886956521739,
+"at": 30.749,
 "pos": 330,
-"first": 914,
-"frames": 62
+"first": 733,
+"frames": 59
 },
 {
 "line": "The deceiver says:",
 "set": "ring",
 "scene": "omens2",
 "shot": 11,
-"at": 40.46086956521739,
+"at": 32.806,
 "pos": 330,
-"first": 966,
-"frames": 185
+"first": 782,
+"frames": 135
 },
 {
 "line": "The crowd",
 "set": "feet2",
 "scene": "omens2",
 "shot": 8,
-"at": 47.767391304347825,
+"at": 37.997,
 "pos": 330,
-"first": 1141,
-"frames": 68
+"first": 907,
+"frames": 71
 },
 {
 "line": "The deceiver",
 "set": "crack",
 "scene": "omens2",
 "shot": 9,
-"at": 50.176521739130436,
+"at": 40.524,
 "pos": 330,
-"first": 1199,
-"frames": 81
+"first": 968,
+"frames": 60
 },
 {
 "line": "Then he brings",
 "set": "close",
 "scene": "omens2",
 "shot": 10,
-"at": 53.13521739130435,
+"at": 42.644,
 "pos": 330,
-"first": 1270,
-"frames": 84
+"first": 1018,
+"frames": 91
 },
 {
 "line": "And everybody waits",
 "set": "wait",
 "scene": "omens2",
 "shot": 26,
-"at": 56.20621739130435,
+"at": 46.019,
 "pos": 330,
-"first": 1344,
-"frames": 112
+"first": 1099,
+"frames": 70
 },
 {
 "line": "The young",
 "set": "light",
 "scene": "omens2",
 "shot": 12,
-"at": 60.46926086956522,
+"at": 48.515,
 "pos": 330,
-"first": 1446,
-"frames": 123
+"first": 1159,
+"frames": 100
 },
 {
 "line": "now I am even",
 "set": "step",
 "scene": "omens2",
 "shot": 13,
-"at": 65.16708695652174,
+"at": 52.241,
 "pos": 330,
-"first": 1559,
-"frames": 84
+"first": 1249,
+"frames": 99
 },
 {
 "line": "The deceiver tries",
 "set": "sword",
 "scene": "omens2",
 "shot": 14,
-"at": 68.24908695652174,
+"at": 55.972,
 "pos": 330,
-"first": 1633,
-"frames": 112
+"first": 1338,
+"frames": 73
 },
 {
 "line": "And he cannot",
 "set": "broken",
 "scene": "omens2",
 "shot": 15,
-"at": 72.5121304347826,
+"at": 58.573,
 "pos": 330,
-"first": 1735,
-"frames": 64
+"first": 1401,
+"frames": 62
 },
 {
 "line": "How do you get",
 "set": "calm",
 "scene": "omens2",
 "shot": 16,
-"at": 74.7571304347826,
+"at": 60.734,
 "pos": 330,
-"first": 1789,
+"first": 1453,
 "frames": 51
 },
 {
@@ -229,70 +229,70 @@
 "set": "book",
 "scene": "omens2",
 "shot": 28,
-"at": 76.45813043478259,
+"at": 62.456,
 "pos": 330,
-"first": 1830,
-"frames": 61
+"first": 1494,
+"frames": 51
 },
 {
 "line": "Learn ten verses",
 "set": "verses",
 "scene": "omens2",
 "shot": 21,
-"at": 78.5721304347826,
+"at": 64.151,
 "pos": 330,
-"first": 1881,
-"frames": 76
+"first": 1535,
+"frames": 74
 },
 {
 "line": "And you will be",
 "set": "cave",
 "scene": "r_thawr",
 "shot": 1,
-"at": 81.3351304347826,
+"at": 66.831,
 "pos": 330,
-"first": 1947,
-"frames": 110
+"first": 1599,
+"frames": 86
 },
 {
 "line": "Ten verses",
 "set": "one",
 "scene": "omens2",
 "shot": 27,
-"at": 85.4833913043478,
+"at": 70.017,
 "pos": 330,
-"first": 2047,
-"frames": 93
+"first": 1675,
+"frames": 94
 },
 {
 "line": "And while the deceiver",
 "set": "camp2",
 "scene": "omens2",
 "shot": 17,
-"at": 88.9683913043478,
+"at": 73.502,
 "pos": 330,
-"first": 2130,
-"frames": 65
+"first": 1759,
+"frames": 68
 },
 {
 "line": "in Damascus",
 "set": "city",
 "scene": "omens2",
 "shot": 22,
-"at": 91.23439130434781,
+"at": 75.91499999999999,
 "pos": 330,
-"first": 2185,
-"frames": 61
+"first": 1817,
+"frames": 78
 },
 {
 "line": "And Jesus,",
 "set": "tower",
 "scene": "omens2",
 "shot": 23,
-"at": 93.39039130434782,
+"at": 78.74,
 "pos": 330,
-"first": 2236,
-"frames": 144
+"first": 1885,
+"frames": 133
 }
 ],
 "words": [
@@ -301,203 +301,203 @@
 "text": "There are two cities the great deceiver can never enter.",
 "sub": "مدينتان لا يدخلهما الدجّال أبدًا:",
 "at": 0.0,
-"secs": 4.698
+"secs": 3.794
 },
 {
 "kind": "line",
 "text": "Makkah and Madinah.",
 "sub": "مكة والمدينة.",
-"at": 4.698,
-"secs": 1.172
+"at": 3.794,
+"secs": 1.403
 },
 {
 "kind": "line",
 "text": "Angels stand on every road into them.",
 "sub": "على كلّ طريق إليهما ملائكة.",
-"at": 5.87,
-"secs": 3.393
+"at": 5.197,
+"secs": 3.18
 },
 {
 "kind": "line",
 "text": "So the deceiver camps outside Madinah, in the dry land.",
 "sub": "فينزل الدجّال خارج المدينة في أرض سبخة.",
-"at": 9.583,
-"secs": 4.698
+"at": 8.697,
+"secs": 3.815
 },
 {
 "kind": "line",
 "text": "And everybody inside Madinah is afraid.",
 "sub": "وكلّ من في المدينة خائف.",
-"at": 14.281,
-"secs": 2.959
+"at": 12.512,
+"secs": 3.223
 },
 {
 "kind": "line",
 "text": "Then one young man walks out through the gate of Madinah.",
 "sub": "ثم يخرج شابّ واحد من باب المدينة،",
-"at": 17.56,
-"secs": 5.133
+"at": 16.055,
+"secs": 3.166
 },
 {
 "kind": "line",
 "text": "Alone.",
 "sub": "وحده.",
-"at": 22.692,
-"secs": 1.109
+"at": 19.221,
+"secs": 0.9
 },
 {
 "kind": "line",
 "text": "The Prophet called this young man one of the best of people.",
 "sub": "قال النبي ﷺ إن هذا الرجل من خير الناس.",
-"at": 23.801,
-"secs": 5.567
+"at": 20.121,
+"secs": 3.516
 },
 {
 "kind": "line",
 "text": "The young man looks at the deceiver and says:",
 "sub": "فينظر الشابّ إلى الدجّال ويقول:",
-"at": 29.689,
-"secs": 4.263
+"at": 23.957,
+"secs": 2.496
 },
 {
 "kind": "line",
 "text": "I know you.",
 "sub": "أعرفك.",
-"at": 33.952,
-"secs": 1.361
+"at": 26.453,
+"secs": 1.173
 },
 {
 "kind": "line",
 "text": "You are the one the Prophet told us about.",
 "sub": "أنت الذي حدّثنا عنه رسول الله ﷺ.",
-"at": 35.313,
-"secs": 2.646
+"at": 27.626,
+"secs": 2.803
 },
 {
 "kind": "line",
 "text": "The deceiver turns to the crowd.",
 "sub": "فيلتفت الدجّال إلى الناس.",
-"at": 38.279,
-"secs": 2.182
+"at": 30.749,
+"secs": 2.057
 },
 {
 "kind": "line",
 "text": "The deceiver says: if I kill him, and bring him back, will you still doubt me?",
 "sub": "ويقول الدجّال: أرأيتم إن قتلتُ هذا ثم أحييته، هل تشكّون في الأمر؟",
-"at": 40.461,
-"secs": 7.307
+"at": 32.806,
+"secs": 5.191
 },
 {
 "kind": "line",
 "text": "The crowd says: no.",
 "sub": "فيقول الناس: لا.",
-"at": 47.767,
-"secs": 2.089
+"at": 37.997,
+"secs": 2.207
 },
 {
 "kind": "line",
 "text": "The deceiver kills the young man.",
 "sub": "فيقتل الدجّال الشابّ،",
-"at": 50.177,
-"secs": 2.959
+"at": 40.524,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "Then he brings him back, by God's permission.",
 "sub": "ثم يحييه، بإذن الله.",
-"at": 53.135,
-"secs": 2.751
+"at": 42.644,
+"secs": 3.055
 },
 {
 "kind": "line",
 "text": "And everybody waits for the young man to bow.",
 "sub": "وينتظر الجميع أن يخضع الشابّ له.",
-"at": 56.206,
-"secs": 4.263
+"at": 46.019,
+"secs": 2.496
 },
 {
 "kind": "line",
 "text": "The young man stands up. He smiles. And he says:",
 "sub": "فيقوم الشابّ متبسّمًا ويقول:",
-"at": 60.469,
-"secs": 4.698
+"at": 48.515,
+"secs": 3.726
 },
 {
 "kind": "line",
 "text": "now I am even more sure about you.",
 "sub": "ما كنت فيك أشدّ بصيرة مني اليوم.",
-"at": 65.167,
-"secs": 2.762
+"at": 52.241,
+"secs": 3.411
 },
 {
 "kind": "line",
 "text": "The deceiver tries to kill the young man again.",
 "sub": "فيريد الدجّال أن يقتل الشابّ مرّة ثانية،",
-"at": 68.249,
-"secs": 4.263
+"at": 55.972,
+"secs": 2.601
 },
 {
 "kind": "line",
 "text": "And he cannot.",
 "sub": "فلا يقدر عليه.",
-"at": 72.512,
-"secs": 1.925
+"at": 58.573,
+"secs": 1.841
 },
 {
 "kind": "line",
 "text": "How do you get a heart like that?",
 "sub": "كيف تحصل على قلب كهذا؟",
-"at": 74.757,
-"secs": 1.701
+"at": 60.734,
+"secs": 1.722
 },
 {
 "kind": "line",
 "text": "The Prophet told us where to start.",
 "sub": "دلّنا النبي ﷺ من أين نبدأ.",
-"at": 76.458,
-"secs": 2.114
+"at": 62.456,
+"secs": 1.695
 },
 {
 "kind": "line",
 "text": "Learn ten verses, from the chapter of the cave.",
 "sub": "من حفظ عشر آيات من أول سورة الكهف",
-"at": 78.572,
-"secs": 2.763
+"at": 64.151,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "And you will be protected from the deceiver.",
 "sub": "فتُعصم من الدجّال.",
-"at": 81.335,
-"secs": 3.828
+"at": 66.831,
+"secs": 2.866
 },
 {
 "kind": "line",
 "text": "Ten verses. You can learn one a day.",
 "sub": "عشر آيات. احفظ آية كل يوم.",
-"at": 85.483,
+"at": 70.017,
 "secs": 3.165
 },
 {
 "kind": "line",
 "text": "And while the deceiver is still shouting,",
 "sub": "وبينما الدجّال ما زال يصيح،",
-"at": 88.968,
-"secs": 2.266
+"at": 73.502,
+"secs": 2.413
 },
 {
 "kind": "line",
 "text": "in Damascus, it is almost dawn.",
 "sub": "في دمشق، يقترب الفجر.",
-"at": 91.234,
-"secs": 2.156
+"at": 75.915,
+"secs": 2.825
 },
 {
 "kind": "line",
 "text": "And Jesus, the son of Mary, is coming down.",
 "sub": "وعيسى ابن مريم عليه السلام ينزل.",
-"at": 93.39,
-"secs": 4.263
+"at": 78.74,
+"secs": 3.861
 }
 ]
 }

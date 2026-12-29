@@ -1,7 +1,7 @@
 {
 "film": "real-forgive",
 "fps": 24,
-"frames": 2120,
+"frames": 1787,
 "fade": 10,
 "shots": [
 {
@@ -12,116 +12,116 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 290
+"frames": 222
 },
 {
 "line": "The Prophet, peace",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 11.889565217391304,
+"at": 9.030000000000001,
 "pos": 230,
-"first": 280,
-"frames": 173
+"first": 212,
+"frames": 139
 },
 {
 "line": "Wahshi said:",
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 18.676521739130433,
+"at": 14.430000000000001,
 "pos": 230,
-"first": 443,
-"frames": 110
+"first": 341,
+"frames": 85
 },
 {
 "line": "In a film,",
 "set": "web",
 "scene": "ways",
 "shot": 2281,
-"at": 22.82478260869565,
+"at": 17.55,
 "pos": 230,
-"first": 543,
-"frames": 116
+"first": 416,
+"frames": 118
 },
 {
 "line": "The Prophet",
 "set": "chairs",
 "scene": "ways",
 "shot": 2282,
-"at": 27.253913043478256,
+"at": 22.03,
 "pos": 230,
-"first": 649,
-"frames": 129
+"first": 524,
+"frames": 119
 },
 {
 "line": "The Prophet took",
 "set": "city",
 "scene": "b_city",
 "shot": 2,
-"at": 32.22782608695651,
+"at": 26.58,
 "pos": 230,
-"first": 768,
-"frames": 147
+"first": 633,
+"frames": 135
 },
 {
 "line": "Maybe someone",
 "set": "card",
 "scene": "ways",
 "shot": 2283,
-"at": 37.92173913043477,
+"at": 31.81,
 "pos": 230,
-"first": 905,
-"frames": 266
+"first": 758,
+"frames": 184
 },
 {
 "line": "and still keep",
 "set": "chain",
 "scene": "custom",
 "shot": 53,
-"at": 48.597391304347816,
+"at": 39.05,
 "pos": 230,
-"first": 1161,
-"frames": 84
+"first": 932,
+"frames": 82
 },
 {
 "line": "And wanting justice",
 "set": "scale",
 "scene": "ways",
 "shot": 2284,
-"at": 51.68739130434782,
+"at": 42.05,
 "pos": 230,
-"first": 1235,
-"frames": 197
+"first": 1004,
+"frames": 184
 },
 {
 "line": "Then the",
 "set": "high",
 "scene": "r_land",
 "shot": 11,
-"at": 59.467391304347814,
+"at": 49.309999999999995,
 "pos": 230,
-"first": 1422,
-"frames": 210
+"first": 1178,
+"frames": 183
 },
 {
 "line": "But if",
 "set": "lock",
 "scene": "ways",
 "shot": 2285,
-"at": 67.80086956521737,
+"at": 56.49,
 "pos": 230,
-"first": 1622,
-"frames": 243
+"first": 1351,
+"frames": 181
 },
 {
 "line": "And if it is",
 "set": "stone",
 "scene": "ways",
 "shot": 2286,
-"at": 77.51652173913041,
+"at": 63.64,
 "pos": 230,
-"first": 1855,
+"first": 1522,
 "frames": 176
 },
 {
@@ -129,9 +129,9 @@
 "set": "line",
 "scene": "desert",
 "shot": 3,
-"at": 84.43652173913041,
+"at": 70.56,
 "pos": 230,
-"first": 2021,
+"first": 1688,
 "frames": 99
 }
 ],
@@ -141,174 +141,174 @@
 "text": "Hamza was the uncle the Prophet loved. A man named Wahshi killed him in a battle.",
 "sub": "كان حمزة عمّ النبي ﷺ الذي يحبّه، وقتله رجل اسمه وحشيّ في معركة.",
 "at": 0.0,
-"secs": 7.307
+"secs": 4.74
 },
 {
 "kind": "line",
 "text": "Years later, Wahshi stood in front of the Prophet.",
 "sub": "وبعد سنين وقف وحشيّ أمام النبي ﷺ.",
-"at": 7.307,
-"secs": 4.263
+"at": 4.74,
+"secs": 3.97
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, asked Wahshi:",
 "sub": "سأل النبي ﷺ وحشيًّا:",
-"at": 11.89,
-"secs": 3.828
+"at": 9.03,
+"secs": 3.34
 },
 {
 "kind": "line",
 "text": "was it you who killed Hamza?",
 "sub": "أأنت قتلتَ حمزة؟",
-"at": 15.718,
-"secs": 2.959
+"at": 12.37,
+"secs": 2.06
 },
 {
 "kind": "line",
 "text": "Wahshi said: it was as you have heard.",
 "sub": "قال وحشيّ: قد كان من الأمر ما بلغك.",
-"at": 18.677,
-"secs": 3.828
+"at": 14.43,
+"secs": 2.8
 },
 {
 "kind": "line",
 "text": "In a film, you know what comes next.",
 "sub": "في الأفلام، أنت تعرف ما يأتي بعد ذلك.",
-"at": 22.825,
-"secs": 2.34
+"at": 17.55,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "But nobody touched Wahshi.",
 "sub": "لكن لم يمسّ أحد وحشيًّا.",
-"at": 25.165,
-"secs": 2.089
+"at": 20.03,
+"secs": 2.0
 },
 {
 "kind": "line",
 "text": "The Prophet made one request.",
 "sub": "طلب منه النبي ﷺ طلبًا واحدًا:",
-"at": 27.254,
-"secs": 2.524
+"at": 22.03,
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "Can you keep your face away from me?",
 "sub": "فهل تستطيع أن تغيّب وجهك عني؟",
-"at": 29.778,
-"secs": 2.13
+"at": 24.11,
+"secs": 2.15
 },
 {
 "kind": "line",
 "text": "The Prophet took no revenge.",
 "sub": "لم ينتقم النبي ﷺ،",
-"at": 32.228,
-"secs": 2.524
+"at": 26.58,
+"secs": 1.76
 },
 {
 "kind": "line",
 "text": "And he did not pretend that it was nothing.",
 "sub": "ولم يتظاهر بأن الأمر هيّن.",
-"at": 34.752,
-"secs": 2.85
+"at": 28.34,
+"secs": 3.15
 },
 {
 "kind": "line",
 "text": "Maybe someone hurt you, and you were told that forgiving means",
 "sub": "ربما آذاك أحد، وقيل لك إن العفو يعني",
-"at": 37.922,
-"secs": 5.133
+"at": 31.81,
+"secs": 2.98
 },
 {
 "kind": "line",
 "text": "sitting next to that person at dinner, and smiling.",
 "sub": "أن تجلس بجانبه على العشاء وتبتسم.",
-"at": 43.054,
-"secs": 4.263
+"at": 34.79,
+"secs": 3.0
 },
 {
 "kind": "line",
 "text": "You can put down the revenge,",
 "sub": "يمكنك أن تترك الانتقام،",
-"at": 47.317,
-"secs": 1.28
+"at": 37.79,
+"secs": 1.26
 },
 {
 "kind": "line",
 "text": "and still keep a door between you.",
 "sub": "وتُبقي بينكما بابًا مغلقًا.",
-"at": 48.597,
-"secs": 2.77
+"at": 39.05,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "And wanting justice is not a sin.",
 "sub": "وطلب العدل ليس ذنبًا.",
-"at": 51.687,
-"secs": 2.98
+"at": 42.05,
+"secs": 2.72
 },
 {
 "kind": "line",
 "text": "A wrong, says the Qur'an, is answered by its equal. No more.",
 "sub": "يقول القرآن: وجزاء سيئة سيئة مثلها.",
-"at": 54.667,
-"secs": 4.8
+"at": 44.77,
+"secs": 4.54
 },
 {
 "kind": "line",
 "text": "Then the Qur'an shows you something higher.",
 "sub": "ثم يدلّك القرآن على ما هو أعلى:",
-"at": 59.467,
-"secs": 3.393
+"at": 49.31,
+"secs": 2.16
 },
 {
 "kind": "line",
 "text": "Whoever forgives, and puts things right,",
 "sub": "فمن عفا وأصلح",
-"at": 62.861,
-"secs": 2.52
+"at": 51.47,
+"secs": 2.54
 },
 {
 "kind": "line",
 "text": "his reward is with God.",
 "sub": "فأجره على الله.",
-"at": 65.381,
-"secs": 2.1
+"at": 54.01,
+"secs": 2.16
 },
 {
 "kind": "line",
 "text": "But if that person is still hurting you, forgiving can wait.",
 "sub": "لكن إن كان ما زال يؤذيك، فالعفو يمكن أن ينتظر.",
-"at": 67.801,
-"secs": 5.133
+"at": 56.49,
+"secs": 3.48
 },
 {
 "kind": "line",
 "text": "First get safe. Tell someone who can stop it.",
 "sub": "كن في أمان أوّلًا، وأخبر من يستطيع أن يوقفه.",
-"at": 72.933,
-"secs": 4.263
+"at": 59.97,
+"secs": 3.35
 },
 {
 "kind": "line",
 "text": "And if it is over, you don't have to finish this tonight.",
 "sub": "وإن انتهى الأمر، فلستَ مضطرًّا أن تعفو الليلة.",
-"at": 77.517,
+"at": 63.64,
 "secs": 2.92
 },
 {
 "kind": "line",
 "text": "Say only this: God, I can't yet. Help me.",
 "sub": "قل فقط: يا ربّ، لا أستطيع بعد، فأعنّي.",
-"at": 80.437,
+"at": 66.56,
 "secs": 4.0
 },
 {
 "kind": "line",
 "text": "That is already where it begins.",
 "sub": "فمن هنا يبدأ العفو.",
-"at": 84.437,
+"at": 70.56,
 "secs": 2.38
 }
 ]

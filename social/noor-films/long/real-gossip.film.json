@@ -1,7 +1,7 @@
 {
 "film": "real-gossip",
 "fps": 24,
-"frames": 2189,
+"frames": 1975,
 "fade": 10,
 "shots": [
 {
@@ -12,56 +12,56 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 233
+"frames": 179
 },
 {
 "line": "People in",
 "set": "street",
 "scene": "ways",
 "shot": 2292,
-"at": 9.512173913043478,
+"at": 7.24,
 "pos": 230,
-"first": 223,
-"frames": 237
+"first": 169,
+"frames": 192
 },
 {
 "line": "About Muhammad, peace",
 "set": "town",
 "scene": "makkah",
 "shot": 16,
-"at": 18.959130434782608,
+"at": 14.84,
 "pos": 230,
-"first": 450,
-"frames": 84
+"first": 351,
+"frames": 82
 },
 {
 "line": "You would think",
 "set": "makkah:21",
 "scene": "makkah",
 "shot": 21,
-"at": 22.02913043478261,
+"at": 17.85,
 "pos": 230,
-"first": 524,
-"frames": 82
+"first": 423,
+"frames": 80
 },
 {
 "line": "Then God speaks",
 "set": "book",
 "scene": "life",
 "shot": 10,
-"at": 25.02913043478261,
+"at": 20.770000000000003,
 "pos": 230,
-"first": 596,
-"frames": 149
+"first": 493,
+"frames": 128
 },
 {
 "line": "We know that",
 "set": "chair",
 "scene": "ways",
 "shot": 2293,
-"at": 30.832173913043476,
+"at": 25.650000000000002,
 "pos": 230,
-"first": 735,
+"first": 611,
 "frames": 101
 },
 {
@@ -69,39 +69,39 @@
 "set": "near",
 "scene": "life",
 "shot": 9,
-"at": 34.622173913043476,
+"at": 29.440000000000005,
 "pos": 230,
-"first": 826,
-"frames": 180
+"first": 702,
+"frames": 172
 },
 {
 "line": "And then",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 41.729130434782604,
+"at": 36.220000000000006,
 "pos": 230,
-"first": 996,
-"frames": 120
+"first": 864,
+"frames": 90
 },
 {
 "line": "@verse",
 "set": "above:14",
 "scene": "above",
 "shot": 14,
-"at": 46.31217391304347,
+"at": 39.53000000000001,
 "pos": 230,
-"first": 1106,
-"frames": 289
+"first": 944,
+"frames": 288
 },
 {
 "line": "Praise your Lord.",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 57.92217391304347,
+"at": 51.14000000000001,
 "pos": 230,
-"first": 1385,
+"first": 1222,
 "frames": 186
 },
 {
@@ -109,49 +109,49 @@
 "set": "chat",
 "scene": "ways",
 "shot": 2291,
-"at": 65.25217391304346,
+"at": 58.470000000000006,
 "pos": 230,
-"first": 1561,
-"frames": 61
+"first": 1398,
+"frames": 63
 },
 {
 "line": "Stay down a",
 "set": "dark",
 "scene": "ways",
 "shot": 2294,
-"at": 67.39217391304346,
+"at": 60.650000000000006,
 "pos": 230,
-"first": 1612,
-"frames": 155
+"first": 1451,
+"frames": 131
 },
 {
 "line": "And if your",
 "set": "tea",
 "scene": "life",
 "shot": 52,
-"at": 73.40043478260867,
+"at": 65.71,
 "pos": 230,
-"first": 1757,
-"frames": 170
+"first": 1572,
+"frames": 171
 },
 {
 "line": "If those",
 "set": "name",
 "scene": "ways",
 "shot": 2295,
-"at": 80.09043478260867,
+"at": 72.39999999999999,
 "pos": 230,
-"first": 1917,
-"frames": 163
+"first": 1733,
+"frames": 133
 },
 {
 "line": "Patience was never",
 "set": "come",
 "scene": "ways",
 "shot": 2296,
-"at": 86.4682608695652,
+"at": 77.55999999999999,
 "pos": 230,
-"first": 2070,
+"first": 1856,
 "frames": 119
 }
 ],
@@ -161,111 +161,111 @@
 "text": "The room went quiet when you walked in. They were talking about you.",
 "sub": "صمتت الغرفة حين دخلتَ. كانوا يتكلّمون عنك.",
 "at": 0.0,
-"secs": 6.002
+"secs": 3.66
 },
 {
 "kind": "line",
 "text": "So now you know.",
 "sub": "فعرفتَ.",
-"at": 6.002,
-"secs": 1.12
+"at": 3.66,
+"secs": 1.28
 },
 {
 "kind": "line",
 "text": "And your chest gets tight.",
 "sub": "وضاق صدرك.",
-"at": 7.122,
-"secs": 2.07
+"at": 4.94,
+"secs": 1.98
 },
 {
 "kind": "line",
 "text": "People in Makkah had words for Muhammad, too.",
 "sub": "وفي مكة قال الناس عن محمد ﷺ كلامًا أيضًا:",
-"at": 9.512,
-"secs": 3.828
+"at": 7.24,
+"secs": 2.88
 },
 {
 "kind": "line",
 "text": "Liar. Magician. Madman.",
 "sub": "كذّاب، ساحر، مجنون.",
-"at": 13.34,
-"secs": 2.66
+"at": 10.12,
+"secs": 2.88
 },
 {
 "kind": "line",
 "text": "His own city called him that.",
 "sub": "أهل مدينته قالوا هذا",
-"at": 16.0,
-"secs": 2.959
+"at": 13.0,
+"secs": 1.84
 },
 {
 "kind": "line",
 "text": "About Muhammad, peace be upon him.",
 "sub": "قالوها عن محمد ﷺ.",
-"at": 18.959,
-"secs": 2.75
+"at": 14.84,
+"secs": 2.69
 },
 {
 "kind": "line",
 "text": "You would think a prophet does not feel these things.",
 "sub": "قد تظنّ أن نبيًّا لا يتألّم من مثل هذا.",
-"at": 22.029,
-"secs": 3.0
+"at": 17.85,
+"secs": 2.92
 },
 {
 "kind": "line",
 "text": "Then God speaks to Muhammad about it. It begins:",
 "sub": "ثم يكلّمه الله عن ذلك، ويبدأ الكلام:",
-"at": 25.029,
-"secs": 4.263
+"at": 20.77,
+"secs": 3.22
 },
 {
 "kind": "line",
 "text": "We know.",
 "sub": "ولقد نعلم.",
-"at": 29.292,
-"secs": 1.22
+"at": 23.99,
+"secs": 1.34
 },
 {
 "kind": "line",
 "text": "We know that your chest gets tight",
 "sub": "نعلم أنك يضيق صدرك",
-"at": 30.832,
+"at": 25.65,
 "secs": 1.78
 },
 {
 "kind": "line",
 "text": "from what they say.",
 "sub": "بما يقولون.",
-"at": 32.612,
+"at": 27.43,
 "secs": 1.69
 },
 {
 "kind": "line",
 "text": "Before any advice, God said: We know.",
 "sub": "قبل أيّ نصيحة قال الله: نعلم.",
-"at": 34.622,
-"secs": 3.393
+"at": 29.44,
+"secs": 3.24
 },
 {
 "kind": "line",
 "text": "God saw your face in that room.",
 "sub": "لقد رأى الله وجهك في تلك الغرفة.",
-"at": 38.016,
-"secs": 3.393
+"at": 32.68,
+"secs": 3.22
 },
 {
 "kind": "line",
 "text": "And then God tells the Prophet what to do.",
 "sub": "ثم يخبر الله النبي ﷺ ماذا يفعل.",
-"at": 41.729,
-"secs": 4.263
+"at": 36.22,
+"secs": 2.99
 },
 {
 "kind": "verse",
 "text": "@verse 15:98",
 "sub": "15:98",
-"at": 46.312,
+"at": 39.53,
 "secs": 11.29,
 "starts": [
 1.4
@@ -275,71 +275,71 @@
 "kind": "line",
 "text": "Praise your Lord. And go down, with your head on the ground.",
 "sub": "سبّح بحمد ربّك، واسجد له.",
-"at": 57.922,
+"at": 51.14,
 "secs": 3.44
 },
 {
 "kind": "line",
 "text": "Down there, their words pass over you.",
 "sub": "هناك تمرّ كلماتهم من فوقك.",
-"at": 61.362,
+"at": 54.58,
 "secs": 3.57
 },
 {
 "kind": "line",
 "text": "The group chat can wait for an answer.",
 "sub": "المجموعة يمكنها أن تنتظر ردّك.",
-"at": 65.252,
-"secs": 2.14
+"at": 58.47,
+"secs": 2.18
 },
 {
 "kind": "line",
 "text": "Stay down a little longer.",
 "sub": "أطل سجودك قليلًا.",
-"at": 67.392,
-"secs": 1.86
+"at": 60.65,
+"secs": 1.66
 },
 {
 "kind": "line",
 "text": "Tell God what they said, word for word.",
 "sub": "وأخبر الله بما قالوا، كلمة كلمة.",
-"at": 69.252,
-"secs": 3.828
+"at": 62.31,
+"secs": 3.08
 },
 {
 "kind": "line",
 "text": "And if your thoughts turn dark, call somebody now:",
 "sub": "وإن أظلمت أفكارك، فاتّصل الآن بأحد:",
-"at": 73.4,
+"at": 65.71,
 "secs": 3.04
 },
 {
 "kind": "line",
 "text": "a friend, a doctor, a crisis line.",
 "sub": "بصديق، أو بطبيب، أو بخطّ الدعم النفسي.",
-"at": 76.44,
+"at": 68.75,
 "secs": 3.33
 },
 {
 "kind": "line",
 "text": "If those people don't stop, at school or at work,",
 "sub": "وإن لم يتوقّف أولئك الناس، في المدرسة أو العمل،",
-"at": 80.09,
-"secs": 4.698
+"at": 72.4,
+"secs": 3.2
 },
 {
 "kind": "line",
 "text": "tell someone who can stop them.",
 "sub": "فأخبر من يستطيع إيقافهم.",
-"at": 84.788,
-"secs": 1.68
+"at": 75.6,
+"secs": 1.96
 },
 {
 "kind": "line",
 "text": "Patience was never the same thing as silence.",
 "sub": "فالصبر لم يكن يومًا هو السكوت.",
-"at": 86.468,
-"secs": 3.26
+"at": 77.56,
+"secs": 3.24
 }
 ]
 }

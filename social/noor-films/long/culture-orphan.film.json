@@ -1,7 +1,7 @@
 {
 "film": "culture-orphan",
 "fps": 24,
-"frames": 2132,
+"frames": 1827,
 "fade": 10,
 "shots": [
 {
@@ -12,56 +12,56 @@
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 262
+"frames": 185
 },
 {
 "line": "And the",
 "set": "shoes",
 "scene": "ways",
 "shot": 1401,
-"at": 10.700000000000001,
+"at": 7.5,
 "pos": 240,
-"first": 252,
-"frames": 112
+"first": 175,
+"frames": 63
 },
 {
 "line": "He sleeps in",
 "set": "bed",
 "scene": "custom",
 "shot": 31,
-"at": 14.963043478260872,
+"at": 9.7,
 "pos": 240,
-"first": 354,
-"frames": 84
+"first": 228,
+"frames": 83
 },
 {
 "line": "His father is",
 "set": "camera",
 "scene": "ways",
 "shot": 1402,
-"at": 18.02304347826087,
+"at": 12.76,
 "pos": 240,
-"first": 428,
-"frames": 95
+"first": 301,
+"frames": 84
 },
 {
 "line": "Once, on the",
 "set": "gate",
 "scene": "makkah",
 "shot": 10,
-"at": 21.56304347826087,
+"at": 15.82,
 "pos": 330,
-"first": 513,
-"frames": 87
+"first": 375,
+"frames": 97
 },
 {
 "line": "The Prophet, peace",
 "set": "tracks",
 "scene": "b_caravan",
 "shot": 6,
-"at": 24.803043478260868,
+"at": 19.46,
 "pos": 330,
-"first": 590,
+"first": 462,
 "frames": 240
 },
 {
@@ -69,59 +69,59 @@
 "set": "b_plain:17",
 "scene": "b_plain",
 "shot": 17,
-"at": 34.36521739130434,
+"at": 29.040000000000003,
 "pos": 240,
-"first": 820,
-"frames": 109
+"first": 692,
+"frames": 105
 },
 {
 "line": "Then three men",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 38.51347826086956,
+"at": 33.010000000000005,
 "pos": 240,
-"first": 919,
-"frames": 92
+"first": 787,
+"frames": 64
 },
 {
 "line": "Every one of",
 "set": "r_palms:8",
 "scene": "r_palms",
 "shot": 8,
-"at": 41.906956521739126,
+"at": 35.25000000000001,
 "pos": 240,
-"first": 1001,
-"frames": 68
+"first": 841,
+"frames": 65
 },
 {
 "line": "The Prophet gave",
 "set": "b_city:1",
 "scene": "b_city",
 "shot": 1,
-"at": 44.34695652173912,
+"at": 37.53000000000001,
 "pos": 240,
-"first": 1059,
-"frames": 212
+"first": 896,
+"frames": 144
 },
 {
 "line": "The Prophet Muhammad",
 "set": "makkah:21",
 "scene": "makkah",
 "shot": 21,
-"at": 52.75826086956521,
+"at": 43.14000000000001,
 "pos": 240,
-"first": 1261,
-"frames": 102
+"first": 1030,
+"frames": 72
 },
 {
 "line": "And God told",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 56.58652173913043,
+"at": 45.720000000000006,
 "pos": 240,
-"first": 1353,
+"first": 1092,
 "frames": 68
 },
 {
@@ -129,9 +129,9 @@
 "set": "sky",
 "scene": "desert",
 "shot": 2,
-"at": 58.995652173913044,
+"at": 48.13,
 "pos": 230,
-"first": 1411,
+"first": 1150,
 "frames": 239
 },
 {
@@ -139,50 +139,50 @@
 "set": "omens2:43",
 "scene": "omens2",
 "shot": 43,
-"at": 68.52565217391304,
+"at": 57.660000000000004,
 "pos": 240,
-"first": 1640,
-"frames": 163
+"first": 1379,
+"frames": 169
 },
 {
 "line": "Let the child",
 "set": "label",
 "scene": "ways",
 "shot": 1440,
-"at": 74.92565217391305,
+"at": 64.28,
 "pos": 240,
-"first": 1793,
-"frames": 108
+"first": 1538,
+"frames": 104
 },
 {
 "line": "You can love",
 "set": "blink",
 "scene": "ways",
 "shot": 1402,
-"at": 78.98565217391305,
+"at": 68.22,
 "pos": 240,
-"first": 1891,
-"frames": 75
+"first": 1632,
+"frames": 74
 },
 {
 "line": "Now take the",
 "set": "middle",
 "scene": "ways",
 "shot": 1403,
-"at": 81.70565217391305,
+"at": 70.86,
 "pos": 1240,
-"first": 1956,
-"frames": 53
+"first": 1696,
+"frames": 44
 },
 {
 "line": "And put",
 "set": "again",
 "scene": "ways",
 "shot": 1404,
-"at": 83.48565217391305,
+"at": 72.28,
 "pos": 240,
-"first": 1999,
-"frames": 133
+"first": 1730,
+"frames": 97
 }
 ],
 "words": [
@@ -191,111 +191,111 @@
 "text": "A family is taking a photo. Someone tells the orphan boy: stand to the side a little, dear.",
 "sub": "أسرة تلتقط صورة، ويقول أحدهم للولد اليتيم: قف جانبًا قليلًا يا حبيبي.",
 "at": 0.0,
-"secs": 8.176
+"secs": 5.88
 },
 {
 "kind": "line",
 "text": "This one is just family.",
 "sub": "هذه للعائلة فقط.",
-"at": 8.176,
-"secs": 2.524
+"at": 5.88,
+"secs": 1.62
 },
 {
 "kind": "line",
 "text": "And the orphan boy steps out of the photo.",
 "sub": "فيخرج اليتيم من الصورة.",
-"at": 10.7,
-"secs": 4.263
+"at": 7.5,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "He sleeps in their house. He eats at their table.",
 "sub": "ينام في بيتهم، ويأكل على مائدتهم.",
-"at": 14.963,
+"at": 9.7,
 "secs": 3.06
 },
 {
 "kind": "line",
 "text": "His father is dead, so he stays a guest.",
 "sub": "لكنّ أباه مات، فبقي عندهم ضيفًا.",
-"at": 18.023,
-"secs": 3.22
+"at": 12.76,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "Once, on the road out of Makkah, it went another way.",
 "sub": "وذات مرّة، على طريق مكّة، جرى الأمر على نحو آخر.",
-"at": 21.563,
-"secs": 3.24
+"at": 15.82,
+"secs": 3.64
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, was leaving with his friends.",
 "sub": "خرج النبي ﷺ مع أصحابه.",
-"at": 24.803,
-"secs": 3.56
+"at": 19.46,
+"secs": 3.74
 },
 {
 "kind": "line",
 "text": "A little girl, the daughter of Hamza, came after them, calling: Uncle! Uncle!",
 "sub": "فتبعتهم بنت صغيرة، ابنة حمزة، تنادي: يا عمّ! يا عمّ!",
-"at": 28.363,
-"secs": 6.002
+"at": 23.2,
+"secs": 5.84
 },
 {
 "kind": "line",
 "text": "Hamza, her father, had been killed in battle.",
 "sub": "وكان أبوها حمزة قد قُتل في المعركة.",
-"at": 34.365,
-"secs": 3.828
+"at": 29.04,
+"secs": 3.65
 },
 {
 "kind": "line",
 "text": "Then three men argued about the girl.",
 "sub": "فاختصم فيها ثلاثة رجال،",
-"at": 38.513,
-"secs": 3.393
+"at": 33.01,
+"secs": 2.24
 },
 {
 "kind": "line",
 "text": "Every one of them wanted to take her home.",
 "sub": "كلّ منهم يريد أن تكون في بيته.",
-"at": 41.907,
-"secs": 2.44
+"at": 35.25,
+"secs": 2.28
 },
 {
 "kind": "line",
 "text": "The Prophet gave the girl to her aunt.",
 "sub": "فقضى بها النبي ﷺ لخالتها،",
-"at": 44.347,
-"secs": 3.828
+"at": 37.53,
+"secs": 1.82
 },
 {
 "kind": "line",
 "text": "The Prophet said: an aunt is like a mother.",
 "sub": "وقال النبي ﷺ: الخالة بمنزلة الأمّ.",
-"at": 48.175,
-"secs": 4.263
+"at": 39.35,
+"secs": 3.47
 },
 {
 "kind": "line",
 "text": "The Prophet Muhammad had been an orphan himself.",
 "sub": "وكان النبي محمد ﷺ نفسه يتيمًا.",
-"at": 52.758,
-"secs": 3.828
+"at": 43.14,
+"secs": 2.58
 },
 {
 "kind": "line",
 "text": "And God told Muhammad:",
 "sub": "وقال الله له:",
-"at": 56.587,
-"secs": 2.089
+"at": 45.72,
+"secs": 2.09
 },
 {
 "kind": "verse",
 "text": "@verse 93:9",
 "sub": "93:9",
-"at": 58.996,
+"at": 48.13,
 "secs": 9.21,
 "starts": [
 1.4
@@ -305,43 +305,43 @@
 "kind": "line",
 "text": "Whoever cares for an orphan, said the Prophet,",
 "sub": "قال النبي ﷺ: أنا وكافل اليتيم في الجنّة هكذا،",
-"at": 68.526,
-"secs": 2.64
+"at": 57.66,
+"secs": 2.7
 },
 {
 "kind": "line",
 "text": "will be beside me in Paradise, like two fingers of one hand.",
 "sub": "وأشار بالسبّابة والوسطى.",
-"at": 71.166,
-"secs": 3.76
+"at": 60.36,
+"secs": 3.92
 },
 {
 "kind": "line",
 "text": "Let the child keep his own father's name. The Qur'an asks that.",
 "sub": "وليبقَ للطفل اسم أبيه، فبهذا أمر القرآن.",
-"at": 74.926,
-"secs": 4.06
+"at": 64.28,
+"secs": 3.94
 },
 {
 "kind": "line",
 "text": "You can love a child without erasing his father.",
 "sub": "يمكنك أن تحبّ الطفل دون أن تمحو أباه.",
-"at": 78.986,
-"secs": 2.72
+"at": 68.22,
+"secs": 2.64
 },
 {
 "kind": "line",
 "text": "Now take the photo again.",
 "sub": "والآن، أعيدوا الصورة.",
-"at": 81.706,
-"secs": 1.78
+"at": 70.86,
+"secs": 1.42
 },
 {
 "kind": "line",
 "text": "And put the orphan boy in the middle.",
 "sub": "وضع اليتيم في الوسط.",
-"at": 83.486,
-"secs": 3.828
+"at": 72.28,
+"secs": 2.35
 }
 ]
 }

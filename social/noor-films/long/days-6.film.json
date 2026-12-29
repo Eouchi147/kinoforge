@@ -1,7 +1,7 @@
 {
 "film": "days-6",
 "fps": 24,
-"frames": 1866,
+"frames": 1680,
 "fade": 10,
 "shots": [
 {
@@ -12,16 +12,16 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 128
+"frames": 112
 },
 {
 "line": "Noah did",
 "set": "sea",
 "scene": "r_shore",
 "shot": 4,
-"at": 5.1326086956521735,
+"at": 4.443,
 "pos": 330,
-"first": 118,
+"first": 102,
 "frames": 62
 },
 {
@@ -29,190 +29,190 @@
 "set": "night",
 "scene": "r_palms",
 "shot": 12,
-"at": 7.288608695652174,
+"at": 6.619999999999999,
 "pos": 330,
-"first": 170,
-"frames": 141
+"first": 154,
+"frames": 135
 },
 {
 "line": "A man who lies",
 "set": "mirage",
 "scene": "omens",
 "shot": 39,
-"at": 12.741217391304348,
+"at": 11.815999999999999,
 "pos": 330,
-"first": 301,
-"frames": 167
+"first": 279,
+"frames": 151
 },
 {
 "line": "People are hungry",
 "set": "bread",
 "scene": "b_things",
 "shot": 20,
-"at": 19.295130434782607,
+"at": 17.708,
 "pos": 330,
-"first": 458,
-"frames": 102
+"first": 420,
+"frames": 82
 },
 {
 "line": "The land is dry",
 "set": "rain",
 "scene": "b_plain",
 "shot": 9,
-"at": 23.123391304347823,
+"at": 20.727999999999998,
 "pos": 330,
-"first": 550,
-"frames": 80
+"first": 492,
+"frames": 79
 },
 {
 "line": "And then he says",
 "set": "loud",
 "scene": "omens",
 "shot": 19,
-"at": 26.053391304347823,
+"at": 23.595,
 "pos": 330,
-"first": 620,
-"frames": 100
+"first": 561,
+"frames": 111
 },
 {
 "line": "Many will follow",
 "set": "steps",
 "scene": "b_caravan",
 "shot": 4,
-"at": 29.805391304347822,
+"at": 27.787,
 "pos": 330,
-"first": 710,
-"frames": 72
+"first": 662,
+"frames": 71
 },
 {
 "line": "Because they are",
 "set": "pot",
 "scene": "r_rooms",
 "shot": 7,
-"at": 32.36439130434782,
+"at": 30.346,
 "pos": 1180,
-"first": 772,
-"frames": 96
+"first": 723,
+"frames": 97
 },
 {
 "line": "The deceiver",
 "set": "pool",
 "scene": "omens",
 "shot": 43,
-"at": 35.95939130434782,
+"at": 33.941,
 "pos": 330,
-"first": 858,
-"frames": 102
+"first": 810,
+"frames": 79
 },
 {
 "line": "But his fire",
 "set": "fire",
 "scene": "omens",
 "shot": 36,
-"at": 39.78765217391304,
+"at": 36.814,
 "pos": 330,
-"first": 950,
-"frames": 63
+"first": 879,
+"frames": 62
 },
 {
 "line": "And his garden",
 "set": "garden",
 "scene": "omens",
 "shot": 37,
-"at": 42.00665217391304,
+"at": 39.012,
 "pos": 330,
-"first": 1003,
-"frames": 63
+"first": 931,
+"frames": 60
 },
 {
 "line": "With him, everything",
 "set": "over",
 "scene": "omens",
 "shot": 38,
-"at": 44.22565217391304,
+"at": 41.084,
 "pos": 330,
-"first": 1056,
-"frames": 95
+"first": 981,
+"frames": 88
 },
 {
 "line": "So how do you see",
 "set": "page",
 "scene": "d_today",
 "shot": 1,
-"at": 47.74665217391304,
+"at": 44.344,
 "pos": 330,
-"first": 1141,
-"frames": 154
+"first": 1059,
+"frames": 116
 },
 {
 "line": "that a child",
 "set": "custom:29",
 "scene": "custom",
 "shot": 29,
-"at": 53.75191304347826,
+"at": 48.766,
 "pos": 330,
-"first": 1285,
-"frames": 65
+"first": 1165,
+"frames": 67
 },
 {
 "line": "The deceiver",
 "set": "pieces",
 "scene": "omens",
 "shot": 44,
-"at": 56.03791304347826,
+"at": 51.135999999999996,
 "pos": 330,
-"first": 1340,
-"frames": 81
+"first": 1222,
+"frames": 66
 },
 {
 "line": "And your Lord",
 "set": "stars",
 "scene": "above",
 "shot": 1,
-"at": 58.99660869565218,
+"at": 53.464999999999996,
 "pos": 330,
-"first": 1411,
-"frames": 87
+"first": 1278,
+"frames": 86
 },
 {
 "line": "The deceiver",
 "set": "jar",
 "scene": "omens",
 "shot": 40,
-"at": 62.204608695652176,
+"at": 56.63099999999999,
 "pos": 330,
-"first": 1488,
-"frames": 102
+"first": 1354,
+"frames": 77
 },
 {
 "line": "How can he be",
 "set": "hills",
 "scene": "above",
 "shot": 3,
-"at": 66.0328695652174,
+"at": 59.39999999999999,
 "pos": 330,
-"first": 1580,
-"frames": 82
+"first": 1421,
+"frames": 78
 },
 {
 "line": "The deceiver",
 "set": "forty",
 "scene": "omens",
 "shot": 41,
-"at": 69.03186956521739,
+"at": 62.25099999999999,
 "pos": 330,
-"first": 1652,
-"frames": 81
+"first": 1489,
+"frames": 60
 },
 {
 "line": "And one young man",
 "set": "gate",
 "scene": "r_land",
 "shot": 6,
-"at": 71.9905652173913,
+"at": 64.329,
 "pos": 330,
-"first": 1723,
-"frames": 143
+"first": 1539,
+"frames": 141
 }
 ],
 "words": [
@@ -221,175 +221,175 @@
 "text": "Every prophet warned his people about one man: the great deceiver.",
 "sub": "كلّ نبيّ حذّر قومه من رجل واحد: الدجّال.",
 "at": 0.0,
-"secs": 5.133
+"secs": 4.443
 },
 {
 "kind": "line",
 "text": "Noah did. Moses did.",
 "sub": "حذّر منه نوح وموسى عليهما السلام.",
-"at": 5.133,
-"secs": 2.156
+"at": 4.443,
+"secs": 2.177
 },
 {
 "kind": "line",
 "text": "And Muhammad, the last Prophet, spoke of him again and again.",
 "sub": "ومحمد ﷺ، آخر الأنبياء، ذكره مرّة بعد مرّة.",
-"at": 7.289,
-"secs": 5.133
+"at": 6.62,
+"secs": 4.876
 },
 {
 "kind": "line",
 "text": "A man who lies better than anyone has ever lied.",
 "sub": "رجل يكذب كما لم يكذب أحد من قبل.",
-"at": 12.741,
-"secs": 3.71
+"at": 11.816,
+"secs": 3.334
 },
 {
 "kind": "line",
 "text": "He is called the Dajjal.",
 "sub": "اسمه الدجّال.",
-"at": 16.451,
-"secs": 2.524
+"at": 15.15,
+"secs": 2.238
 },
 {
 "kind": "line",
 "text": "People are hungry. The deceiver comes with bread.",
 "sub": "الناس جياع، فيأتيهم الدجّال بالخبز.",
-"at": 19.295,
-"secs": 3.828
+"at": 17.708,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "The land is dry. He speaks, and it rains.",
 "sub": "والأرض يابسة، فيأمر السماء فتمطر.",
-"at": 23.123,
-"secs": 2.93
+"at": 20.728,
+"secs": 2.867
 },
 {
 "kind": "line",
 "text": "And then he says: I am your lord.",
 "sub": "ثم يقول: أنا ربّكم.",
-"at": 26.053,
-"secs": 3.432
+"at": 23.595,
+"secs": 3.872
 },
 {
 "kind": "line",
 "text": "Many will follow him.",
 "sub": "سيتبعه كثيرون.",
-"at": 29.805,
+"at": 27.787,
 "secs": 1.157
 },
 {
 "kind": "line",
 "text": "Not because they are stupid.",
 "sub": "ليس لأنهم أغبياء.",
-"at": 30.962,
+"at": 28.944,
 "secs": 1.402
 },
 {
 "kind": "line",
 "text": "Because they are hungry, and he has bread.",
 "sub": "بل لأنهم جياع، ومعه خبز.",
-"at": 32.364,
+"at": 30.346,
 "secs": 3.275
 },
 {
 "kind": "line",
 "text": "The deceiver carries a garden and a fire.",
 "sub": "مع الدجّال جنّة ونار.",
-"at": 35.959,
-"secs": 3.828
+"at": 33.941,
+"secs": 2.873
 },
 {
 "kind": "line",
 "text": "But his fire is cool water.",
 "sub": "لكن ناره ماء بارد.",
-"at": 39.788,
-"secs": 2.219
+"at": 36.814,
+"secs": 2.198
 },
 {
 "kind": "line",
 "text": "And his garden is the fire.",
 "sub": "وجنّته نار.",
-"at": 42.007,
-"secs": 2.219
+"at": 39.012,
+"secs": 2.072
 },
 {
 "kind": "line",
 "text": "With him, everything is the wrong way round.",
 "sub": "كل شيء معه معكوس.",
-"at": 44.226,
-"secs": 3.201
+"at": 41.084,
+"secs": 2.94
 },
 {
 "kind": "line",
 "text": "So how do you see through the deceiver?",
 "sub": "فكيف تعرف الدجّال؟",
-"at": 47.747,
-"secs": 3.828
+"at": 44.344,
+"secs": 2.266
 },
 {
 "kind": "line",
 "text": "The Prophet gave us something so simple",
 "sub": "أعطانا النبي ﷺ علامة بسيطة جدًّا",
-"at": 51.575,
-"secs": 2.177
+"at": 46.61,
+"secs": 2.156
 },
 {
 "kind": "line",
 "text": "that a child can use it.",
 "sub": "يفهمها طفل.",
-"at": 53.752,
-"secs": 1.966
+"at": 48.766,
+"secs": 2.05
 },
 {
 "kind": "line",
 "text": "The deceiver has one bad eye.",
 "sub": "الدجّال أعور،",
-"at": 56.038,
-"secs": 2.959
+"at": 51.136,
+"secs": 2.329
 },
 {
 "kind": "line",
 "text": "And your Lord does not have one bad eye.",
 "sub": "وإن ربّكم ليس بأعور.",
-"at": 58.997,
-"secs": 2.888
+"at": 53.465,
+"secs": 2.846
 },
 {
 "kind": "line",
 "text": "The deceiver cannot even fix his own face.",
 "sub": "الدجّال لا يستطيع حتى أن يصلح وجهه،",
-"at": 62.205,
-"secs": 3.828
+"at": 56.631,
+"secs": 2.769
 },
 {
 "kind": "line",
 "text": "How can he be the one who made yours?",
 "sub": "فكيف يكون هو الذي خلق عينك؟",
-"at": 66.033,
-"secs": 2.679
+"at": 59.4,
+"secs": 2.531
 },
 {
 "kind": "line",
 "text": "The deceiver stays for forty days.",
 "sub": "يمكث الدجّال أربعين يومًا.",
-"at": 69.032,
-"secs": 2.959
+"at": 62.251,
+"secs": 2.078
 },
 {
 "kind": "line",
 "text": "And one young man will stand up in front of him",
 "sub": "وسيقف أمامه شاب",
-"at": 71.991,
-"secs": 2.428
+"at": 64.329,
+"secs": 2.47
 },
 {
 "kind": "line",
 "text": "and say no.",
 "sub": "ويقول: لا.",
-"at": 74.419,
-"secs": 1.841
+"at": 66.799,
+"secs": 1.694
 }
 ]
 }

@@ -1,7 +1,7 @@
 {
 "film": "culture-tribe",
 "fps": 24,
-"frames": 2683,
+"frames": 2246,
 "fade": 10,
 "shots": [
 {
@@ -12,96 +12,96 @@
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 283
+"frames": 164
 },
 {
 "line": "And the",
 "set": "cold",
 "scene": "ways",
 "shot": 301,
-"at": 11.569565217391306,
+"at": 6.619999999999999,
 "pos": 240,
-"first": 273,
-"frames": 130
+"first": 154,
+"frames": 93
 },
 {
 "line": "In the",
 "set": "makkah",
 "scene": "makkah",
 "shot": 16,
-"at": 16.587391304347825,
+"at": 10.1,
 "pos": 330,
-"first": 393,
-"frames": 238
+"first": 237,
+"frames": 169
 },
 {
 "line": "Two men had",
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 26.067826086956522,
+"at": 16.72,
 "pos": 330,
-"first": 621,
-"frames": 191
+"first": 396,
+"frames": 154
 },
 {
 "line": "One of",
 "set": "stick",
 "scene": "d_things",
 "shot": 2,
-"at": 33.61608695652174,
+"at": 22.7,
 "pos": 330,
-"first": 802,
-"frames": 141
+"first": 540,
+"frames": 103
 },
 {
 "line": "Then the",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 39.068695652173915,
+"at": 26.59,
 "pos": 330,
-"first": 933,
-"frames": 102
+"first": 633,
+"frames": 78
 },
 {
 "line": "the son of a man",
 "set": "iron",
 "scene": "ways",
 "shot": 311,
-"at": 42.896956521739135,
+"at": 29.41,
 "pos": 330,
-"first": 1025,
-"frames": 73
+"first": 701,
+"frames": 82
 },
 {
 "line": "Fatimah says",
 "set": "b_city:1",
 "scene": "b_city",
 "shot": 1,
-"at": 45.536956521739135,
+"at": 32.41,
 "pos": 330,
-"first": 1088,
-"frames": 225
+"first": 773,
+"frames": 198
 },
 {
 "line": "Fatimah said:",
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 54.49782608695652,
+"at": 40.23,
 "pos": 330,
-"first": 1303,
-"frames": 130
+"first": 961,
+"frames": 112
 },
 {
 "line": "Why did God",
 "set": "wool",
 "scene": "ways",
 "shot": 321,
-"at": 59.51565217391305,
+"at": 44.51,
 "pos": 240,
-"first": 1423,
+"first": 1063,
 "frames": 86
 },
 {
@@ -109,9 +109,9 @@
 "set": "threads",
 "scene": "ways",
 "shot": 320,
-"at": 62.65565217391305,
+"at": 47.65,
 "pos": 330,
-"first": 1499,
+"first": 1139,
 "frames": 79
 },
 {
@@ -119,60 +119,60 @@
 "set": "carpet",
 "scene": "ways",
 "shot": 322,
-"at": 65.55565217391305,
+"at": 50.55,
 "pos": 230,
-"first": 1568,
-"frames": 642
+"first": 1208,
+"frames": 641
 },
 {
 "line": "Scholars differ",
 "set": "photo",
 "scene": "ways",
 "shot": 330,
-"at": 91.85565217391304,
+"at": 76.85,
 "pos": 240,
-"first": 2200,
-"frames": 99
+"first": 1839,
+"frames": 92
 },
 {
 "line": "But blood",
 "set": "earth",
 "scene": "custom",
 "shot": 10,
-"at": 95.59565217391304,
+"at": 80.27,
 "pos": 330,
-"first": 2289,
-"frames": 77
+"first": 1921,
+"frames": 83
 },
 {
 "line": "So, father,",
 "set": "open",
 "scene": "ways",
 "shot": 302,
-"at": 98.39565217391304,
+"at": 83.28999999999999,
 "pos": 240,
-"first": 2356,
-"frames": 144
+"first": 1994,
+"frames": 106
 },
 {
 "line": "Your daughter",
 "set": "glasses",
 "scene": "ways",
 "shot": 303,
-"at": 103.96304347826086,
+"at": 87.28999999999999,
 "pos": 330,
-"first": 2490,
-"frames": 102
+"first": 2090,
+"frames": 64
 },
 {
 "line": "She will never",
 "set": "paper",
 "scene": "ways",
 "shot": 331,
-"at": 107.79130434782607,
+"at": 89.55,
 "pos": 240,
-"first": 2582,
-"frames": 101
+"first": 2144,
+"frames": 102
 }
 ],
 "words": [
@@ -181,104 +181,104 @@
 "text": "A father tells his daughter about the man who wants to marry her: he is a good man.",
 "sub": "يقول أب لابنته عن خاطبها: هو رجل صالح.",
 "at": 0.0,
-"secs": 8.176
+"secs": 4.72
 },
 {
 "kind": "line",
 "text": "But he is not one of us.",
 "sub": "لكنه ليس منّا.",
-"at": 8.176,
-"secs": 3.393
+"at": 4.72,
+"secs": 1.9
 },
 {
 "kind": "line",
 "text": "And the young man's tea goes cold on the table.",
 "sub": "ويبرد شاي الشابّ على الطاولة.",
-"at": 11.57,
-"secs": 4.698
+"at": 6.62,
+"secs": 3.16
 },
 {
 "kind": "line",
 "text": "In the time of the Prophet, a woman named Fatimah, the daughter of Qays, came from the leading tribe of Makkah.",
 "sub": "في زمن النبي ﷺ، كانت فاطمة بنت قيس من قريش، سيّدة قبائل مكة.",
-"at": 16.587,
-"secs": 9.48
+"at": 10.1,
+"secs": 6.62
 },
 {
 "kind": "line",
 "text": "Two men had asked Fatimah to marry them.",
 "sub": "خطب فاطمة رجلان.",
-"at": 26.068,
-"secs": 3.828
+"at": 16.72,
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, advised against them both.",
 "sub": "فلم يشر عليها النبي ﷺ بأيّ منهما.",
-"at": 29.896,
-"secs": 3.72
+"at": 19.04,
+"secs": 3.66
 },
 {
 "kind": "line",
 "text": "One of the two men, he said, was hard on women.",
 "sub": "وقال عن أحدهما إنه شديد على النساء.",
-"at": 33.616,
-"secs": 5.133
+"at": 22.7,
+"secs": 3.57
 },
 {
 "kind": "line",
 "text": "Then the Prophet told Fatimah to marry Usamah,",
 "sub": "ثم قال النبي ﷺ لفاطمة: انكحي أسامة،",
-"at": 39.069,
-"secs": 3.828
+"at": 26.59,
+"secs": 2.82
 },
 {
 "kind": "line",
 "text": "the son of a man who had once been a slave.",
 "sub": "وأسامة ابن رجل كان يومًا عبدًا.",
-"at": 42.897,
-"secs": 2.64
+"at": 29.41,
+"secs": 3.0
 },
 {
 "kind": "line",
 "text": "Fatimah says it herself: I did not want Usamah.",
 "sub": "تقول فاطمة: فكرهته.",
-"at": 45.537,
-"secs": 4.263
+"at": 32.41,
+"secs": 3.26
 },
 {
 "kind": "line",
 "text": "The Prophet told her again: marry Usamah. So she did.",
 "sub": "ثم قال النبي ﷺ: انكحي أسامة، فتزوّجته.",
-"at": 49.8,
-"secs": 4.698
+"at": 35.67,
+"secs": 4.56
 },
 {
 "kind": "line",
 "text": "Fatimah said: God put good in it. People envied me.",
 "sub": "قالت فاطمة: فجعل الله فيه خيرًا، واغتبطتُ.",
-"at": 54.498,
-"secs": 4.698
+"at": 40.23,
+"secs": 3.96
 },
 {
 "kind": "line",
 "text": "Why did God make us peoples and tribes?",
 "sub": "لماذا جعلنا الله شعوبًا وقبائل؟",
-"at": 59.516,
+"at": 44.51,
 "secs": 3.14
 },
 {
 "kind": "line",
 "text": "The Qur'an answers in one verse.",
 "sub": "يجيب القرآن في آية واحدة.",
-"at": 62.656,
+"at": 47.65,
 "secs": 2.58
 },
 {
 "kind": "verse",
 "text": "@verse 49:13",
 "sub": "49:13",
-"at": 65.556,
+"at": 50.55,
 "secs": 25.98,
 "starts": [
 1.4
@@ -288,36 +288,36 @@
 "kind": "line",
 "text": "Scholars differ on how much background may count in a match.",
 "sub": "يختلف العلماء في مقدار ما يُعتبر من النسب في الزواج.",
-"at": 91.856,
-"secs": 3.74
+"at": 76.85,
+"secs": 3.42
 },
 {
 "kind": "line",
 "text": "But blood makes nobody better before God.",
 "sub": "لكن الدم لا يرفع أحدًا عند الله.",
-"at": 95.596,
-"secs": 2.8
+"at": 80.27,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "So, father, ask how the young man speaks when he is angry.",
 "sub": "فاسأل أيها الأب: كيف يتكلّم هذا الشابّ إذا غضب؟",
-"at": 98.396,
-"secs": 5.567
+"at": 83.29,
+"secs": 4.0
 },
 {
 "kind": "line",
 "text": "Your daughter will live with that every day.",
 "sub": "فابنتك ستعيش مع ذلك كلّ يوم.",
-"at": 103.963,
-"secs": 3.828
+"at": 87.29,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "She will never meet his great grandfather.",
 "sub": "ولن تلتقي بجدّ جدّه أبدًا.",
-"at": 107.791,
-"secs": 2.51
+"at": 89.55,
+"secs": 2.54
 }
 ]
 }

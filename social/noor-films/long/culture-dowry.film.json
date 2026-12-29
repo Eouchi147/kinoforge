@@ -1,7 +1,7 @@
 {
 "film": "culture-dowry",
 "fps": 24,
-"frames": 1679,
+"frames": 1511,
 "fade": 10,
 "shots": [
 {
@@ -42,157 +42,157 @@
 "at": 8.47,
 "pos": 330,
 "first": 198,
-"frames": 66
+"frames": 59
 },
 {
 "line": "But the Qur'an sends",
 "set": "back",
 "scene": "ways",
 "shot": 203,
-"at": 10.81,
+"at": 10.510000000000002,
 "pos": 240,
-"first": 254,
-"frames": 66
+"first": 247,
+"frames": 70
 },
 {
 "line": "Give the women",
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 13.11,
+"at": 12.990000000000002,
 "pos": 330,
-"first": 310,
-"frames": 104
+"first": 307,
+"frames": 98
 },
 {
 "line": "From the",
 "set": "hers",
 "scene": "ways",
 "shot": 217,
-"at": 17.05,
+"at": 16.650000000000002,
 "pos": 330,
-"first": 404,
-"frames": 131
+"first": 395,
+"frames": 105
 },
 {
 "line": "The Prophet, peace",
 "set": "city",
 "scene": "b_city",
 "shot": 9,
-"at": 22.067826086956522,
+"at": 20.610000000000003,
 "pos": 330,
-"first": 525,
-"frames": 133
+"first": 490,
+"frames": 112
 },
 {
 "line": "A young",
 "set": "street",
 "scene": "r_palms",
 "shot": 8,
-"at": 27.200434782608696,
+"at": 24.890000000000004,
 "pos": 330,
-"first": 648,
-"frames": 175
+"first": 592,
+"frames": 162
 },
 {
 "line": "Ali said:",
 "set": "bare",
 "scene": "ways",
 "shot": 212,
-"at": 34.07217391304348,
+"at": 31.210000000000004,
 "pos": 330,
-"first": 813,
-"frames": 70
+"first": 744,
+"frames": 59
 },
 {
 "line": "The Prophet",
 "set": "armour",
 "scene": "ways",
 "shot": 210,
-"at": 36.59608695652174,
+"at": 33.25000000000001,
 "pos": 330,
-"first": 873,
-"frames": 92
+"first": 793,
+"frames": 85
 },
 {
 "line": "Armour is",
 "set": "rings",
 "scene": "ways",
 "shot": 211,
-"at": 39.9895652173913,
+"at": 36.39000000000001,
 "pos": 240,
-"first": 955,
-"frames": 133
+"first": 868,
+"frames": 86
 },
 {
 "line": "Ali said:",
 "set": "fold",
 "scene": "ways",
 "shot": 213,
-"at": 45.122173913043476,
+"at": 39.53000000000001,
 "pos": 330,
-"first": 1078,
-"frames": 81
+"first": 944,
+"frames": 66
 },
 {
 "line": "Then give it",
 "set": "peg",
 "scene": "ways",
 "shot": 214,
-"at": 48.08086956521739,
+"at": 41.870000000000005,
 "pos": 330,
-"first": 1149,
-"frames": 78
+"first": 1000,
+"frames": 61
 },
 {
 "line": "For himself",
 "set": "mosque",
 "scene": "r_palms",
 "shot": 15,
-"at": 50.92478260869565,
+"at": 44.010000000000005,
 "pos": 330,
-"first": 1217,
-"frames": 81
+"first": 1051,
+"frames": 77
 },
 {
 "line": "And he gave",
 "set": "gifts",
 "scene": "ways",
 "shot": 215,
-"at": 53.883478260869566,
+"at": 46.81,
 "pos": 330,
-"first": 1288,
-"frames": 106
+"first": 1118,
+"frames": 109
 },
 {
 "line": "It was a gift",
 "set": "white",
 "scene": "ways",
 "shot": 216,
-"at": 57.883478260869566,
+"at": 50.93,
 "pos": 330,
-"first": 1384,
-"frames": 94
+"first": 1217,
+"frames": 96
 },
 {
 "line": "Tear up",
 "set": "torn",
 "scene": "ways",
 "shot": 204,
-"at": 61.37347826086957,
+"at": 54.49,
 "pos": 240,
-"first": 1468,
-"frames": 78
+"first": 1303,
+"frames": 86
 },
 {
 "line": "And you,",
 "set": "box",
 "scene": "ways",
 "shot": 205,
-"at": 64.21347826086956,
+"at": 57.65,
 "pos": 330,
-"first": 1536,
-"frames": 143
+"first": 1379,
+"frames": 132
 }
 ],
 "words": [
@@ -222,119 +222,119 @@
 "text": "They will read the Qur'an at that wedding.",
 "sub": "وسيُقرأ القرآن في ذلك العرس.",
 "at": 8.47,
-"secs": 2.34
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "But the Qur'an sends the bill the other way.",
 "sub": "لكن القرآن يضع الفاتورة على الطرف الآخر.",
-"at": 10.81,
-"secs": 2.3
+"at": 10.51,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "Give the women their marriage gift, it says, and give it gladly.",
 "sub": "وآتوا النساء صدقاتهنّ نحلة.",
-"at": 13.11,
-"secs": 3.94
+"at": 12.99,
+"secs": 3.66
 },
 {
 "kind": "line",
 "text": "From the groom, to the bride. And it stays hers.",
 "sub": "من العريس إلى العروس، ويبقى ملكًا لها.",
-"at": 17.05,
-"secs": 4.698
+"at": 16.65,
+"secs": 3.64
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, had a daughter too: Fatimah.",
 "sub": "وكان للنبي ﷺ بنت أيضًا: فاطمة.",
-"at": 22.068,
-"secs": 5.133
+"at": 20.61,
+"secs": 4.28
 },
 {
 "kind": "line",
 "text": "A young man, Ali, wanted to marry her. The Prophet told Ali: give Fatimah something.",
 "sub": "أراد شابّ اسمه عليّ أن يتزوّجها، فقال النبي ﷺ لعليّ: أعطها شيئًا.",
-"at": 27.2,
-"secs": 6.872
+"at": 24.89,
+"secs": 6.32
 },
 {
 "kind": "line",
 "text": "Ali said: I have nothing.",
 "sub": "قال عليّ: ما عندي شيء.",
-"at": 34.072,
-"secs": 2.524
+"at": 31.21,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "The Prophet asked: where is your armour?",
 "sub": "قال النبي ﷺ: أين درعك؟",
-"at": 36.596,
-"secs": 3.393
+"at": 33.25,
+"secs": 3.14
 },
 {
 "kind": "line",
 "text": "Armour is the iron shirt that protects a man in war.",
 "sub": "والدرع قميص من حديد يحمي المقاتل.",
-"at": 39.99,
-"secs": 5.133
+"at": 36.39,
+"secs": 3.14
 },
 {
 "kind": "line",
 "text": "Ali said: I still have it.",
 "sub": "قال عليّ: هي عندي.",
-"at": 45.122,
-"secs": 2.959
+"at": 39.53,
+"secs": 2.34
 },
 {
 "kind": "line",
 "text": "Then give it to Fatimah.",
 "sub": "قال: فأعطها إيّاه.",
-"at": 48.081,
-"secs": 2.524
+"at": 41.87,
+"secs": 1.82
 },
 {
 "kind": "line",
 "text": "For himself, the Prophet asked nothing.",
 "sub": "ولم يطلب النبي ﷺ لنفسه شيئًا.",
-"at": 50.925,
-"secs": 2.959
+"at": 44.01,
+"secs": 2.8
 },
 {
 "kind": "line",
 "text": "And he gave the couple a blanket, a pillow, a skin for water.",
 "sub": "وأهدى العروسين غطاءً ووسادة وقربة ماء.",
-"at": 53.883,
-"secs": 4.0
+"at": 46.81,
+"secs": 4.12
 },
 {
 "kind": "line",
 "text": "It was a gift. Nobody had sent him a list.",
 "sub": "هديّة من عنده، ولم يرسل إليه أحد قائمة.",
-"at": 57.883,
-"secs": 3.17
+"at": 50.93,
+"secs": 3.24
 },
 {
 "kind": "line",
 "text": "Tear up the list.",
 "sub": "مزّقوا القائمة.",
-"at": 61.373,
+"at": 54.49,
 "secs": 0.9
 },
 {
 "kind": "line",
 "text": "Then ask your son one question.",
 "sub": "ثم اسألوا ابنكم سؤالًا واحدًا.",
-"at": 62.273,
-"secs": 1.94
+"at": 55.39,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "And you, son? What will you give your bride?",
 "sub": "وأنت يا بنيّ، ماذا ستعطي عروسك؟",
-"at": 64.213,
-"secs": 4.263
+"at": 57.65,
+"secs": 3.79
 }
 ]
 }

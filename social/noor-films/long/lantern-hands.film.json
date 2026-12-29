@@ -1,7 +1,7 @@
 {
 "film": "lantern-hands",
 "fps": 24,
-"frames": 1580,
+"frames": 1558,
 "fade": 10,
 "shots": [
 {
@@ -13,28 +13,28 @@
 "pos": 130,
 "ink": "cream",
 "first": 0,
-"frames": 28
+"frames": 27
 },
 {
 "line": "Who stepped",
 "set": "felt:401",
 "scene": "felt",
 "shot": 401,
-"at": 0.96,
+"at": 0.92,
 "pos": 130,
 "ink": "ink",
-"first": 18,
-"frames": 89
+"first": 17,
+"frames": 74
 },
 {
 "line": "Daddy did. Oops.",
 "set": "felt:402",
 "scene": "felt",
 "shot": 402,
-"at": 4.238695652173913,
+"at": 3.57,
 "pos": 130,
 "ink": "ink",
-"first": 97,
+"first": 81,
 "frames": 69
 },
 {
@@ -42,10 +42,10 @@
 "set": "felt:403",
 "scene": "felt",
 "shot": 403,
-"at": 6.698695652173914,
+"at": 6.03,
 "pos": 130,
 "ink": "ink",
-"first": 156,
+"first": 140,
 "frames": 126
 },
 {
@@ -53,10 +53,10 @@
 "set": "felt:404",
 "scene": "felt",
 "shot": 404,
-"at": 11.558695652173913,
+"at": 10.89,
 "pos": 130,
 "ink": "ink",
-"first": 272,
+"first": 256,
 "frames": 67
 },
 {
@@ -64,10 +64,10 @@
 "set": "felt:405",
 "scene": "felt",
 "shot": 405,
-"at": 13.898695652173913,
+"at": 13.23,
 "pos": 130,
 "ink": "ink",
-"first": 329,
+"first": 313,
 "frames": 119
 },
 {
@@ -75,10 +75,10 @@
 "set": "felt:406",
 "scene": "felt",
 "shot": 406,
-"at": 18.458695652173915,
+"at": 17.79,
 "pos": 130,
 "ink": "ink",
-"first": 438,
+"first": 422,
 "frames": 56
 },
 {
@@ -86,10 +86,10 @@
 "set": "felt:407",
 "scene": "felt",
 "shot": 407,
-"at": 20.378695652173917,
+"at": 19.71,
 "pos": 130,
 "ink": "ink",
-"first": 484,
+"first": 468,
 "frames": 131
 },
 {
@@ -97,10 +97,10 @@
 "set": "felt:408",
 "scene": "felt",
 "shot": 408,
-"at": 25.398695652173917,
+"at": 24.73,
 "pos": 130,
 "ink": "ink",
-"first": 605,
+"first": 589,
 "frames": 59
 },
 {
@@ -108,10 +108,10 @@
 "set": "felt:409",
 "scene": "felt",
 "shot": 409,
-"at": 27.458695652173915,
+"at": 26.79,
 "pos": 130,
 "ink": "ink",
-"first": 654,
+"first": 638,
 "frames": 110
 },
 {
@@ -119,32 +119,32 @@
 "set": "felt:410",
 "scene": "felt",
 "shot": 410,
-"at": 31.618695652173916,
+"at": 30.95,
 "pos": 130,
 "ink": "ink",
-"first": 754,
-"frames": 126
+"first": 738,
+"frames": 125
 },
 {
 "line": "the wrong things go away with the water,",
 "set": "felt:411",
 "scene": "felt",
 "shot": 411,
-"at": 36.43869565217391,
+"at": 35.77,
 "pos": 130,
 "ink": "ink",
-"first": 870,
-"frames": 122
+"first": 853,
+"frames": 123
 },
 {
 "line": "Plop.",
 "set": "felt:412",
 "scene": "felt",
 "shot": 412,
-"at": 41.108695652173914,
+"at": 40.440000000000005,
 "pos": 130,
 "ink": "ink",
-"first": 982,
+"first": 966,
 "frames": 98
 },
 {
@@ -152,32 +152,32 @@
 "set": "felt:413",
 "scene": "felt",
 "shot": 413,
-"at": 44.77869565217391,
+"at": 44.11,
 "pos": 130,
 "ink": "ink",
-"first": 1070,
-"frames": 99
+"first": 1054,
+"frames": 92
 },
 {
 "line": "Knock, knock.",
 "set": "felt:414",
 "scene": "felt",
 "shot": 414,
-"at": 48.49217391304347,
+"at": 47.55,
 "pos": 130,
 "ink": "ink",
-"first": 1159,
-"frames": 31
+"first": 1136,
+"frames": 32
 },
 {
 "line": "Sorry about your elephant, said Daddy.",
 "set": "felt:415",
 "scene": "felt",
 "shot": 415,
-"at": 49.39217391304347,
+"at": 48.449999999999996,
 "pos": 130,
 "ink": "ink",
-"first": 1180,
+"first": 1158,
 "frames": 148
 },
 {
@@ -185,10 +185,10 @@
 "set": "felt:416",
 "scene": "felt",
 "shot": 416,
-"at": 55.14217391304347,
+"at": 54.199999999999996,
 "pos": 130,
 "ink": "ink",
-"first": 1318,
+"first": 1296,
 "frames": 95
 },
 {
@@ -196,10 +196,10 @@
 "set": "felt:417",
 "scene": "felt",
 "shot": 417,
-"at": 58.68217391304347,
+"at": 57.739999999999995,
 "pos": 130,
 "ink": "ink",
-"first": 1403,
+"first": 1381,
 "frames": 177
 }
 ],
@@ -209,195 +209,195 @@
 "text": "SQUISH!",
 "sub": "فِشّ!",
 "at": 0.0,
-"secs": 0.96
+"secs": 0.92
 },
 {
 "kind": "line",
 "text": "Who stepped on my clay elephant?",
 "sub": "من داس فيلي الطيني؟",
-"at": 0.96,
-"secs": 2.959
+"at": 0.92,
+"secs": 2.33
 },
 {
 "kind": "line",
 "text": "Daddy did. Oops.",
 "sub": "إنه أبي. أوه.",
-"at": 4.239,
+"at": 3.57,
 "secs": 2.14
 },
 {
 "kind": "line",
 "text": "Now it is time to pray.",
 "sub": "والآن، حان وقت الصلاة.",
-"at": 6.699,
+"at": 6.03,
 "secs": 2.0
 },
 {
 "kind": "line",
 "text": "And first, Daddy washes.",
 "sub": "وقبل الصلاة، يتوضّأ أبي.",
-"at": 8.699,
+"at": 8.03,
 "secs": 2.54
 },
 {
 "kind": "line",
 "text": "The face. Splash!",
 "sub": "الوجه. طِش!",
-"at": 11.559,
+"at": 10.89,
 "secs": 2.34
 },
 {
 "kind": "line",
 "text": "These eyes peeked at Mama's present.",
 "sub": "هاتان العينان اختلستا النظر إلى هدية أمّي.",
-"at": 13.899,
+"at": 13.23,
 "secs": 2.0
 },
 {
 "kind": "line",
 "text": "Drip, drip, drop.",
 "sub": "تِك، تِك، تَك.",
-"at": 15.899,
+"at": 15.23,
 "secs": 2.24
 },
 {
 "kind": "line",
 "text": "The hands. Splash!",
 "sub": "اليدان. طِش!",
-"at": 18.459,
+"at": 17.79,
 "secs": 1.92
 },
 {
 "kind": "line",
 "text": "These hands took the very last biscuit.",
 "sub": "هاتان اليدان أخذتا آخر بسكويتة.",
-"at": 20.379,
+"at": 19.71,
 "secs": 2.3
 },
 {
 "kind": "line",
 "text": "Drip, drip, drop.",
 "sub": "تِك، تِك، تَك.",
-"at": 22.679,
+"at": 22.01,
 "secs": 2.4
 },
 {
 "kind": "line",
 "text": "The feet. Splash!",
 "sub": "القدمان. طِش!",
-"at": 25.399,
+"at": 24.73,
 "secs": 2.06
 },
 {
 "kind": "line",
 "text": "And we know what these feet did.",
 "sub": "ونحن نعرف ماذا فعلت هاتان القدمان.",
-"at": 27.459,
+"at": 26.79,
 "secs": 1.48
 },
 {
 "kind": "line",
 "text": "Drip, drip, drop.",
 "sub": "تِك، تِك، تَك.",
-"at": 28.939,
+"at": 28.27,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, told us:",
 "sub": "أخبرنا النبي ﷺ",
-"at": 31.619,
+"at": 30.95,
 "secs": 3.0
 },
 {
 "kind": "line",
 "text": "when a Muslim washes like this,",
 "sub": "أن المسلم إذا توضّأ،",
-"at": 34.619,
+"at": 33.95,
 "secs": 1.82
 },
 {
 "kind": "line",
 "text": "the wrong things go away with the water,",
 "sub": "خرجت خطاياه مع الماء،",
-"at": 36.439,
+"at": 35.77,
 "secs": 2.1
 },
 {
 "kind": "line",
 "text": "or with the very last drop.",
 "sub": "أو مع آخر قطر الماء.",
-"at": 38.539,
+"at": 37.87,
 "secs": 2.25
 },
 {
 "kind": "line",
 "text": "Plop.",
 "sub": "بْلُب.",
-"at": 41.109,
+"at": 40.44,
 "secs": 0.48
 },
 {
 "kind": "line",
 "text": "I looked in the bowl. All gone!",
 "sub": "نظرتُ في الإناء. ذهبت كلها!",
-"at": 41.589,
+"at": 40.92,
 "secs": 2.87
 },
 {
 "kind": "line",
 "text": "But my clay elephant was still flat.",
 "sub": "لكنّ فيلي الطيني ظلّ مسطّحًا.",
-"at": 44.779,
-"secs": 3.393
+"at": 44.11,
+"secs": 3.12
 },
 {
 "kind": "line",
 "text": "Knock, knock.",
 "sub": "طُق، طُق.",
-"at": 48.492,
+"at": 47.55,
 "secs": 0.9
 },
 {
 "kind": "line",
 "text": "Sorry about your elephant, said Daddy.",
 "sub": "قال أبي: سامحني، لقد دُستُ على فيلك.",
-"at": 49.392,
+"at": 48.45,
 "secs": 2.42
 },
 {
 "kind": "line",
 "text": "I thought about it.",
 "sub": "فكّرتُ في الأمر.",
-"at": 51.812,
+"at": 50.87,
 "secs": 1.04
 },
 {
 "kind": "line",
 "text": "I thought about it some more.",
 "sub": "وفكّرتُ أكثر.",
-"at": 52.852,
+"at": 51.91,
 "secs": 1.97
 },
 {
 "kind": "line",
 "text": "Then we made him again. With bigger ears!",
 "sub": "ثم صنعناه من جديد. بأذنين أكبر!",
-"at": 55.142,
+"at": 54.2,
 "secs": 3.22
 },
 {
 "kind": "line",
 "text": "And now Daddy walks like this.",
 "sub": "والآن، يمشي أبي هكذا.",
-"at": 58.682,
+"at": 57.74,
 "secs": 1.84
 },
 {
 "kind": "line",
 "text": "Tip. Tip. Tip.",
 "sub": "تِك. تِك. تِك.",
-"at": 60.522,
+"at": 59.58,
 "secs": 2.52
 }
 ]

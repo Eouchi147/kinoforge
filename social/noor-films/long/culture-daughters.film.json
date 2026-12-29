@@ -1,7 +1,7 @@
 {
 "film": "culture-daughters",
 "fps": 24,
-"frames": 1618,
+"frames": 1492,
 "fade": 10,
 "shots": [
 {
@@ -102,116 +102,116 @@
 "at": 24.88,
 "pos": 330,
 "first": 592,
-"frames": 81
+"frames": 77
 },
 {
 "line": "One day he comes",
 "set": "hall",
 "scene": "omens",
 "shot": 1,
-"at": 27.84,
+"at": 27.68,
 "pos": 330,
-"first": 663,
-"frames": 60
+"first": 659,
+"frames": 62
 },
 {
 "line": "and there is a little girl",
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 29.9,
+"at": 29.84,
 "pos": 330,
-"first": 713,
-"frames": 160
+"first": 711,
+"frames": 144
 },
 {
 "line": "The Prophet",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 36.14826086956522,
+"at": 35.4,
 "pos": 330,
-"first": 863,
-"frames": 101
+"first": 845,
+"frames": 81
 },
 {
 "line": "When he bows",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 39.97652173913044,
+"at": 38.379999999999995,
 "pos": 330,
-"first": 954,
-"frames": 67
+"first": 916,
+"frames": 63
 },
 {
 "line": "When he stands",
 "set": "omens2:43",
 "scene": "omens2",
 "shot": 43,
-"at": 42.33652173913044,
+"at": 40.58,
 "pos": 330,
-"first": 1011,
-"frames": 68
+"first": 969,
+"frames": 66
 },
 {
 "line": "In front of everyone",
 "set": "r_palms:8",
 "scene": "r_palms",
 "shot": 8,
-"at": 44.75652173913044,
+"at": 42.9,
 "pos": 330,
-"first": 1069,
-"frames": 71
+"first": 1025,
+"frames": 62
 },
 {
 "line": "And the",
 "set": "marks",
 "scene": "custom",
 "shot": 26,
-"at": 47.276521739130445,
+"at": 45.1,
 "pos": 330,
-"first": 1130,
-"frames": 143
+"first": 1077,
+"frames": 114
 },
 {
 "line": "he and I",
 "set": "desert:3",
 "scene": "desert",
 "shot": 3,
-"at": 52.84391304347827,
+"at": 49.42,
 "pos": 330,
-"first": 1263,
-"frames": 71
+"first": 1181,
+"frames": 70
 },
 {
 "line": "And he put",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 55.36391304347827,
+"at": 51.9,
 "pos": 330,
-"first": 1324,
-"frames": 68
+"first": 1241,
+"frames": 70
 },
 {
 "line": "So if you have",
 "set": "swing",
 "scene": "custom",
 "shot": 29,
-"at": 57.78391304347827,
+"at": 54.43,
 "pos": 330,
-"first": 1382,
-"frames": 44
+"first": 1301,
+"frames": 47
 },
 {
 "line": "you were not given less",
 "set": "party",
 "scene": "custom",
 "shot": 18,
-"at": 59.22391304347827,
+"at": 55.95,
 "pos": 330,
-"first": 1416,
+"first": 1338,
 "frames": 47
 },
 {
@@ -219,10 +219,10 @@
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 60.76391304347827,
+"at": 57.49,
 "pos": 330,
-"first": 1453,
-"frames": 165
+"first": 1375,
+"frames": 117
 }
 ],
 "words": [
@@ -294,98 +294,98 @@
 "text": "Then look at the Prophet, peace be upon him.",
 "sub": "ثم انظر إلى النبي ﷺ.",
 "at": 24.88,
-"secs": 2.96
+"secs": 2.8
 },
 {
 "kind": "line",
 "text": "One day he comes out to lead the prayer,",
 "sub": "خرج يومًا ليصلّي بالناس،",
-"at": 27.84,
-"secs": 2.06
+"at": 27.68,
+"secs": 2.16
 },
 {
 "kind": "line",
 "text": "and there is a little girl on his shoulder.",
 "sub": "وعلى عاتقه بنت صغيرة.",
-"at": 29.9,
-"secs": 2.1
+"at": 29.84,
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "Her name is Umamah. She is his granddaughter.",
 "sub": "اسمها أمامة، وهي حفيدته.",
-"at": 32.0,
-"secs": 3.828
+"at": 31.92,
+"secs": 3.16
 },
 {
 "kind": "line",
 "text": "The Prophet prays with Umamah in his arms.",
 "sub": "صلّى النبي ﷺ وهو يحمل أمامة.",
-"at": 36.148,
-"secs": 3.828
+"at": 35.4,
+"secs": 2.98
 },
 {
 "kind": "line",
 "text": "When he bows, he puts her down.",
 "sub": "فإذا ركع وضعها،",
-"at": 39.977,
-"secs": 2.36
+"at": 38.38,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "When he stands, he picks her up again.",
 "sub": "وإذا قام حملها.",
-"at": 42.337,
-"secs": 2.42
+"at": 40.58,
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "In front of everyone.",
 "sub": "أمام الناس جميعًا.",
-"at": 44.757,
-"secs": 2.2
+"at": 42.9,
+"secs": 1.88
 },
 {
 "kind": "line",
 "text": "And the Prophet said: whoever raises two girls until they are grown,",
 "sub": "وقال النبي ﷺ: من عال جاريتين حتى تبلغا،",
-"at": 47.277,
-"secs": 5.567
+"at": 45.1,
+"secs": 4.32
 },
 {
 "kind": "line",
 "text": "he and I will come on the last day like this.",
 "sub": "جاء يوم القيامة أنا وهو.",
-"at": 52.844,
-"secs": 2.52
+"at": 49.42,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "And he put his fingers together.",
 "sub": "وضمّ أصابعه.",
-"at": 55.364,
-"secs": 2.1
+"at": 51.9,
+"secs": 2.21
 },
 {
 "kind": "line",
 "text": "So if you have a daughter,",
 "sub": "فإن كانت لك بنت،",
-"at": 57.784,
-"secs": 1.44
+"at": 54.43,
+"secs": 1.52
 },
 {
 "kind": "line",
 "text": "you were not given less.",
 "sub": "فما نقص نصيبك.",
-"at": 59.224,
+"at": 55.95,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "You were given a way to stand next to the Prophet.",
 "sub": "بل أُعطيتَ طريقًا لتكون بجانب النبي ﷺ.",
-"at": 60.764,
-"secs": 5.133
+"at": 57.49,
+"secs": 3.17
 }
 ]
 }

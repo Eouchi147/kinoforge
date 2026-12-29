@@ -1,7 +1,7 @@
 {
 "film": "real-again",
 "fps": 24,
-"frames": 1469,
+"frames": 1313,
 "fade": 10,
 "shots": [
 {
@@ -52,146 +52,146 @@
 "at": 9.870000000000001,
 "pos": 230,
 "first": 232,
-"frames": 143
+"frames": 109
 },
 {
 "line": "A traveller",
 "set": "prints",
 "scene": "desert",
 "shot": 4,
-"at": 15.437391304347827,
+"at": 14.010000000000002,
 "pos": 230,
-"first": 365,
-"frames": 92
+"first": 331,
+"frames": 60
 },
 {
 "line": "His camel runs",
 "set": "rope",
 "scene": "b_things",
 "shot": 19,
-"at": 18.83086956521739,
+"at": 16.090000000000003,
 "pos": 230,
-"first": 447,
-"frames": 103
+"first": 381,
+"frames": 105
 },
 {
 "line": "The traveller",
 "set": "empty",
 "scene": "b_plain",
 "shot": 29,
-"at": 22.700869565217392,
+"at": 20.040000000000003,
 "pos": 230,
-"first": 540,
-"frames": 70
+"first": 476,
+"frames": 80
 },
 {
 "line": "So he lies",
 "set": "tree",
 "scene": "b_plain",
 "shot": 37,
-"at": 25.22478260869565,
+"at": 22.94,
 "pos": 230,
-"first": 600,
-"frames": 105
+"first": 546,
+"frames": 102
 },
 {
 "line": "Then the",
 "set": "eyes",
 "scene": "life",
 "shot": 106,
-"at": 29.164782608695653,
+"at": 26.810000000000002,
 "pos": 230,
-"first": 695,
-"frames": 81
+"first": 638,
+"frames": 60
 },
 {
 "line": "And his",
 "set": "shadow",
 "scene": "life",
 "shot": 104,
-"at": 32.12347826086957,
+"at": 28.89,
 "pos": 230,
-"first": 766,
-"frames": 99
+"first": 688,
+"frames": 84
 },
 {
 "line": "Can you imagine",
 "set": "skin",
 "scene": "life",
 "shot": 105,
-"at": 35.83695652173913,
+"at": 31.96,
 "pos": 230,
-"first": 855,
-"frames": 62
+"first": 762,
+"frames": 58
 },
 {
 "line": "The Prophet, peace",
 "set": "city",
 "scene": "b_city",
 "shot": 9,
-"at": 38.01695652173913,
+"at": 33.94,
 "pos": 230,
-"first": 907,
-"frames": 76
+"first": 810,
+"frames": 78
 },
 {
 "line": "God is happier",
 "set": "green",
 "scene": "desert",
 "shot": 12,
-"at": 40.73695652173913,
+"at": 36.78,
 "pos": 230,
-"first": 973,
-"frames": 81
+"first": 878,
+"frames": 50
 },
 {
 "line": "when you come",
 "set": "r_land:12",
 "scene": "r_land",
 "shot": 12,
-"at": 43.69565217391305,
+"at": 38.46,
 "pos": 230,
-"first": 1044,
-"frames": 61
+"first": 918,
+"frames": 63
 },
 {
 "line": "God is",
 "set": "above:14",
 "scene": "above",
 "shot": 14,
-"at": 45.845652173913045,
+"at": 40.68,
 "pos": 230,
-"first": 1095,
-"frames": 131
+"first": 971,
+"frames": 113
 },
 {
 "line": "So stop. Regret",
 "set": "water",
 "scene": "d_today",
 "shot": 0,
-"at": 50.86347826086956,
+"at": 44.95,
 "pos": 230,
-"first": 1216,
-"frames": 112
+"first": 1074,
+"frames": 101
 },
 {
 "line": "And if you",
 "set": "one",
 "scene": "life",
 "shot": 109,
-"at": 55.12652173913043,
+"at": 48.77,
 "pos": 230,
-"first": 1318,
-"frames": 73
+"first": 1165,
+"frames": 70
 },
 {
 "line": "The door is",
 "set": "r_palms:12",
 "scene": "r_palms",
 "shot": 12,
-"at": 57.74652173913043,
+"at": 51.25,
 "pos": 230,
-"first": 1381,
+"first": 1225,
 "frames": 88
 }
 ],
@@ -229,105 +229,105 @@
 "text": "Before you listen to that voice, hear a story the Prophet told.",
 "sub": "قبل أن تسمع لذلك الصوت، اسمع قصّة رواها النبي ﷺ.",
 "at": 9.87,
-"secs": 5.567
+"secs": 4.14
 },
 {
 "kind": "line",
 "text": "A traveller is alone in the desert.",
 "sub": "مسافر وحده في الصحراء.",
-"at": 15.437,
-"secs": 3.393
+"at": 14.01,
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "His camel runs away, with all his food and water.",
 "sub": "هربت ناقته، وعليها كلّ طعامه وشرابه.",
-"at": 18.831,
-"secs": 3.55
+"at": 16.09,
+"secs": 3.63
 },
 {
 "kind": "line",
 "text": "The traveller looks everywhere. Nothing.",
 "sub": "بحث المسافر في كلّ مكان، ولم يجد شيئًا.",
-"at": 22.701,
-"secs": 2.524
+"at": 20.04,
+"secs": 2.9
 },
 {
 "kind": "line",
 "text": "So he lies down under a tree, and waits to die.",
 "sub": "فاضطجع في ظل شجرة ينتظر الموت.",
-"at": 25.225,
-"secs": 3.62
+"at": 22.94,
+"secs": 3.55
 },
 {
 "kind": "line",
 "text": "Then the traveller opens his eyes.",
 "sub": "ثم فتح المسافر عينيه،",
-"at": 29.165,
-"secs": 2.959
+"at": 26.81,
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "And his camel is standing right there.",
 "sub": "فإذا ناقته واقفة أمامه.",
-"at": 32.123,
-"secs": 3.393
+"at": 28.89,
+"secs": 2.75
 },
 {
 "kind": "line",
 "text": "Can you imagine that joy?",
 "sub": "هل تتخيّل تلك الفرحة؟",
-"at": 35.837,
-"secs": 2.18
+"at": 31.96,
+"secs": 1.98
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, said:",
 "sub": "قال النبي ﷺ:",
-"at": 38.017,
-"secs": 2.72
+"at": 33.94,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "God is happier than that traveller",
 "sub": "لله أشدّ فرحًا من ذلك المسافر",
-"at": 40.737,
-"secs": 2.959
+"at": 36.78,
+"secs": 1.68
 },
 {
 "kind": "line",
 "text": "when you come back to Him.",
 "sub": "حين تتوب إليه.",
-"at": 43.696,
-"secs": 1.83
+"at": 38.46,
+"secs": 1.9
 },
 {
 "kind": "line",
 "text": "God is not angry that you returned. He is happy.",
 "sub": "لا يغضب الله من عودتك، بل يفرح بها.",
-"at": 45.846,
-"secs": 4.698
+"at": 40.68,
+"secs": 3.95
 },
 {
 "kind": "line",
 "text": "So stop. Regret it. Ask God to forgive you.",
 "sub": "فتوقّف، واندم، واطلب المغفرة من الله.",
-"at": 50.863,
-"secs": 4.263
+"at": 44.95,
+"secs": 3.82
 },
 {
 "kind": "line",
 "text": "And if you fall again, come back again.",
 "sub": "وإن سقطت مرة أخرى، فارجع مرة أخرى.",
-"at": 55.127,
-"secs": 2.62
+"at": 48.77,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "The door is still open.",
 "sub": "فالباب ما زال مفتوحًا.",
-"at": 57.747,
-"secs": 1.96
+"at": 51.25,
+"secs": 1.95
 }
 ]
 }

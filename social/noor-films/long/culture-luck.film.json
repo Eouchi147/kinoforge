@@ -1,7 +1,7 @@
 {
 "film": "culture-luck",
 "fps": 24,
-"frames": 1679,
+"frames": 1476,
 "fade": 10,
 "shots": [
 {
@@ -72,76 +72,76 @@
 "at": 21.28,
 "pos": 330,
 "first": 506,
-"frames": 267
+"frames": 194
 },
 {
 "line": "The Prophet answered",
 "set": "palms",
 "scene": "r_palms",
 "shot": 12,
-"at": 31.98,
+"at": 28.96,
 "pos": 330,
-"first": 763,
-"frames": 93
+"first": 690,
+"frames": 88
 },
 {
 "line": "Do not let it",
 "set": "road",
 "scene": "desert",
 "shot": 6,
-"at": 35.46,
+"at": 32.22,
 "pos": 330,
-"first": 846,
-"frames": 66
+"first": 768,
+"frames": 62
 },
 {
 "line": "And the cat?",
 "set": "side",
 "scene": "ways",
 "shot": 103,
-"at": 37.800000000000004,
+"at": 34.39,
 "pos": 240,
-"first": 902,
-"frames": 38
+"first": 820,
+"frames": 41
 },
 {
 "line": "Abu Qatadah,",
 "set": "bowl",
 "scene": "ways",
 "shot": 109,
-"at": 38.96,
+"at": 35.65,
 "pos": 330,
-"first": 930,
-"frames": 175
+"first": 851,
+"frames": 120
 },
 {
 "line": "Abu Qatadah tipped",
 "set": "tip",
 "scene": "ways",
 "shot": 110,
-"at": 45.831739130434784,
+"at": 40.269999999999996,
 "pos": 240,
-"first": 1095,
-"frames": 144
+"first": 961,
+"frames": 95
 },
 {
 "line": "He asked",
 "set": "steps",
 "scene": "ways",
 "shot": 111,
-"at": 51.399130434782606,
+"at": 43.809999999999995,
 "pos": 330,
-"first": 1229,
-"frames": 223
+"first": 1046,
+"frames": 203
 },
 {
 "line": "There is one sign",
 "set": "dawn",
 "scene": "b_city",
 "shot": 5,
-"at": 60.297391304347826,
+"at": 51.849999999999994,
 "pos": 330,
-"first": 1442,
+"first": 1239,
 "frames": 63
 },
 {
@@ -149,29 +149,29 @@
 "set": "street",
 "scene": "ways",
 "shot": 104,
-"at": 62.49739130434783,
+"at": 54.05,
 "pos": 330,
-"first": 1495,
-"frames": 46
+"first": 1292,
+"frames": 47
 },
 {
 "line": "Here is one",
 "set": "sits",
 "scene": "ways",
 "shot": 105,
-"at": 64.01739130434783,
+"at": 55.57,
 "pos": 330,
-"first": 1531,
-"frames": 54
+"first": 1329,
+"frames": 53
 },
 {
 "line": "The cat was",
 "set": "home",
 "scene": "ways",
 "shot": 106,
-"at": 65.83739130434782,
+"at": 57.39,
 "pos": 330,
-"first": 1575,
+"first": 1372,
 "frames": 104
 }
 ],
@@ -223,90 +223,90 @@
 "text": "Then a man named Muawiyah, who was new to Islam, was honest with the Prophet.",
 "sub": "ثم صدق النبيَّ ﷺ رجل اسمه معاوية بن الحكم، وكان حديث عهد بالإسلام.",
 "at": 21.28,
-"secs": 6.872
+"secs": 4.78
 },
 {
 "kind": "line",
 "text": "Muawiyah said: we used to look for omens.",
 "sub": "قال معاوية: ومنّا رجال يتطيّرون.",
-"at": 28.152,
-"secs": 3.828
+"at": 26.06,
+"secs": 2.9
 },
 {
 "kind": "line",
 "text": "The Prophet answered: that is something you feel inside.",
 "sub": "قال النبي ﷺ: ذاك شيء يجده أحدكم في نفسه.",
-"at": 31.98,
-"secs": 3.48
+"at": 28.96,
+"secs": 3.26
 },
 {
 "kind": "line",
 "text": "Do not let it stop you.",
 "sub": "فلا يصدّنّكم.",
-"at": 35.46,
-"secs": 2.02
+"at": 32.22,
+"secs": 1.85
 },
 {
 "kind": "line",
 "text": "And the cat?",
 "sub": "والقطّة؟",
-"at": 37.8,
-"secs": 1.16
+"at": 34.39,
+"secs": 1.26
 },
 {
 "kind": "line",
 "text": "Abu Qatadah, a friend of the Prophet, was washing for prayer when a cat came.",
 "sub": "كان أبو قتادة، صاحب النبي ﷺ، يتوضّأ، فجاءت قطّة.",
-"at": 38.96,
-"secs": 6.872
+"at": 35.65,
+"secs": 4.62
 },
 {
 "kind": "line",
 "text": "Abu Qatadah tipped the bowl for the cat, until she had drunk.",
 "sub": "فأمال أبو قتادة لها الإناء حتى شربت.",
-"at": 45.832,
-"secs": 5.567
+"at": 40.27,
+"secs": 3.54
 },
 {
 "kind": "line",
 "text": "He asked the woman watching: are you surprised?",
 "sub": "وقال للمرأة التي تنظر: أتعجبين؟",
-"at": 51.399,
-"secs": 3.828
+"at": 43.81,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "The Prophet told us: she is one of those who come and go among you.",
 "sub": "إن النبي ﷺ قال: إنها من الطوّافين عليكم.",
-"at": 55.227,
-"secs": 4.75
+"at": 46.65,
+"secs": 4.88
 },
 {
 "kind": "line",
 "text": "There is one sign the Prophet did like.",
 "sub": "وكان النبي ﷺ يعجبه فأل واحد:",
-"at": 60.297,
+"at": 51.85,
 "secs": 2.2
 },
 {
 "kind": "line",
 "text": "A good word that you hear.",
 "sub": "الكلمة الطيّبة تسمعها.",
-"at": 62.497,
+"at": 54.05,
 "secs": 1.52
 },
 {
 "kind": "line",
 "text": "Here is one, for the road.",
 "sub": "وهذه كلمة طيّبة لطريقك.",
-"at": 64.017,
+"at": 55.57,
 "secs": 1.82
 },
 {
 "kind": "line",
 "text": "The cat was only going home.",
 "sub": "القطّة كانت عائدة إلى بيتها فحسب.",
-"at": 65.837,
+"at": 57.39,
 "secs": 2.61
 }
 ]

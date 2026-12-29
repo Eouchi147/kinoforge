@@ -1,7 +1,7 @@
 {
 "film": "real-doubt",
 "fps": 24,
-"frames": 1832,
+"frames": 1682,
 "fade": 10,
 "shots": [
 {
@@ -32,46 +32,46 @@
 "at": 9.75,
 "pos": 230,
 "first": 229,
-"frames": 144
+"frames": 92
 },
 {
 "line": "The friends",
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 15.317391304347826,
+"at": 13.15,
 "pos": 230,
-"first": 363,
-"frames": 144
+"first": 311,
+"frames": 112
 },
 {
 "line": "The Prophet",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 20.925652173913043,
+"at": 17.43,
 "pos": 230,
-"first": 497,
-"frames": 139
+"first": 413,
+"frames": 122
 },
 {
 "line": "And the",
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 26.293478260869563,
+"at": 22.099999999999998,
 "pos": 230,
-"first": 626,
-"frames": 110
+"first": 525,
+"frames": 109
 },
 {
 "line": "Faith? How?",
 "set": "moth",
 "scene": "ways",
 "shot": 2261,
-"at": 30.44173913043478,
+"at": 26.189999999999998,
 "pos": 230,
-"first": 726,
+"first": 624,
 "frames": 122
 },
 {
@@ -79,9 +79,9 @@
 "set": "flame2",
 "scene": "house",
 "shot": 15,
-"at": 35.12173913043478,
+"at": 30.869999999999997,
 "pos": 230,
-"first": 838,
+"first": 736,
 "frames": 92
 },
 {
@@ -89,9 +89,9 @@
 "set": "gone",
 "scene": "ways",
 "shot": 2262,
-"at": 38.541739130434784,
+"at": 34.29,
 "pos": 200,
-"first": 920,
+"first": 818,
 "frames": 127
 },
 {
@@ -99,59 +99,59 @@
 "set": "pen",
 "scene": "d_things",
 "shot": 6,
-"at": 43.431739130434785,
+"at": 39.18,
 "pos": 230,
-"first": 1037,
-"frames": 67
+"first": 935,
+"frames": 65
 },
 {
 "line": "Prophet Abraham",
 "set": "feathers",
 "scene": "ways",
 "shot": 2263,
-"at": 45.791739130434784,
+"at": 41.44,
 "pos": 230,
-"first": 1094,
-"frames": 224
+"first": 990,
+"frames": 201
 },
 {
 "line": "And God showed",
 "set": "hills",
 "scene": "r_land",
 "shot": 9,
-"at": 54.71347826086957,
+"at": 49.42,
 "pos": 230,
-"first": 1308,
-"frames": 68
+"first": 1181,
+"frames": 66
 },
 {
 "line": "So write",
 "set": "pocket",
 "scene": "ways",
 "shot": 2264,
-"at": 57.12260869565218,
+"at": 51.74,
 "pos": 230,
-"first": 1366,
-"frames": 71
+"first": 1237,
+"frames": 52
 },
 {
 "line": "Take it to",
 "set": "book",
 "scene": "omens2",
 "shot": 28,
-"at": 59.64652173913044,
+"at": 53.52,
 "pos": 230,
-"first": 1427,
-"frames": 131
+"first": 1279,
+"frames": 129
 },
 {
 "line": "And if one",
 "set": "card",
 "scene": "ways",
 "shot": 2265,
-"at": 64.69652173913043,
+"at": 58.47,
 "pos": 230,
-"first": 1548,
+"first": 1398,
 "frames": 171
 },
 {
@@ -159,9 +159,9 @@
 "set": "dawn",
 "scene": "life",
 "shot": 7,
-"at": 71.39652173913042,
+"at": 65.17,
 "pos": 230,
-"first": 1709,
+"first": 1559,
 "frames": 123
 }
 ],
@@ -199,153 +199,153 @@
 "text": "Some friends of the Prophet, peace be upon him, came to him.",
 "sub": "جاء ناس من أصحاب النبي ﷺ إليه.",
 "at": 9.75,
-"secs": 5.567
+"secs": 3.4
 },
 {
 "kind": "line",
 "text": "The friends said: we find thoughts inside us",
 "sub": "فقالوا: إنا نجد في أنفسنا",
-"at": 15.317,
-"secs": 3.828
+"at": 13.15,
+"secs": 2.6
 },
 {
 "kind": "line",
 "text": "that are too terrible to say.",
 "sub": "ما يتعاظم أحدنا أن يتكلّم به.",
-"at": 19.146,
-"secs": 1.78
+"at": 15.75,
+"secs": 1.68
 },
 {
 "kind": "line",
 "text": "The Prophet asked: you really found that?",
 "sub": "قال النبي ﷺ: وقد وجدتموه؟",
-"at": 20.926,
-"secs": 3.393
+"at": 17.43,
+"secs": 2.54
 },
 {
 "kind": "line",
 "text": "They said: yes.",
 "sub": "قالوا: نعم.",
-"at": 24.319,
-"secs": 1.654
+"at": 19.97,
+"secs": 1.81
 },
 {
 "kind": "line",
 "text": "And the Prophet said: that is clear faith.",
 "sub": "قال النبي ﷺ: ذاك صريح الإيمان.",
-"at": 26.293,
-"secs": 3.828
+"at": 22.1,
+"secs": 3.77
 },
 {
 "kind": "line",
 "text": "Faith? How?",
 "sub": "إيمان؟ كيف؟",
-"at": 30.442,
+"at": 26.19,
 "secs": 1.66
 },
 {
 "kind": "line",
 "text": "The thought is not the faith, the scholars explain.",
 "sub": "يشرح العلماء: ليست الفكرة هي الإيمان،",
-"at": 32.102,
+"at": 27.85,
 "secs": 3.02
 },
 {
 "kind": "line",
 "text": "The faith is the part of you that is shocked by it.",
 "sub": "بل الإيمان هو ما يجعلك تفزع منها.",
-"at": 35.122,
+"at": 30.87,
 "secs": 3.1
 },
 {
 "kind": "line",
 "text": "You don't have to fight it. Ask God to protect you,",
 "sub": "لا حاجة إلى أن تصارعها. استعذ بالله،",
-"at": 38.542,
+"at": 34.29,
 "secs": 2.94
 },
 {
 "kind": "line",
 "text": "and carry on.",
 "sub": "وامضِ.",
-"at": 41.482,
+"at": 37.23,
 "secs": 1.63
 },
 {
 "kind": "line",
 "text": "But a real question is something else.",
 "sub": "أما السؤال الحقيقي فشيء آخر.",
-"at": 43.432,
-"secs": 2.36
+"at": 39.18,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "Prophet Abraham asked: my Lord, show me",
 "sub": "سأل إبراهيم عليه السلام: ربّ أرني",
-"at": 45.792,
-"secs": 3.393
+"at": 41.44,
+"secs": 2.96
 },
 {
 "kind": "line",
 "text": "how You give life to the dead.",
 "sub": "كيف تحيي الموتى.",
-"at": 49.185,
-"secs": 1.7
+"at": 44.4,
+"secs": 1.92
 },
 {
 "kind": "line",
 "text": "Abraham believed. He wanted his heart to rest.",
 "sub": "كان إبراهيم مؤمنًا، وأراد أن يطمئنّ قلبه.",
-"at": 50.885,
-"secs": 3.828
+"at": 46.32,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "And God showed Abraham.",
 "sub": "فأراه الله.",
-"at": 54.713,
-"secs": 2.089
+"at": 49.42,
+"secs": 2.0
 },
 {
 "kind": "line",
 "text": "So write your question down.",
 "sub": "فاكتب سؤالك.",
-"at": 57.123,
-"secs": 2.524
+"at": 51.74,
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "Take it to someone who really knows,",
 "sub": "وخذه إلى من يعلم حقًّا،",
-"at": 59.647,
-"secs": 2.04
+"at": 53.52,
+"secs": 2.08
 },
 {
 "kind": "line",
 "text": "and not to strangers at three in the morning.",
 "sub": "لا إلى غرباء في الثالثة صباحًا.",
-"at": 61.687,
-"secs": 2.69
+"at": 55.6,
+"secs": 2.55
 },
 {
 "kind": "line",
 "text": "And if one thought never leaves you alone, tell a doctor.",
 "sub": "وإن لم تتركك فكرة أبدًا، فأخبر طبيبًا.",
-"at": 64.697,
+"at": 58.47,
 "secs": 3.82
 },
 {
 "kind": "line",
 "text": "Sometimes it is an illness, called OCD.",
 "sub": "فقد يكون ذلك مرضًا اسمه الوسواس القهري.",
-"at": 68.517,
+"at": 62.29,
 "secs": 2.88
 },
 {
 "kind": "line",
 "text": "It is not your faith that is sick. And there is help.",
 "sub": "ليس إيمانك هو المريض، والعلاج موجود.",
-"at": 71.397,
+"at": 65.17,
 "secs": 3.42
 }
 ]

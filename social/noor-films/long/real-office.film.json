@@ -1,7 +1,7 @@
 {
 "film": "real-office",
 "fps": 24,
-"frames": 1966,
+"frames": 1636,
 "fade": 10,
 "shots": [
 {
@@ -12,116 +12,116 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 153
+"frames": 116
 },
 {
 "line": "You have been",
 "set": "drawer",
 "scene": "ways",
 "shot": 2331,
-"at": 6.18304347826087,
+"at": 4.64,
 "pos": 230,
-"first": 143,
-"frames": 90
+"first": 106,
+"frames": 85
 },
 {
 "line": "There was a",
 "set": "bars",
 "scene": "ways",
 "shot": 2332,
-"at": 9.50304347826087,
+"at": 7.75,
 "pos": 230,
-"first": 223,
-"frames": 259
+"first": 181,
+"frames": 200
 },
 {
 "line": "Two prisoners needed",
 "set": "floor",
 "scene": "ways",
 "shot": 2334,
-"at": 19.86913043478261,
+"at": 15.680000000000001,
 "pos": 230,
-"first": 472,
-"frames": 112
+"first": 371,
+"frames": 92
 },
 {
 "line": "The two",
 "set": "desert:2",
 "scene": "desert",
 "shot": 2,
-"at": 24.132173913043477,
+"at": 19.080000000000002,
 "pos": 230,
-"first": 574,
-"frames": 149
+"first": 453,
+"frames": 140
 },
 {
 "line": "Years later,",
 "set": "store",
 "scene": "ways",
 "shot": 2335,
-"at": 29.91086956521739,
+"at": 24.500000000000004,
 "pos": 230,
-"first": 713,
-"frames": 102
+"first": 583,
+"frames": 94
 },
 {
 "line": "One day",
 "set": "gate",
 "scene": "b_city",
 "shot": 0,
-"at": 33.73913043478261,
+"at": 27.980000000000004,
 "pos": 230,
-"first": 805,
-"frames": 214
+"first": 667,
+"frames": 131
 },
 {
 "line": "And his",
 "set": "tracks",
 "scene": "b_caravan",
 "shot": 6,
-"at": 42.265217391304354,
+"at": 33.040000000000006,
 "pos": 230,
-"first": 1009,
-"frames": 110
+"first": 788,
+"frames": 86
 },
 {
 "line": "We can see",
 "set": "bowl",
 "scene": "ways",
 "shot": 2336,
-"at": 46.413478260869574,
+"at": 36.21000000000001,
 "pos": 230,
-"first": 1109,
-"frames": 202
+"first": 864,
+"frames": 186
 },
 {
 "line": "People saw",
 "set": "r_land:12",
 "scene": "r_land",
 "shot": 12,
-"at": 54.4013043478261,
+"at": 43.56000000000001,
 "pos": 230,
-"first": 1301,
-"frames": 102
+"first": 1040,
+"frames": 84
 },
 {
 "line": "And when",
 "set": "floor2",
 "scene": "ways",
 "shot": 2334,
-"at": 58.22956521739132,
+"at": 46.64000000000001,
 "pos": 230,
-"first": 1393,
-"frames": 206
+"first": 1114,
+"frames": 155
 },
 {
 "line": "So you don't",
 "set": "mugs",
 "scene": "ways",
 "shot": 2337,
-"at": 66.41695652173914,
+"at": 52.66000000000001,
 "pos": 230,
-"first": 1589,
+"first": 1259,
 "frames": 77
 },
 {
@@ -129,9 +129,9 @@
 "set": "sign",
 "scene": "ways",
 "shot": 2338,
-"at": 69.19695652173914,
+"at": 55.44000000000001,
 "pos": 230,
-"first": 1656,
+"first": 1326,
 "frames": 155
 },
 {
@@ -139,9 +139,9 @@
 "set": "desk2",
 "scene": "ways",
 "shot": 2330,
-"at": 75.24695652173912,
+"at": 61.490000000000016,
 "pos": 230,
-"first": 1801,
+"first": 1471,
 "frames": 64
 },
 {
@@ -149,9 +149,9 @@
 "set": "note",
 "scene": "ways",
 "shot": 2339,
-"at": 77.50695652173913,
+"at": 63.750000000000014,
 "pos": 230,
-"first": 1855,
+"first": 1525,
 "frames": 111
 }
 ],
@@ -161,160 +161,160 @@
 "text": "You need five minutes at work. That is all.",
 "sub": "تحتاج إلى خمس دقائق في العمل. هذا كلّ شيء.",
 "at": 0.0,
-"secs": 4.263
+"secs": 2.82
 },
 {
 "kind": "line",
 "text": "A quiet room to pray in.",
 "sub": "وغرفة هادئة تصلّي فيها.",
-"at": 4.263,
-"secs": 1.92
+"at": 2.82,
+"secs": 1.82
 },
 {
 "kind": "line",
 "text": "You have been scared to ask for a month.",
 "sub": "ومنذ شهر وأنت تخاف أن تطلب.",
-"at": 6.183,
-"secs": 3.0
+"at": 4.64,
+"secs": 2.79
 },
 {
 "kind": "line",
 "text": "There was a man who was the only believer in the building.",
 "sub": "كان رجل هو المؤمن الوحيد في المبنى.",
-"at": 9.503,
-"secs": 5.567
+"at": 7.75,
+"secs": 3.14
 },
 {
 "kind": "line",
 "text": "The building was a prison.",
 "sub": "وكان المبنى سجنًا.",
-"at": 15.07,
-"secs": 1.52
+"at": 10.89,
+"secs": 1.66
 },
 {
 "kind": "line",
 "text": "His name was Joseph, the prophet.",
 "sub": "واسمه يوسف عليه السلام.",
-"at": 16.59,
-"secs": 2.959
+"at": 12.55,
+"secs": 2.81
 },
 {
 "kind": "line",
 "text": "Two prisoners needed help, and they went to Joseph.",
 "sub": "احتاج سجينان إلى مساعدة، فذهبا إلى يوسف.",
-"at": 19.869,
-"secs": 4.263
+"at": 15.68,
+"secs": 3.4
 },
 {
 "kind": "line",
 "text": "The two prisoners told Joseph why:",
 "sub": "وقال السجينان ليوسف السبب:",
-"at": 24.132,
-"secs": 2.959
+"at": 19.08,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "we can see that you are a good man.",
 "sub": "إنا نراك من المحسنين.",
-"at": 27.091,
-"secs": 2.5
+"at": 21.56,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "Years later, Joseph ran the storehouses of Egypt.",
 "sub": "وبعد سنين صار يوسف على خزائن مصر.",
-"at": 29.911,
-"secs": 3.828
+"at": 24.5,
+"secs": 3.48
 },
 {
 "kind": "line",
 "text": "One day Joseph's own brothers stood in front of him.",
 "sub": "وفي يوم وقف إخوة يوسف أمامه،",
-"at": 33.739,
-"secs": 4.698
+"at": 27.98,
+"secs": 2.86
 },
 {
 "kind": "line",
 "text": "The brothers had no idea who he was.",
 "sub": "ولم يعرفوا من هو.",
-"at": 38.437,
-"secs": 3.828
+"at": 30.84,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "And his brothers said the very same words.",
 "sub": "وقال إخوته الكلمات نفسها:",
-"at": 42.265,
-"secs": 3.828
+"at": 33.04,
+"secs": 2.85
 },
 {
 "kind": "line",
 "text": "We can see that you are a good man.",
 "sub": "إنا نراك من المحسنين.",
-"at": 46.413,
+"at": 36.21,
 "secs": 2.97
 },
 {
 "kind": "line",
 "text": "In prison, and in power. Joseph was the same man.",
 "sub": "في السجن وفي الحكم، كان يوسف الرجل نفسه.",
-"at": 49.703,
-"secs": 4.698
+"at": 39.5,
+"secs": 4.06
 },
 {
 "kind": "line",
 "text": "People saw his goodness before he explained anything.",
 "sub": "رأى الناس إحسانه قبل أن يشرح شيئًا.",
-"at": 54.401,
-"secs": 3.828
+"at": 43.56,
+"secs": 3.08
 },
 {
 "kind": "line",
 "text": "And when the two prisoners came to Joseph, he talked about God,",
 "sub": "ولمّا جاءه السجينان حدّثهما يوسف عن الله،",
-"at": 58.23,
-"secs": 5.567
+"at": 46.64,
+"secs": 3.32
 },
 {
 "kind": "line",
 "text": "and he called them his companions.",
 "sub": "وناداهما: يا صاحبَي السجن.",
-"at": 63.797,
-"secs": 2.3
+"at": 49.96,
+"secs": 2.38
 },
 {
 "kind": "line",
 "text": "So you don't have to explain a whole religion at lunch.",
 "sub": "فلستَ مضطرًّا أن تشرح الدين كله على الغداء.",
-"at": 66.417,
+"at": 52.66,
 "secs": 2.78
 },
 {
 "kind": "line",
 "text": "Tomorrow, one sentence is enough:",
 "sub": "غدًا تكفي جملة واحدة:",
-"at": 69.197,
+"at": 55.44,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "is there a quiet room I can use for five minutes?",
 "sub": "هل من غرفة هادئة أستعملها خمس دقائق؟",
-"at": 71.717,
+"at": 57.96,
 "secs": 3.21
 },
 {
 "kind": "line",
 "text": "Then go back, and do your work well.",
 "sub": "ثم عُد، وأحسن عملك.",
-"at": 75.247,
+"at": 61.49,
 "secs": 2.26
 },
 {
 "kind": "line",
 "text": "Somebody there can already see who you are.",
 "sub": "فهناك من يرى الآن من أنت.",
-"at": 77.507,
+"at": 63.75,
 "secs": 2.91
 }
 ]

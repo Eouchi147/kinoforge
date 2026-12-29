@@ -105,6 +105,7 @@ def lines(f):
         elif x.startswith('#'): out.append(('chapter', x[1:].strip(), '', 3.5))
         elif not x: out.append(('rest', '', '', .32 if SHORT(f) else .7))
         elif x[0] != '@' and not x.startswith('src '): e, _, a = x.partition(' | '); out.append(('line', e, a, R[e].pop(0) if R.get(e) else len(e.split()) * 60 / 138 + .35))
+    if R and (late := [x[1] for x in out if x[0] == 'line' and x[1] not in R]): print('NOT TIMED:', f, len(late), 'lines stand on guessed times (run voicing.py time first):', late[0][:50], file=sys.stderr)
     while out and out[0][0] == 'rest': out.pop(0)
     while out and out[-1][0] == 'rest': out.pop()
     return out + [('rest', '@end', '', (2.8 if f.startswith('lantern') else 2.2 if f.startswith('made') else 1.5) if SHORT(f) else 6.)]  # a row @end in the plan gives the last seconds their own picture

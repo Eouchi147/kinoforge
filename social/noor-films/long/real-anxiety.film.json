@@ -1,7 +1,7 @@
 {
 "film": "real-anxiety",
 "fps": 24,
-"frames": 2421,
+"frames": 2179,
 "fade": 10,
 "shots": [
 {
@@ -62,36 +62,36 @@
 "at": 10.629999999999999,
 "pos": 230,
 "first": 250,
-"frames": 123
+"frames": 98
 },
 {
 "line": "Pharaoh was",
 "set": "hall",
 "scene": "life",
 "shot": 70,
-"at": 15.32782608695652,
+"at": 14.29,
 "pos": 230,
-"first": 363,
-"frames": 102
+"first": 338,
+"frames": 75
 },
 {
 "line": "And Pharaoh",
 "set": "spears",
 "scene": "life",
 "shot": 71,
-"at": 19.156086956521737,
+"at": 17.009999999999998,
 "pos": 230,
-"first": 455,
-"frames": 78
+"first": 403,
+"frames": 81
 },
 {
 "line": "And the first",
 "set": "r_land:12",
 "scene": "r_land",
 "shot": 12,
-"at": 21.999999999999996,
+"at": 19.95,
 "pos": 230,
-"first": 523,
+"first": 474,
 "frames": 53
 },
 {
@@ -99,9 +99,9 @@
 "set": "camp",
 "scene": "b_things",
 "shot": 30,
-"at": 23.799999999999997,
+"at": 21.75,
 "pos": 230,
-"first": 566,
+"first": 517,
 "frames": 101
 },
 {
@@ -109,9 +109,9 @@
 "set": "stars",
 "scene": "r_land",
 "shot": 9,
-"at": 27.589999999999996,
+"at": 25.54,
 "pos": 230,
-"first": 657,
+"first": 608,
 "frames": 296
 },
 {
@@ -119,109 +119,109 @@
 "set": "wide",
 "scene": "r_land",
 "shot": 8,
-"at": 39.51,
+"at": 37.46,
 "pos": 230,
-"first": 943,
-"frames": 113
+"first": 894,
+"frames": 103
 },
 {
 "line": "And make my",
 "set": "desert:3",
 "scene": "desert",
 "shot": 3,
-"at": 43.77304347826087,
+"at": 41.32,
 "pos": 230,
-"first": 1046,
-"frames": 73
+"first": 987,
+"frames": 70
 },
 {
 "line": "The fear was",
 "set": "phone",
 "scene": "life",
 "shot": 64,
-"at": 46.423043478260865,
+"at": 43.85,
 "pos": 230,
-"first": 1109,
-"frames": 47
+"first": 1047,
+"frames": 46
 },
 {
 "line": "God did not",
 "set": "boat",
 "scene": "life",
 "shot": 74,
-"at": 47.963043478260865,
+"at": 45.33,
 "pos": 230,
-"first": 1146,
-"frames": 102
+"first": 1083,
+"frames": 57
 },
 {
 "line": "God told",
 "set": "rope",
 "scene": "life",
 "shot": 75,
-"at": 51.791304347826085,
+"at": 47.29,
 "pos": 230,
-"first": 1238,
-"frames": 185
+"first": 1130,
+"frames": 136
 },
 {
 "line": "I hear, and",
 "set": "quiet",
 "scene": "life",
 "shot": 76,
-"at": 59.097826086956516,
+"at": 52.53,
 "pos": 230,
-"first": 1413,
-"frames": 73
+"first": 1256,
+"frames": 70
 },
 {
 "line": "Later, Moses",
 "set": "sea",
 "scene": "r_shore",
 "shot": 2,
-"at": 61.69782608695652,
+"at": 55.050000000000004,
 "pos": 230,
-"first": 1476,
-"frames": 122
+"first": 1316,
+"frames": 73
 },
 {
 "line": "and Pharaoh's",
 "set": "dust",
 "scene": "b_plain",
 "shot": 23,
-"at": 66.39565217391304,
+"at": 57.67,
 "pos": 230,
-"first": 1588,
-"frames": 71
+"first": 1379,
+"frames": 61
 },
 {
 "line": "His people",
 "set": "shore",
 "scene": "r_shore",
 "shot": 4,
-"at": 68.9195652173913,
+"at": 59.79,
 "pos": 230,
-"first": 1649,
-"frames": 81
+"first": 1430,
+"frames": 68
 },
 {
 "line": "Moses said:",
 "set": "open",
 "scene": "life",
 "shot": 72,
-"at": 71.87826086956521,
+"at": 62.19,
 "pos": 230,
-"first": 1720,
-"frames": 110
+"first": 1488,
+"frames": 119
 },
 {
 "line": "And it all",
 "set": "along",
 "scene": "life",
 "shot": 73,
-"at": 76.02652173913042,
+"at": 66.75999999999999,
 "pos": 230,
-"first": 1820,
+"first": 1597,
 "frames": 106
 },
 {
@@ -229,29 +229,29 @@
 "set": "lamp",
 "scene": "life",
 "shot": 65,
-"at": 80.03652173913041,
+"at": 70.76999999999998,
 "pos": 230,
-"first": 1916,
-"frames": 81
+"first": 1693,
+"frames": 62
 },
 {
 "line": "Breathe in, slowly.",
 "set": "in",
 "scene": "life",
 "shot": 66,
-"at": 82.99521739130432,
+"at": 72.90999999999998,
 "pos": 230,
-"first": 1987,
-"frames": 57
+"first": 1745,
+"frames": 58
 },
 {
 "line": "My Lord, open",
 "set": "hold",
 "scene": "life",
 "shot": 67,
-"at": 84.97521739130433,
+"at": 74.90999999999998,
 "pos": 230,
-"first": 2034,
+"first": 1793,
 "frames": 70
 },
 {
@@ -259,9 +259,9 @@
 "set": "out",
 "scene": "life",
 "shot": 68,
-"at": 87.45521739130433,
+"at": 77.42999999999998,
 "pos": 230,
-"first": 2094,
+"first": 1853,
 "frames": 53
 },
 {
@@ -269,9 +269,9 @@
 "set": "desk",
 "scene": "life",
 "shot": 77,
-"at": 89.26521739130432,
+"at": 79.19999999999997,
 "pos": 230,
-"first": 2137,
+"first": 1896,
 "frames": 85
 },
 {
@@ -279,9 +279,9 @@
 "set": "cures",
 "scene": "objects",
 "shot": 0,
-"at": 92.38521739130432,
+"at": 82.31999999999998,
 "pos": 230,
-"first": 2212,
+"first": 1971,
 "frames": 69
 },
 {
@@ -289,19 +289,19 @@
 "set": "chair",
 "scene": "life",
 "shot": 78,
-"at": 94.84521739130432,
+"at": 84.77999999999997,
 "pos": 230,
-"first": 2271,
-"frames": 67
+"first": 2030,
+"frames": 66
 },
 {
 "line": "Moses asked for",
 "set": "morning",
 "scene": "life",
 "shot": 69,
-"at": 97.20521739130432,
+"at": 87.13999999999997,
 "pos": 230,
-"first": 2328,
+"first": 2086,
 "frames": 93
 }
 ],
@@ -346,41 +346,41 @@
 "text": "God told Moses: go to Pharaoh, the king of Egypt.",
 "sub": "قال الله لموسى: اذهب إلى فرعون، ملك مصر.",
 "at": 10.63,
-"secs": 4.698
+"secs": 3.66
 },
 {
 "kind": "line",
 "text": "Pharaoh was the most powerful man on earth.",
 "sub": "وكان فرعون أقوى رجل في الأرض،",
-"at": 15.328,
-"secs": 3.828
+"at": 14.29,
+"secs": 2.72
 },
 {
 "kind": "line",
 "text": "And Pharaoh wanted Moses dead.",
 "sub": "وكان فرعون يريد قتل موسى.",
-"at": 19.156,
-"secs": 2.524
+"at": 17.01,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "And the first thing Moses asked for",
 "sub": "وأول ما طلبه موسى",
-"at": 22.0,
+"at": 19.95,
 "secs": 1.8
 },
 {
 "kind": "line",
 "text": "was not an army. And not a weapon.",
 "sub": "لم يكن جيشًا، ولا سلاحًا.",
-"at": 23.8,
+"at": 21.75,
 "secs": 3.47
 },
 {
 "kind": "verse",
 "text": "@verse 20:25-26",
 "sub": "20:25-26",
-"at": 27.59,
+"at": 25.54,
 "secs": 11.6,
 "starts": [
 0.7,
@@ -391,133 +391,133 @@
 "kind": "line",
 "text": "Moses said: my Lord, open my chest for me.",
 "sub": "قال موسى: ربّ اشرح لي صدري،",
-"at": 39.51,
-"secs": 4.263
+"at": 37.46,
+"secs": 3.86
 },
 {
 "kind": "line",
 "text": "And make my task easy.",
 "sub": "ويسّر لي أمري.",
-"at": 43.773,
-"secs": 2.33
+"at": 41.32,
+"secs": 2.21
 },
 {
 "kind": "line",
 "text": "The fear was real.",
 "sub": "كان الخوف حقيقيًّا.",
-"at": 46.423,
-"secs": 1.54
+"at": 43.85,
+"secs": 1.48
 },
 {
 "kind": "line",
 "text": "God did not tell Moses off for it.",
 "sub": "ولم يلُم الله موسى عليه.",
-"at": 47.963,
-"secs": 3.828
+"at": 45.33,
+"secs": 1.96
 },
 {
 "kind": "line",
 "text": "God told Moses and his brother Aaron: do not be afraid. I am with you both.",
 "sub": "بل قال الله لموسى وأخيه هارون: لا تخافا إنني معكما،",
-"at": 51.791,
-"secs": 7.307
+"at": 47.29,
+"secs": 5.24
 },
 {
 "kind": "line",
 "text": "I hear, and I see.",
 "sub": "أسمع وأرى.",
-"at": 59.098,
-"secs": 2.28
+"at": 52.53,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "Later, Moses stood with the sea in front of him,",
 "sub": "ثم وقف موسى والبحر أمامه",
-"at": 61.698,
-"secs": 4.698
+"at": 55.05,
+"secs": 2.62
 },
 {
 "kind": "line",
 "text": "and Pharaoh's army behind him.",
 "sub": "وجيش فرعون خلفه.",
-"at": 66.396,
-"secs": 2.524
+"at": 57.67,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "His people said: we are finished.",
 "sub": "قال قومه: إنّا لمدركون.",
-"at": 68.92,
-"secs": 2.959
+"at": 59.79,
+"secs": 2.4
 },
 {
 "kind": "line",
 "text": "Moses said: no. My Lord is with me.",
 "sub": "قال موسى: كلا إن معي ربي.",
-"at": 71.878,
-"secs": 3.828
+"at": 62.19,
+"secs": 4.25
 },
 {
 "kind": "line",
 "text": "And it all began with one honest prayer.",
 "sub": "بدأ كل ذلك بدعاء صادق واحد.",
-"at": 76.027,
+"at": 66.76,
 "secs": 3.69
 },
 {
 "kind": "line",
 "text": "So borrow the words of Moses.",
 "sub": "فاستعر كلمات موسى.",
-"at": 80.037,
-"secs": 2.959
+"at": 70.77,
+"secs": 2.14
 },
 {
 "kind": "line",
 "text": "Breathe in, slowly.",
 "sub": "خذ نفسًا، ببطء.",
-"at": 82.995,
-"secs": 1.98
+"at": 72.91,
+"secs": 2.0
 },
 {
 "kind": "line",
 "text": "My Lord, open my chest for me.",
 "sub": "ربّ اشرح لي صدري.",
-"at": 84.975,
-"secs": 2.48
+"at": 74.91,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "And breathe out.",
 "sub": "ثم أخرج النفس.",
-"at": 87.455,
-"secs": 1.49
+"at": 77.43,
+"secs": 1.45
 },
 {
 "kind": "line",
 "text": "And if the tightness keeps coming back, tell a doctor.",
 "sub": "وإن ظلّ الضيق يعود، فأخبر طبيبًا.",
-"at": 89.265,
+"at": 79.2,
 "secs": 3.12
 },
 {
 "kind": "line",
 "text": "The Prophet told us to look for the cure.",
 "sub": "فالنبي ﷺ أمرنا أن نتداوى.",
-"at": 92.385,
+"at": 82.32,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "Asking for help is not weak faith.",
 "sub": "طلب المساعدة ليس ضعف إيمان.",
-"at": 94.845,
+"at": 84.78,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "Moses asked for help too.",
 "sub": "فموسى أيضًا طلب المعونة.",
-"at": 97.205,
+"at": 87.14,
 "secs": 2.17
 }
 ]

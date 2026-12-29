@@ -1,7 +1,7 @@
 {
 "film": "days-16",
 "fps": 24,
-"frames": 2393,
+"frames": 2135,
 "fade": 10,
 "shots": [
 {
@@ -12,16 +12,16 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 118
+"frames": 85
 },
 {
 "line": "The Qur'an says each",
 "set": "ways:3021",
 "scene": "ways",
 "shot": 3021,
-"at": 4.697826086956521,
+"at": 3.334,
 "pos": 330,
-"first": 108,
+"first": 75,
 "frames": 139
 },
 {
@@ -29,29 +29,29 @@
 "set": "ways:3022",
 "scene": "ways",
 "shot": 3022,
-"at": 10.082826086956523,
+"at": 8.697,
 "pos": 330,
-"first": 237,
-"frames": 120
+"first": 204,
+"frames": 119
 },
 {
 "line": "The coin you gave",
 "set": "ways:3023",
 "scene": "ways",
 "shot": 3023,
-"at": 14.651826086956524,
+"at": 13.266,
 "pos": 330,
-"first": 347,
-"frames": 102
+"first": 313,
+"frames": 103
 },
 {
 "line": "And nobody will read",
 "set": "omens:18",
 "scene": "omens",
 "shot": 18,
-"at": 18.518826086956523,
+"at": 17.133,
 "pos": 330,
-"first": 439,
+"first": 406,
 "frames": 59
 },
 {
@@ -59,29 +59,29 @@
 "set": "objects:13",
 "scene": "objects",
 "shot": 13,
-"at": 20.554826086956524,
+"at": 19.169,
 "pos": 330,
-"first": 488,
-"frames": 61
+"first": 455,
+"frames": 60
 },
 {
 "line": "the old scholars said,",
 "set": "d_things:20",
 "scene": "d_things",
 "shot": 20,
-"at": 22.647826086956524,
+"at": 21.262,
 "pos": 330,
-"first": 539,
-"frames": 84
+"first": 505,
+"frames": 85
 },
 {
 "line": "@verse",
 "set": "above:1",
 "scene": "above",
 "shot": 1,
-"at": 25.750826086956526,
+"at": 24.365000000000002,
 "pos": 330,
-"first": 613,
+"first": 580,
 "frames": 300
 },
 {
@@ -89,89 +89,89 @@
 "set": "ways:3024",
 "scene": "ways",
 "shot": 3024,
-"at": 37.840826086956525,
+"at": 36.455000000000005,
 "pos": 330,
-"first": 903,
-"frames": 240
+"first": 870,
+"frames": 179
 },
 {
 "line": "But listen to what",
 "set": "ways:3028",
 "scene": "ways",
 "shot": 3028,
-"at": 47.428000000000004,
+"at": 43.48800000000001,
 "pos": 330,
-"first": 1133,
-"frames": 66
+"first": 1039,
+"frames": 69
 },
 {
 "line": "God brings",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 49.757000000000005,
+"at": 45.96300000000001,
 "pos": 330,
-"first": 1189,
-"frames": 144
+"first": 1098,
+"frames": 109
 },
 {
 "line": "and covers him, so",
 "set": "above:13",
 "scene": "above",
 "shot": 13,
-"at": 55.32439130434783,
+"at": 50.08700000000001,
 "pos": 330,
-"first": 1323,
-"frames": 81
+"first": 1197,
+"frames": 101
 },
 {
 "line": "God asks:",
 "set": "ways:3025",
 "scene": "ways",
 "shot": 3025,
-"at": 58.297391304347826,
+"at": 53.85500000000001,
 "pos": 330,
-"first": 1394,
-"frames": 204
+"first": 1288,
+"frames": 175
 },
 {
 "line": "One after another, until",
 "set": "d_things:32",
 "scene": "d_things",
 "shot": 32,
-"at": 66.38869565217392,
+"at": 60.76200000000001,
 "pos": 330,
-"first": 1588,
-"frames": 118
+"first": 1453,
+"frames": 120
 },
 {
 "line": "And God says: I",
 "set": "ways:3026",
 "scene": "ways",
 "shot": 3026,
-"at": 70.88369565217391,
+"at": 65.34100000000001,
 "pos": 330,
-"first": 1696,
-"frames": 222
+"first": 1563,
+"frames": 175
 },
 {
 "line": "And the one who",
 "set": "ways:3027",
 "scene": "ways",
 "shot": 3027,
-"at": 79.71108695652173,
+"at": 72.217,
 "pos": 330,
-"first": 1908,
-"frames": 235
+"first": 1728,
+"frames": 156
 },
 {
 "line": "Today's page is still",
 "set": "ways:1440",
 "scene": "ways",
 "shot": 1440,
-"at": 89.06669565217389,
+"at": 78.28699999999999,
 "pos": 330,
-"first": 2133,
+"first": 1874,
 "frames": 56
 },
 {
@@ -179,9 +179,9 @@
 "set": "d_things:6",
 "scene": "d_things",
 "shot": 6,
-"at": 90.99769565217389,
+"at": 80.21799999999999,
 "pos": 330,
-"first": 2179,
+"first": 1920,
 "frames": 87
 },
 {
@@ -189,9 +189,9 @@
 "set": "ways:3040",
 "scene": "ways",
 "shot": 3040,
-"at": 94.20569565217389,
+"at": 83.42599999999999,
 "pos": 330,
-"first": 2256,
+"first": 1997,
 "frames": 49
 },
 {
@@ -199,10 +199,10 @@
 "set": "ways:3041",
 "scene": "ways",
 "shot": 3041,
-"at": 95.82269565217389,
+"at": 85.04299999999999,
 "pos": 330,
-"first": 2295,
-"frames": 98
+"first": 2036,
+"frames": 99
 }
 ],
 "words": [
@@ -211,69 +211,69 @@
 "text": "On the last day, you will read your whole life.",
 "sub": "في يوم القيامة ستقرأ حياتك كلّها.",
 "at": 0.0,
-"secs": 4.698
+"secs": 3.334
 },
 {
 "kind": "line",
 "text": "The Qur'an says each person will be given a book,",
 "sub": "يقول القرآن إن لكل إنسان كتابًا،",
-"at": 4.698,
-"secs": 2.47
+"at": 3.334,
+"secs": 2.407
 },
 {
 "kind": "line",
 "text": "and will find it wide open.",
 "sub": "يلقاه منشورًا.",
-"at": 7.168,
-"secs": 2.595
+"at": 5.741,
+"secs": 2.636
 },
 {
 "kind": "line",
 "text": "Nothing big is missing. Nothing small is missing.",
 "sub": "لا يغادر صغيرة ولا كبيرة إلا أحصاها.",
-"at": 10.083,
+"at": 8.697,
 "secs": 2.559
 },
 {
 "kind": "line",
 "text": "The word you said and forgot.",
 "sub": "الكلمة التي قلتها ونسيتها.",
-"at": 12.642,
+"at": 11.256,
 "secs": 2.01
 },
 {
 "kind": "line",
 "text": "The coin you gave when nobody was looking.",
 "sub": "والدرهم الذي أعطيته ولم يرك أحد.",
-"at": 14.652,
+"at": 13.266,
 "secs": 3.547
 },
 {
 "kind": "line",
 "text": "And nobody will read it out for you.",
 "sub": "ولن يقرأه أحد نيابة عنك.",
-"at": 18.519,
+"at": 17.133,
 "secs": 2.036
 },
 {
 "kind": "line",
 "text": "Even someone who never learned to read,",
 "sub": "حتى من لم يتعلّم القراءة في الدنيا،",
-"at": 20.555,
+"at": 19.169,
 "secs": 2.093
 },
 {
 "kind": "line",
 "text": "the old scholars said, will read that day.",
 "sub": "سيقرأ يومئذ، كما قال أهل التفسير.",
-"at": 22.648,
+"at": 21.262,
 "secs": 2.783
 },
 {
 "kind": "verse",
 "text": "@verse 17:14",
 "sub": "17:14",
-"at": 25.751,
+"at": 24.365,
 "secs": 11.77,
 "starts": [
 1.4
@@ -283,112 +283,112 @@
 "kind": "line",
 "text": "Some people will be given their book in the left hand, and say:",
 "sub": "وبعض الناس يُعطى كتابه بشماله فيقول:",
-"at": 37.841,
-"secs": 6.002
+"at": 36.455,
+"secs": 3.208
 },
 {
 "kind": "line",
 "text": "I wish I had never been given my book.",
 "sub": "يا ليتني لم أوت كتابيه.",
-"at": 43.843,
-"secs": 3.265
+"at": 39.663,
+"secs": 3.505
 },
 {
 "kind": "line",
 "text": "But listen to what happens to a believer.",
 "sub": "أمّا المؤمن، فاسمع ما يحدث له.",
-"at": 47.428,
-"secs": 2.329
+"at": 43.488,
+"secs": 2.475
 },
 {
 "kind": "line",
 "text": "God brings the believer close, the Prophet, peace be upon him, said,",
 "sub": "قال النبي ﷺ: إن الله يُدني المؤمن",
-"at": 49.757,
-"secs": 5.567
+"at": 45.963,
+"secs": 4.124
 },
 {
 "kind": "line",
 "text": "and covers him, so that nobody else can see.",
 "sub": "فيضع عليه كنفه ويستره،",
-"at": 55.324,
-"secs": 2.973
+"at": 50.087,
+"secs": 3.768
 },
 {
 "kind": "line",
 "text": "God asks: do you know this sin? And this one?",
 "sub": "فيقول الله: أتعرف ذنب كذا؟ أتعرف ذنب كذا؟",
-"at": 58.297,
-"secs": 4.698
+"at": 53.855,
+"secs": 3.663
 },
 {
 "kind": "line",
 "text": "The believer says: yes, Lord. Yes, Lord.",
 "sub": "فيقول المؤمن: نعم أي ربّ.",
-"at": 62.995,
-"secs": 3.393
+"at": 57.518,
+"secs": 3.244
 },
 {
 "kind": "line",
 "text": "One after another, until he is sure he is lost.",
 "sub": "حتى إذا رأى في نفسه أنه هلك،",
-"at": 66.389,
-"secs": 4.175
+"at": 60.762,
+"secs": 4.259
 },
 {
 "kind": "line",
 "text": "And God says: I hid these sins for you in the world.",
 "sub": "فيقول الله: سترتُها عليك في الدنيا،",
-"at": 70.884,
-"secs": 5.567
+"at": 65.341,
+"secs": 3.773
 },
 {
 "kind": "line",
 "text": "And today, I forgive them for you.",
 "sub": "وأنا أغفرها لك اليوم.",
-"at": 76.451,
-"secs": 2.94
+"at": 69.114,
+"secs": 2.783
 },
 {
 "kind": "line",
 "text": "And the one who gets his book in his right hand",
 "sub": "ومن أوتي كتابه بيمينه",
-"at": 79.711,
-"secs": 5.133
+"at": 72.217,
+"secs": 1.931
 },
 {
 "kind": "line",
 "text": "calls out to everyone: here, read my book!",
 "sub": "ينادي: هاؤم اقرؤوا كتابيه!",
-"at": 84.844,
-"secs": 3.903
+"at": 74.148,
+"secs": 3.819
 },
 {
 "kind": "line",
 "text": "Today's page is still open.",
 "sub": "صفحة اليوم ما زالت مفتوحة.",
-"at": 89.067,
+"at": 78.287,
 "secs": 1.931
 },
 {
 "kind": "line",
 "text": "Write one good line on it before you sleep.",
 "sub": "فاكتب فيها سطرًا طيّبًا قبل أن تنام.",
-"at": 90.998,
+"at": 80.218,
 "secs": 2.888
 },
 {
 "kind": "line",
 "text": "Then come the scales.",
 "sub": "ثم تأتي الموازين.",
-"at": 94.206,
+"at": 83.426,
 "secs": 1.617
 },
 {
 "kind": "line",
 "text": "They do not weigh what you think.",
 "sub": "وهي لا تزن ما تظنّه.",
-"at": 95.823,
+"at": 85.043,
 "secs": 2.396
 }
 ]

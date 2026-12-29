@@ -1,7 +1,7 @@
 {
 "film": "days-9",
 "fps": 24,
-"frames": 2747,
+"frames": 2295,
 "fade": 10,
 "shots": [
 {
@@ -19,169 +19,169 @@
 "set": "between",
 "scene": "omens2",
 "shot": 51,
-"at": 4.697826086956521,
+"at": 4.715,
 "pos": 330,
 "first": 108,
-"frames": 112
+"frames": 76
 },
 {
 "line": "And the people there",
 "set": "village",
 "scene": "omens2",
 "shot": 52,
-"at": 8.96086956521739,
+"at": 7.457,
 "pos": 330,
-"first": 210,
-"frames": 120
+"first": 174,
+"frames": 90
 },
 {
 "line": "They said:",
 "set": "ruin",
 "scene": "omens2",
 "shot": 53,
-"at": 13.543913043478259,
+"at": 10.801,
 "pos": 330,
-"first": 320,
-"frames": 133
+"first": 254,
+"frames": 126
 },
 {
 "line": "Gog and Magog",
 "set": "dark",
 "scene": "omens2",
 "shot": 54,
-"at": 18.676521739130433,
+"at": 15.642,
 "pos": 330,
-"first": 443,
-"frames": 55
+"first": 370,
+"frames": 46
 },
 {
 "line": "Build us a wall",
 "set": "cloth",
 "scene": "omens2",
 "shot": 55,
-"at": 20.55952173913043,
+"at": 17.128,
 "pos": 330,
-"first": 488,
-"frames": 87
+"first": 406,
+"frames": 90
 },
 {
 "line": "The king",
 "set": "coins",
 "scene": "omens2",
 "shot": 56,
-"at": 23.757521739130432,
+"at": 20.44,
 "pos": 330,
-"first": 565,
-"frames": 144
+"first": 486,
+"frames": 104
 },
 {
 "line": "But help me",
 "set": "tools",
 "scene": "omens2",
 "shot": 57,
-"at": 29.324913043478258,
+"at": 24.381,
 "pos": 330,
-"first": 699,
-"frames": 65
+"first": 580,
+"frames": 63
 },
 {
 "line": "The king",
 "set": "iron",
 "scene": "omens2",
 "shot": 58,
-"at": 31.632913043478258,
+"at": 26.594,
 "pos": 330,
-"first": 754,
-"frames": 102
+"first": 633,
+"frames": 74
 },
 {
 "line": "They filled the gap",
 "set": "grow",
 "scene": "omens2",
 "shot": 59,
-"at": 35.461173913043474,
+"at": 29.258000000000003,
 "pos": 330,
-"first": 846,
-"frames": 62
+"first": 697,
+"frames": 58
 },
 {
 "line": "He said:",
 "set": "fire",
 "scene": "omens2",
 "shot": 60,
-"at": 37.61717391304347,
+"at": 31.267000000000003,
 "pos": 330,
-"first": 898,
-"frames": 112
+"first": 745,
+"frames": 90
 },
 {
 "line": "Then the",
 "set": "copper",
 "scene": "omens2",
 "shot": 61,
-"at": 41.88021739130434,
+"at": 34.595000000000006,
 "pos": 330,
-"first": 1000,
-"frames": 110
+"first": 825,
+"frames": 86
 },
 {
 "line": "Gog and",
 "set": "stand",
 "scene": "omens2",
 "shot": 62,
-"at": 46.02847826086956,
+"at": 37.751000000000005,
 "pos": 330,
-"first": 1100,
-"frames": 154
+"first": 901,
+"frames": 104
 },
 {
 "line": "And the",
 "set": "bare",
 "scene": "omens2",
 "shot": 63,
-"at": 52.03065217391304,
+"at": 41.650000000000006,
 "pos": 330,
-"first": 1244,
-"frames": 122
+"first": 995,
+"frames": 76
 },
 {
 "line": "The king",
 "set": "valley",
 "scene": "omens2",
 "shot": 64,
-"at": 56.728478260869565,
+"at": 44.434000000000005,
 "pos": 330,
-"first": 1356,
-"frames": 123
+"first": 1061,
+"frames": 96
 },
 {
 "line": "And when my Lord's promise",
 "set": "fall",
 "scene": "omens2",
 "shot": 65,
-"at": 61.42630434782609,
+"at": 48.013000000000005,
 "pos": 330,
-"first": 1469,
-"frames": 101
+"first": 1147,
+"frames": 111
 },
 {
 "line": "Where is",
 "set": "map",
 "scene": "silver",
 "shot": 1,
-"at": 65.18830434782609,
+"at": 52.194,
 "pos": 330,
-"first": 1560,
-"frames": 112
+"first": 1248,
+"frames": 100
 },
 {
 "line": "The honest answer",
 "set": "mist",
 "scene": "hira",
 "shot": 26,
-"at": 69.45134782608696,
+"at": 55.946000000000005,
 "pos": 330,
-"first": 1662,
+"first": 1338,
 "frames": 90
 },
 {
@@ -189,140 +189,140 @@
 "set": "hole",
 "scene": "omens2",
 "shot": 66,
-"at": 72.80534782608696,
+"at": 59.290000000000006,
 "pos": 330,
-"first": 1742,
-"frames": 81
+"first": 1418,
+"frames": 69
 },
 {
 "line": "Gog and",
 "set": "flood",
 "scene": "omens2",
 "shot": 67,
-"at": 75.76404347826087,
+"at": 61.745000000000005,
 "pos": 330,
-"first": 1813,
-"frames": 102
+"first": 1477,
+"frames": 75
 },
 {
 "line": "The first of them",
 "set": "lake",
 "scene": "omens2",
 "shot": 68,
-"at": 79.59230434782609,
+"at": 64.44500000000001,
 "pos": 330,
-"first": 1905,
-"frames": 71
+"first": 1542,
+"frames": 67
 },
 {
 "line": "The last of them",
 "set": "bed",
 "scene": "omens2",
 "shot": 69,
-"at": 82.10430434782609,
+"at": 66.852,
 "pos": 330,
-"first": 1966,
-"frames": 63
+"first": 1599,
+"frames": 59
 },
 {
 "line": "there used to be",
 "set": "boat",
 "scene": "omens2",
 "shot": 70,
-"at": 84.34330434782609,
+"at": 68.882,
 "pos": 330,
-"first": 2019,
-"frames": 69
+"first": 1648,
+"frames": 64
 },
 {
 "line": "No army can",
 "set": "arms",
 "scene": "b_plain",
 "shot": 30,
-"at": 86.79730434782608,
+"at": 71.106,
 "pos": 330,
-"first": 2078,
-"frames": 92
+"first": 1702,
+"frames": 70
 },
 {
 "line": "So Jesus and",
 "set": "peak",
 "scene": "omens2",
 "shot": 71,
-"at": 90.19078260869566,
+"at": 73.64399999999999,
 "pos": 330,
-"first": 2160,
-"frames": 80
+"first": 1762,
+"frames": 64
 },
 {
 "line": "They pray",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 93.14178260869565,
+"at": 75.88399999999999,
 "pos": 330,
-"first": 2230,
-"frames": 46
+"first": 1816,
+"frames": 65
 },
 {
 "line": "And in one night",
 "set": "gone",
 "scene": "omens2",
 "shot": 73,
-"at": 94.61178260869565,
+"at": 78.15999999999998,
 "pos": 330,
-"first": 2266,
-"frames": 133
+"first": 1871,
+"frames": 99
 },
 {
 "line": "Not with a sword",
 "set": "worm",
 "scene": "omens2",
 "shot": 74,
-"at": 99.74439130434783,
+"at": 81.89099999999998,
 "pos": 330,
-"first": 2389,
-"frames": 108
+"first": 1960,
+"frames": 110
 },
 {
 "line": "The earth gives",
 "set": "fruit",
 "scene": "omens2",
 "shot": 75,
-"at": 103.83039130434783,
+"at": 86.06199999999997,
 "pos": 330,
-"first": 2487,
-"frames": 54
+"first": 2060,
+"frames": 57
 },
 {
 "line": "Life is good",
 "set": "flock",
 "scene": "desert",
 "shot": 12,
-"at": 105.65739130434783,
+"at": 88.01399999999997,
 "pos": 330,
-"first": 2531,
-"frames": 39
+"first": 2107,
+"frames": 37
 },
 {
 "line": "And then one morning",
 "set": "bench",
 "scene": "omens2",
 "shot": 76,
-"at": 106.89239130434783,
+"at": 89.14499999999997,
 "pos": 330,
-"first": 2560,
-"frames": 64
+"first": 2134,
+"frames": 59
 },
 {
 "line": "and the",
 "set": "west",
 "scene": "omens2",
 "shot": 77,
-"at": 109.11039130434783,
+"at": 91.17499999999997,
 "pos": 330,
-"first": 2614,
-"frames": 133
+"first": 2183,
+"frames": 112
 }
 ],
 "words": [
@@ -331,224 +331,224 @@
 "text": "Long ago, a great king named Dhul-Qarnayn travelled the earth.",
 "sub": "قديمًا سار في الأرض ملك عظيم اسمه ذو القرنين.",
 "at": 0.0,
-"secs": 4.698
+"secs": 4.715
 },
 {
 "kind": "line",
 "text": "The king came to a place between two mountains.",
 "sub": "بلغ الملك مكانًا بين جبلين.",
-"at": 4.698,
-"secs": 4.263
+"at": 4.715,
+"secs": 2.742
 },
 {
 "kind": "line",
 "text": "And the people there begged the king for help.",
 "sub": "فاستغاث به أهل المكان.",
-"at": 8.961,
-"secs": 4.263
+"at": 7.457,
+"secs": 3.024
 },
 {
 "kind": "line",
 "text": "They said: two peoples come through this gap and destroy everything.",
 "sub": "قالوا: قومان يخرجان من هذه الفتحة ويفسدان كلّ شيء:",
-"at": 13.544,
-"secs": 5.133
+"at": 10.801,
+"secs": 4.841
 },
 {
 "kind": "line",
 "text": "Gog and Magog.",
 "sub": "يأجوج ومأجوج.",
-"at": 18.677,
-"secs": 1.883
+"at": 15.642,
+"secs": 1.486
 },
 {
 "kind": "line",
 "text": "Build us a wall, and we will pay you.",
 "sub": "ابنِ لنا سدًّا، ونجعل لك أجرًا.",
-"at": 20.56,
-"secs": 2.878
+"at": 17.128,
+"secs": 2.992
 },
 {
 "kind": "line",
 "text": "The king said: what God gave me is better than your money.",
 "sub": "قال الملك: ما مكّنّي فيه ربّي خير من مالكم،",
-"at": 23.758,
-"secs": 5.567
+"at": 20.44,
+"secs": 3.941
 },
 {
 "kind": "line",
 "text": "But help me with your hands.",
 "sub": "فأعينوني بقوة.",
-"at": 29.325,
-"secs": 1.988
+"at": 24.381,
+"secs": 1.893
 },
 {
 "kind": "line",
 "text": "The king said: bring me blocks of iron.",
 "sub": "قال الملك: آتوني قطع الحديد.",
-"at": 31.633,
-"secs": 3.828
+"at": 26.594,
+"secs": 2.664
 },
 {
 "kind": "line",
 "text": "They filled the gap from side to side.",
 "sub": "فملؤوا ما بين الجبلين.",
-"at": 35.461,
-"secs": 2.156
+"at": 29.258,
+"secs": 2.009
 },
 {
 "kind": "line",
 "text": "He said: blow! And the iron turned to fire.",
 "sub": "قال: انفخوا! حتى صار الحديد نارًا.",
-"at": 37.617,
-"secs": 4.263
+"at": 31.267,
+"secs": 3.328
 },
 {
 "kind": "line",
 "text": "Then the king poured melted copper over it.",
 "sub": "ثم أفرغ الملك عليه نحاسًا مذابًا.",
-"at": 41.88,
-"secs": 3.828
+"at": 34.595,
+"secs": 2.836
 },
 {
 "kind": "line",
 "text": "Gog and Magog could not climb the wall. They could not break it.",
 "sub": "فما استطاع يأجوج ومأجوج أن يصعدوا السدّ، ولا أن ينقبوه.",
-"at": 46.028,
-"secs": 6.002
+"at": 37.751,
+"secs": 3.899
 },
 {
 "kind": "line",
 "text": "And the king did not say: look what I built.",
 "sub": "ولم يقل الملك: انظروا ماذا بنيتُ.",
-"at": 52.031,
-"secs": 4.698
+"at": 41.65,
+"secs": 2.784
 },
 {
 "kind": "line",
 "text": "The king said: this is a mercy from my Lord.",
 "sub": "بل قال: هذا رحمة من ربّي،",
-"at": 56.728,
-"secs": 4.698
+"at": 44.434,
+"secs": 3.579
 },
 {
 "kind": "line",
 "text": "And when my Lord's promise comes, it will be dust.",
 "sub": "فإذا جاء وعد ربي جعله دكّاء، أي سوّاه بالأرض.",
-"at": 61.426,
-"secs": 3.442
+"at": 48.013,
+"secs": 3.861
 },
 {
 "kind": "line",
 "text": "Where is this wall? People have searched for centuries.",
 "sub": "أين هذا السدّ؟ بحث الناس عنه قرونًا.",
-"at": 65.188,
-"secs": 4.263
+"at": 52.194,
+"secs": 3.752
 },
 {
 "kind": "line",
 "text": "The honest answer is: we do not know.",
 "sub": "والجواب الصادق: لا ندري.",
-"at": 69.451,
-"secs": 3.034
+"at": 55.946,
+"secs": 3.024
 },
 {
 "kind": "line",
 "text": "But one day, the wall opens.",
 "sub": "لكن في يوم ما يُفتح السدّ.",
-"at": 72.805,
-"secs": 2.959
+"at": 59.29,
+"secs": 2.455
 },
 {
 "kind": "line",
 "text": "Gog and Magog pour down from every hill.",
 "sub": "فينسل يأجوج ومأجوج من كلّ حدب.",
-"at": 75.764,
-"secs": 3.828
+"at": 61.745,
+"secs": 2.7
 },
 {
 "kind": "line",
 "text": "The first of them reach a lake, and drink it.",
 "sub": "يمرّ أولهم ببحيرة فيشربون ما فيها.",
-"at": 79.592,
-"secs": 2.512
+"at": 64.445,
+"secs": 2.407
 },
 {
 "kind": "line",
 "text": "The last of them pass and say:",
 "sub": "ويمرّ آخرهم فيقولون:",
-"at": 82.104,
-"secs": 2.239
+"at": 66.852,
+"secs": 2.03
 },
 {
 "kind": "line",
 "text": "there used to be water here.",
 "sub": "لقد كان بهذه مرّة ماء.",
-"at": 84.343,
-"secs": 2.134
+"at": 68.882,
+"secs": 1.904
 },
 {
 "kind": "line",
 "text": "No army can stop Gog and Magog.",
 "sub": "لا جيش يقدر على يأجوج ومأجوج.",
-"at": 86.797,
-"secs": 3.393
+"at": 71.106,
+"secs": 2.538
 },
 {
 "kind": "line",
 "text": "So Jesus and his people do the only thing left.",
 "sub": "فيفعل عيسى عليه السلام وأصحابه الشيء الوحيد الباقي.",
-"at": 90.191,
-"secs": 2.951
+"at": 73.644,
+"secs": 2.24
 },
 {
 "kind": "line",
 "text": "They pray.",
 "sub": "يدعون الله.",
-"at": 93.142,
-"secs": 1.15
+"at": 75.884,
+"secs": 1.956
 },
 {
 "kind": "line",
 "text": "And in one night, it is over for Gog and Magog.",
 "sub": "وفي ليلة واحدة ينتهي أمر يأجوج ومأجوج،",
-"at": 94.612,
-"secs": 5.133
+"at": 78.16,
+"secs": 3.731
 },
 {
 "kind": "line",
 "text": "Not with a sword. With something as small as a worm.",
 "sub": "لا بسيف، بل بدود صغير.",
-"at": 99.744,
-"secs": 3.766
+"at": 81.891,
+"secs": 3.851
 },
 {
 "kind": "line",
 "text": "The earth gives its fruit again.",
 "sub": "وتخرج الأرض ثمرتها من جديد.",
-"at": 103.83,
-"secs": 1.827
+"at": 86.062,
+"secs": 1.952
 },
 {
 "kind": "line",
 "text": "Life is good.",
 "sub": "ويطيب العيش.",
-"at": 105.657,
-"secs": 1.235
+"at": 88.014,
+"secs": 1.131
 },
 {
 "kind": "line",
 "text": "And then one morning, people look at the sky,",
 "sub": "ثم في صباح ما، ينظر الناس إلى السماء،",
-"at": 106.892,
-"secs": 2.218
+"at": 89.145,
+"secs": 2.03
 },
 {
 "kind": "line",
 "text": "and the sun is on the wrong side.",
 "sub": "فإذا الشمس في الجهة الأخرى.",
-"at": 109.11,
-"secs": 3.828
+"at": 91.175,
+"secs": 2.961
 }
 ]
 }

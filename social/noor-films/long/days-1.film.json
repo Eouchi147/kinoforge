@@ -1,7 +1,7 @@
 {
 "film": "days-1",
 "fps": 24,
-"frames": 1754,
+"frames": 1544,
 "fade": 10,
 "shots": [
 {
@@ -42,16 +42,16 @@
 "at": 6.604,
 "pos": 330,
 "first": 153,
-"frames": 165
+"frames": 110
 },
 {
 "line": "White clothes",
 "set": "sand",
 "scene": "b_caravan",
 "shot": 2,
-"at": 13.04095652173913,
+"at": 10.733,
 "pos": 330,
-"first": 308,
+"first": 253,
 "frames": 123
 },
 {
@@ -59,140 +59,140 @@
 "set": "sky",
 "scene": "above",
 "shot": 4,
-"at": 17.754956521739132,
+"at": 15.458000000000002,
 "pos": 330,
-"first": 421,
-"frames": 288
+"first": 366,
+"frames": 217
 },
 {
 "line": "That stranger",
 "set": "hill",
 "scene": "hira",
 "shot": 4,
-"at": 29.338826086956523,
+"at": 24.092000000000002,
 "pos": 330,
-"first": 699,
-"frames": 74
+"first": 573,
+"frames": 67
 },
 {
 "line": "If the",
 "set": "clock",
 "scene": "d_things",
 "shot": 0,
-"at": 31.981826086956524,
+"at": 26.463,
 "pos": 330,
-"first": 763,
-"frames": 122
+"first": 630,
+"frames": 76
 },
 {
 "line": "no video",
 "set": "phone",
 "scene": "b_today",
 "shot": 5,
-"at": 36.67965217391304,
+"at": 29.205000000000002,
 "pos": 330,
-"first": 875,
-"frames": 69
+"first": 696,
+"frames": 77
 },
 {
 "line": "But we were given",
 "set": "mark",
 "scene": "desert",
 "shot": 6,
-"at": 39.14365217391304,
+"at": 31.994000000000003,
 "pos": 330,
-"first": 934,
-"frames": 55
+"first": 763,
+"frames": 54
 },
 {
 "line": "And the first one",
 "set": "omens2:50",
 "scene": "omens2",
 "shot": 50,
-"at": 40.99165217391304,
+"at": 33.842000000000006,
 "pos": 330,
-"first": 979,
-"frames": 51
+"first": 807,
+"frames": 52
 },
 {
 "line": "The Prophet held",
 "set": "omens:12",
 "scene": "omens",
 "shot": 12,
-"at": 42.71265217391304,
+"at": 35.56300000000001,
 "pos": 330,
-"first": 1020,
-"frames": 192
+"first": 849,
+"frames": 191
 },
 {
 "line": "The last messenger",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 50.28965217391305,
+"at": 43.14000000000001,
 "pos": 330,
-"first": 1202,
-"frames": 81
+"first": 1030,
+"frames": 84
 },
 {
 "line": "The last chapter",
 "set": "leaves",
 "scene": "d_things",
 "shot": 14,
-"at": 53.24834782608696,
+"at": 46.202000000000005,
 "pos": 330,
-"first": 1273,
-"frames": 72
+"first": 1104,
+"frames": 78
 },
 {
 "line": "Then the",
 "set": "desert:1",
 "scene": "desert",
 "shot": 1,
-"at": 55.848347826086965,
+"at": 49.032000000000004,
 "pos": 330,
-"first": 1335,
-"frames": 102
+"first": 1172,
+"frames": 82
 },
 {
 "line": "Poor shepherds",
 "set": "feet",
 "scene": "towers2",
 "shot": 0,
-"at": 59.676608695652185,
+"at": 52.05200000000001,
 "pos": 330,
-"first": 1427,
-"frames": 65
+"first": 1244,
+"frames": 67
 },
 {
 "line": "would one day",
 "set": "race",
 "scene": "towers2",
 "shot": 1,
-"at": 61.95860869565219,
+"at": 54.39600000000001,
 "pos": 330,
-"first": 1482,
-"frames": 96
+"first": 1301,
+"frames": 101
 },
 {
 "line": "His friends",
 "set": "far",
 "scene": "b_caravan",
 "shot": 3,
-"at": 65.54260869565218,
+"at": 58.190000000000005,
 "pos": 330,
-"first": 1568,
-"frames": 102
+"first": 1392,
+"frames": 67
 },
 {
 "line": "Towers",
 "set": "empty",
 "scene": "towers2",
 "shot": 3,
-"at": 69.37086956521739,
+"at": 60.603,
 "pos": 330,
-"first": 1660,
-"frames": 94
+"first": 1449,
+"frames": 95
 }
 ],
 "words": [
@@ -222,133 +222,133 @@
 "text": "One day in Madinah, a stranger came to the Prophet, peace be upon him.",
 "sub": "في المدينة جاء رجل غريب يومًا إلى النبي ﷺ،",
 "at": 6.604,
-"secs": 6.437
+"secs": 4.129
 },
 {
 "kind": "line",
 "text": "White clothes. Black hair. No dust from the road.",
 "sub": "ثياب بيض، وشعر أسود، ولا أثر للسفر.",
-"at": 13.041,
-"secs": 4.394
+"at": 10.733,
+"secs": 4.405
 },
 {
 "kind": "line",
 "text": "The stranger asked: when is the Hour, the end of the world?",
 "sub": "سأل الغريب: متى الساعة؟",
-"at": 17.755,
-"secs": 5.567
+"at": 15.458,
+"secs": 3.794
 },
 {
 "kind": "line",
 "text": "And the Prophet said he did not know,",
 "sub": "فأخبر النبي ﷺ أنه لا يعلم،",
-"at": 23.322,
-"secs": 2.303
+"at": 19.252,
+"secs": 2.072
 },
 {
 "kind": "line",
 "text": "and that the stranger did not know.",
 "sub": "وأن السائل لا يعلم كذلك.",
-"at": 25.625,
-"secs": 3.393
+"at": 21.324,
+"secs": 2.448
 },
 {
 "kind": "line",
 "text": "That stranger was the angel Gabriel.",
 "sub": "كان ذلك الغريب جبريل.",
-"at": 29.339,
-"secs": 2.643
+"at": 24.092,
+"secs": 2.371
 },
 {
 "kind": "line",
 "text": "If the Prophet and Gabriel do not know the date,",
 "sub": "إذا كان النبي ﷺ وجبريل لا يعلمان الموعد،",
-"at": 31.982,
-"secs": 4.698
+"at": 26.463,
+"secs": 2.742
 },
 {
 "kind": "line",
 "text": "no video on the internet does.",
 "sub": "فلن يعلمه أي مقطع على الإنترنت.",
-"at": 36.68,
-"secs": 2.144
+"at": 29.205,
+"secs": 2.469
 },
 {
 "kind": "line",
 "text": "But we were given signs.",
 "sub": "لكننا أُعطينا علامات.",
-"at": 39.144,
+"at": 31.994,
 "secs": 1.848
 },
 {
 "kind": "line",
 "text": "And the first one?",
 "sub": "فما أولها؟",
-"at": 40.992,
+"at": 33.842,
 "secs": 1.401
 },
 {
 "kind": "line",
 "text": "The Prophet held up two fingers, side by side.",
 "sub": "رفع النبي ﷺ إصبعين متجاورتين.",
-"at": 42.713,
+"at": 35.563,
 "secs": 3.292
 },
 {
 "kind": "line",
 "text": "He said: I and the Hour were sent like this.",
 "sub": "وقال: بُعثت أنا والساعة كهاتين.",
-"at": 46.005,
+"at": 38.855,
 "secs": 3.965
 },
 {
 "kind": "line",
 "text": "The last messenger, Muhammad, had come.",
 "sub": "لقد جاء آخر الرسل، محمد ﷺ،",
-"at": 50.29,
-"secs": 2.959
+"at": 43.14,
+"secs": 3.062
 },
 {
 "kind": "line",
 "text": "The last chapter had begun.",
 "sub": "وبدأ الفصل الأخير.",
-"at": 53.248,
-"secs": 2.28
+"at": 46.202,
+"secs": 2.51
 },
 {
 "kind": "line",
 "text": "Then the Prophet told his friends something strange.",
 "sub": "ثم أخبر النبي ﷺ أصحابه بأمر عجيب:",
-"at": 55.848,
-"secs": 3.828
+"at": 49.032,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "Poor shepherds, with no shoes,",
 "sub": "رعاة فقراء حفاة،",
-"at": 59.677,
-"secs": 2.282
+"at": 52.052,
+"secs": 2.344
 },
 {
 "kind": "line",
 "text": "would one day race to build the tallest towers.",
 "sub": "سيتنافسون يومًا في أعلى البنيان.",
-"at": 61.959,
-"secs": 3.264
+"at": 54.396,
+"secs": 3.474
 },
 {
 "kind": "line",
 "text": "His friends looked around at the empty desert.",
 "sub": "نظر أصحابه إلى الصحراء الخالية حولهم.",
-"at": 65.543,
-"secs": 3.828
+"at": 58.19,
+"secs": 2.413
 },
 {
 "kind": "line",
 "text": "Towers? Here?",
 "sub": "بنيان؟ هنا؟",
-"at": 69.371,
-"secs": 2.197
+"at": 60.603,
+"secs": 2.238
 }
 ]
 }

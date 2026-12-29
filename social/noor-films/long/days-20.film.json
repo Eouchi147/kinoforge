@@ -1,7 +1,7 @@
 {
 "film": "days-20",
 "fps": 24,
-"frames": 2145,
+"frames": 1747,
 "fade": 10,
 "shots": [
 {
@@ -12,36 +12,36 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 139
+"frames": 94
 },
 {
 "line": "The bridge",
 "set": "ways:3089",
 "scene": "ways",
 "shot": 3089,
-"at": 5.567391304347826,
+"at": 3.69,
 "pos": 330,
-"first": 129,
-"frames": 190
+"first": 84,
+"frames": 148
 },
 {
 "line": "The Prophet said:",
 "set": "ways:3081",
 "scene": "ways",
 "shot": 3081,
-"at": 13.083869565217391,
+"at": 9.467,
 "pos": 330,
-"first": 309,
-"frames": 123
+"first": 222,
+"frames": 93
 },
 {
 "line": "And there are hooks.",
 "set": "ways:3082",
 "scene": "ways",
 "shot": 3082,
-"at": 17.781695652173912,
+"at": 12.92,
 "pos": 330,
-"first": 422,
+"first": 305,
 "frames": 54
 },
 {
@@ -49,29 +49,29 @@
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 19.607695652173913,
+"at": 14.757,
 "pos": 330,
-"first": 466,
-"frames": 133
+"first": 349,
+"frames": 114
 },
 {
 "line": "Have you not seen",
 "set": "ways:2221",
 "scene": "ways",
 "shot": 2221,
-"at": 24.740304347826086,
+"at": 19.073999999999998,
 "pos": 330,
-"first": 589,
-"frames": 163
+"first": 453,
+"frames": 133
 },
 {
 "line": "Others pass like the",
 "set": "ways:3083",
 "scene": "ways",
 "shot": 3083,
-"at": 31.127565217391304,
+"at": 24.197,
 "pos": 330,
-"first": 742,
+"first": 576,
 "frames": 75
 },
 {
@@ -79,9 +79,9 @@
 "set": "ways:3084",
 "scene": "ways",
 "shot": 3084,
-"at": 33.8335652173913,
+"at": 26.903,
 "pos": 330,
-"first": 807,
+"first": 641,
 "frames": 42
 },
 {
@@ -89,9 +89,9 @@
 "set": "ways:2151",
 "scene": "ways",
 "shot": 2151,
-"at": 35.1725652173913,
+"at": 28.241999999999997,
 "pos": 330,
-"first": 839,
+"first": 673,
 "frames": 99
 },
 {
@@ -99,69 +99,69 @@
 "set": "ways:3085",
 "scene": "ways",
 "shot": 3085,
-"at": 38.893565217391306,
+"at": 31.962999999999997,
 "pos": 330,
-"first": 928,
-"frames": 116
+"first": 762,
+"frames": 115
 },
 {
 "line": "And some fall.",
 "set": "ways:3082",
 "scene": "ways",
 "shot": 3082,
-"at": 43.27356521739131,
+"at": 36.343,
 "pos": 330,
-"first": 1034,
-"frames": 69
+"first": 867,
+"frames": 70
 },
 {
 "line": "Now look",
 "set": "ways:3086",
 "scene": "ways",
 "shot": 3086,
-"at": 45.76956521739131,
+"at": 38.839000000000006,
 "pos": 330,
-"first": 1093,
-"frames": 156
+"first": 927,
+"frames": 100
 },
 {
 "line": "Trust, and the ties",
 "set": "ways:3087",
 "scene": "ways",
 "shot": 3087,
-"at": 51.83360869565218,
+"at": 42.57000000000001,
 "pos": 330,
-"first": 1239,
-"frames": 85
+"first": 1017,
+"frames": 82
 },
 {
 "line": "Trust is",
 "set": "omens:8",
 "scene": "omens",
 "shot": 8,
-"at": 54.96760869565218,
+"at": 45.57900000000001,
 "pos": 330,
-"first": 1314,
-"frames": 102
+"first": 1089,
+"frames": 69
 },
 {
 "line": "Family is",
 "set": "ways:3088",
 "scene": "ways",
 "shot": 3088,
-"at": 58.7958695652174,
+"at": 48.05400000000001,
 "pos": 330,
-"first": 1406,
-"frames": 92
+"first": 1148,
+"frames": 66
 },
 {
 "line": "They looked like small",
 "set": "ways:3086",
 "scene": "ways",
 "shot": 3086,
-"at": 62.189347826086966,
+"at": 50.37800000000001,
 "pos": 330,
-"first": 1488,
+"first": 1204,
 "frames": 65
 },
 {
@@ -169,60 +169,60 @@
 "set": "ways:3089",
 "scene": "ways",
 "shot": 3089,
-"at": 64.51734782608696,
+"at": 52.675000000000004,
 "pos": 330,
-"first": 1543,
-"frames": 179
+"first": 1259,
+"frames": 178
 },
 {
 "line": "Call your",
 "set": "ways:2165",
 "scene": "ways",
 "shot": 2165,
-"at": 71.52934782608696,
+"at": 59.687000000000005,
 "pos": 330,
-"first": 1712,
-"frames": 60
+"first": 1427,
+"frames": 46
 },
 {
 "line": "Two minutes.",
 "set": "ways:701",
 "scene": "ways",
 "shot": 701,
-"at": 73.61847826086957,
+"at": 61.158,
 "pos": 330,
-"first": 1762,
-"frames": 29
+"first": 1463,
+"frames": 31
 },
 {
 "line": "You may be glad",
 "set": "ways:704",
 "scene": "ways",
 "shot": 704,
-"at": 74.43547826086956,
+"at": 62.037,
 "pos": 330,
-"first": 1781,
-"frames": 131
+"first": 1484,
+"frames": 80
 },
 {
 "line": "Now one man is",
 "set": "ways:3100",
 "scene": "ways",
 "shot": 3100,
-"at": 79.45330434782608,
+"at": 64.96199999999999,
 "pos": 330,
-"first": 1902,
-"frames": 133
+"first": 1554,
+"frames": 76
 },
 {
 "line": "He walks. He falls.",
 "set": "ways:3101",
 "scene": "ways",
 "shot": 3101,
-"at": 84.58591304347826,
+"at": 67.71,
 "pos": 330,
-"first": 2025,
-"frames": 120
+"first": 1620,
+"frames": 127
 }
 ],
 "words": [
@@ -231,189 +231,189 @@
 "text": "On the last day, some people will cross a bridge like lightning.",
 "sub": "في يوم القيامة يعبر بعض الناس جسرًا كالبرق.",
 "at": 0.0,
-"secs": 5.567
+"secs": 3.69
 },
 {
 "kind": "line",
 "text": "The bridge is laid over the fire.",
 "sub": "جسر يُضرب فوق النار.",
-"at": 5.567,
-"secs": 3.393
+"at": 3.69,
+"secs": 1.883
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, was asked: what is it like?",
 "sub": "سُئل النبي ﷺ: وما الجسر؟",
-"at": 8.961,
-"secs": 4.123
+"at": 5.573,
+"secs": 3.894
 },
 {
 "kind": "line",
 "text": "The Prophet said: slippery. Feet do not hold on it.",
 "sub": "قال النبي ﷺ: دَحضٌ مَزلّة، لا تثبت عليه الأقدام،",
-"at": 13.084,
-"secs": 4.698
+"at": 9.467,
+"secs": 3.453
 },
 {
 "kind": "line",
 "text": "And there are hooks.",
 "sub": "عليه خطاطيف وكلاليب.",
-"at": 17.782,
-"secs": 1.506
+"at": 12.92,
+"secs": 1.517
 },
 {
 "kind": "line",
 "text": "A friend asked the Prophet: how can anyone pass like lightning?",
 "sub": "قال صاحب للنبي ﷺ: كيف يمرّ أحد كالبرق؟",
-"at": 19.608,
-"secs": 5.133
+"at": 14.757,
+"secs": 4.317
 },
 {
 "kind": "line",
 "text": "Have you not seen lightning, the Prophet said,",
 "sub": "قال النبي ﷺ: ألم تروا إلى البرق",
-"at": 24.74,
-"secs": 3.828
+"at": 19.074,
+"secs": 2.387
 },
 {
 "kind": "line",
 "text": "come and go in the blink of an eye?",
 "sub": "كيف يمرّ ويرجع في طرفة عين؟",
-"at": 28.569,
-"secs": 2.239
+"at": 21.461,
+"secs": 2.416
 },
 {
 "kind": "line",
 "text": "Others pass like the wind. Then like birds.",
 "sub": "ثم كمرّ الريح، ثم كمرّ الطير،",
-"at": 31.128,
+"at": 24.197,
 "secs": 2.706
 },
 {
 "kind": "line",
 "text": "Then like men running.",
 "sub": "وشدّ الرجال، أي جريهم.",
-"at": 33.834,
+"at": 26.903,
 "secs": 1.339
 },
 {
 "kind": "line",
 "text": "What they did in this life carries them.",
 "sub": "تجري بهم أعمالهم.",
-"at": 35.173,
+"at": 28.242,
 "secs": 3.401
 },
 {
 "kind": "line",
 "text": "Until a man comes who can only crawl.",
 "sub": "حتى يجيء الرجل فلا يستطيع السير إلا زحفًا.",
-"at": 38.894,
+"at": 31.963,
 "secs": 2.162
 },
 {
 "kind": "line",
 "text": "Some are scratched, and get across.",
 "sub": "فمنهم مخدوش ناجٍ،",
-"at": 41.056,
+"at": 34.125,
 "secs": 2.218
 },
 {
 "kind": "line",
 "text": "And some fall.",
 "sub": "ومنهم من يسقط.",
-"at": 43.274,
+"at": 36.343,
 "secs": 2.176
 },
 {
 "kind": "line",
 "text": "Now look at the two sides of the bridge.",
 "sub": "والآن انظر إلى جانبي الجسر.",
-"at": 45.77,
-"secs": 4.263
+"at": 38.839,
+"secs": 2.057
 },
 {
 "kind": "line",
 "text": "Two things are sent to stand there.",
 "sub": "يُرسَل أمران فيقومان هناك:",
-"at": 50.033,
-"secs": 1.801
+"at": 40.896,
+"secs": 1.674
 },
 {
 "kind": "line",
 "text": "Trust, and the ties of family.",
 "sub": "الأمانة والرحم.",
-"at": 51.834,
-"secs": 2.814
+"at": 42.57,
+"secs": 2.689
 },
 {
 "kind": "line",
 "text": "Trust is the key somebody left with you.",
 "sub": "الأمانة: المفتاح الذي تركه أحدهم عندك.",
-"at": 54.968,
-"secs": 3.828
+"at": 45.579,
+"secs": 2.475
 },
 {
 "kind": "line",
 "text": "Family is the sister you stopped calling.",
 "sub": "والرحم: الأخت التي لم تعد تتّصل بها.",
-"at": 58.796,
-"secs": 3.393
+"at": 48.054,
+"secs": 2.324
 },
 {
 "kind": "line",
 "text": "They looked like small things.",
 "sub": "كانت تبدو أشياء صغيرة.",
-"at": 62.189,
-"secs": 2.008
+"at": 50.378,
+"secs": 1.977
 },
 {
 "kind": "line",
 "text": "And the Prophet himself stands at the bridge, praying:",
 "sub": "والنبي ﷺ قائم على الصراط يقول:",
-"at": 64.517,
+"at": 52.675,
 "secs": 3.313
 },
 {
 "kind": "line",
 "text": "Lord, keep them safe. Keep them safe.",
 "sub": "ربّ سلّم سلّم.",
-"at": 67.83,
+"at": 55.988,
 "secs": 3.379
 },
 {
 "kind": "line",
 "text": "Call your sister today.",
 "sub": "اتّصل بأختك اليوم.",
-"at": 71.529,
-"secs": 2.089
+"at": 59.687,
+"secs": 1.471
 },
 {
 "kind": "line",
 "text": "Two minutes.",
 "sub": "دقيقتان.",
-"at": 73.618,
-"secs": 0.817
+"at": 61.158,
+"secs": 0.879
 },
 {
 "kind": "line",
 "text": "You may be glad of that call at the bridge.",
 "sub": "فقد تفرح بهذه المكالمة عند الجسر.",
-"at": 74.435,
-"secs": 4.698
+"at": 62.037,
+"secs": 2.605
 },
 {
 "kind": "line",
 "text": "Now one man is still on his way over the bridge.",
 "sub": "ورجل واحد ما زال في طريقه على الجسر.",
-"at": 79.453,
-"secs": 5.133
+"at": 64.962,
+"secs": 2.748
 },
 {
 "kind": "line",
 "text": "He walks. He falls. He gets up.",
 "sub": "يمشي مرّة، ويقع مرّة، ثم يقوم.",
-"at": 84.586,
-"secs": 3.296
+"at": 67.71,
+"secs": 3.599
 }
 ]
 }

@@ -1,7 +1,7 @@
 {
 "film": "real-ramadan",
 "fps": 24,
-"frames": 2064,
+"frames": 1828,
 "fade": 10,
 "shots": [
 {
@@ -12,106 +12,106 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 299
+"frames": 247
 },
 {
 "line": "Hanzala said: when",
 "set": "mosque",
 "scene": "r_palms",
 "shot": 15,
-"at": 12.239565217391306,
+"at": 10.07,
 "pos": 230,
-"first": 289,
-"frames": 208
+"first": 237,
+"frames": 179
 },
 {
 "line": "Then we go",
 "set": "yard",
 "scene": "ways",
 "shot": 2341,
-"at": 20.48695652173913,
+"at": 17.11,
 "pos": 230,
-"first": 487,
-"frames": 166
+"first": 406,
+"frames": 170
 },
 {
 "line": "You may",
 "set": "mat",
 "scene": "life",
 "shot": 6,
-"at": 26.98695652173913,
+"at": 23.78,
 "pos": 230,
-"first": 643,
-"frames": 185
+"first": 566,
+"frames": 138
 },
 {
 "line": "Now your",
 "set": "shelf",
 "scene": "ways",
 "shot": 2342,
-"at": 34.29347826086956,
+"at": 29.14,
 "pos": 230,
-"first": 818,
-"frames": 120
+"first": 694,
+"frames": 94
 },
 {
 "line": "Abu Bakr",
 "set": "hill",
 "scene": "hira",
 "shot": 4,
-"at": 38.87652173913043,
+"at": 32.64,
 "pos": 230,
-"first": 928,
-"frames": 215
+"first": 778,
+"frames": 186
 },
 {
 "line": "So Abu",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 47.40260869565217,
+"at": 39.96,
 "pos": 230,
-"first": 1133,
-"frames": 141
+"first": 954,
+"frames": 115
 },
 {
 "line": "The Prophet told",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 52.85521739130434,
+"at": 44.35,
 "pos": 230,
-"first": 1264,
-"frames": 148
+"first": 1059,
+"frames": 131
 },
 {
 "line": "angels would shake",
 "set": "street",
 "scene": "r_town",
 "shot": 6,
-"at": 58.62347826086956,
+"at": 49.370000000000005,
 "pos": 230,
-"first": 1402,
-"frames": 62
+"first": 1180,
+"frames": 63
 },
 {
 "line": "But there is",
 "set": "bread",
 "scene": "house",
 "shot": 22,
-"at": 60.78347826086956,
+"at": 51.57000000000001,
 "pos": 230,
-"first": 1454,
-"frames": 154
+"first": 1233,
+"frames": 139
 },
 {
 "line": "So your Ramadan",
 "set": "table",
 "scene": "eid",
 "shot": 0,
-"at": 66.80217391304346,
+"at": 56.95000000000001,
 "pos": 230,
-"first": 1598,
+"first": 1362,
 "frames": 56
 },
 {
@@ -119,9 +119,9 @@
 "set": "thread",
 "scene": "ways",
 "shot": 2344,
-"at": 68.72217391304346,
+"at": 58.87000000000001,
 "pos": 230,
-"first": 1644,
+"first": 1408,
 "frames": 67
 },
 {
@@ -129,29 +129,29 @@
 "set": "bus",
 "scene": "ways",
 "shot": 2345,
-"at": 71.10217391304346,
+"at": 61.250000000000014,
 "pos": 230,
-"first": 1701,
-"frames": 189
+"first": 1465,
+"frames": 188
 },
 {
 "line": "Nobody ever made",
 "set": "many",
 "scene": "ways",
 "shot": 320,
-"at": 78.52217391304346,
+"at": 68.67000000000002,
 "pos": 230,
-"first": 1880,
-"frames": 70
+"first": 1643,
+"frames": 71
 },
 {
 "line": "It is made",
 "set": "wool",
 "scene": "ways",
 "shot": 321,
-"at": 81.04217391304346,
+"at": 71.19000000000001,
 "pos": 230,
-"first": 1940,
+"first": 1704,
 "frames": 44
 },
 {
@@ -159,9 +159,9 @@
 "set": "carpet",
 "scene": "ways",
 "shot": 322,
-"at": 82.46217391304346,
+"at": 72.61000000000001,
 "pos": 230,
-"first": 1974,
+"first": 1738,
 "frames": 90
 }
 ],
@@ -171,174 +171,174 @@
 "text": "In Madinah, Abu Bakr met his friend Hanzala and asked: how are you?",
 "sub": "في المدينة لقي أبو بكر صاحبه حنظلة فسأله: كيف أنت؟",
 "at": 0.0,
-"secs": 6.002
+"secs": 4.56
 },
 {
 "kind": "line",
 "text": "Hanzala said: I'm a fake.",
 "sub": "قال حنظلة: نافق حنظلة.",
-"at": 6.002,
-"secs": 2.524
+"at": 4.56,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "Abu Bakr said: what are you saying?",
 "sub": "قال أبو بكر: سبحان الله! ما تقول؟",
-"at": 8.526,
-"secs": 3.393
+"at": 6.68,
+"secs": 3.07
 },
 {
 "kind": "line",
 "text": "Hanzala said: when we sit with the Prophet, peace be upon him,",
 "sub": "قال حنظلة: نكون عند النبي ﷺ",
-"at": 12.24,
-"secs": 5.567
+"at": 10.07,
+"secs": 4.26
 },
 {
 "kind": "line",
 "text": "it is as if we can see Paradise and the Fire.",
 "sub": "حتى كأنّا نرى الجنة والنار رأي عين.",
-"at": 17.807,
-"secs": 2.68
+"at": 14.33,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "Then we go home, to our wives, our children, our work.",
 "sub": "فإذا خرجنا انشغلنا بالأزواج والأولاد والأعمال،",
-"at": 20.487,
-"secs": 4.08
+"at": 17.11,
+"secs": 4.34
 },
 {
 "kind": "line",
 "text": "And we forget so much.",
 "sub": "فنسينا كثيرًا.",
-"at": 24.567,
-"secs": 2.1
+"at": 21.45,
+"secs": 2.01
 },
 {
 "kind": "line",
 "text": "You may know that feeling. A few weeks ago, in Ramadan, you cried in a prayer.",
 "sub": "ربما تعرف هذا الشعور. قبل أسابيع، في رمضان، بكيتَ في الصلاة.",
-"at": 26.987,
-"secs": 7.307
+"at": 23.78,
+"secs": 5.36
 },
 {
 "kind": "line",
 "text": "Now your prayer mat is folded in the cupboard.",
 "sub": "والآن سجّادتك مطويّة في الخزانة.",
-"at": 34.293,
-"secs": 4.263
+"at": 29.14,
+"secs": 3.18
 },
 {
 "kind": "line",
 "text": "Abu Bakr was the Prophet's closest friend.",
 "sub": "كان أبو بكر أقرب أصحاب النبي ﷺ.",
-"at": 38.877,
-"secs": 3.393
+"at": 32.64,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "And Abu Bakr said: by God, it happens to me, too.",
 "sub": "وقال أبو بكر: والله إنا لنلقى مثل هذا.",
-"at": 42.27,
-"secs": 5.133
+"at": 35.42,
+"secs": 4.54
 },
 {
 "kind": "line",
 "text": "So Abu Bakr and Hanzala went to ask the Prophet, together.",
 "sub": "فانطلق أبو بكر وحنظلة معًا يسألان النبي ﷺ.",
-"at": 47.403,
-"secs": 5.133
+"at": 39.96,
+"secs": 4.07
 },
 {
 "kind": "line",
 "text": "The Prophet told Hanzala: if you always stayed",
 "sub": "قال النبي ﷺ لحنظلة: لو تدومون",
-"at": 52.855,
-"secs": 3.828
+"at": 44.35,
+"secs": 3.0
 },
 {
 "kind": "line",
 "text": "the way you are when you sit with me,",
 "sub": "على ما تكونون عندي،",
-"at": 56.683,
-"secs": 1.94
+"at": 47.35,
+"secs": 2.02
 },
 {
 "kind": "line",
 "text": "angels would shake your hands in the street.",
 "sub": "لصافحتكم الملائكة في طرقكم.",
-"at": 58.623,
-"secs": 2.16
+"at": 49.37,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "But there is a time for this, and a time for home.",
 "sub": "ولكن ساعة وساعة.",
-"at": 60.783,
-"secs": 2.74
+"at": 51.57,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "The Prophet said it three times.",
 "sub": "قالها النبي ﷺ ثلاث مرّات.",
-"at": 63.523,
-"secs": 2.959
+"at": 54.35,
+"secs": 2.28
 },
 {
 "kind": "line",
 "text": "So your Ramadan was real.",
 "sub": "فرمضانك كان حقيقيًّا.",
-"at": 66.802,
+"at": 56.95,
 "secs": 1.92
 },
 {
 "kind": "line",
 "text": "Now keep one thread of it.",
 "sub": "فاحتفظ منه الآن بخيط واحد.",
-"at": 68.722,
+"at": 58.87,
 "secs": 2.06
 },
 {
 "kind": "line",
 "text": "One page on the bus. One coin on Fridays.",
 "sub": "صفحة في الحافلة، أو درهمًا كل جمعة.",
-"at": 71.102,
+"at": 61.25,
 "secs": 3.18
 },
 {
 "kind": "line",
 "text": "Something so small",
 "sub": "شيئًا صغيرًا جدًّا",
-"at": 74.282,
+"at": 64.43,
 "secs": 1.28
 },
 {
 "kind": "line",
 "text": "that you can do it on your worst day.",
 "sub": "تقدر عليه في أسوأ أيامك.",
-"at": 75.562,
+"at": 65.71,
 "secs": 2.64
 },
 {
 "kind": "line",
 "text": "Nobody ever made cloth in one night.",
 "sub": "فلا أحد نسج ثوبًا في ليلة واحدة.",
-"at": 78.522,
+"at": 68.67,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "It is made of small threads",
 "sub": "إنما هو خيوط صغيرة",
-"at": 81.042,
+"at": 71.19,
 "secs": 1.42
 },
 {
 "kind": "line",
 "text": "that nobody pulled out.",
 "sub": "لم ينقضها أحد.",
-"at": 82.462,
+"at": 72.61,
 "secs": 2.04
 }
 ]

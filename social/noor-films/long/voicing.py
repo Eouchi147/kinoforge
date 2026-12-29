@@ -13,7 +13,8 @@ def beats(f):  # one reading each; where the Arabic speaker comes in, the narrat
         elif b: B.append(b); b = []
     return B + ([b] if b else [])
 norm = lambda s: re.findall(r"[a-z0-9']+", s.lower().replace('makkah', 'mecca').replace('madinah', 'medina').replace('’', "'"))
-def take(f, v, i, d): p = f'{d}/{f}-{i:0{2 if film.SHORT(f) else 3}d}__{v}'; return p + '.mp3', json.load(open(p + '.json'))
+def take(f, v, i, d):
+    p = f'{d}/{f}-f{i:02d}__{v}'; p = p if os.path.exists(p + '.json') else f'{d}/{f}-{i:0{2 if film.SHORT(f) else 3}d}__{v}'; return p + '.mp3', json.load(open(p + '.json'))  # the shorts' takes are named -f00
 if __name__ == '__main__':
     what, f, v = sys.argv[1:4]; B = beats(f); Y = film.said(f); who = lambda b: 'weston' if b[0] in Y else v
     if what == 'job': T = {f'{f}-{i:03d}': {'text': ' '.join(b).replace('Makkah', 'Mecca').replace('Madinah', 'Medina'), 'lang': 'en'} for i, b in enumerate(B)}; json.dump({'texts': T, 'voices': {v: {'narrator': v}}, 'do': [[v, k] for k in T]}, open(sys.argv[4], 'w'), indent=1); print(len(T), 'readings')
@@ -32,6 +33,7 @@ if __name__ == '__main__':
         os.makedirs(f'{H}/voice', exist_ok=True); json.dump(R, open(f'{H}/voice/{f}.json', 'w'), indent=0, ensure_ascii=False); print(len(R), 'lines', round(sum(map(sum, R.values())) / 60, 1), 'min of voice; to check:', *bad, sep='\n')
     elif what == 'mix':
         F = json.load(open(f'{H}/{f}.film.json')); L = [w for w in F['words'] if w['kind'] == 'line']; q = 0; m = []; REC = json.load(open(f'{H}/recite.json')); rec = []
+        R = json.load(open(f'{H}/voice/{f}.json')); late = [w['text'] for w in L if w['text'] not in R]; assert not late, (f, 'these lines still stand on guessed times: run voicing.py time, then film.py plan, before drawing', late[:3])
         for i, b in enumerate(B): assert L[q]['text'] == b[0], (L[q], b[0]); m += [f'{f}-f{i:02d}__{who(b)}', str(round(L[q]['at'] * 1000))]; q += len(b)
         for w in F['words']:
             if w['kind'] == 'verse':

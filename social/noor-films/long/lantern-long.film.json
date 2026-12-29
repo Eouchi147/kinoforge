@@ -1,7 +1,7 @@
 {
 "film": "lantern-long",
 "fps": 24,
-"frames": 1633,
+"frames": 1538,
 "fade": 10,
 "shots": [
 {
@@ -90,28 +90,28 @@
 "pos": 130,
 "ink": "cream",
 "first": 607,
-"frames": 165
+"frames": 147
 },
 {
 "line": "The people",
 "set": "felt:468",
 "scene": "felt",
 "shot": 468,
-"at": 31.95782608695652,
+"at": 31.2,
 "pos": 130,
 "ink": "cream",
-"first": 762,
-"frames": 133
+"first": 744,
+"frames": 113
 },
 {
 "line": "So one man peeked. Just a little.",
 "set": "felt:469",
 "scene": "felt",
 "shot": 469,
-"at": 37.06652173913043,
+"at": 35.5,
 "pos": 130,
 "ink": "cream",
-"first": 885,
+"first": 847,
 "frames": 68
 },
 {
@@ -119,54 +119,54 @@
 "set": "felt:470",
 "scene": "felt",
 "shot": 470,
-"at": 39.48652173913043,
+"at": 37.92,
 "pos": 130,
 "ink": "cream",
-"first": 943,
-"frames": 105
+"first": 905,
+"frames": 106
 },
 {
 "line": "Afterwards the",
 "set": "felt:471",
 "scene": "felt",
 "shot": 471,
-"at": 43.46652173913043,
+"at": 41.9,
 "pos": 130,
 "ink": "cream",
-"first": 1038,
-"frames": 113
+"first": 1001,
+"frames": 95
 },
 {
 "line": "No, said",
 "set": "felt:472",
 "scene": "felt",
 "shot": 472,
-"at": 47.7295652173913,
+"at": 45.46,
 "pos": 130,
 "ink": "cream",
-"first": 1141,
-"frames": 170
+"first": 1086,
+"frames": 132
 },
 {
 "line": "Not until he was finished.",
 "set": "felt:473",
 "scene": "felt",
 "shot": 473,
-"at": 54.42217391304347,
+"at": 50.54,
 "pos": 130,
 "ink": "cream",
-"first": 1301,
-"frames": 67
+"first": 1208,
+"frames": 65
 },
 {
 "line": "A whole mosque waited for one small boy.",
 "set": "felt:474",
 "scene": "felt",
 "shot": 474,
-"at": 56.79217391304347,
+"at": 52.839999999999996,
 "pos": 130,
 "ink": "cream",
-"first": 1358,
+"first": 1263,
 "frames": 79
 },
 {
@@ -174,10 +174,10 @@
 "set": "felt:475",
 "scene": "felt",
 "shot": 475,
-"at": 59.65217391304347,
+"at": 55.699999999999996,
 "pos": 130,
 "ink": "ink",
-"first": 1427,
+"first": 1332,
 "frames": 67
 },
 {
@@ -185,10 +185,10 @@
 "set": "felt:476",
 "scene": "felt",
 "shot": 476,
-"at": 62.05217391304347,
+"at": 58.099999999999994,
 "pos": 130,
 "ink": "ink",
-"first": 1484,
+"first": 1389,
 "frames": 149
 }
 ],
@@ -268,104 +268,104 @@
 "text": "The Prophet put the boy down, and the prayer began.",
 "sub": "وضع النبي ﷺ الصغير، وبدأت الصلاة.",
 "at": 25.49,
-"secs": 4.698
+"secs": 3.86
 },
 {
 "kind": "line",
 "text": "Foreheads on the ground.",
 "sub": "ثم سجدوا جميعًا.",
-"at": 30.188,
-"secs": 1.45
+"at": 29.35,
+"secs": 1.53
 },
 {
 "kind": "line",
 "text": "The people waited. And they waited.",
 "sub": "انتظر الناس، وانتظروا،",
-"at": 31.958,
-"secs": 2.959
+"at": 31.2,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "And they waited!",
 "sub": "وانتظروا!",
-"at": 34.917,
-"secs": 1.83
+"at": 33.68,
+"secs": 1.5
 },
 {
 "kind": "line",
 "text": "So one man peeked. Just a little.",
 "sub": "فرفع رجل رأسه. قليلًا فقط.",
-"at": 37.067,
+"at": 35.5,
 "secs": 2.42
 },
 {
 "kind": "line",
 "text": "And there was the boy,",
 "sub": "فإذا الصبيّ",
-"at": 39.487,
+"at": 37.92,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "sitting on the Prophet's back!",
 "sub": "على ظهر النبي ﷺ!",
-"at": 41.027,
+"at": 39.46,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "Afterwards the people said: we thought something had happened!",
 "sub": "وبعد الصلاة قال الناس: ظننّا أن شيئًا قد حدث!",
-"at": 43.467,
-"secs": 4.263
+"at": 41.9,
+"secs": 3.56
 },
 {
 "kind": "line",
 "text": "No, said the Prophet. My boy was riding on my back.",
 "sub": "قال النبي ﷺ: لم يكن، ولكنّ ابني ارتحلني،",
-"at": 47.73,
-"secs": 5.133
+"at": 45.46,
+"secs": 3.44
 },
 {
 "kind": "line",
 "text": "I did not want to hurry him.",
 "sub": "فكرهتُ أن أُعجّله،",
-"at": 52.862,
-"secs": 1.56
+"at": 48.9,
+"secs": 1.64
 },
 {
 "kind": "line",
 "text": "Not until he was finished.",
 "sub": "حتى يقضي حاجته.",
-"at": 54.422,
-"secs": 2.05
+"at": 50.54,
+"secs": 1.98
 },
 {
 "kind": "line",
 "text": "A whole mosque waited for one small boy.",
 "sub": "مسجد كامل انتظر صبيًّا صغيرًا واحدًا.",
-"at": 56.792,
+"at": 52.84,
 "secs": 2.86
 },
 {
 "kind": "line",
 "text": "And Daddy? Daddy waited too.",
 "sub": "وأبي؟ أبي انتظر أيضًا.",
-"at": 59.652,
+"at": 55.7,
 "secs": 2.4
 },
 {
 "kind": "line",
 "text": "And now, it is his turn.",
 "sub": "والآن، جاء دوره.",
-"at": 62.052,
+"at": 58.1,
 "secs": 1.76
 },
 {
 "kind": "line",
 "text": "Hug the mountain.",
 "sub": "عانق الجبل.",
-"at": 63.812,
+"at": 59.86,
 "secs": 1.43
 }
 ]

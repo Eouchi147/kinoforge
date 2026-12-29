@@ -1,7 +1,7 @@
 {
 "film": "real-mother",
 "fps": 24,
-"frames": 2336,
+"frames": 1918,
 "fade": 10,
 "shots": [
 {
@@ -12,126 +12,126 @@
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 219
+"frames": 160
 },
 {
 "line": "It comes",
 "set": "phone",
 "scene": "ways",
 "shot": 2203,
-"at": 8.912173913043478,
+"at": 6.44,
 "pos": 230,
-"first": 209,
-"frames": 158
+"first": 150,
+"frames": 112
 },
 {
 "line": "When your",
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 15.090434782608694,
+"at": 10.69,
 "pos": 230,
-"first": 357,
-"frames": 162
+"first": 252,
+"frames": 131
 },
 {
 "line": "And tonight you",
 "set": "chair",
 "scene": "ways",
 "shot": 2206,
-"at": 21.408260869565215,
+"at": 15.77,
 "pos": 230,
-"first": 509,
-"frames": 133
+"first": 373,
+"frames": 76
 },
 {
 "line": "Now her light",
 "set": "lines",
 "scene": "ways",
 "shot": 2200,
-"at": 26.54086956521739,
+"at": 18.509999999999998,
 "pos": 230,
-"first": 632,
-"frames": 95
+"first": 439,
+"frames": 102
 },
 {
 "line": "A man came",
 "set": "bag",
 "scene": "ways",
 "shot": 2204,
-"at": 30.080869565217387,
+"at": 22.349999999999998,
 "pos": 230,
-"first": 717,
-"frames": 210
+"first": 531,
+"frames": 153
 },
 {
 "line": "The man said:",
 "set": "road",
 "scene": "r_palms",
 "shot": 10,
-"at": 38.42826086956521,
+"at": 28.29,
 "pos": 230,
-"first": 917,
-"frames": 102
+"first": 674,
+"frames": 69
 },
 {
 "line": "and I left",
 "set": "sandals",
 "scene": "ways",
 "shot": 821,
-"at": 42.25652173913043,
+"at": 30.73,
 "pos": 230,
-"first": 1009,
-"frames": 79
+"first": 733,
+"frames": 70
 },
 {
 "line": "You might expect:",
 "set": "street",
 "scene": "r_town",
 "shot": 6,
-"at": 45.13652173913043,
+"at": 33.25,
 "pos": 230,
-"first": 1078,
-"frames": 101
+"first": 793,
+"frames": 96
 },
 {
 "line": "The Prophet",
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 48.89652173913043,
+"at": 36.85,
 "pos": 230,
-"first": 1169,
-"frames": 180
+"first": 879,
+"frames": 146
 },
 {
 "line": "So saying sorry",
 "set": "tray",
 "scene": "ways",
 "shot": 2201,
-"at": 56.01478260869565,
+"at": 42.49,
 "pos": 230,
-"first": 1339,
-"frames": 266
+"first": 1015,
+"frames": 205
 },
 {
 "line": "And show her",
 "set": "open",
 "scene": "ways",
 "shot": 2202,
-"at": 66.64739130434782,
+"at": 50.61000000000001,
 "pos": 230,
-"first": 1595,
-"frames": 84
+"first": 1210,
+"frames": 83
 },
 {
 "line": "The Qur'an even",
 "set": "lamp",
 "scene": "house",
 "shot": 6,
-"at": 69.74739130434781,
+"at": 53.650000000000006,
 "pos": 230,
-"first": 1669,
+"first": 1283,
 "frames": 95
 },
 {
@@ -139,9 +139,9 @@
 "set": "lit",
 "scene": "r_rooms",
 "shot": 3,
-"at": 73.2873913043478,
+"at": 57.190000000000005,
 "pos": 230,
-"first": 1754,
+"first": 1368,
 "frames": 428
 },
 {
@@ -149,10 +149,10 @@
 "set": "box",
 "scene": "ways",
 "shot": 2205,
-"at": 90.7173913043478,
+"at": 74.62,
 "pos": 230,
-"first": 2172,
-"frames": 164
+"first": 1786,
+"frames": 132
 }
 ],
 "words": [
@@ -161,153 +161,153 @@
 "text": "There is a sound God asked you never to make to your parents.",
 "sub": "هناك صوت نهاك الله أن تقوله لوالديك.",
 "at": 0.0,
-"secs": 6.002
+"secs": 3.58
 },
 {
 "kind": "line",
 "text": "It is hardly a word. Uff.",
 "sub": "يكاد لا يكون كلمة: أفّ.",
-"at": 6.002,
-"secs": 2.59
+"at": 3.58,
+"secs": 2.54
 },
 {
 "kind": "line",
 "text": "It comes out when your mother asks again",
 "sub": "يخرج حين تسألك أمّك مرّة أخرى",
-"at": 8.912,
-"secs": 3.828
+"at": 6.44,
+"secs": 1.92
 },
 {
 "kind": "line",
 "text": "how this phone works.",
 "sub": "كيف يعمل هذا الهاتف.",
-"at": 12.74,
-"secs": 2.03
+"at": 8.36,
+"secs": 2.01
 },
 {
 "kind": "line",
 "text": "When your parents grow old beside you, says the Qur'an,",
 "sub": "إذا بلغ والداك الكبر عندك، يقول القرآن،",
-"at": 15.09,
-"secs": 4.698
+"at": 10.69,
+"secs": 3.24
 },
 {
 "kind": "line",
 "text": "don't even say uff to them.",
 "sub": "فلا تقل لهما أفّ.",
-"at": 19.788,
-"secs": 1.62
+"at": 13.93,
+"secs": 1.84
 },
 {
 "kind": "line",
 "text": "And tonight you said much more than that to your mother.",
 "sub": "وقد قلتَ الليلة لأمّك أكثر من ذلك بكثير.",
-"at": 21.408,
-"secs": 5.133
+"at": 15.77,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "Now her light is on. And so is yours.",
 "sub": "والآن نورها مضاء، ونورك أيضًا.",
-"at": 26.541,
-"secs": 3.22
+"at": 18.51,
+"secs": 3.52
 },
 {
 "kind": "line",
 "text": "A man came to the Prophet, peace be upon him.",
 "sub": "جاء رجل إلى النبي ﷺ.",
-"at": 30.081,
-"secs": 2.78
+"at": 22.35,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "The man was ready to give up his home for his faith.",
 "sub": "كان الرجل مستعدًّا أن يترك وطنه من أجل دينه.",
-"at": 32.861,
-"secs": 5.567
+"at": 25.45,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "The man said: I have come to you,",
 "sub": "قال الرجل: جئتك،",
-"at": 38.428,
-"secs": 3.828
+"at": 28.29,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "and I left my parents crying.",
 "sub": "ولقد تركتُ أبويّ يبكيان.",
-"at": 42.257,
-"secs": 2.56
+"at": 30.73,
+"secs": 2.2
 },
 {
 "kind": "line",
 "text": "You might expect: well done. What a sacrifice.",
 "sub": "قد تتوقّع أن يقال له: أحسنت، يا لها من تضحية.",
-"at": 45.137,
-"secs": 3.76
+"at": 33.25,
+"secs": 3.6
 },
 {
 "kind": "line",
 "text": "The Prophet told him: go back to them.",
 "sub": "قال له النبي ﷺ: ارجع إليهما،",
-"at": 48.897,
-"secs": 3.828
+"at": 36.85,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "And make them laugh,",
 "sub": "فأضحكهما",
-"at": 52.725,
-"secs": 0.8
+"at": 38.89,
+"secs": 1.1
 },
 {
 "kind": "line",
 "text": "the way you made them cry.",
 "sub": "كما أبكيتهما.",
-"at": 53.525,
-"secs": 2.17
+"at": 39.99,
+"secs": 2.18
 },
 {
 "kind": "line",
 "text": "So saying sorry to your mother is only half of it.",
 "sub": "فالاعتذار لأمّك نصف الأمر فقط.",
-"at": 56.015,
-"secs": 5.133
+"at": 42.49,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "Knock on her door. Say: I was wrong.",
 "sub": "اطرق بابها وقل: أخطأتُ.",
-"at": 61.147,
-"secs": 2.92
+"at": 45.17,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "Then find the old joke that only you two know.",
 "sub": "ثم ابحث عن مزحة قديمة لا يعرفها غيركما.",
-"at": 64.067,
-"secs": 2.58
+"at": 48.01,
+"secs": 2.6
 },
 {
 "kind": "line",
 "text": "And show her the phone again. Slowly.",
 "sub": "وأرِها الهاتف مرة أخرى. ببطء.",
-"at": 66.647,
-"secs": 2.78
+"at": 50.61,
+"secs": 2.72
 },
 {
 "kind": "line",
 "text": "The Qur'an even gives you the words to say for her.",
 "sub": "وقد علّمك القرآن ما تدعو به لها.",
-"at": 69.747,
+"at": 53.65,
 "secs": 3.22
 },
 {
 "kind": "verse",
 "text": "@verse 17:24",
 "sub": "17:24",
-"at": 73.287,
+"at": 57.19,
 "secs": 17.11,
 "starts": [
 1.4
@@ -317,15 +317,15 @@
 "kind": "line",
 "text": "Your mother was patient with you",
 "sub": "لقد صبرت أمّك عليك",
-"at": 90.717,
-"secs": 2.959
+"at": 74.62,
+"secs": 1.52
 },
 {
 "kind": "line",
 "text": "before you could even say her name.",
 "sub": "قبل أن تعرف كيف تناديها.",
-"at": 93.676,
-"secs": 2.15
+"at": 76.14,
+"secs": 2.27
 }
 ]
 }

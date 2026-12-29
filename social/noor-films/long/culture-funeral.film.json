@@ -1,7 +1,7 @@
 {
 "film": "culture-funeral",
 "fps": 24,
-"frames": 1817,
+"frames": 1589,
 "fade": 10,
 "shots": [
 {
@@ -12,36 +12,36 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 76
+"frames": 54
 },
 {
 "line": "And tonight",
 "set": "cook",
 "scene": "custom",
 "shot": 33,
-"at": 2.958695652173913,
+"at": 2.04,
 "pos": 330,
-"first": 66,
-"frames": 83
+"first": 44,
+"frames": 92
 },
 {
 "line": "Because what",
 "set": "tent",
 "scene": "custom",
 "shot": 38,
-"at": 5.998695652173913,
+"at": 5.4399999999999995,
 "pos": 330,
-"first": 139,
-"frames": 67
+"first": 126,
+"frames": 69
 },
 {
 "line": "That is not Islam",
 "set": "cook",
 "scene": "custom",
 "shot": 36,
-"at": 8.368695652173912,
+"at": 7.9,
 "pos": 330,
-"first": 196,
+"first": 185,
 "frames": 99
 },
 {
@@ -49,9 +49,9 @@
 "set": "cook",
 "scene": "custom",
 "shot": 34,
-"at": 12.078695652173913,
+"at": 11.610000000000001,
 "pos": 330,
-"first": 285,
+"first": 274,
 "frames": 73
 },
 {
@@ -59,9 +59,9 @@
 "set": "cook",
 "scene": "custom",
 "shot": 35,
-"at": 14.698695652173914,
+"at": 14.23,
 "pos": 330,
-"first": 348,
+"first": 337,
 "frames": 58
 },
 {
@@ -69,9 +69,9 @@
 "set": "bill",
 "scene": "custom",
 "shot": 37,
-"at": 16.698695652173914,
+"at": 16.23,
 "pos": 330,
-"first": 396,
+"first": 385,
 "frames": 81
 },
 {
@@ -79,69 +79,69 @@
 "set": "news",
 "scene": "r_land",
 "shot": 14,
-"at": 19.658695652173915,
+"at": 19.19,
 "pos": 330,
-"first": 467,
-"frames": 103
+"first": 456,
+"frames": 95
 },
 {
 "line": "His cousin",
 "set": "plain",
 "scene": "desert",
 "shot": 0,
-"at": 23.558695652173913,
+"at": 22.770000000000003,
 "pos": 330,
-"first": 560,
-"frames": 102
+"first": 541,
+"frames": 77
 },
 {
 "line": "The Prophet",
 "set": "desert:1",
 "scene": "desert",
 "shot": 1,
-"at": 27.38695652173913,
+"at": 25.53,
 "pos": 330,
-"first": 652,
-"frames": 141
+"first": 608,
+"frames": 123
 },
 {
 "line": "What did",
 "set": "street",
 "scene": "r_palms",
 "shot": 8,
-"at": 32.8395652173913,
+"at": 30.23,
 "pos": 330,
-"first": 783,
-"frames": 163
+"first": 721,
+"frames": 108
 },
 {
 "line": "make food",
 "set": "hearth",
 "scene": "custom",
 "shot": 40,
-"at": 39.19173913043478,
+"at": 34.35,
 "pos": 330,
-"first": 936,
-"frames": 91
+"first": 819,
+"frames": 70
 },
 {
 "line": "Something has come",
 "set": "hearth",
 "scene": "custom",
 "shot": 41,
-"at": 42.58521739130435,
+"at": 36.83,
 "pos": 330,
-"first": 1017,
-"frames": 93
+"first": 879,
+"frames": 97
 },
 {
 "line": "So the family",
 "set": "tent",
 "scene": "custom",
 "shot": 39,
-"at": 46.025217391304345,
+"at": 40.46,
 "pos": 330,
-"first": 1100,
+"first": 966,
 "frames": 60
 },
 {
@@ -149,9 +149,9 @@
 "set": "step",
 "scene": "custom",
 "shot": 42,
-"at": 48.125217391304346,
+"at": 42.56,
 "pos": 330,
-"first": 1150,
+"first": 1016,
 "frames": 72
 },
 {
@@ -159,59 +159,59 @@
 "set": "rain",
 "scene": "custom",
 "shot": 44,
-"at": 50.705217391304345,
+"at": 45.14,
 "pos": 330,
-"first": 1212,
-"frames": 91
+"first": 1078,
+"frames": 67
 },
 {
 "line": "When the",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 54.09869565217391,
+"at": 47.5,
 "pos": 330,
-"first": 1293,
-"frames": 154
+"first": 1135,
+"frames": 125
 },
 {
 "line": "The Prophet",
 "set": "water",
 "scene": "custom",
 "shot": 45,
-"at": 60.10086956521739,
+"at": 52.28,
 "pos": 330,
-"first": 1437,
-"frames": 134
+"first": 1250,
+"frames": 100
 },
 {
 "line": "and we only say",
 "set": "night",
 "scene": "above",
 "shot": 3,
-"at": 65.23347826086956,
+"at": 56.04,
 "pos": 760,
-"first": 1561,
-"frames": 91
+"first": 1340,
+"frames": 83
 },
 {
 "line": "So the next time",
 "set": "phone",
 "scene": "custom",
 "shot": 46,
-"at": 68.63347826086955,
+"at": 59.1,
 "pos": 330,
-"first": 1642,
-"frames": 76
+"first": 1413,
+"frames": 77
 },
 {
 "line": "don't ask",
 "set": "phone",
 "scene": "custom",
 "shot": 47,
-"at": 71.39347826086956,
+"at": 61.86,
 "pos": 330,
-"first": 1708,
+"first": 1480,
 "frames": 47
 },
 {
@@ -219,9 +219,9 @@
 "set": "step",
 "scene": "custom",
 "shot": 43,
-"at": 72.93347826086956,
+"at": 63.4,
 "pos": 330,
-"first": 1745,
+"first": 1517,
 "frames": 72
 }
 ],
@@ -231,160 +231,160 @@
 "text": "A woman's father died this morning.",
 "sub": "امرأة مات أبوها هذا الصباح.",
 "at": 0.0,
-"secs": 2.959
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "And tonight, she is cooking for two hundred people.",
 "sub": "والليلة، تطبخ لمئتي شخص.",
-"at": 2.959,
-"secs": 3.04
+"at": 2.04,
+"secs": 3.4
 },
 {
 "kind": "line",
 "text": "Because what will people say?",
 "sub": "وإلا، فماذا سيقول الناس؟",
-"at": 5.999,
-"secs": 2.05
+"at": 5.44,
+"secs": 2.14
 },
 {
 "kind": "line",
 "text": "That is not Islam. It is the opposite.",
 "sub": "هذا ليس من الإسلام، بل عكسه.",
-"at": 8.369,
+"at": 7.9,
 "secs": 3.39
 },
 {
 "kind": "line",
 "text": "Culture says: food on the third day,",
 "sub": "العادات تقول: طعام في اليوم الثالث،",
-"at": 12.079,
+"at": 11.61,
 "secs": 2.62
 },
 {
 "kind": "line",
 "text": "and the seventh, and the fortieth.",
 "sub": "وفي السابع، وفي الأربعين.",
-"at": 14.699,
+"at": 14.23,
 "secs": 2.0
 },
 {
 "kind": "line",
 "text": "Some families borrow money to do it.",
 "sub": "وبعض العائلات تستدين من أجله.",
-"at": 16.699,
+"at": 16.23,
 "secs": 2.64
 },
 {
 "kind": "line",
 "text": "One day, news came to the Prophet, peace be upon him.",
 "sub": "وصل يومًا خبر إلى النبي ﷺ.",
-"at": 19.659,
-"secs": 3.9
+"at": 19.19,
+"secs": 3.58
 },
 {
 "kind": "line",
 "text": "His cousin Jafar had been killed far away.",
 "sub": "قُتل ابن عمّه جعفر في أرض بعيدة.",
-"at": 23.559,
-"secs": 3.828
+"at": 22.77,
+"secs": 2.76
 },
 {
 "kind": "line",
 "text": "The Prophet loved Jafar. Jafar was a father of small children.",
 "sub": "كان النبي ﷺ يحبّ جعفرًا، وكان جعفر أبًا لأطفال صغار.",
-"at": 27.387,
-"secs": 5.133
+"at": 25.53,
+"secs": 4.38
 },
 {
 "kind": "line",
 "text": "What did the Prophet order?",
 "sub": "فبماذا أمر النبي ﷺ؟",
-"at": 32.84,
-"secs": 2.524
+"at": 30.23,
+"secs": 1.7
 },
 {
 "kind": "line",
 "text": "The Prophet turned to the others and said:",
 "sub": "التفت النبي ﷺ إلى الناس وقال:",
-"at": 35.363,
-"secs": 3.828
+"at": 31.93,
+"secs": 2.42
 },
 {
 "kind": "line",
 "text": "make food for the family of Jafar.",
 "sub": "اصنعوا لآل جعفر طعامًا،",
-"at": 39.192,
-"secs": 3.393
+"at": 34.35,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "Something has come to them that fills their hearts.",
 "sub": "فإنه قد أتاهم أمر شغلهم.",
-"at": 42.585,
-"secs": 3.12
+"at": 36.83,
+"secs": 3.31
 },
 {
 "kind": "line",
 "text": "So the family does not feed the street.",
 "sub": "فليس على الأسرة أن تطعم الحيّ.",
-"at": 46.025,
+"at": 40.46,
 "secs": 2.1
 },
 {
 "kind": "line",
 "text": "The street feeds the family.",
 "sub": "بل الحيّ يطعم الأسرة.",
-"at": 48.125,
+"at": 42.56,
 "secs": 2.26
 },
 {
 "kind": "line",
 "text": "And the family is allowed to cry.",
 "sub": "ويحقّ للأهل أن يبكوا.",
-"at": 50.705,
-"secs": 3.393
+"at": 45.14,
+"secs": 2.36
 },
 {
 "kind": "line",
 "text": "When the Prophet's own little son Ibrahim died, his eyes filled with tears.",
 "sub": "ولمّا مات إبراهيم، ابن النبي ﷺ الصغير، دمعت عيناه.",
-"at": 54.099,
-"secs": 6.002
+"at": 47.5,
+"secs": 4.78
 },
 {
 "kind": "line",
 "text": "The Prophet said: the eye cries, and the heart is sad,",
 "sub": "قال النبي ﷺ: إن العين تدمع، والقلب يحزن،",
-"at": 60.101,
-"secs": 5.133
+"at": 52.28,
+"secs": 3.76
 },
 {
 "kind": "line",
 "text": "and we only say what pleases our Lord.",
 "sub": "ولا نقول إلا ما يرضي ربنا.",
-"at": 65.233,
-"secs": 3.08
+"at": 56.04,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "So the next time someone you know loses someone,",
 "sub": "فإذا فقد أحد تعرفه عزيزًا،",
-"at": 68.633,
+"at": 59.1,
 "secs": 2.76
 },
 {
 "kind": "line",
 "text": "don't ask when the food is.",
 "sub": "فلا تسأل عن موعد الطعام.",
-"at": 71.393,
+"at": 61.86,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "Bring it.",
 "sub": "بل أحضره.",
-"at": 72.933,
+"at": 63.4,
 "secs": 1.29
 }
 ]

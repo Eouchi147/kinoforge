@@ -1,7 +1,7 @@
 {
 "film": "real-anger",
 "fps": 24,
-"frames": 1924,
+"frames": 1684,
 "fade": 10,
 "shots": [
 {
@@ -52,66 +52,66 @@
 "at": 9.5,
 "pos": 230,
 "first": 223,
-"frames": 81
+"frames": 70
 },
 {
 "line": "The Prophet",
 "set": "gas",
 "scene": "life",
 "shot": 33,
-"at": 12.458695652173914,
+"at": 12.0,
 "pos": 230,
-"first": 294,
-"frames": 141
+"first": 283,
+"frames": 118
 },
 {
 "line": "The man",
 "set": "sing",
 "scene": "life",
 "shot": 34,
-"at": 17.91130434782609,
+"at": 16.5,
 "pos": 230,
-"first": 425,
-"frames": 60
+"first": 391,
+"frames": 47
 },
 {
 "line": "Do not get",
 "set": "lid",
 "scene": "life",
 "shot": 35,
-"at": 20.000434782608696,
+"at": 18.06,
 "pos": 230,
-"first": 475,
-"frames": 47
+"first": 428,
+"frames": 46
 },
 {
 "line": "And again",
 "set": "spout",
 "scene": "life",
 "shot": 36,
-"at": 21.540434782608695,
+"at": 19.54,
 "pos": 230,
-"first": 512,
-"frames": 35
+"first": 464,
+"frames": 32
 },
 {
 "line": "Do not get",
 "set": "boil",
 "scene": "life",
 "shot": 37,
-"at": 22.580434782608695,
+"at": 20.46,
 "pos": 230,
-"first": 537,
-"frames": 64
+"first": 486,
+"frames": 67
 },
 {
 "line": "Nice idea",
 "set": "brim",
 "scene": "life",
 "shot": 38,
-"at": 24.820434782608693,
+"at": 22.84,
 "pos": 230,
-"first": 591,
+"first": 543,
 "frames": 61
 },
 {
@@ -119,59 +119,59 @@
 "set": "heart",
 "scene": "life",
 "shot": 39,
-"at": 26.940434782608694,
+"at": 24.96,
 "pos": 230,
-"first": 642,
-"frames": 71
+"first": 594,
+"frames": 72
 },
 {
 "line": "The Prophet",
 "set": "yard",
 "scene": "omens",
 "shot": 2,
-"at": 29.520434782608696,
+"at": 27.54,
 "pos": 230,
-"first": 703,
-"frames": 113
+"first": 656,
+"frames": 68
 },
 {
 "line": "He gave us",
 "set": "stand",
 "scene": "life",
 "shot": 40,
-"at": 33.783478260869565,
+"at": 29.96,
 "pos": 230,
-"first": 806,
-"frames": 89
+"first": 714,
+"frames": 86
 },
 {
 "line": "If you are",
 "set": "sit",
 "scene": "life",
 "shot": 41,
-"at": 37.09347826086957,
+"at": 33.12,
 "pos": 230,
-"first": 885,
-"frames": 71
+"first": 790,
+"frames": 70
 },
 {
 "line": "If it is",
 "set": "lie",
 "scene": "life",
 "shot": 42,
-"at": 39.61347826086957,
+"at": 35.64,
 "pos": 230,
-"first": 946,
-"frames": 64
+"first": 850,
+"frames": 65
 },
 {
 "line": "Try to shout",
 "set": "back2",
 "scene": "life",
 "shot": 43,
-"at": 41.89347826086957,
+"at": 37.92,
 "pos": 230,
-"first": 1000,
+"first": 905,
 "frames": 69
 },
 {
@@ -179,9 +179,9 @@
 "set": "under",
 "scene": "life",
 "shot": 44,
-"at": 44.35347826086957,
+"at": 40.38,
 "pos": 230,
-"first": 1059,
+"first": 964,
 "frames": 64
 },
 {
@@ -189,9 +189,9 @@
 "set": "tap",
 "scene": "d_today",
 "shot": 0,
-"at": 46.58347826086957,
+"at": 42.61,
 "pos": 230,
-"first": 1113,
+"first": 1018,
 "frames": 84
 },
 {
@@ -199,79 +199,79 @@
 "set": "flame",
 "scene": "life",
 "shot": 45,
-"at": 49.66347826086957,
+"at": 45.69,
 "pos": 230,
-"first": 1187,
-"frames": 61
+"first": 1092,
+"frames": 60
 },
 {
 "line": "And it is",
 "set": "off",
 "scene": "life",
 "shot": 46,
-"at": 51.783478260869565,
+"at": 47.809999999999995,
 "pos": 230,
-"first": 1238,
-"frames": 72
+"first": 1142,
+"frames": 73
 },
 {
 "line": "Then the",
 "set": "aside",
 "scene": "life",
 "shot": 48,
-"at": 54.393478260869564,
+"at": 50.419999999999995,
 "pos": 230,
-"first": 1300,
-"frames": 92
+"first": 1205,
+"frames": 74
 },
 {
 "line": "The strong",
 "set": "thrown",
 "scene": "life",
 "shot": 47,
-"at": 57.78695652173913,
+"at": 53.08,
 "pos": 230,
-"first": 1382,
-"frames": 133
+"first": 1269,
+"frames": 76
 },
 {
 "line": "The strong",
 "set": "holds",
 "scene": "life",
 "shot": 49,
-"at": 62.9195652173913,
+"at": 55.82,
 "pos": 230,
-"first": 1505,
-"frames": 112
+"first": 1335,
+"frames": 60
 },
 {
 "line": "when he is",
 "set": "rests",
 "scene": "life",
 "shot": 50,
-"at": 67.18260869565218,
+"at": 57.92,
 "pos": 230,
-"first": 1607,
-"frames": 67
+"first": 1385,
+"frames": 69
 },
 {
 "line": "So the next",
 "set": "chair",
 "scene": "life",
 "shot": 51,
-"at": 69.54260869565218,
+"at": 60.36,
 "pos": 230,
-"first": 1664,
-"frames": 123
+"first": 1444,
+"frames": 105
 },
 {
 "line": "And if you",
 "set": "mended",
 "scene": "life",
 "shot": 52,
-"at": 74.2404347826087,
+"at": 64.32,
 "pos": 230,
-"first": 1777,
+"first": 1539,
 "frames": 74
 },
 {
@@ -279,10 +279,10 @@
 "set": "two",
 "scene": "life",
 "shot": 53,
-"at": 76.92043478260871,
+"at": 67.0,
 "pos": 230,
-"first": 1841,
-"frames": 83
+"first": 1603,
+"frames": 81
 }
 ],
 "words": [
@@ -319,168 +319,168 @@
 "text": "The man said: give me advice.",
 "sub": "قال الرجل: أوصني.",
 "at": 9.5,
-"secs": 2.959
+"secs": 2.5
 },
 {
 "kind": "line",
 "text": "The Prophet gave him one short line. Do not get angry.",
 "sub": "فأوصاه النبي ﷺ بجملة قصيرة: لا تغضب.",
-"at": 12.459,
-"secs": 5.133
+"at": 12.0,
+"secs": 4.18
 },
 {
 "kind": "line",
 "text": "The man asked again.",
 "sub": "فأعاد الرجل السؤال،",
-"at": 17.911,
-"secs": 2.089
+"at": 16.5,
+"secs": 1.56
 },
 {
 "kind": "line",
 "text": "Do not get angry.",
 "sub": "لا تغضب.",
-"at": 20.0,
-"secs": 1.54
+"at": 18.06,
+"secs": 1.48
 },
 {
 "kind": "line",
 "text": "And again.",
 "sub": "ثم أعاده.",
-"at": 21.54,
-"secs": 1.04
+"at": 19.54,
+"secs": 0.92
 },
 {
 "kind": "line",
 "text": "Do not get angry.",
 "sub": "لا تغضب.",
-"at": 22.58,
-"secs": 1.92
+"at": 20.46,
+"secs": 2.06
 },
 {
 "kind": "line",
 "text": "Nice idea. But how?",
 "sub": "كلام جميل. لكن كيف؟",
-"at": 24.82,
+"at": 22.84,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "Your heart is already racing.",
 "sub": "وقلبك قد بدأ يخفق بقوة.",
-"at": 26.94,
+"at": 24.96,
 "secs": 2.26
 },
 {
 "kind": "line",
 "text": "The Prophet did not only say what to do.",
 "sub": "لم يقل النبي ﷺ ماذا نفعل فقط،",
-"at": 29.52,
-"secs": 4.263
+"at": 27.54,
+"secs": 2.42
 },
 {
 "kind": "line",
 "text": "He gave us steps. For the body.",
 "sub": "بل أعطانا خطوات للجسد.",
-"at": 33.783,
-"secs": 2.99
+"at": 29.96,
+"secs": 2.84
 },
 {
 "kind": "line",
 "text": "If you are standing, sit down.",
 "sub": "إن كنت قائمًا فاجلس.",
-"at": 37.093,
+"at": 33.12,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "If it is still there, lie down.",
 "sub": "فإن بقي الغضب فاضطجع.",
-"at": 39.613,
+"at": 35.64,
 "secs": 2.28
 },
 {
 "kind": "line",
 "text": "Try to shout at someone while lying on the floor.",
 "sub": "جرّب أن تصرخ في أحد وأنت مستلقٍ على الأرض.",
-"at": 41.893,
+"at": 37.92,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "It is very difficult.",
 "sub": "الأمر صعب جدًّا.",
-"at": 44.353,
+"at": 40.38,
 "secs": 1.91
 },
 {
 "kind": "line",
 "text": "And say: I ask God to protect me from Satan.",
 "sub": "وقل: أعوذ بالله من الشيطان.",
-"at": 46.583,
+"at": 42.61,
 "secs": 3.08
 },
 {
 "kind": "line",
 "text": "Because someone enjoys this fight.",
 "sub": "لأن هناك من يستمتع بهذا الشجار.",
-"at": 49.663,
+"at": 45.69,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "And it is not you.",
 "sub": "وليس أنت.",
-"at": 51.783,
+"at": 47.81,
 "secs": 2.29
 },
 {
 "kind": "line",
 "text": "Then the Prophet changed what strong means.",
 "sub": "ثم غيّر النبي ﷺ معنى القوّة.",
-"at": 54.393,
-"secs": 3.393
+"at": 50.42,
+"secs": 2.66
 },
 {
 "kind": "line",
 "text": "The strong man is not the one who throws people down.",
 "sub": "ليس الشديد بالصُّرَعة،",
-"at": 57.787,
-"secs": 5.133
+"at": 53.08,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "The strong man is the one who holds himself,",
 "sub": "إنما الشديد الذي يملك نفسه",
-"at": 62.92,
-"secs": 4.263
+"at": 55.82,
+"secs": 2.1
 },
 {
 "kind": "line",
 "text": "when he is angry.",
 "sub": "عند الغضب.",
-"at": 67.183,
-"secs": 2.04
+"at": 57.92,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "So the next time your anger rises, don't speak. Sit.",
 "sub": "فإذا ثار غضبك في المرّة القادمة، فلا تتكلّم، واجلس.",
-"at": 69.543,
-"secs": 4.698
+"at": 60.36,
+"secs": 3.96
 },
 {
 "kind": "line",
 "text": "And if you already said it, go and say sorry.",
 "sub": "وإن كنت قد قلتها، فاذهب واعتذر.",
-"at": 74.24,
+"at": 64.32,
 "secs": 2.68
 },
 {
 "kind": "line",
 "text": "That is strong too.",
 "sub": "فتلك قوة أيضًا.",
-"at": 76.92,
-"secs": 1.75
+"at": 67.0,
+"secs": 1.68
 }
 ]
 }
