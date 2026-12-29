@@ -41,7 +41,23 @@ def words(k=3):
     q = [round(END * i / k) for i in range(k + 1)]; [os.remove(W + 'words/' + f) for f in os.listdir(W + 'words')]
     with Pool(k) as p: list(p.map(lambda i: subprocess.run(['node', H + '/words.mjs', W + 'plan.json', W + 'words', str(q[i]), str(q[i + 1]), f'w{i}'], check=True), range(k)))
     D = {}; [D.update(json.load(open(f'{W}words/w{i}.json'))) for i in range(k)]; json.dump(D, open(W + 'words.json', 'w'))
+_dis = None
+def between(a, b, t):
+    """the picture between two frames: both are moved along the way everything goes, then mixed"""
+    global _dis
+    if t < .02 or t > .98: return a if t < .5 else b
+    _dis = _dis or cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST); h = (SX // 3, SY // 3); g = [cv2.cvtColor(cv2.resize(z, h, interpolation=cv2.INTER_AREA), cv2.COLOR_RGB2GRAY) for z in (a, b)]; f = cv2.resize(_dis.calc(*g, None), (SX, SY)) * 3.; X, Y = np.meshgrid(np.arange(SX, dtype=np.float32), np.arange(SY, dtype=np.float32))
+    p = cv2.remap(a, X - f[..., 0] * t, Y - f[..., 1] * t, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); q = cv2.remap(b, X + f[..., 0] * (1 - t), Y + f[..., 1] * (1 - t), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); return cv2.addWeighted(p, 1 - t, q, t, 0)
 def frames(x, first, n):
+    """n frames of a drawn picture from its frame <first>; one that is a little too short for its words runs that much slower (never more than a fifth)"""
+    r = x['have'] / (x['n'] + 6)
+    if not .8 <= r < 1 or x['have'] >= x['n'] or x.get('as_is'): yield from _frames(x, first, n); return
+    at = first * r; k = int(at); src = _frames({**x, 'as_is': 1}, k, x['have'] - k + 2); a = next(src); b = next(src)
+    for i in range(n):
+        at = (first + i) * r
+        while int(at) > k: a, b, k = b, next(src, b), k + 1
+        yield between(a, b, at - k)
+def _frames(x, first, n):
     """n frames of a drawn picture from its frame <first>; the last one stays if it is too short"""
     f = f"{C}{PRE}_{x['scene']}.mp4"; last = np.full((SY, SX, 3), 40, np.uint8); k = 0
     g = f"{W}still/{x['scene']}-{x['shot']}.jpg"; last = grade(cv2.resize(cv2.imread(g)[..., ::-1], (SX, SY))) if not os.path.exists(f) and os.path.exists(g) else last  # a single picture stands in while the scene is still being drawn

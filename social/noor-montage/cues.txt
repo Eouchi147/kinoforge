@@ -6,7 +6,7 @@ charity voices 0 0:not tick 2:dinner cup 7:give colour 8:never click
 date strings 2 2:milk drip 4:not tick 6:wait colour
 floor voices 5 2:king tick 4:ditch air 5:servant page
 friday strings 5 0:caravan+.7 air 1:then page 4:small tick
-hand voices 3 0:running swirl 1:boy cup 3:cleaning drip 4:write click
+hand voices 3 0:ran swirl 1:dish cup 3:cleaning drip 4:Write click
 imam strings 1 1:priests+.35 page 4:cloth+.2 click 6:front colour
 interest voices 2 1:pull air 2:both+.4 drip 3:wait tick 5:all~2+.2 page
 islam strings 3 0:peace songbird 1:submission page 3:own click 6:muslim flutter

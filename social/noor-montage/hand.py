@@ -2,7 +2,7 @@
 from paperprops import *
 begin('hand')
 # 1. a small hand all over the plate
-scene('TEAL'); P(dish(400, 1), 540, 1060, d=.0, lift=2.6); draw([(540 + 270 * math.cos(.0 + u * 2.3) * (1 - u / 13), 1050 + 210 * math.sin(u * 3.1) * (1 - u / 16)) for u in np.linspace(0, 8, 90)], 'ran-.5', 3.2, 'CLAY', 20); dust(26, 540, 1290, 900, 300, ('#C99A3A', '#A8743E', '#E9D9A8'), 'ran', r=(7, 13), seed=3, step=.09); head('named|A boy named', 'umar|Umar', size=(130, 230)); head('hand|His hand ran', 'over|all over', 'plate|the plate.', size=(130, 150, 150), cols=('WHITE', 'GOLD', 'CLAY'))
+scene('TEAL'); P(dish(400, 1), 540, 1060, d=.0, lift=2.6); draw([(540 + (70 + 24 * u) * math.cos(u * 2.1), 1050 + (54 + 19 * u) * math.sin(u * 2.1)) for u in np.linspace(0, 8, 90)], 'ran-.5', 3.2, 'CLAY', 20); dust(26, 540, 1290, 900, 300, ('#C99A3A', '#A8743E', '#E9D9A8'), 'ran', r=(7, 13), seed=3, step=.09); head('named|A boy named', 'umar|Umar', size=(130, 230)); head('hand|His hand ran', 'over|all over', 'plate|the plate.', size=(130, 150, 150), cols=('WHITE', 'GOLD', 'CLAY'))
 # 2. one dish
 scene('#C9A25E'); P(torn(1010, 860, hx('#8E3B3A'), 1., 9), 540, 1250, d=-.05); P(dish(270), 540, 1200, d=.0, lift=2.4); P(jug(.62), 900, 1010, d=.0, lift=2); P(big(loaf(), .5), 230, 1010, d=.0, r=-12, lift=1.8); P(big(loaf(), .42), 860, 1500, d=.0, r=16, lift=1.8); P(cup(.5), 230, 1480, d=.0, lift=1.8)
 head('Umar lived', "prophet's|in the Prophet's", 'house|house.', size=(150, 118, 170)); pbuh(880, 700, "prophet's", .62); head('His father', 'died|had died.', size=(140, 180), cols=('WHITE', 'OLIVE')); head('one|One dish.', size=(200,), cols=('WHITE', 'GOLD'))
