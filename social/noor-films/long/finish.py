@@ -4,18 +4,32 @@ import glob, json, math, os, subprocess, sys
 import numpy as np, cv2
 H = os.path.dirname(os.path.abspath(__file__)); f, pd, wd, out = sys.argv[1:5]; w, h = map(int, sys.argv[5:7]); F = json.load(open(f'{H}/{f}.film.json')); FPS = F['fps']; a0, b0 = [round(float(x) * FPS) for x in sys.argv[7:9]] or (0, F['frames']); FADE = F.get('fade', 24); W = json.load(open(f'{wd}/words.json')) if wd != '-' else []; S = F['shots']; LAMP = {'house', 'inside', 'lamps', 'scroll', 'hands'}
 sm = lambda x: (lambda x: x * x * (3 - 2 * x))(min(1., max(0., x)))
-class Shot:
-    def __init__(s, i): s.i, s.p, s.q, s.at = i, None, sorted(glob.glob(f'{pd}/{i:03d}-*.mkv')), S[i]['first']; s.last = None
-    def get(s, n):  # frames are asked for in order
-        if not S[s.i]['scene']: return np.zeros((h, w, 3), np.uint8)
-        while s.at <= n:
+_dis = None
+def between(a, b, t):  # the picture between two frames: both are moved along the way everything goes, then mixed
+    global _dis
+    if t < .02 or t > .98: return a if t < .5 else b
+    _dis = _dis or cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST); g = [cv2.cvtColor(cv2.resize(z, (w // 3, h // 3), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY) for z in (a, b)]; f = cv2.resize(_dis.calc(*g, None), (w, h)) * 3.; X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+    p = cv2.remap(a, X - f[..., 0] * t, Y - f[..., 1] * t, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); q = cv2.remap(b, X + f[..., 0] * (1 - t), Y + f[..., 1] * (1 - t), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); return cv2.addWeighted(p, 1 - t, q, t, 0)
+class Shot:  # a shot whose pieces are a little shorter than its words (never more than a tenth) runs that much slower
+    def __init__(s, i):
+        s.i, s.p, s.q, s.k, s.a, s.b = i, None, sorted(glob.glob(f'{pd}/{i:03d}-*.mkv')), -1, None, None; s.r = 1
+        if S[i]['scene']:
+            have = sum(sum(not l.startswith('#') for l in subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', p, '-map', '0:v', '-c', 'copy', '-f', 'framecrc', '-'], capture_output=True, text=True, check=True).stdout.splitlines()) for p in s.q); need = S[i]['frames']
+            assert have >= need * .9 and have > 1, ('missing pictures', i, S[i]['line'], need - have)
+            if have < need - 2: s.r = have / need; print('slower', i, have, 'of', need, flush=True)
+    def read(s):
+        while True:
             if s.p is None:
-                if not s.q: break
+                if not s.q: return s.b
                 s.p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', '-i', s.q.pop(0), '-vf', f'scale={w}:{h}:in_color_matrix=bt709', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
             r = s.p.stdout.read(w * h * 3)
-            if len(r) < w * h * 3: s.p.wait(); s.p = None; continue
-            s.last = r; s.at += 1
-        assert s.last is not None and s.at > n - 2, ('missing pictures', s.i, S[s.i]['line'], n - s.at); return np.frombuffer(s.last, np.uint8).reshape(h, w, 3)
+            if len(r) == w * h * 3: return np.frombuffer(r, np.uint8).reshape(h, w, 3)
+            s.p.wait(); s.p = None
+    def get(s, n):  # frames are asked for in order
+        if not S[s.i]['scene']: return np.zeros((h, w, 3), np.uint8)
+        x = (n - S[s.i]['first']) * s.r; k = int(x)
+        while s.k < k + (s.r < 1): s.a, s.b, s.k = s.b, s.read(), s.k + 1
+        return s.b if s.r == 1 else between(s.a, s.b, x - k)
     def end(s):
         if s.p: s.p.stdout.close(); s.p.kill(); s.p.wait()
 _w, _sh = {}, {}; _deep = .70 * np.exp(-((np.linspace(-1, 1, w // 8)[None] / 2.1) ** 2 + (np.linspace(-1, 1, h // 8)[:, None] / 1.9) ** 2)).astype(np.float32)

@@ -9,7 +9,7 @@ const SKYL = (t, o = {}) => LAND_(t, { s: 317, hor: 900, sk: 'day', far: 'rock',
 const SHOTS = [
   S(0, 0, (t, u) => { TWO(t, { sk: 'storm', key: 'tw0' }); mood('storm', [], .5); tag(540, 400, 'Destroy them?', MK, at(t, wd(0, 'destroy') - .1, wd(0, 'destroy') + .3), 80) }, [1.02, 540, 820, 1.14, 540, 850]),
   S(0, 1, (t, u) => { TWO(t); plate(...PR, at(u, .1, .5), { y: 290 }); tag(540, 500, 'No', PR[1], at(t, wd(0, 'no') - .1, wd(0, 'no') + .3), 104) }, [1.08, 540, 830, 1.02, 540, 820], { soft: .4 }),
-  S(1, 0, (t, u) => { MADINAH(t, { s: 15 }); plate(...AI, at(t, wd(1, 'aisha') - .1, wd(1, 'aisha') + .3), { y: 290, sub: "the Prophet's \ufdfa wife" }) }, [1.02, 540, 830, 1.1, 540, 840], { soft: .4 }),
+  S(1, 0, (t, u) => { MADINAH(t, { s: 15 }); plate(...AI, at(t, wd(1, 'aishah') - .1, wd(1, 'aishah') + .3), { y: 290, sub: "the Prophet's \ufdfa wife" }) }, [1.02, 540, 830, 1.1, 540, 840], { soft: .4 }),
   S(1, 1, (t, u) => { MADINAH(t, { s: 21, sk: 'dusk' }); mood('dusk', [], .5); tag(540, 320, 'Your hardest day?', AI[1], at(t, wd(1, 'hardest') - .2, wd(1, 'hardest') + .2), 74) }, [1.06, 480, 840, 1.12, 600, 840], { lin: 1 }),
   S(2, 0, (t, u) => { MAKKAH(t, { s: 4 }); label('Makkah', 540, 1210); tag(540, 420, 'Years before', '#7A5A34', at(u, .2, .6), 66) }, [1.02, 540, 820, 1.12, 540, 850], { soft: .4 }),
   S(2, 1, (t, u) => { TAIF(t); label('the city of Taif', 540, 1010); tag(540, 440, 'The leader said no', MK, at(t, wd(2, 'refused') - .4, wd(2, 'refused')), 64) }, [1.04, 480, 840, 1.12, 600, 840], { lin: 1 }),
