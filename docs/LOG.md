@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 29 Dec 2026
+- 00:07 UTC, Voices of the night of Dec 29: job 36, 935 takes (The Story, The Cave, Real Life, Last Days, Faith or Culture, You Asked in the clear telling; four Arabic takes to choose from). Free, 0.
+
 ## 28 Dec 2026
 - 22:11 UTC, What Would You Do? looked at still by still (44 pictures): window bars of the clay houses are upright only (no crosses), the sun in the first mosque falls in stripes and not in a grid (seat), no empty bubble under the line about the angel (insult), three houses instead of one house with the bag (bag). seat is drawn again (its words did not change); the other two wait for their new words. Cost 0.
 - 22:02 UTC, Noor shorts: every picture under words about a prophet, an angel or a Companion in You Asked, Creations of Allah, The Names and Tonight's Juz looked at (about 410 stills). Corrected so that nothing stands for them: You Asked sin (one door), floor and start (one prayer rug), sheep, picture (empty golden frame), white (sun disc); Names alim (empty chair), awwal and hakam (one house with one door), aziz (saddles, sandals at a door), fattah (three camels, glowing gate), hadi (path of light), halim, haqq, jabbar (hands and knees under the Prophet's own words), khabir, qayyum (one camel that gets up), rahman (one lamp); Creations garden (curtain), jinn (empty chair), rain (a door that opens for him); Juz 12 and 13 (prison bars without crosses), 19 (crown), 20 (one rug). New helper madN in namekit.js: a street of Madinah with nobody in it. Farm: montage white, creations jinn and c-garden again for the changed seconds; the others are drawn after their new voices. Free.
