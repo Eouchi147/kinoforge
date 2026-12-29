@@ -1,57 +1,57 @@
 {
 "film": "real-child",
 "fps": 24,
-"frames": 2094,
+"frames": 2431,
 "fade": 10,
 "shots": [
 {
-"line": "You call him",
+"line": "You call",
 "set": "closes",
 "scene": "ways",
 "shot": 2210,
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 70
+"frames": 107
 },
 {
 "line": "And you stand",
 "set": "blue",
 "scene": "ways",
 "shot": 2211,
-"at": 2.72,
+"at": 4.26304347826087,
 "pos": 230,
-"first": 60,
+"first": 97,
 "frames": 124
 },
 {
-"line": "There was a",
+"line": "Long ago,",
 "set": "sea",
 "scene": "ways",
 "shot": 2220,
-"at": 7.46,
+"at": 9.00304347826087,
 "pos": 230,
-"first": 174,
-"frames": 125
+"first": 211,
+"frames": 197
 },
 {
-"line": "Even then he",
+"line": "The father",
 "set": "ramp",
 "scene": "ways",
 "shot": 2222,
-"at": 12.260000000000002,
+"at": 16.80521739130435,
 "pos": 230,
-"first": 289,
-"frames": 97
+"first": 398,
+"frames": 113
 },
 {
 "line": "And the son",
 "set": "wave",
 "scene": "ways",
 "shot": 2221,
-"at": 15.860000000000001,
+"at": 21.06826086956522,
 "pos": 230,
-"first": 376,
+"first": 501,
 "frames": 100
 },
 {
@@ -59,9 +59,9 @@
 "set": "shore",
 "scene": "life",
 "shot": 72,
-"at": 19.630000000000003,
+"at": 24.838260869565218,
 "pos": 230,
-"first": 466,
+"first": 591,
 "frames": 93
 },
 {
@@ -69,59 +69,59 @@
 "set": "light",
 "scene": "b_plain",
 "shot": 17,
-"at": 23.070000000000004,
+"at": 28.27826086956522,
 "pos": 230,
-"first": 549,
+"first": 674,
 "frames": 127
 },
 {
-"line": "And yours is",
+"line": "And your",
 "set": "roll",
 "scene": "ways",
 "shot": 2212,
-"at": 27.940000000000005,
+"at": 33.14826086956522,
 "pos": 230,
-"first": 666,
-"frames": 137
+"first": 791,
+"frames": 191
 },
 {
 "line": "The Qur'an says:",
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 33.260000000000005,
+"at": 40.690000000000005,
 "pos": 230,
-"first": 793,
-"frames": 133
+"first": 972,
+"frames": 132
 },
 {
 "line": "and be patient",
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 38.38,
+"at": 45.81,
 "pos": 230,
-"first": 916,
+"first": 1094,
 "frames": 89
 },
 {
-"line": "Abraham asked for",
+"line": "Prophet Abraham",
 "set": "stars",
 "scene": "desert",
 "shot": 1,
-"at": 41.650000000000006,
+"at": 49.080000000000005,
 "pos": 230,
-"first": 995,
-"frames": 137
+"first": 1173,
+"frames": 195
 },
 {
 "line": "@verse",
 "set": "sky",
 "scene": "r_land",
 "shot": 9,
-"at": 46.970000000000006,
+"at": 56.797826086956526,
 "pos": 230,
-"first": 1122,
+"first": 1358,
 "frames": 414
 },
 {
@@ -129,184 +129,184 @@
 "set": "under",
 "scene": "ways",
 "shot": 2211,
-"at": 63.800000000000004,
+"at": 73.62782608695652,
 "pos": 230,
-"first": 1526,
+"first": 1762,
 "frames": 52
 },
 {
-"line": "Pray where he",
+"line": "Pray where",
 "set": "mats",
 "scene": "ways",
 "shot": 2230,
-"at": 65.56,
+"at": 75.38782608695652,
 "pos": 230,
-"first": 1568,
-"frames": 152
+"first": 1804,
+"frames": 215
 },
 {
-"line": "Tomorrow, invite him",
+"line": "Tomorrow, invite",
 "set": "plates",
 "scene": "ways",
 "shot": 2213,
-"at": 71.46,
+"at": 83.93478260869566,
 "pos": 230,
-"first": 1710,
-"frames": 181
+"first": 2009,
+"frames": 178
 },
 {
-"line": "He may not",
+"line": "Your son",
 "set": "corner",
 "scene": "ways",
 "shot": 2231,
-"at": 78.56999999999998,
+"at": 90.90347826086956,
 "pos": 230,
-"first": 1881,
-"frames": 135
+"first": 2177,
+"frames": 177
 },
 {
 "line": "Your place is",
 "set": "mats2",
 "scene": "ways",
 "shot": 2230,
-"at": 83.80999999999997,
+"at": 97.87695652173913,
 "pos": 230,
-"first": 2006,
-"frames": 88
+"first": 2344,
+"frames": 87
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "You call him to pray. The door closes.",
-"sub": "تناديه إلى الصلاة، فيُغلق الباب.",
+"text": "You call your son to pray. His door closes.",
+"sub": "تنادي ابنك إلى الصلاة، فيغلق بابه.",
 "at": 0.0,
-"secs": 2.72
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "And you stand in the corridor and think:",
 "sub": "وتقف في الممرّ وتفكّر:",
-"at": 2.72,
+"at": 4.263,
 "secs": 2.3
 },
 {
 "kind": "line",
 "text": "where did I go wrong?",
 "sub": "أين أخطأتُ؟",
-"at": 5.02,
+"at": 6.563,
 "secs": 2.12
 },
 {
 "kind": "line",
-"text": "There was a father who called his son across the water.",
-"sub": "كان هناك أب ينادي ابنه من فوق الماء.",
-"at": 7.46,
-"secs": 3.0
+"text": "Long ago, a father in a boat called his son across the water.",
+"sub": "قديمًا نادى أب في سفينة ابنه عبر الماء.",
+"at": 9.003,
+"secs": 6.002
 },
 {
 "kind": "line",
 "text": "The waves were like mountains.",
 "sub": "وكان الموج كالجبال.",
-"at": 10.46,
+"at": 15.005,
 "secs": 1.8
 },
 {
 "kind": "line",
-"text": "Even then he said: my dear son, come with us.",
-"sub": "ومع ذلك قال: يا بُنيّ اركب معنا.",
-"at": 12.26,
-"secs": 3.6
+"text": "The father said: my dear son, come with us.",
+"sub": "قال الأب: يا بنيّ اركب معنا.",
+"at": 16.805,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "And the son said: no. I'll climb a mountain.",
 "sub": "فقال الابن: سآوي إلى جبل.",
-"at": 15.86,
+"at": 21.068,
 "secs": 3.45
 },
 {
 "kind": "line",
 "text": "That father was Noah.",
 "sub": "كان ذلك الأب نوحًا عليه السلام.",
-"at": 19.63,
+"at": 24.838,
 "secs": 1.8
 },
 {
 "kind": "line",
 "text": "A prophet of God.",
 "sub": "نبيّ الله.",
-"at": 21.43,
+"at": 26.638,
 "secs": 1.64
 },
 {
 "kind": "line",
 "text": "So when a child says no,",
 "sub": "فإذا قال الولد: لا،",
-"at": 23.07,
+"at": 28.278,
 "secs": 1.8
 },
 {
 "kind": "line",
 "text": "it does not prove that the parent failed.",
 "sub": "فليس هذا دليلًا على أن الأب فشل.",
-"at": 24.87,
+"at": 30.078,
 "secs": 2.75
 },
 {
 "kind": "line",
-"text": "And yours is not across the sea.",
+"text": "And your son is not across the sea.",
 "sub": "وابنك ليس وراء البحر.",
-"at": 27.94,
-"secs": 2.8
+"at": 33.148,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "He is only behind a door.",
-"sub": "إنه وراء باب فقط.",
-"at": 30.74,
-"secs": 2.2
+"text": "Your son is only behind a door.",
+"sub": "ابنك وراء باب فقط.",
+"at": 36.977,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "The Qur'an says: tell your family to pray.",
 "sub": "يقول القرآن: وأمر أهلك بالصلاة.",
-"at": 33.26,
+"at": 40.69,
 "secs": 3.5
 },
 {
 "kind": "line",
 "text": "And then come words for the parent:",
 "sub": "ثم تأتي كلمة للوالد نفسه:",
-"at": 36.76,
+"at": 44.19,
 "secs": 1.62
 },
 {
 "kind": "line",
 "text": "and be patient in it yourself.",
 "sub": "واصطبر عليها.",
-"at": 38.38,
+"at": 45.81,
 "secs": 2.95
 },
 {
 "kind": "line",
-"text": "Abraham asked for it in the same order.",
-"sub": "وهكذا دعا إبراهيم عليه السلام، بالترتيب نفسه.",
-"at": 41.65,
-"secs": 2.3
+"text": "Prophet Abraham asked God for prayer in the same order.",
+"sub": "وسأل إبراهيم عليه السلام ربّه الصلاة بالترتيب نفسه:",
+"at": 49.08,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "First me. Then my children.",
 "sub": "أنا أولًا، ثم ذرّيتي.",
-"at": 43.95,
+"at": 53.778,
 "secs": 2.7
 },
 {
 "kind": "verse",
 "text": "@verse 14:40",
 "sub": "14:40",
-"at": 46.97,
+"at": 56.798,
 "secs": 16.51,
 "starts": [
 1.4,
@@ -317,70 +317,70 @@
 "kind": "line",
 "text": "So don't shout through the door.",
 "sub": "فلا تصرخ من وراء الباب.",
-"at": 63.8,
+"at": 73.628,
 "secs": 1.76
 },
 {
 "kind": "line",
-"text": "Pray where he can see you.",
-"sub": "صلِّ حيث يراك.",
-"at": 65.56,
-"secs": 1.6
+"text": "Pray where your son can see you.",
+"sub": "صلِّ حيث يراك ابنك.",
+"at": 75.388,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "Put a second mat beside yours.",
 "sub": "وضع سجّادة ثانية بجانب سجّادتك.",
-"at": 67.16,
+"at": 78.781,
 "secs": 1.44
 },
 {
 "kind": "line",
-"text": "And say his name to God.",
-"sub": "واذكر اسمه لله.",
-"at": 68.6,
-"secs": 2.54
+"text": "And say your son's name to God.",
+"sub": "واذكر اسم ابنك في دعائك.",
+"at": 80.221,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "Tomorrow, invite him once. Kindly.",
-"sub": "وغدًا، ادعُه مرة واحدة، بلطف.",
-"at": 71.46,
-"secs": 3.1
+"text": "Tomorrow, invite your son once. Kindly.",
+"sub": "وغدًا ادعُه مرّة واحدة، بلطف.",
+"at": 83.935,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "Then ask about his day,",
 "sub": "ثم اسأله عن يومه،",
-"at": 74.56,
+"at": 86.893,
 "secs": 1.08
 },
 {
 "kind": "line",
 "text": "and listen to the whole answer.",
 "sub": "واسمع الجواب كله.",
-"at": 75.64,
+"at": 87.973,
 "secs": 2.61
 },
 {
 "kind": "line",
-"text": "He may not come this week.",
-"sub": "قد لا يأتي هذا الأسبوع.",
-"at": 78.57,
-"secs": 1.66
+"text": "Your son may not come this week.",
+"sub": "قد لا يأتي ابنك هذا الأسبوع.",
+"at": 90.903,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "But every night, that empty mat says the same thing.",
 "sub": "لكن تلك السجّادة الفارغة تقول كل ليلة:",
-"at": 80.23,
+"at": 94.297,
 "secs": 3.58
 },
 {
 "kind": "line",
 "text": "Your place is here.",
 "sub": "مكانك هنا.",
-"at": 83.81,
+"at": 97.877,
 "secs": 1.93
 }
 ]

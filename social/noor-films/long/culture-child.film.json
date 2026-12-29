@@ -1,27 +1,27 @@
 {
 "film": "culture-child",
 "fps": 24,
-"frames": 1291,
+"frames": 1718,
 "fade": 10,
 "shots": [
 {
-"line": "\"So? Any",
+"line": "A family",
 "set": "table",
 "scene": "ways",
 "shot": 1300,
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 49
+"frames": 128
 },
 {
 "line": "And the whole",
 "set": "plate",
 "scene": "ways",
 "shot": 1301,
-"at": 1.82,
+"at": 5.1326086956521735,
 "pos": 200,
-"first": 39,
+"first": 118,
 "frames": 60
 },
 {
@@ -29,19 +29,19 @@
 "set": "his",
 "scene": "ways",
 "shot": 1302,
-"at": 3.9000000000000004,
+"at": 7.2126086956521736,
 "pos": 240,
-"first": 89,
-"frames": 61
+"first": 168,
+"frames": 78
 },
 {
 "line": "But the cause",
 "set": "hall",
 "scene": "ways",
 "shot": 1310,
-"at": 6.0600000000000005,
+"at": 10.056521739130435,
 "pos": 240,
-"first": 140,
+"first": 236,
 "frames": 81
 },
 {
@@ -49,9 +49,9 @@
 "set": "files",
 "scene": "ways",
 "shot": 1311,
-"at": 9.02,
+"at": 13.016521739130436,
 "pos": 1240,
-"first": 211,
+"first": 307,
 "frames": 55
 },
 {
@@ -59,9 +59,9 @@
 "set": "end",
 "scene": "ways",
 "shot": 1312,
-"at": 10.879999999999999,
+"at": 14.876521739130435,
 "pos": 240,
-"first": 256,
+"first": 352,
 "frames": 85
 },
 {
@@ -69,39 +69,39 @@
 "set": "hill",
 "scene": "ways",
 "shot": 1320,
-"at": 14.02,
+"at": 18.016521739130436,
 "pos": 240,
-"first": 331,
+"first": 427,
 "frames": 70
 },
 {
-"line": "He gives girls",
+"line": "God gives",
 "set": "kite",
 "scene": "ways",
 "shot": 1321,
-"at": 16.52,
+"at": 20.516521739130436,
 "pos": 1240,
-"first": 391,
-"frames": 70
+"first": 487,
+"frames": 113
 },
 {
 "line": "To some He",
 "set": "both",
 "scene": "ways",
 "shot": 1323,
-"at": 19.02,
+"at": 24.779565217391305,
 "pos": 1240,
-"first": 451,
-"frames": 101
+"first": 590,
+"frames": 100
 },
 {
 "line": "Look for the",
 "set": "hill2",
 "scene": "ways",
 "shot": 1325,
-"at": 22.8,
+"at": 28.559565217391306,
 "pos": 240,
-"first": 542,
+"first": 680,
 "frames": 104
 },
 {
@@ -109,211 +109,211 @@
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 26.700000000000003,
+"at": 32.45956521739131,
 "pos": 240,
-"first": 636,
-"frames": 104
+"first": 774,
+"frames": 105
 },
 {
-"line": "He named his",
+"line": "The Prophet",
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 30.640000000000004,
+"at": 36.399565217391306,
 "pos": 330,
-"first": 730,
-"frames": 71
+"first": 869,
+"frames": 141
 },
 {
-"line": "One day she",
+"line": "One day",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 33.18000000000001,
+"at": 41.88217391304348,
 "pos": 1240,
-"first": 791,
-"frames": 100
+"first": 1000,
+"frames": 154
 },
 {
-"line": "Then take the",
+"line": "The Prophet",
 "set": "street",
 "scene": "r_palms",
 "shot": 8,
-"at": 36.92000000000001,
+"at": 47.88434782608696,
 "pos": 330,
-"first": 881,
-"frames": 101
+"first": 1144,
+"frames": 194
 },
 {
 "line": "And from then",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 40.720000000000006,
+"at": 55.54086956521739,
 "pos": 240,
-"first": 972,
-"frames": 103
+"first": 1328,
+"frames": 130
 },
 {
 "line": "See a doctor",
 "set": "later",
 "scene": "ways",
 "shot": 1303,
-"at": 44.580000000000005,
+"at": 60.55869565217392,
 "pos": 240,
-"first": 1065,
-"frames": 71
+"first": 1448,
+"frames": 72
 },
 {
 "line": "And you, at",
 "set": "tea",
 "scene": "ways",
 "shot": 1304,
-"at": 47.14000000000001,
+"at": 63.11869565217392,
 "pos": 1240,
-"first": 1126,
-"frames": 165
+"first": 1510,
+"frames": 208
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "\"So? Any news?\"",
-"sub": "\"ها؟ هل من جديد؟\"",
+"text": "A family dinner. Somebody asks the young wife: so? Any news?",
+"sub": "عشاء عائليّ. يسأل أحدهم الزوجة الشابّة: هل من جديد؟",
 "at": 0.0,
-"secs": 1.82
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "And the whole table looks at her belly.",
 "sub": "وتنظر المائدة كلّها إلى بطنها.",
-"at": 1.82,
+"at": 5.133,
 "secs": 2.08
 },
 {
 "kind": "line",
-"text": "Nobody looks at him.",
-"sub": "ولا ينظر أحد إليه هو.",
-"at": 3.9,
-"secs": 1.84
+"text": "Nobody looks at her husband.",
+"sub": "ولا أحد ينظر إلى زوجها.",
+"at": 7.213,
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "But the cause can be in the man, or in the woman,",
 "sub": "لكن السبب قد يكون في الرجل أو في المرأة،",
-"at": 6.06,
+"at": 10.057,
 "secs": 2.96
 },
 {
 "kind": "line",
 "text": "says the World Health Organization.",
 "sub": "كما تقول منظمة الصحة العالمية.",
-"at": 9.02,
+"at": 13.017,
 "secs": 1.86
 },
 {
 "kind": "line",
 "text": "And sometimes nobody finds one.",
 "sub": "وأحيانًا لا يُعرف سبب.",
-"at": 10.88,
+"at": 14.877,
 "secs": 2.82
 },
 {
 "kind": "line",
 "text": "Children are a gift, says the Qur'an.",
 "sub": "والقرآن يقول إن الأولاد هبة من الله.",
-"at": 14.02,
+"at": 18.017,
 "secs": 2.5
 },
 {
 "kind": "line",
-"text": "He gives girls to some, and boys to some.",
-"sub": "يهب لمن يشاء إناثًا، ويهب لمن يشاء الذكور.",
-"at": 16.52,
-"secs": 2.5
+"text": "God gives girls to some, and boys to some.",
+"sub": "يهب الله لمن يشاء إناثًا، ويهب لمن يشاء الذكور.",
+"at": 20.517,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "To some He gives both. And to some, no child.",
 "sub": "أو يزوّجهم ذكرانًا وإناثًا، ويجعل من يشاء عقيمًا.",
-"at": 19.02,
+"at": 24.78,
 "secs": 3.78
 },
 {
 "kind": "line",
 "text": "Look for the word fault in that verse. It is not there.",
 "sub": "ابحث عن كلمة ذنب في الآية. لن تجدها.",
-"at": 22.8,
+"at": 28.56,
 "secs": 3.58
 },
 {
 "kind": "line",
 "text": "Somebody asked the Prophet, peace be upon him: who do you love most?",
 "sub": "سُئل النبي ﷺ: أيّ الناس أحبّ إليك؟",
-"at": 26.7,
+"at": 32.46,
 "secs": 3.94
 },
 {
 "kind": "line",
-"text": "He named his wife.",
-"sub": "فسمّى زوجته.",
-"at": 30.64,
-"secs": 1.16
+"text": "The Prophet named his wife Aishah.",
+"sub": "فذكر النبي ﷺ زوجته عائشة.",
+"at": 36.4,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "She never had a child.",
-"sub": "ولم تُرزق بولد قطّ.",
-"at": 31.8,
-"secs": 1.38
+"text": "Aishah never had a child.",
+"sub": "ولم يكن لعائشة ولد قطّ.",
+"at": 39.358,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "One day she told him: all my friends are called mother of someone.",
-"sub": "وقالت له يومًا: كلّ صواحبي لهنّ كنى.",
-"at": 33.18,
-"secs": 3.74
+"text": "One day Aishah told him: all my friends are called mother of someone.",
+"sub": "قالت له عائشة يومًا: كلّ صواحبي لهنّ كُنى.",
+"at": 41.882,
+"secs": 6.002
 },
 {
 "kind": "line",
-"text": "Then take the name of your son, he said.",
-"sub": "قال: فاكتني بابنك عبد الله.",
-"at": 36.92,
-"secs": 2.32
+"text": "The Prophet said: then take the name of your son.",
+"sub": "قال النبي ﷺ: فاكتني بابنك،",
+"at": 47.884,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "He meant her sister's boy.",
-"sub": "يعني ابن أختها.",
-"at": 39.24,
-"secs": 1.48
+"text": "He meant Abdullah, her sister's boy.",
+"sub": "يعني عبد الله، ابن أختها.",
+"at": 52.582,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "And from then on, she was called Mother of Abdullah.",
-"sub": "فكانت تُكنّى بأمّ عبد الله.",
-"at": 40.72,
-"secs": 3.54
+"text": "And from then on, Aishah was called Mother of Abdullah.",
+"sub": "فكانت عائشة تُكنى أمّ عبد الله.",
+"at": 55.541,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "See a doctor together, and ask God together.",
 "sub": "اذهبا إلى الطبيب معًا، وادعوا الله معًا.",
-"at": 44.58,
+"at": 60.559,
 "secs": 2.56
 },
 {
 "kind": "line",
-"text": "And you, at the table, ask her a better question.",
-"sub": "وأنتم على المائدة، اسألوها سؤالًا أجمل.",
-"at": 47.14,
-"secs": 3.76
+"text": "And you, at the table, ask the young wife a better question.",
+"sub": "وأنت على المائدة، اسأل الزوجة سؤالًا أفضل:",
+"at": 63.119,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "How are you?",
 "sub": "كيف حالكِ أنتِ؟",
-"at": 50.9,
+"at": 68.686,
 "secs": 1.41
 }
 ]

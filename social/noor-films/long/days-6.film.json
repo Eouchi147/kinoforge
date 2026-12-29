@@ -1,7 +1,7 @@
 {
 "film": "days-6",
 "fps": 24,
-"frames": 1557,
+"frames": 1866,
 "fade": 10,
 "shots": [
 {
@@ -12,66 +12,66 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 64
+"frames": 128
 },
 {
 "line": "Noah did",
 "set": "sea",
 "scene": "r_shore",
 "shot": 4,
-"at": 2.455,
+"at": 5.1326086956521735,
 "pos": 330,
-"first": 54,
+"first": 118,
 "frames": 62
 },
 {
-"line": "And the last Prophet",
+"line": "And Muhammad,",
 "set": "night",
 "scene": "r_palms",
 "shot": 12,
-"at": 4.611000000000001,
+"at": 7.288608695652174,
 "pos": 330,
-"first": 106,
-"frames": 108
+"first": 170,
+"frames": 141
 },
 {
 "line": "A man who lies",
 "set": "mirage",
 "scene": "omens",
 "shot": 39,
-"at": 8.718,
+"at": 12.741217391304348,
 "pos": 330,
-"first": 204,
-"frames": 150
+"first": 301,
+"frames": 167
 },
 {
 "line": "People are hungry",
 "set": "bread",
 "scene": "b_things",
 "shot": 20,
-"at": 14.558000000000002,
+"at": 19.295130434782607,
 "pos": 330,
-"first": 344,
-"frames": 68
+"first": 458,
+"frames": 102
 },
 {
 "line": "The land is dry",
 "set": "rain",
 "scene": "b_plain",
 "shot": 9,
-"at": 16.971,
+"at": 23.123391304347823,
 "pos": 330,
-"first": 402,
-"frames": 81
+"first": 550,
+"frames": 80
 },
 {
 "line": "And then he says",
 "set": "loud",
 "scene": "omens",
 "shot": 19,
-"at": 19.901,
+"at": 26.053391304347823,
 "pos": 330,
-"first": 473,
+"first": 620,
 "frames": 100
 },
 {
@@ -79,49 +79,49 @@
 "set": "steps",
 "scene": "b_caravan",
 "shot": 4,
-"at": 23.653,
+"at": 29.805391304347822,
 "pos": 330,
-"first": 563,
-"frames": 71
+"first": 710,
+"frames": 72
 },
 {
 "line": "Because they are",
 "set": "pot",
 "scene": "r_rooms",
 "shot": 7,
-"at": 26.212,
+"at": 32.36439130434782,
 "pos": 1180,
-"first": 624,
+"first": 772,
 "frames": 96
 },
 {
-"line": "He carries a garden",
+"line": "The deceiver",
 "set": "pool",
 "scene": "omens",
 "shot": 43,
-"at": 29.807,
+"at": 35.95939130434782,
 "pos": 330,
-"first": 710,
-"frames": 70
+"first": 858,
+"frames": 102
 },
 {
 "line": "But his fire",
 "set": "fire",
 "scene": "omens",
 "shot": 36,
-"at": 32.303,
+"at": 39.78765217391304,
 "pos": 330,
-"first": 770,
-"frames": 64
+"first": 950,
+"frames": 63
 },
 {
 "line": "And his garden",
 "set": "garden",
 "scene": "omens",
 "shot": 37,
-"at": 34.522,
+"at": 42.00665217391304,
 "pos": 330,
-"first": 824,
+"first": 1003,
 "frames": 63
 },
 {
@@ -129,266 +129,266 @@
 "set": "over",
 "scene": "omens",
 "shot": 38,
-"at": 36.741,
+"at": 44.22565217391304,
 "pos": 330,
-"first": 877,
-"frames": 94
+"first": 1056,
+"frames": 95
 },
 {
 "line": "So how do you see",
 "set": "page",
 "scene": "d_today",
 "shot": 1,
-"at": 40.262,
+"at": 47.74665217391304,
 "pos": 330,
-"first": 961,
-"frames": 104
+"first": 1141,
+"frames": 154
 },
 {
 "line": "that a child",
 "set": "custom:29",
 "scene": "custom",
 "shot": 29,
-"at": 44.182,
+"at": 53.75191304347826,
 "pos": 330,
-"first": 1055,
+"first": 1285,
 "frames": 65
 },
 {
-"line": "This man has one",
+"line": "The deceiver",
 "set": "pieces",
 "scene": "omens",
 "shot": 44,
-"at": 46.468,
+"at": 56.03791304347826,
 "pos": 330,
-"first": 1110,
-"frames": 65
+"first": 1340,
+"frames": 81
 },
 {
 "line": "And your Lord",
 "set": "stars",
 "scene": "above",
 "shot": 1,
-"at": 48.755,
+"at": 58.99660869565218,
 "pos": 330,
-"first": 1165,
+"first": 1411,
 "frames": 87
 },
 {
-"line": "He cannot even",
+"line": "The deceiver",
 "set": "jar",
 "scene": "omens",
 "shot": 40,
-"at": 51.963,
+"at": 62.204608695652176,
 "pos": 330,
-"first": 1242,
-"frames": 71
+"first": 1488,
+"frames": 102
 },
 {
 "line": "How can he be",
 "set": "hills",
 "scene": "above",
 "shot": 3,
-"at": 54.501,
+"at": 66.0328695652174,
 "pos": 330,
-"first": 1303,
+"first": 1580,
 "frames": 82
 },
 {
-"line": "He stays for forty",
+"line": "The deceiver",
 "set": "forty",
 "scene": "omens",
 "shot": 41,
-"at": 57.5,
+"at": 69.03186956521739,
 "pos": 330,
-"first": 1375,
-"frames": 49
+"first": 1652,
+"frames": 81
 },
 {
 "line": "And one young man",
 "set": "gate",
 "scene": "r_land",
 "shot": 6,
-"at": 59.117,
+"at": 71.9905652173913,
 "pos": 330,
-"first": 1414,
+"first": 1723,
 "frames": 143
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Every prophet warned his people about him.",
-"sub": "ما من نبيّ إلا حذّر قومه منه.",
+"text": "Every prophet warned his people about one man: the great deceiver.",
+"sub": "كلّ نبيّ حذّر قومه من رجل واحد: الدجّال.",
 "at": 0.0,
-"secs": 2.455
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "Noah did. Moses did.",
 "sub": "حذّر منه نوح وموسى عليهما السلام.",
-"at": 2.455,
+"at": 5.133,
 "secs": 2.156
 },
 {
 "kind": "line",
-"text": "And the last Prophet spoke of him again and again.",
-"sub": "وأكثر خاتم الأنبياء ﷺ من ذكره.",
-"at": 4.611,
-"secs": 3.787
+"text": "And Muhammad, the last Prophet, spoke of him again and again.",
+"sub": "ومحمد ﷺ، آخر الأنبياء، ذكره مرّة بعد مرّة.",
+"at": 7.289,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "A man who lies better than anyone has ever lied.",
 "sub": "رجل يكذب كما لم يكذب أحد من قبل.",
-"at": 8.718,
+"at": 12.741,
 "secs": 3.71
 },
 {
 "kind": "line",
-"text": "The great deceiver.",
-"sub": "الدجّال.",
-"at": 12.428,
-"secs": 1.81
+"text": "He is called the Dajjal.",
+"sub": "اسمه الدجّال.",
+"at": 16.451,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "People are hungry. He comes with bread.",
-"sub": "الناس جياع، فيأتي ومعه الخبز.",
-"at": 14.558,
-"secs": 2.413
+"text": "People are hungry. The deceiver comes with bread.",
+"sub": "الناس جياع، فيأتيهم الدجّال بالخبز.",
+"at": 19.295,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "The land is dry. He speaks, and it rains.",
 "sub": "والأرض يابسة، فيأمر السماء فتمطر.",
-"at": 16.971,
+"at": 23.123,
 "secs": 2.93
 },
 {
 "kind": "line",
 "text": "And then he says: I am your lord.",
 "sub": "ثم يقول: أنا ربّكم.",
-"at": 19.901,
+"at": 26.053,
 "secs": 3.432
 },
 {
 "kind": "line",
 "text": "Many will follow him.",
 "sub": "سيتبعه كثيرون.",
-"at": 23.653,
+"at": 29.805,
 "secs": 1.157
 },
 {
 "kind": "line",
 "text": "Not because they are stupid.",
 "sub": "ليس لأنهم أغبياء.",
-"at": 24.81,
+"at": 30.962,
 "secs": 1.402
 },
 {
 "kind": "line",
 "text": "Because they are hungry, and he has bread.",
 "sub": "بل لأنهم جياع، ومعه خبز.",
-"at": 26.212,
+"at": 32.364,
 "secs": 3.275
 },
 {
 "kind": "line",
-"text": "He carries a garden and a fire.",
-"sub": "ومعه جنّة ونار.",
-"at": 29.807,
-"secs": 2.496
+"text": "The deceiver carries a garden and a fire.",
+"sub": "مع الدجّال جنّة ونار.",
+"at": 35.959,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "But his fire is cool water.",
 "sub": "لكن ناره ماء بارد.",
-"at": 32.303,
+"at": 39.788,
 "secs": 2.219
 },
 {
 "kind": "line",
 "text": "And his garden is the fire.",
 "sub": "وجنّته نار.",
-"at": 34.522,
+"at": 42.007,
 "secs": 2.219
 },
 {
 "kind": "line",
 "text": "With him, everything is the wrong way round.",
 "sub": "كل شيء معه معكوس.",
-"at": 36.741,
+"at": 44.226,
 "secs": 3.201
 },
 {
 "kind": "line",
-"text": "So how do you see through him?",
-"sub": "فكيف تكشفه؟",
-"at": 40.262,
-"secs": 1.743
+"text": "So how do you see through the deceiver?",
+"sub": "فكيف تعرف الدجّال؟",
+"at": 47.747,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "The Prophet gave us something so simple",
 "sub": "أعطانا النبي ﷺ علامة بسيطة جدًّا",
-"at": 42.005,
+"at": 51.575,
 "secs": 2.177
 },
 {
 "kind": "line",
 "text": "that a child can use it.",
 "sub": "يفهمها طفل.",
-"at": 44.182,
+"at": 53.752,
 "secs": 1.966
 },
 {
 "kind": "line",
-"text": "This man has one bad eye.",
-"sub": "هذا الرجل أعور.",
-"at": 46.468,
-"secs": 2.287
+"text": "The deceiver has one bad eye.",
+"sub": "الدجّال أعور،",
+"at": 56.038,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "And your Lord does not have one bad eye.",
 "sub": "وإن ربّكم ليس بأعور.",
-"at": 48.755,
+"at": 58.997,
 "secs": 2.888
 },
 {
 "kind": "line",
-"text": "He cannot even fix his own face.",
-"sub": "لا يستطيع أن يصلح عينه.",
-"at": 51.963,
-"secs": 2.538
+"text": "The deceiver cannot even fix his own face.",
+"sub": "الدجّال لا يستطيع حتى أن يصلح وجهه،",
+"at": 62.205,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "How can he be the one who made yours?",
 "sub": "فكيف يكون هو الذي خلق عينك؟",
-"at": 54.501,
+"at": 66.033,
 "secs": 2.679
 },
 {
 "kind": "line",
-"text": "He stays for forty days.",
-"sub": "يمكث أربعين يومًا.",
-"at": 57.5,
-"secs": 1.617
+"text": "The deceiver stays for forty days.",
+"sub": "يمكث الدجّال أربعين يومًا.",
+"at": 69.032,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "And one young man will stand up in front of him",
 "sub": "وسيقف أمامه شاب",
-"at": 59.117,
+"at": 71.991,
 "secs": 2.428
 },
 {
 "kind": "line",
 "text": "and say no.",
 "sub": "ويقول: لا.",
-"at": 61.545,
+"at": 74.419,
 "secs": 1.841
 }
 ]

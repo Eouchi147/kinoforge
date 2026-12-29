@@ -1,87 +1,87 @@
 {
 "film": "real-old",
 "fps": 24,
-"frames": 1588,
+"frames": 2048,
 "fade": 10,
 "shots": [
 {
-"line": "You have counted",
+"line": "You came",
 "set": "wall",
 "scene": "ways",
 "shot": 2190,
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 102
+"frames": 192
 },
 {
-"line": "A man came",
+"line": "A man",
 "set": "camels",
 "scene": "b_caravan",
 "shot": 0,
-"at": 4.05,
+"at": 7.797391304347826,
 "pos": 230,
-"first": 92,
-"frames": 127
+"first": 182,
+"frames": 225
 },
 {
-"line": "He had become",
+"line": "Hakim had",
 "set": "gate",
 "scene": "b_city",
 "shot": 0,
-"at": 8.91,
+"at": 16.758260869565216,
 "pos": 230,
-"first": 209,
-"frames": 56
+"first": 397,
+"frames": 81
 },
 {
 "line": "But long before",
 "set": "coin",
 "scene": "d_things",
 "shot": 28,
-"at": 10.83,
+"at": 19.716956521739128,
 "pos": 230,
-"first": 255,
-"frames": 145
+"first": 468,
+"frames": 181
 },
 {
-"line": "So he asked:",
+"line": "So Hakim",
 "set": "dawn",
 "scene": "makkah",
 "shot": 10,
-"at": 16.47,
+"at": 26.825217391304346,
 "pos": 230,
-"first": 390,
-"frames": 88
+"first": 639,
+"frames": 109
 },
 {
-"line": "The answer was:",
+"line": "The Prophet",
 "set": "chest",
 "scene": "ways",
 "shot": 2194,
-"at": 19.71,
+"at": 30.973478260869562,
 "pos": 1330,
-"first": 468,
-"frames": 123
+"first": 738,
+"frames": 148
 },
 {
-"line": "Nothing had been",
+"line": "Nothing Hakim",
 "set": "near",
 "scene": "ways",
 "shot": 2195,
-"at": 24.41,
+"at": 36.70695652173913,
 "pos": 230,
-"first": 581,
-"frames": 66
+"first": 876,
+"frames": 99
 },
 {
 "line": "And the bad",
 "set": "ink",
 "scene": "ways",
 "shot": 2191,
-"at": 26.740000000000002,
+"at": 40.420434782608694,
 "pos": 230,
-"first": 637,
+"first": 965,
 "frames": 168
 },
 {
@@ -89,9 +89,9 @@
 "set": "tree",
 "scene": "ways",
 "shot": 2193,
-"at": 33.34,
+"at": 47.020434782608696,
 "pos": 230,
-"first": 795,
+"first": 1123,
 "frames": 174
 },
 {
@@ -99,233 +99,233 @@
 "set": "lit",
 "scene": "ways",
 "shot": 2192,
-"at": 40.150000000000006,
+"at": 53.8304347826087,
 "pos": 230,
-"first": 959,
+"first": 1287,
 "frames": 159
 },
 {
-"line": "Before Islam, that",
+"line": "Before Islam,",
 "set": "many",
 "scene": "b_caravan",
 "shot": 1,
-"at": 46.370000000000005,
+"at": 60.0504347826087,
 "pos": 230,
-"first": 1108,
-"frames": 114
+"first": 1436,
+"frames": 123
 },
 {
 "line": "As a Muslim,",
 "set": "loads",
 "scene": "desert",
 "shot": 8,
-"at": 50.71000000000001,
+"at": 64.74826086956521,
 "pos": 230,
-"first": 1212,
-"frames": 64
+"first": 1549,
+"frames": 102
 },
 {
-"line": "They say he",
+"line": "They say",
 "set": "palms",
 "scene": "r_palms",
 "shot": 1,
-"at": 52.95000000000001,
+"at": 68.57652173913043,
 "pos": 230,
-"first": 1266,
-"frames": 147
+"first": 1641,
+"frames": 233
 },
 {
 "line": "Stop counting backwards.",
 "set": "kitchen",
 "scene": "ways",
 "shot": 2196,
-"at": 58.67000000000001,
+"at": 77.85739130434781,
 "pos": 230,
-"first": 1403,
-"frames": 185
+"first": 1864,
+"frames": 184
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "You have counted them, haven't you?",
-"sub": "لقد عددتَها، أليس كذلك؟",
+"text": "You came to God late. And you have counted them, haven't you?",
+"sub": "جئتَ إلى الله متأخّرًا، وقد عددتَها، أليس كذلك؟",
 "at": 0.0,
-"secs": 1.82
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "The years you wasted.",
 "sub": "السنين التي ضيّعتها.",
-"at": 1.82,
+"at": 5.567,
 "secs": 1.91
 },
 {
 "kind": "line",
-"text": "A man came to the Prophet, peace be upon him,",
-"sub": "جاء رجل إلى النبي ﷺ",
-"at": 4.05,
-"secs": 2.76
+"text": "A man named Hakim came to the Prophet, peace be upon him,",
+"sub": "جاء حكيم بن حزام إلى النبي ﷺ",
+"at": 7.797,
+"secs": 5.567
 },
 {
 "kind": "line",
-"text": "to ask about his years before.",
-"sub": "يسأله عن سنينه الماضية.",
-"at": 6.81,
-"secs": 2.1
+"text": "to ask about his years before Islam.",
+"sub": "يسأله عن سنواته قبل الإسلام.",
+"at": 13.365,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "He had become a Muslim late.",
-"sub": "وكان قد أسلم متأخرًا.",
-"at": 8.91,
-"secs": 1.92
+"text": "Hakim had become a Muslim late.",
+"sub": "أسلم حكيم متأخّرًا.",
+"at": 16.758,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "But long before that, he had freed slaves,",
-"sub": "لكنه قبل ذلك كان يعتق الرقاب،",
-"at": 10.83,
-"secs": 2.36
+"text": "But long before that, Hakim had freed slaves,",
+"sub": "لكنّ حكيمًا كان قبل ذلك قد أعتق عبيدًا،",
+"at": 19.717,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "and given to the poor,",
 "sub": "ويتصدّق،",
-"at": 13.19,
+"at": 23.545,
 "secs": 1.26
 },
 {
 "kind": "line",
 "text": "and looked after his family.",
 "sub": "ويصل رحمه.",
-"at": 14.45,
+"at": 24.805,
 "secs": 2.02
 },
 {
 "kind": "line",
-"text": "So he asked: does any of that count?",
-"sub": "فسأل: هل لي فيها من أجر؟",
-"at": 16.47,
-"secs": 2.92
+"text": "So Hakim asked: does any of that count?",
+"sub": "فسأل حكيم: هل لي فيها من أجر؟",
+"at": 26.825,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "The answer was: you came to Islam",
-"sub": "فقال له: أسلمتَ",
-"at": 19.71,
-"secs": 2.36
+"text": "The Prophet answered: you came to Islam",
+"sub": "قال له النبي ﷺ: أسلمتَ",
+"at": 30.973,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "with all the good you had already done.",
 "sub": "على ما أسلفتَ من خير.",
-"at": 22.07,
+"at": 34.367,
 "secs": 2.34
 },
 {
 "kind": "line",
-"text": "Nothing had been thrown away.",
-"sub": "لم يضِع منه شيء.",
-"at": 24.41,
-"secs": 2.01
+"text": "Nothing Hakim had done was thrown away.",
+"sub": "لم يضِع شيء ممّا عمله حكيم.",
+"at": 36.707,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "And the bad years?",
 "sub": "والسنين السيئة؟",
-"at": 26.74,
+"at": 40.42,
 "secs": 1.52
 },
 {
 "kind": "line",
 "text": "The Qur'an says: whoever turns back to God,",
 "sub": "يقول القرآن: من تاب",
-"at": 28.26,
+"at": 41.94,
 "secs": 2.68
 },
 {
 "kind": "line",
 "text": "and believes, and does good,",
 "sub": "وآمن وعمل عملًا صالحًا،",
-"at": 30.94,
+"at": 44.62,
 "secs": 2.4
 },
 {
 "kind": "line",
 "text": "God changes their bad deeds into good.",
 "sub": "فأولئك يبدّل الله سيئاتهم حسنات.",
-"at": 33.34,
+"at": 47.02,
 "secs": 3.21
 },
 {
 "kind": "line",
 "text": "More than wiped away. Changed.",
 "sub": "أكثر من المحو. تبديل.",
-"at": 36.87,
+"at": 50.55,
 "secs": 2.96
 },
 {
 "kind": "line",
 "text": "So the good is kept, and the bad is changed.",
 "sub": "فالخير محفوظ، والسوء مُبدَّل.",
-"at": 40.15,
+"at": 53.83,
 "secs": 2.86
 },
 {
 "kind": "line",
 "text": "Then tell me. Which years were wasted?",
 "sub": "فقل لي إذن: أيّ السنين ضاعت؟",
-"at": 43.01,
+"at": 56.69,
 "secs": 3.04
 },
 {
 "kind": "line",
-"text": "Before Islam, that man had once given away a hundred camels.",
-"sub": "كان ذلك الرجل قد تصدّق بمئة بعير قبل إسلامه.",
-"at": 46.37,
-"secs": 4.34
+"text": "Before Islam, Hakim had once given away a hundred camels.",
+"sub": "قبل الإسلام أعطى حكيم مئة بعير.",
+"at": 60.05,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "As a Muslim, he gave a hundred more.",
-"sub": "وتصدّق بمئة أخرى في الإسلام.",
-"at": 50.71,
-"secs": 2.24
+"text": "As a Muslim, Hakim gave a hundred more.",
+"sub": "وفي الإسلام أعطى حكيم مئة أخرى.",
+"at": 64.748,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "They say he lived to a hundred and twenty.",
-"sub": "ويُذكر أنه عاش مئة وعشرين سنة.",
-"at": 52.95,
-"secs": 2.0
+"text": "They say Hakim lived to a hundred and twenty.",
+"sub": "ويقال إن حكيمًا عاش مئة وعشرين سنة.",
+"at": 68.577,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "He came late. And there was still so much time.",
-"sub": "جاء متأخرًا، وكان في العمر بقيّة كبيرة.",
-"at": 54.95,
-"secs": 3.4
+"text": "Hakim came late. And there was still so much time.",
+"sub": "جاء حكيم متأخّرًا، وكان الوقت ما زال طويلًا.",
+"at": 72.84,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "Stop counting backwards.",
 "sub": "كفّ عن العدّ إلى الوراء.",
-"at": 58.67,
+"at": 77.857,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "Write down one good thing you used to do.",
 "sub": "اكتب شيئًا جميلًا كنتَ تفعله.",
-"at": 60.21,
+"at": 79.397,
 "secs": 2.48
 },
 {
 "kind": "line",
 "text": "And do it again tomorrow.",
 "sub": "وافعله غدًا من جديد.",
-"at": 62.69,
+"at": 81.877,
 "secs": 1.97
 }
 ]

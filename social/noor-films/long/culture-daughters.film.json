@@ -1,7 +1,7 @@
 {
 "film": "culture-daughters",
 "fps": 24,
-"frames": 1418,
+"frames": 1618,
 "fade": 10,
 "shots": [
 {
@@ -122,36 +122,36 @@
 "at": 29.9,
 "pos": 330,
 "first": 713,
-"frames": 103
+"frames": 160
 },
 {
-"line": "He prays",
+"line": "The Prophet",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 33.78,
+"at": 36.14826086956522,
 "pos": 330,
-"first": 806,
-"frames": 60
+"first": 863,
+"frames": 101
 },
 {
 "line": "When he bows",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 35.86,
+"at": 39.97652173913044,
 "pos": 330,
-"first": 856,
-"frames": 66
+"first": 954,
+"frames": 67
 },
 {
 "line": "When he stands",
 "set": "omens2:43",
 "scene": "omens2",
 "shot": 43,
-"at": 38.22,
+"at": 42.33652173913044,
 "pos": 330,
-"first": 912,
+"first": 1011,
 "frames": 68
 },
 {
@@ -159,39 +159,39 @@
 "set": "r_palms:8",
 "scene": "r_palms",
 "shot": 8,
-"at": 40.64,
+"at": 44.75652173913044,
 "pos": 330,
-"first": 970,
+"first": 1069,
 "frames": 71
 },
 {
-"line": "And he said: whoever",
+"line": "And the",
 "set": "marks",
 "scene": "custom",
 "shot": 26,
-"at": 43.160000000000004,
+"at": 47.276521739130445,
 "pos": 330,
-"first": 1031,
-"frames": 101
+"first": 1130,
+"frames": 143
 },
 {
 "line": "he and I",
 "set": "desert:3",
 "scene": "desert",
 "shot": 3,
-"at": 46.940000000000005,
+"at": 52.84391304347827,
 "pos": 330,
-"first": 1122,
-"frames": 70
+"first": 1263,
+"frames": 71
 },
 {
 "line": "And he put",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 49.46000000000001,
+"at": 55.36391304347827,
 "pos": 330,
-"first": 1182,
+"first": 1324,
 "frames": 68
 },
 {
@@ -199,19 +199,19 @@
 "set": "swing",
 "scene": "custom",
 "shot": 29,
-"at": 51.88000000000001,
+"at": 57.78391304347827,
 "pos": 330,
-"first": 1240,
-"frames": 45
+"first": 1382,
+"frames": 44
 },
 {
 "line": "you were not given less",
 "set": "party",
 "scene": "custom",
 "shot": 18,
-"at": 53.32000000000001,
+"at": 59.22391304347827,
 "pos": 330,
-"first": 1275,
+"first": 1416,
 "frames": 47
 },
 {
@@ -219,10 +219,10 @@
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 54.86000000000001,
+"at": 60.76391304347827,
 "pos": 330,
-"first": 1312,
-"frames": 106
+"first": 1453,
+"frames": 165
 }
 ],
 "words": [
@@ -312,80 +312,80 @@
 },
 {
 "kind": "line",
-"text": "His granddaughter.",
-"sub": "حفيدته.",
+"text": "Her name is Umamah. She is his granddaughter.",
+"sub": "اسمها أمامة، وهي حفيدته.",
 "at": 32.0,
-"secs": 1.46
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "He prays with her in his arms.",
-"sub": "صلّى وهو يحملها.",
-"at": 33.78,
-"secs": 2.08
+"text": "The Prophet prays with Umamah in his arms.",
+"sub": "صلّى النبي ﷺ وهو يحمل أمامة.",
+"at": 36.148,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "When he bows, he puts her down.",
-"sub": "إذا سجد وضعها.",
-"at": 35.86,
+"sub": "فإذا ركع وضعها،",
+"at": 39.977,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "When he stands, he picks her up again.",
 "sub": "وإذا قام حملها.",
-"at": 38.22,
+"at": 42.337,
 "secs": 2.42
 },
 {
 "kind": "line",
 "text": "In front of everyone.",
 "sub": "أمام الناس جميعًا.",
-"at": 40.64,
+"at": 44.757,
 "secs": 2.2
 },
 {
 "kind": "line",
-"text": "And he said: whoever raises two girls until they are grown,",
-"sub": "وقال: من عال جاريتين حتى تبلغا،",
-"at": 43.16,
-"secs": 3.78
+"text": "And the Prophet said: whoever raises two girls until they are grown,",
+"sub": "وقال النبي ﷺ: من عال جاريتين حتى تبلغا،",
+"at": 47.277,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "he and I will come on the last day like this.",
 "sub": "جاء يوم القيامة أنا وهو.",
-"at": 46.94,
+"at": 52.844,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "And he put his fingers together.",
 "sub": "وضمّ أصابعه.",
-"at": 49.46,
+"at": 55.364,
 "secs": 2.1
 },
 {
 "kind": "line",
 "text": "So if you have a daughter,",
 "sub": "فإن كانت لك بنت،",
-"at": 51.88,
+"at": 57.784,
 "secs": 1.44
 },
 {
 "kind": "line",
 "text": "you were not given less.",
 "sub": "فما نقص نصيبك.",
-"at": 53.32,
+"at": 59.224,
 "secs": 1.54
 },
 {
 "kind": "line",
-"text": "You were given a way to stand next to him.",
-"sub": "بل أُعطيت طريقًا إلى جواره.",
-"at": 54.86,
-"secs": 2.74
+"text": "You were given a way to stand next to the Prophet.",
+"sub": "بل أُعطيتَ طريقًا لتكون بجانب النبي ﷺ.",
+"at": 60.764,
+"secs": 5.133
 }
 ]
 }

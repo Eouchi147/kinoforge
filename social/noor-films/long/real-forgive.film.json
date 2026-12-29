@@ -1,87 +1,87 @@
 {
 "film": "real-forgive",
 "fps": 24,
-"frames": 1610,
+"frames": 2120,
 "fade": 10,
 "shots": [
 {
-"line": "The man who",
+"line": "Hamza was",
 "set": "spear",
 "scene": "ways",
 "shot": 2280,
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 127
+"frames": 290
 },
 {
 "line": "The Prophet, peace",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 5.09,
+"at": 11.889565217391304,
 "pos": 230,
-"first": 117,
-"frames": 110
+"first": 280,
+"frames": 173
 },
 {
-"line": "He said: it",
+"line": "Wahshi said:",
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 9.229999999999999,
+"at": 18.676521739130433,
 "pos": 230,
-"first": 217,
-"frames": 86
+"first": 443,
+"frames": 110
 },
 {
 "line": "In a film,",
 "set": "web",
 "scene": "ways",
 "shot": 2281,
-"at": 12.399999999999999,
+"at": 22.82478260869565,
 "pos": 230,
-"first": 293,
-"frames": 106
+"first": 543,
+"frames": 116
 },
 {
-"line": "He heard one",
+"line": "The Prophet",
 "set": "chairs",
 "scene": "ways",
 "shot": 2282,
-"at": 16.419999999999998,
+"at": 27.253913043478256,
 "pos": 230,
-"first": 389,
-"frames": 109
-},
-{
-"line": "He took no",
-"set": "city",
-"scene": "b_city",
-"shot": 2,
-"at": 20.529999999999998,
-"pos": 230,
-"first": 488,
+"first": 649,
 "frames": 129
 },
 {
-"line": "Maybe you were",
+"line": "The Prophet took",
+"set": "city",
+"scene": "b_city",
+"shot": 2,
+"at": 32.22782608695651,
+"pos": 230,
+"first": 768,
+"frames": 147
+},
+{
+"line": "Maybe someone",
 "set": "card",
 "scene": "ways",
 "shot": 2283,
-"at": 25.52,
+"at": 37.92173913043477,
 "pos": 230,
-"first": 607,
-"frames": 153
+"first": 905,
+"frames": 266
 },
 {
 "line": "and still keep",
 "set": "chain",
 "scene": "custom",
 "shot": 53,
-"at": 31.46,
+"at": 48.597391304347816,
 "pos": 230,
-"first": 750,
+"first": 1161,
 "frames": 84
 },
 {
@@ -89,39 +89,39 @@
 "set": "scale",
 "scene": "ways",
 "shot": 2284,
-"at": 34.550000000000004,
+"at": 51.68739130434782,
 "pos": 230,
-"first": 824,
+"first": 1235,
 "frames": 197
 },
 {
-"line": "Then it shows",
+"line": "Then the",
 "set": "high",
 "scene": "r_land",
 "shot": 11,
-"at": 42.33,
+"at": 59.467391304347814,
 "pos": 230,
-"first": 1011,
-"frames": 173
+"first": 1422,
+"frames": 210
 },
 {
-"line": "But if he is",
+"line": "But if",
 "set": "lock",
 "scene": "ways",
 "shot": 2285,
-"at": 49.11000000000001,
+"at": 67.80086956521737,
 "pos": 230,
-"first": 1174,
-"frames": 182
+"first": 1622,
+"frames": 243
 },
 {
 "line": "And if it is",
 "set": "stone",
 "scene": "ways",
 "shot": 2286,
-"at": 56.30000000000001,
+"at": 77.51652173913041,
 "pos": 230,
-"first": 1346,
+"first": 1855,
 "frames": 176
 },
 {
@@ -129,186 +129,186 @@
 "set": "line",
 "scene": "desert",
 "shot": 3,
-"at": 63.22000000000001,
+"at": 84.43652173913041,
 "pos": 230,
-"first": 1512,
-"frames": 98
+"first": 2021,
+"frames": 99
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "The man who killed his uncle stood in front of him.",
-"sub": "وقف أمامه الرجل الذي قتل عمّه.",
+"text": "Hamza was the uncle the Prophet loved. A man named Wahshi killed him in a battle.",
+"sub": "كان حمزة عمّ النبي ﷺ الذي يحبّه، وقتله رجل اسمه وحشيّ في معركة.",
 "at": 0.0,
-"secs": 2.72
+"secs": 7.307
 },
 {
 "kind": "line",
-"text": "Years had passed.",
-"sub": "وقد مرّت سنوات.",
-"at": 2.72,
-"secs": 2.05
+"text": "Years later, Wahshi stood in front of the Prophet.",
+"sub": "وبعد سنين وقف وحشيّ أمام النبي ﷺ.",
+"at": 7.307,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "The Prophet, peace be upon him, asked him:",
-"sub": "سأله النبي ﷺ:",
-"at": 5.09,
-"secs": 3.04
+"text": "The Prophet, peace be upon him, asked Wahshi:",
+"sub": "سأل النبي ﷺ وحشيًّا:",
+"at": 11.89,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "was it you?",
-"sub": "أنت قتلتَ حمزة؟",
-"at": 8.13,
-"secs": 1.1
+"text": "was it you who killed Hamza?",
+"sub": "أأنت قتلتَ حمزة؟",
+"at": 15.718,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "He said: it was as you have heard.",
-"sub": "قال: قد كان من الأمر ما بلغك.",
-"at": 9.23,
-"secs": 2.85
+"text": "Wahshi said: it was as you have heard.",
+"sub": "قال وحشيّ: قد كان من الأمر ما بلغك.",
+"at": 18.677,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "In a film, you know what comes next.",
 "sub": "في الأفلام، أنت تعرف ما يأتي بعد ذلك.",
-"at": 12.4,
+"at": 22.825,
 "secs": 2.34
 },
 {
 "kind": "line",
-"text": "But nobody touched him.",
-"sub": "لكن لم يمسّه أحد بسوء.",
-"at": 14.74,
-"secs": 1.68
+"text": "But nobody touched Wahshi.",
+"sub": "لكن لم يمسّ أحد وحشيًّا.",
+"at": 25.165,
+"secs": 2.089
 },
 {
 "kind": "line",
-"text": "He heard one request.",
-"sub": "سمع طلبًا واحدًا فقط:",
-"at": 16.42,
-"secs": 1.66
+"text": "The Prophet made one request.",
+"sub": "طلب منه النبي ﷺ طلبًا واحدًا:",
+"at": 27.254,
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "Can you keep your face away from me?",
 "sub": "فهل تستطيع أن تغيّب وجهك عني؟",
-"at": 18.08,
+"at": 29.778,
 "secs": 2.13
 },
 {
 "kind": "line",
-"text": "He took no revenge.",
-"sub": "لم ينتقم منه.",
-"at": 20.53,
-"secs": 1.82
+"text": "The Prophet took no revenge.",
+"sub": "لم ينتقم النبي ﷺ،",
+"at": 32.228,
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "And he did not pretend that it was nothing.",
-"sub": "ولم يتظاهر بأن شيئًا لم يكن.",
-"at": 22.35,
+"sub": "ولم يتظاهر بأن الأمر هيّن.",
+"at": 34.752,
 "secs": 2.85
 },
 {
 "kind": "line",
-"text": "Maybe you were told that forgiving means",
-"sub": "ربما قيل لك إن العفو يعني",
-"at": 25.52,
-"secs": 1.92
+"text": "Maybe someone hurt you, and you were told that forgiving means",
+"sub": "ربما آذاك أحد، وقيل لك إن العفو يعني",
+"at": 37.922,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "sitting next to him at dinner, and smiling.",
+"text": "sitting next to that person at dinner, and smiling.",
 "sub": "أن تجلس بجانبه على العشاء وتبتسم.",
-"at": 27.44,
-"secs": 2.74
+"at": 43.054,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "You can put down the revenge,",
 "sub": "يمكنك أن تترك الانتقام،",
-"at": 30.18,
+"at": 47.317,
 "secs": 1.28
 },
 {
 "kind": "line",
 "text": "and still keep a door between you.",
 "sub": "وتُبقي بينكما بابًا مغلقًا.",
-"at": 31.46,
+"at": 48.597,
 "secs": 2.77
 },
 {
 "kind": "line",
 "text": "And wanting justice is not a sin.",
 "sub": "وطلب العدل ليس ذنبًا.",
-"at": 34.55,
+"at": 51.687,
 "secs": 2.98
 },
 {
 "kind": "line",
 "text": "A wrong, says the Qur'an, is answered by its equal. No more.",
 "sub": "يقول القرآن: وجزاء سيئة سيئة مثلها.",
-"at": 37.53,
+"at": 54.667,
 "secs": 4.8
 },
 {
 "kind": "line",
-"text": "Then it shows you something higher.",
-"sub": "ثم يدلّك على ما هو أعلى:",
-"at": 42.33,
-"secs": 1.84
+"text": "Then the Qur'an shows you something higher.",
+"sub": "ثم يدلّك القرآن على ما هو أعلى:",
+"at": 59.467,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "Whoever forgives, and puts things right,",
 "sub": "فمن عفا وأصلح",
-"at": 44.17,
+"at": 62.861,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "his reward is with God.",
 "sub": "فأجره على الله.",
-"at": 46.69,
+"at": 65.381,
 "secs": 2.1
 },
 {
 "kind": "line",
-"text": "But if he is still hurting you, forgiving can wait.",
+"text": "But if that person is still hurting you, forgiving can wait.",
 "sub": "لكن إن كان ما زال يؤذيك، فالعفو يمكن أن ينتظر.",
-"at": 49.11,
-"secs": 3.2
+"at": 67.801,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "First get safe. Tell someone who can stop him.",
-"sub": "ابحث أولًا عن الأمان، وأخبر من يستطيع إيقافه.",
-"at": 52.31,
-"secs": 3.67
+"text": "First get safe. Tell someone who can stop it.",
+"sub": "كن في أمان أوّلًا، وأخبر من يستطيع أن يوقفه.",
+"at": 72.933,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "And if it is over, you don't have to finish this tonight.",
 "sub": "وإن انتهى الأمر، فلستَ مضطرًّا أن تعفو الليلة.",
-"at": 56.3,
+"at": 77.517,
 "secs": 2.92
 },
 {
 "kind": "line",
 "text": "Say only this: God, I can't yet. Help me.",
 "sub": "قل فقط: يا ربّ، لا أستطيع بعد، فأعنّي.",
-"at": 59.22,
+"at": 80.437,
 "secs": 4.0
 },
 {
 "kind": "line",
 "text": "That is already where it begins.",
 "sub": "فمن هنا يبدأ العفو.",
-"at": 63.22,
+"at": 84.437,
 "secs": 2.38
 }
 ]

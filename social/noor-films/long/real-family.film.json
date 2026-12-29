@@ -1,7 +1,7 @@
 {
 "film": "real-family",
 "fps": 24,
-"frames": 1980,
+"frames": 2418,
 "fade": 10,
 "shots": [
 {
@@ -42,46 +42,46 @@
 "at": 7.22,
 "pos": 230,
 "first": 168,
-"frames": 67
+"frames": 113
 },
 {
-"line": "So meet a",
+"line": "So meet",
 "set": "makkah:15",
 "scene": "makkah",
 "shot": 15,
-"at": 9.6,
+"at": 11.48304347826087,
 "pos": 230,
-"first": 225,
-"frames": 108
+"first": 271,
+"frames": 172
 },
 {
-"line": "He became a",
+"line": "Saad became",
 "set": "makkah:18",
 "scene": "makkah",
 "shot": 18,
-"at": 13.65,
+"at": 18.240000000000002,
 "pos": 230,
-"first": 323,
-"frames": 31
+"first": 433,
+"frames": 60
 },
 {
-"line": "And she said",
+"line": "And his",
 "set": "bread",
 "scene": "life",
 "shot": 115,
-"at": 14.55,
+"at": 20.32913043478261,
 "pos": 230,
-"first": 344,
-"frames": 104
+"first": 483,
+"frames": 154
 },
 {
 "line": "until you leave",
 "set": "near",
 "scene": "life",
 "shot": 116,
-"at": 18.47,
+"at": 26.331304347826087,
 "pos": 230,
-"first": 438,
+"first": 627,
 "frames": 80
 },
 {
@@ -89,49 +89,49 @@
 "set": "sun",
 "scene": "life",
 "shot": 117,
-"at": 21.369999999999997,
+"at": 29.23130434782609,
 "pos": 230,
-"first": 508,
-"frames": 84
+"first": 697,
+"frames": 112
 },
 {
 "line": "What would you",
 "set": "shut",
 "scene": "house",
 "shot": 8,
-"at": 24.47,
+"at": 33.49434782608696,
 "pos": 230,
-"first": 582,
-"frames": 56
+"first": 799,
+"frames": 99
 },
 {
 "line": "God sent down",
 "set": "town",
 "scene": "makkah",
 "shot": 21,
-"at": 26.36,
+"at": 37.20782608695652,
 "pos": 230,
-"first": 628,
-"frames": 78
+"first": 888,
+"frames": 123
 },
 {
-"line": "If they push",
+"line": "If your",
 "set": "palm",
 "scene": "r_palms",
 "shot": 5,
-"at": 29.22,
+"at": 41.90565217391304,
 "pos": 230,
-"first": 696,
-"frames": 80
+"first": 1001,
+"frames": 143
 },
 {
 "line": "But stay with",
 "set": "two",
 "scene": "life",
 "shot": 118,
-"at": 32.12,
+"at": 47.47304347826086,
 "pos": 230,
-"first": 766,
+"first": 1134,
 "frames": 106
 },
 {
@@ -139,9 +139,9 @@
 "set": "yard",
 "scene": "life",
 "shot": 145,
-"at": 36.11,
+"at": 51.463043478260865,
 "pos": 230,
-"first": 862,
+"first": 1230,
 "frames": 379
 },
 {
@@ -149,19 +149,19 @@
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 51.5,
+"at": 66.85304347826086,
 "pos": 230,
-"first": 1231,
-"frames": 40
+"first": 1599,
+"frames": 41
 },
 {
 "line": "It does not",
 "set": "chairs",
 "scene": "life",
 "shot": 119,
-"at": 52.78,
+"at": 68.13304347826086,
 "pos": 230,
-"first": 1261,
+"first": 1630,
 "frames": 74
 },
 {
@@ -169,9 +169,9 @@
 "set": "door",
 "scene": "life",
 "shot": 120,
-"at": 55.42,
+"at": 70.77304347826086,
 "pos": 230,
-"first": 1325,
+"first": 1694,
 "frames": 69
 },
 {
@@ -179,29 +179,29 @@
 "set": "tray",
 "scene": "life",
 "shot": 121,
-"at": 57.88,
+"at": 73.23304347826085,
 "pos": 230,
-"first": 1384,
+"first": 1753,
 "frames": 77
 },
 {
-"line": "Abraham's own father",
+"line": "Prophet Abraham's",
 "set": "stones",
 "scene": "r_land",
 "shot": 3,
-"at": 60.690000000000005,
+"at": 76.04304347826084,
 "pos": 230,
-"first": 1451,
-"frames": 96
+"first": 1820,
+"frames": 133
 },
 {
 "line": "And Abraham answered",
 "set": "stars",
 "scene": "r_land",
 "shot": 1,
-"at": 64.25,
+"at": 81.17565217391302,
 "pos": 230,
-"first": 1537,
+"first": 1943,
 "frames": 94
 },
 {
@@ -209,49 +209,49 @@
 "set": "dishes",
 "scene": "home",
 "shot": 4,
-"at": 67.75,
+"at": 84.67565217391302,
 "pos": 230,
-"first": 1621,
-"frames": 50
+"first": 2027,
+"frames": 51
 },
 {
 "line": "Don't give them",
 "set": "quiet",
 "scene": "life",
 "shot": 122,
-"at": 69.43,
+"at": 86.35565217391303,
 "pos": 230,
-"first": 1661,
-"frames": 55
+"first": 2068,
+"frames": 54
 },
 {
 "line": "Wash the dishes.",
 "set": "wash",
 "scene": "home",
 "shot": 5,
-"at": 71.29,
+"at": 88.21565217391303,
 "pos": 230,
-"first": 1706,
+"first": 2112,
 "frames": 111
 },
 {
-"line": "Let them say",
+"line": "Let your",
 "set": "evening",
 "scene": "life",
 "shot": 123,
-"at": 75.5,
+"at": 92.42565217391302,
 "pos": 230,
-"first": 1807,
-"frames": 49
+"first": 2213,
+"frames": 81
 },
 {
 "line": "ever since he",
 "set": "room",
 "scene": "life",
 "shot": 124,
-"at": 77.14,
+"at": 95.38434782608694,
 "pos": 230,
-"first": 1846,
+"first": 2284,
 "frames": 134
 }
 ],
@@ -279,79 +279,79 @@
 },
 {
 "kind": "line",
-"text": "It hurts more when it comes from them.",
-"sub": "الألم أشدّ حين يأتي منهم.",
+"text": "It hurts more when it comes from your family.",
+"sub": "يؤلم أكثر حين يأتي من أهلك.",
 "at": 7.22,
-"secs": 2.38
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "So meet a young man who loved his mother very much.",
-"sub": "فاسمع قصة شاب كان يحبّ أمّه كثيرًا.",
-"at": 9.6,
-"secs": 3.73
+"text": "So meet Saad, a young man in Makkah who loved his mother very much.",
+"sub": "فتعرّف على سعد، شابّ في مكة يحبّ أمّه كثيرًا.",
+"at": 11.483,
+"secs": 6.437
 },
 {
 "kind": "line",
-"text": "He became a Muslim.",
-"sub": "أسلم الشاب.",
-"at": 13.65,
-"secs": 0.9
+"text": "Saad became a Muslim.",
+"sub": "أسلم سعد.",
+"at": 18.24,
+"secs": 2.089
 },
 {
 "kind": "line",
-"text": "And she said: I will not eat, and I will not drink,",
-"sub": "فقالت: لا آكل ولا أشرب",
-"at": 14.55,
-"secs": 3.92
+"text": "And his mother said: I will not eat, and I will not drink,",
+"sub": "فقالت أمّه: لا آكل ولا أشرب",
+"at": 20.329,
+"secs": 6.002
 },
 {
 "kind": "line",
 "text": "until you leave this religion.",
 "sub": "حتى تترك دينك هذا.",
-"at": 18.47,
+"at": 26.331,
 "secs": 2.58
 },
 {
 "kind": "line",
-"text": "A day passed. Then another. She became weak.",
-"sub": "مرّ يوم، ثم آخر، حتى ضعفت.",
-"at": 21.37,
-"secs": 3.1
+"text": "A day passed. Then another. Saad's mother became weak.",
+"sub": "مضى يوم ثم آخر، وضعفت أمّ سعد.",
+"at": 29.231,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "What would you do?",
-"sub": "ماذا كنت ستفعل؟",
-"at": 24.47,
-"secs": 1.57
+"text": "What would you do, in Saad's place?",
+"sub": "ماذا كنت ستفعل لو كنت مكان سعد؟",
+"at": 33.494,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "God sent down an answer. For him, and for you.",
-"sub": "فأنزل الله جوابًا. له، ولك.",
-"at": 26.36,
-"secs": 2.86
+"text": "God sent down an answer. For Saad, and for you.",
+"sub": "فأنزل الله جوابًا، لسعد ولك.",
+"at": 37.208,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "If they push you to leave Me, do not obey them.",
-"sub": "وإن جاهداك على أن تشرك بي، فلا تطعهما،",
-"at": 29.22,
-"secs": 2.9
+"text": "If your parents push you to leave Me, do not obey them.",
+"sub": "إن جاهداك على أن تشرك بي فلا تطعهما،",
+"at": 41.906,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "But stay with them in this life, with kindness.",
 "sub": "وصاحبهما في الدنيا معروفًا.",
-"at": 32.12,
+"at": 47.473,
 "secs": 3.67
 },
 {
 "kind": "verse",
 "text": "@verse 31:15",
 "sub": "31:15",
-"at": 36.11,
+"at": 51.463,
 "secs": 15.07,
 "starts": [
 0.7
@@ -361,77 +361,77 @@
 "kind": "line",
 "text": "Read that again.",
 "sub": "أعد قراءتها.",
-"at": 51.5,
+"at": 66.853,
 "secs": 1.28
 },
 {
 "kind": "line",
 "text": "It does not say: win the argument.",
 "sub": "لم يقل: انتصر في الجدال.",
-"at": 52.78,
+"at": 68.133,
 "secs": 2.64
 },
 {
 "kind": "line",
 "text": "It does not say: slam the door.",
 "sub": "ولم يقل: اصفق الباب.",
-"at": 55.42,
+"at": 70.773,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "It says: be good company.",
 "sub": "بل قال: كن حسن الصحبة.",
-"at": 57.88,
+"at": 73.233,
 "secs": 2.49
 },
 {
 "kind": "line",
-"text": "Abraham's own father said to him: I will stone you.",
-"sub": "وإبراهيم عليه السلام، قال له أبوه: لأرجمنّك.",
-"at": 60.69,
-"secs": 3.56
+"text": "Prophet Abraham's own father said to him: I will stone you.",
+"sub": "وقال أبو إبراهيم عليه السلام له: لأرجمنّك.",
+"at": 76.043,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "And Abraham answered: peace be upon you.",
 "sub": "فأجابه إبراهيم: سلام عليك.",
-"at": 64.25,
+"at": 81.176,
 "secs": 3.18
 },
 {
 "kind": "line",
 "text": "So here is your homework.",
 "sub": "فإليك واجبك.",
-"at": 67.75,
+"at": 84.676,
 "secs": 1.68
 },
 {
 "kind": "line",
 "text": "Don't give them a lecture this week.",
 "sub": "لا تلقِ عليهم محاضرة هذا الأسبوع.",
-"at": 69.43,
+"at": 86.356,
 "secs": 1.86
 },
 {
 "kind": "line",
 "text": "Wash the dishes. Call your aunt. Smile first.",
 "sub": "اغسل الصحون، واتصل بخالتك، وابتسم أولًا.",
-"at": 71.29,
+"at": 88.216,
 "secs": 3.89
 },
 {
 "kind": "line",
-"text": "Let them say one day:",
-"sub": "دعهم يقولون يومًا:",
-"at": 75.5,
-"secs": 1.64
+"text": "Let your family say one day:",
+"sub": "دع أهلك يقولون يومًا:",
+"at": 92.426,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "ever since he started praying, he became easier to live with.",
 "sub": "منذ أن بدأ يصلّي، صار العيش معه أجمل.",
-"at": 77.14,
+"at": 95.384,
 "secs": 3.87
 }
 ]

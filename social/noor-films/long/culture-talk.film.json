@@ -1,27 +1,27 @@
 {
 "film": "culture-talk",
 "fps": 24,
-"frames": 1333,
+"frames": 1739,
 "fade": 10,
 "shots": [
 {
-"line": "\"God forgive me",
+"line": "At a",
 "set": "top",
 "scene": "ways",
 "shot": 1700,
 "at": 0.0,
 "pos": 200,
 "first": 0,
-"frames": 60
+"frames": 128
 },
 {
 "line": "And everyone moves",
 "set": "close",
 "scene": "ways",
 "shot": 1703,
-"at": 2.3,
+"at": 5.1326086956521735,
 "pos": 200,
-"first": 50,
+"first": 118,
 "frames": 73
 },
 {
@@ -29,19 +29,19 @@
 "set": "coat",
 "scene": "ways",
 "shot": 1701,
-"at": 4.9,
+"at": 7.732608695652173,
 "pos": 240,
-"first": 113,
-"frames": 85
+"first": 181,
+"frames": 109
 },
 {
 "line": "\"It's only talk",
 "set": "pot",
 "scene": "ways",
 "shot": 1702,
-"at": 8.05,
+"at": 11.880869565217392,
 "pos": 200,
-"first": 188,
+"first": 280,
 "frames": 82
 },
 {
@@ -49,29 +49,29 @@
 "set": "mosque",
 "scene": "r_palms",
 "shot": 15,
-"at": 11.030000000000001,
+"at": 14.860869565217392,
 "pos": 330,
-"first": 260,
+"first": 352,
 "frames": 176
 },
 {
-"line": "If it is true",
+"line": "The Prophet",
 "set": "lane",
 "scene": "b_city",
 "shot": 7,
-"at": 17.950000000000003,
+"at": 21.780869565217394,
 "pos": 330,
-"first": 426,
-"frames": 165
+"first": 518,
+"frames": 222
 },
 {
 "line": "\"But it's true\"",
 "set": "chair",
 "scene": "ways",
 "shot": 1705,
-"at": 24.430000000000003,
+"at": 30.623043478260872,
 "pos": 240,
-"first": 581,
+"first": 730,
 "frames": 167
 },
 {
@@ -79,39 +79,39 @@
 "set": "drop",
 "scene": "ways",
 "shot": 1710,
-"at": 30.96,
+"at": 37.15304347826088,
 "pos": 240,
-"first": 738,
+"first": 887,
 "frames": 44
 },
 {
-"line": "One day his",
+"line": "One day",
 "set": "falls",
 "scene": "ways",
 "shot": 1713,
-"at": 32.38,
+"at": 38.57304347826088,
 "pos": 240,
-"first": 772,
-"frames": 118
+"first": 921,
+"frames": 225
 },
 {
-"line": "He told her",
+"line": "The Prophet",
 "set": "stain",
 "scene": "ways",
 "shot": 1711,
-"at": 36.86000000000001,
+"at": 47.53391304347827,
 "pos": 240,
-"first": 880,
-"frames": 52
+"first": 1136,
+"frames": 112
 },
 {
 "line": "that would change",
 "set": "bay",
 "scene": "ways",
 "shot": 1712,
-"at": 38.64000000000001,
+"at": 51.79695652173914,
 "pos": 240,
-"first": 922,
+"first": 1238,
 "frames": 90
 },
 {
@@ -119,188 +119,188 @@
 "set": "pen",
 "scene": "d_things",
 "shot": 6,
-"at": 41.95000000000001,
+"at": 55.10695652173914,
 "pos": 240,
-"first": 1002,
-"frames": 113
+"first": 1318,
+"frames": 133
 },
 {
 "line": "That takes a",
 "set": "page",
 "scene": "d_things",
 "shot": 20,
-"at": 46.250000000000014,
+"at": 60.24043478260871,
 "pos": 330,
-"first": 1105,
+"first": 1441,
 "frames": 60
 },
 {
-"line": "When her name",
+"line": "When Sara's",
 "set": "morning",
 "scene": "ways",
 "shot": 1704,
-"at": 48.34000000000002,
+"at": 62.33043478260871,
 "pos": 240,
-"first": 1155,
-"frames": 103
+"first": 1491,
+"frames": 173
 },
 {
 "line": "Or talk about",
 "set": "cake",
 "scene": "ways",
 "shot": 1706,
-"at": 52.20000000000002,
+"at": 69.11739130434783,
 "pos": 240,
-"first": 1248,
+"first": 1654,
 "frames": 85
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "\"God forgive me, but did you hear about her?\"",
-"sub": "\"أستغفر الله، لكن هل سمعتم عنها؟\"",
+"text": "At a party, a woman whispers: did you hear about Sara?",
+"sub": "في جلسة، تهمس امرأة: هل سمعتنّ عن سارة؟",
 "at": 0.0,
-"secs": 2.3
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "And everyone moves a little closer.",
 "sub": "فيقترب الجميع قليلًا.",
-"at": 2.3,
+"at": 5.133,
 "secs": 2.6
 },
 {
 "kind": "line",
-"text": "One chair is empty. It is hers.",
-"sub": "كرسيّ واحد فارغ. كرسيّها هي.",
-"at": 4.9,
-"secs": 2.83
+"text": "One chair is empty. It is Sara's chair.",
+"sub": "كرسيّ واحد فارغ. إنه كرسيّ سارة.",
+"at": 7.733,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "\"It's only talk. And anyway, it's true!\"",
 "sub": "\"إنه مجرّد كلام، ثم إنه صحيح!\"",
-"at": 8.05,
+"at": 11.881,
 "secs": 2.98
 },
 {
 "kind": "line",
 "text": "Somebody asked the Prophet, peace be upon him, that very thing.",
 "sub": "سُئل النبي ﷺ عن هذا بعينه:",
-"at": 11.03,
+"at": 14.861,
 "secs": 4.0
 },
 {
 "kind": "line",
 "text": "What if it is true, what I say about my brother?",
 "sub": "أفرأيت إن كان في أخي ما أقول؟",
-"at": 15.03,
+"at": 18.861,
 "secs": 2.92
 },
 {
 "kind": "line",
-"text": "If it is true, he said, you have talked behind his back.",
-"sub": "قال: إن كان فيه ما تقول فقد اغتبته.",
-"at": 17.95,
-"secs": 3.64
+"text": "The Prophet said: if it is true, you have talked behind his back.",
+"sub": "قال النبي ﷺ: إن كان فيه ما تقول فقد اغتبته،",
+"at": 21.781,
+"secs": 6.002
 },
 {
 "kind": "line",
 "text": "If it is not true, you have slandered him.",
 "sub": "وإن لم يكن فيه فقد بهتّه.",
-"at": 21.59,
+"at": 27.783,
 "secs": 2.84
 },
 {
 "kind": "line",
 "text": "\"But it's true\" is no excuse.",
 "sub": "فقولنا \"لكنه صحيح\" ليس عذرًا.",
-"at": 24.43,
+"at": 30.623,
 "secs": 2.4
 },
 {
 "kind": "line",
 "text": "To get help or justice, speak. This is neither.",
 "sub": "لك أن تتكلّم طلبًا لعون أو حقّ. وهذا ليس منهما.",
-"at": 26.83,
+"at": 33.023,
 "secs": 3.81
 },
 {
 "kind": "line",
 "text": "How small can it be?",
 "sub": "وكم يكفي من الكلام؟",
-"at": 30.96,
+"at": 37.153,
 "secs": 1.42
 },
 {
 "kind": "line",
-"text": "One day his wife said something about another woman.",
-"sub": "قالت له زوجته يومًا كلمة عن امرأة أخرى.",
-"at": 32.38,
-"secs": 2.64
+"text": "One day the Prophet's wife Aishah said something about another woman.",
+"sub": "قالت عائشة زوجة النبي ﷺ يومًا كلمة عن امرأة أخرى.",
+"at": 38.573,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "She meant only that she was short.",
-"sub": "تعني أنها قصيرة.",
-"at": 35.02,
-"secs": 1.84
+"text": "Aishah meant only that the woman was short.",
+"sub": "تعني عائشة أنها قصيرة فقط.",
+"at": 43.706,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "He told her: you have said a word",
-"sub": "فقال: لقد قلتِ كلمة",
-"at": 36.86,
-"secs": 1.78
+"text": "The Prophet told Aishah: you have said a word",
+"sub": "فقال النبي ﷺ لعائشة: لقد قلتِ كلمة",
+"at": 47.534,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "that would change the sea, if you mixed it in.",
 "sub": "لو مُزجت بماء البحر لمزجته.",
-"at": 38.64,
+"at": 51.797,
 "secs": 2.99
 },
 {
 "kind": "line",
 "text": "And how do we know this story?",
 "sub": "وكيف عرفنا هذه القصّة؟",
-"at": 41.95,
+"at": 55.107,
 "secs": 1.74
 },
 {
 "kind": "line",
-"text": "She told it herself. Her own mistake.",
-"sub": "هي التي روتها، عن خطئها هي.",
-"at": 43.69,
-"secs": 2.56
+"text": "Aishah told it herself. Her own mistake.",
+"sub": "حكتها عائشة بنفسها، عن خطئها هي.",
+"at": 56.847,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "That takes a big heart.",
 "sub": "وهذا لا يقدر عليه إلا قلب كبير.",
-"at": 46.25,
+"at": 60.24,
 "secs": 1.77
 },
 {
 "kind": "line",
-"text": "When her name comes up today,",
-"sub": "فإذا ذُكر اسمها اليوم،",
-"at": 48.34,
-"secs": 1.62
+"text": "When Sara's name comes up today,",
+"sub": "فإذا ذُكر اسم سارة اليوم،",
+"at": 62.33,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "say one thing she would love to hear.",
-"sub": "فقولوا كلمة تحبّ أن تسمعها.",
-"at": 49.96,
-"secs": 2.24
+"text": "say one thing Sara would love to hear.",
+"sub": "فقولي شيئًا تحبّ سارة أن تسمعه.",
+"at": 65.289,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "Or talk about the cake.",
 "sub": "أو تحدّثوا عن الكعكة.",
-"at": 52.2,
+"at": 69.117,
 "secs": 1.83
 }
 ]

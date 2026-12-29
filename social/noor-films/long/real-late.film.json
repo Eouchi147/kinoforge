@@ -1,7 +1,7 @@
 {
 "film": "real-late",
 "fps": 24,
-"frames": 1547,
+"frames": 1991,
 "fade": 10,
 "shots": [
 {
@@ -25,113 +25,113 @@
 "frames": 94
 },
 {
-"line": "One night, some",
+"line": "One night,",
 "set": "camp",
 "scene": "r_land",
 "shot": 19,
 "at": 7.960000000000001,
 "pos": 230,
 "first": 186,
-"frames": 93
+"frames": 154
 },
 {
-"line": "One man said:",
+"line": "His friend",
 "set": "saddles",
 "scene": "b_plain",
 "shot": 1,
-"at": 11.4,
+"at": 13.962173913043479,
 "pos": 230,
-"first": 269,
-"frames": 69
+"first": 330,
+"frames": 102
 },
 {
-"line": "He leaned his",
+"line": "Bilal leaned",
 "set": "sleep",
 "scene": "b_things",
 "shot": 30,
-"at": 13.86,
+"at": 17.790434782608695,
 "pos": 230,
-"first": 328,
-"frames": 110
+"first": 422,
+"frames": 149
 },
 {
-"line": "When they woke,",
+"line": "When everybody",
 "set": "sunup",
 "scene": "desert",
 "shot": 8,
-"at": 18.05,
+"at": 23.593043478260867,
 "pos": 230,
-"first": 428,
-"frames": 60
+"first": 561,
+"frames": 92
 },
 {
 "line": "And one of those",
 "set": "road",
 "scene": "desert",
 "shot": 6,
-"at": 20.11,
+"at": 26.98652173913043,
 "pos": 230,
-"first": 478,
+"first": 643,
 "frames": 121
 },
 {
-"line": "He asked the man:",
+"line": "The Prophet",
 "set": "ember",
 "scene": "b_plain",
 "shot": 8,
-"at": 24.73,
+"at": 31.606521739130432,
 "pos": 230,
-"first": 589,
-"frames": 173
+"first": 754,
+"frames": 243
 },
 {
 "line": "The Prophet said:",
 "set": "wide",
 "scene": "r_land",
 "shot": 10,
-"at": 31.540000000000003,
+"at": 41.32217391304348,
 "pos": 230,
-"first": 752,
+"first": 987,
 "frames": 131
 },
 {
-"line": "Then: get up,",
+"line": "Then the",
 "set": "water",
 "scene": "r_rooms",
 "shot": 5,
-"at": 36.6,
+"at": 46.382173913043474,
 "pos": 230,
-"first": 873,
-"frames": 103
+"first": 1108,
+"frames": 162
 },
 {
-"line": "The one who had",
+"line": "Bilal, who",
 "set": "mats",
 "scene": "ways",
 "shot": 1210,
-"at": 40.440000000000005,
+"at": 52.70434782608695,
 "pos": 230,
-"first": 966,
-"frames": 131
+"first": 1260,
+"frames": 191
 },
 {
 "line": "There is no fault",
 "set": "morning",
 "scene": "life",
 "shot": 7,
-"at": 45.52,
+"at": 60.24608695652174,
 "pos": 230,
-"first": 1087,
-"frames": 76
+"first": 1441,
+"frames": 123
 },
 {
 "line": "Whoever sleeps",
 "set": "basin",
 "scene": "d_today",
 "shot": 0,
-"at": 48.24,
+"at": 64.94391304347826,
 "pos": 230,
-"first": 1153,
+"first": 1554,
 "frames": 102
 },
 {
@@ -139,9 +139,9 @@
 "set": "buzz2",
 "scene": "ways",
 "shot": 2310,
-"at": 52.080000000000005,
+"at": 68.78391304347826,
 "pos": 230,
-"first": 1245,
+"first": 1646,
 "frames": 110
 },
 {
@@ -149,9 +149,9 @@
 "set": "shelf",
 "scene": "ways",
 "shot": 2311,
-"at": 56.26000000000001,
+"at": 72.96391304347826,
 "pos": 230,
-"first": 1345,
+"first": 1746,
 "frames": 53
 },
 {
@@ -159,20 +159,20 @@
 "set": "calls",
 "scene": "ways",
 "shot": 2312,
-"at": 58.04000000000001,
+"at": 74.74391304347826,
 "pos": 230,
-"first": 1388,
-"frames": 69
+"first": 1789,
+"frames": 68
 },
 {
 "line": "One of them",
 "set": "camp2",
 "scene": "r_land",
 "shot": 19,
-"at": 60.48000000000001,
+"at": 77.18391304347826,
 "pos": 230,
-"first": 1447,
-"frames": 100
+"first": 1847,
+"frames": 144
 }
 ],
 "words": [
@@ -199,157 +199,157 @@
 },
 {
 "kind": "line",
-"text": "One night, some travellers asked to stop and rest.",
-"sub": "ذات ليلة، طلب بعض المسافرين أن ينزلوا ليستريحوا.",
+"text": "One night, travelling with the Prophet, his friends asked to stop and rest.",
+"sub": "في ليلة سفر مع النبي ﷺ طلب أصحابه أن يستريحوا.",
 "at": 7.96,
-"secs": 3.44
+"secs": 6.002
 },
 {
 "kind": "line",
-"text": "One man said: I will wake you.",
-"sub": "فقال أحدهم: أنا أوقظكم.",
-"at": 11.4,
-"secs": 2.46
+"text": "His friend Bilal said: I will wake you.",
+"sub": "قال صاحبه بلال: أنا أوقظكم.",
+"at": 13.962,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "He leaned his back against his camel.",
-"sub": "وأسند ظهره إلى راحلته،",
-"at": 13.86,
-"secs": 2.16
+"text": "Bilal leaned his back against his camel.",
+"sub": "وأسند بلال ظهره إلى راحلته،",
+"at": 17.79,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "And his eyes closed.",
-"sub": "فغلبته عيناه، فنام.",
-"at": 16.02,
-"secs": 1.71
+"text": "And Bilal's eyes closed.",
+"sub": "فغلبته عيناه.",
+"at": 21.184,
+"secs": 2.089
 },
 {
 "kind": "line",
-"text": "When they woke, the sun was there.",
-"sub": "واستيقظوا وقد طلع حاجب الشمس.",
-"at": 18.05,
-"secs": 2.06
+"text": "When everybody woke, the sun was up.",
+"sub": "ولمّا استيقظ الجميع كانت الشمس قد طلعت.",
+"at": 23.593,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "And one of those who had slept",
 "sub": "وكان ممّن ناموا تلك الليلة",
-"at": 20.11,
+"at": 26.987,
 "secs": 1.42
 },
 {
 "kind": "line",
 "text": "was the Prophet, peace be upon him.",
 "sub": "النبي ﷺ نفسه.",
-"at": 21.53,
+"at": 28.407,
 "secs": 2.88
 },
 {
 "kind": "line",
-"text": "He asked the man: where is what you said?",
-"sub": "فقال للرجل: أين ما قلتَ؟",
-"at": 24.73,
-"secs": 2.8
+"text": "The Prophet asked Bilal: where is what you said?",
+"sub": "قال النبي ﷺ لبلال: أين ما قلتَ؟",
+"at": 31.607,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "He said: I have never slept like that in my life.",
-"sub": "قال: ما أُلقيتْ عليّ نومة مثلها قطّ.",
-"at": 27.53,
-"secs": 3.69
+"text": "Bilal said: I have never slept like that in my life.",
+"sub": "قال بلال: ما أُلقيت عليّ نومة مثلها قطّ.",
+"at": 35.87,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "The Prophet said: God took your souls when He wished,",
 "sub": "قال النبي ﷺ: إن الله قبض أرواحكم حين شاء،",
-"at": 31.54,
+"at": 41.322,
 "secs": 3.08
 },
 {
 "kind": "line",
 "text": "and gave them back when He wished.",
 "sub": "وردّها عليكم حين شاء.",
-"at": 34.62,
+"at": 44.402,
 "secs": 1.98
 },
 {
 "kind": "line",
-"text": "Then: get up, and call the people to prayer.",
-"sub": "ثم قال له: قُم فأذّن بالناس بالصلاة.",
-"at": 36.6,
-"secs": 3.52
+"text": "Then the Prophet said: get up, Bilal, and call the people to prayer.",
+"sub": "ثم قال النبي ﷺ: قم يا بلال فأذّن بالناس بالصلاة.",
+"at": 46.382,
+"secs": 6.002
 },
 {
 "kind": "line",
-"text": "The one who had overslept made the call.",
-"sub": "الذي غلبه النوم هو الذي أذّن.",
-"at": 40.44,
-"secs": 2.28
+"text": "Bilal, who had overslept, made the call.",
+"sub": "فأذّن بلال، الذي غلبه النوم.",
+"at": 52.704,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "And they prayed, with the sun up.",
-"sub": "وصلّوا والشمس مرتفعة.",
-"at": 42.72,
-"secs": 2.48
+"text": "And they all prayed, with the sun up.",
+"sub": "وصلّوا جميعًا والشمس طالعة.",
+"at": 56.098,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "There is no fault in sleep, he taught them.",
-"sub": "وعلّمهم: ليس في النوم تفريط.",
-"at": 45.52,
-"secs": 2.72
+"text": "There is no fault in sleep, the Prophet taught them.",
+"sub": "وعلّمهم النبي ﷺ أنه ليس في النوم تفريط.",
+"at": 60.246,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "Whoever sleeps through a prayer",
 "sub": "ومن نام عن صلاة",
-"at": 48.24,
+"at": 64.944,
 "secs": 1.68
 },
 {
 "kind": "line",
 "text": "prays it when he remembers.",
 "sub": "فليصلّها إذا ذكرها.",
-"at": 49.92,
+"at": 66.624,
 "secs": 1.84
 },
 {
 "kind": "line",
 "text": "But if it is every morning, don't fix the morning.",
 "sub": "لكن إن صار هذا كل صباح، فلا تُصلح الصباح.",
-"at": 52.08,
+"at": 68.784,
 "secs": 3.16
 },
 {
 "kind": "line",
 "text": "Fix the night.",
 "sub": "أصلح الليل.",
-"at": 55.24,
+"at": 71.944,
 "secs": 1.02
 },
 {
 "kind": "line",
 "text": "Put the alarm on the other side of the room.",
 "sub": "ضع المنبّه في الطرف الآخر من الغرفة.",
-"at": 56.26,
+"at": 72.964,
 "secs": 1.78
 },
 {
 "kind": "line",
 "text": "And ask two friends to call you.",
 "sub": "واطلب من صديقين أن يوقظاك.",
-"at": 58.04,
+"at": 74.744,
 "secs": 2.44
 },
 {
 "kind": "line",
-"text": "One of them may be leaning on a camel.",
-"sub": "فربما كان أحدهما مستندًا إلى راحلته.",
-"at": 60.48,
-"secs": 2.48
+"text": "One of them may fall asleep too, like Bilal.",
+"sub": "فقد ينام أحدهما أيضًا، مثل بلال.",
+"at": 77.184,
+"secs": 4.263
 }
 ]
 }

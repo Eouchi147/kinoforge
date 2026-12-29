@@ -1,7 +1,7 @@
 {
 "film": "days-8",
 "fps": 24,
-"frames": 1755,
+"frames": 2154,
 "fade": 10,
 "shots": [
 {
@@ -12,26 +12,26 @@
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 60
+"frames": 107
 },
 {
 "line": "And Muslims all over",
 "set": "right",
 "scene": "omens2",
 "shot": 31,
-"at": 2.308,
+"at": 4.26304347826087,
 "pos": 330,
-"first": 50,
-"frames": 77
+"first": 97,
+"frames": 133
 },
 {
 "line": "Most people do not",
 "set": "both",
 "scene": "omens2",
 "shot": 32,
-"at": 5.071,
+"at": 9.395652173913042,
 "pos": 330,
-"first": 117,
+"first": 220,
 "frames": 65
 },
 {
@@ -39,9 +39,9 @@
 "set": "palm",
 "scene": "omens2",
 "shot": 33,
-"at": 7.3580000000000005,
+"at": 11.682652173913043,
 "pos": 330,
-"first": 172,
+"first": 275,
 "frames": 95
 },
 {
@@ -49,69 +49,69 @@
 "set": "room",
 "scene": "omens2",
 "shot": 34,
-"at": 10.901,
+"at": 15.225652173913044,
 "pos": 330,
-"first": 257,
-"frames": 78
+"first": 360,
+"frames": 79
 },
 {
 "line": "God raised him up",
 "set": "roof",
 "scene": "omens2",
 "shot": 35,
-"at": 13.748,
+"at": 18.072652173913045,
 "pos": 330,
-"first": 325,
-"frames": 63
+"first": 429,
+"frames": 62
 },
 {
-"line": "And the last Prophet",
+"line": "And the",
 "set": "home",
 "scene": "b_city",
 "shot": 9,
-"at": 15.94,
+"at": 20.264652173913046,
 "pos": 330,
-"first": 378,
-"frames": 76
+"first": 481,
+"frames": 123
 },
 {
 "line": "East of Damascus",
 "set": "tower",
 "scene": "omens2",
 "shot": 36,
-"at": 18.729,
+"at": 24.962478260869567,
 "pos": 330,
-"first": 444,
-"frames": 77
+"first": 594,
+"frames": 76
 },
 {
 "line": "His hands on",
 "set": "sky",
 "scene": "omens2",
 "shot": 37,
-"at": 21.491999999999997,
+"at": 27.725478260869565,
 "pos": 330,
-"first": 511,
+"first": 660,
 "frames": 91
 },
 {
-"line": "When he lowers",
+"line": "When Jesus",
 "set": "drops",
 "scene": "omens2",
 "shot": 42,
-"at": 24.866999999999997,
+"at": 31.100478260869565,
 "pos": 330,
-"first": 592,
-"frames": 80
+"first": 741,
+"frames": 113
 },
 {
 "line": "When he lifts it",
 "set": "pearls",
 "scene": "omens2",
 "shot": 43,
-"at": 27.781999999999996,
+"at": 35.363521739130434,
 "pos": 330,
-"first": 662,
+"first": 844,
 "frames": 101
 },
 {
@@ -119,39 +119,39 @@
 "set": "door",
 "scene": "omens2",
 "shot": 38,
-"at": 31.564999999999998,
+"at": 39.146521739130435,
 "pos": 330,
-"first": 753,
+"first": 935,
 "frames": 64
 },
 {
-"line": "Their leader steps back",
+"line": "The leader",
 "set": "r_light:0",
 "scene": "r_light",
 "shot": 0,
-"at": 33.830999999999996,
+"at": 41.41252173913043,
 "pos": 330,
-"first": 807,
-"frames": 52
+"first": 989,
+"frames": 133
 },
 {
 "line": "come, lead us",
 "set": "omens2:40",
 "scene": "omens2",
 "shot": 40,
-"at": 35.568,
+"at": 46.54513043478261,
 "pos": 330,
-"first": 849,
-"frames": 73
+"first": 1112,
+"frames": 74
 },
 {
 "line": "And Jesus says no",
 "set": "omens2:91",
 "scene": "omens2",
 "shot": 91,
-"at": 38.221,
+"at": 49.198130434782605,
 "pos": 330,
-"first": 912,
+"first": 1176,
 "frames": 44
 },
 {
@@ -159,69 +159,69 @@
 "set": "omens2:41",
 "scene": "omens2",
 "shot": 41,
-"at": 39.629,
+"at": 50.60613043478261,
 "pos": 330,
-"first": 946,
-"frames": 40
+"first": 1210,
+"frames": 39
 },
 {
 "line": "It is an honour",
 "set": "above:13",
 "scene": "above",
 "shot": 13,
-"at": 40.864,
+"at": 51.841130434782606,
 "pos": 330,
-"first": 976,
+"first": 1239,
 "frames": 88
 },
 {
-"line": "Then he goes after",
+"line": "Then Jesus",
 "set": "road",
 "scene": "omens2",
 "shot": 46,
-"at": 44.113,
+"at": 55.09013043478261,
 "pos": 330,
-"first": 1054,
-"frames": 54
+"first": 1317,
+"frames": 81
 },
 {
-"line": "And the great liar",
+"line": "And the",
 "set": "salt",
 "scene": "omens2",
 "shot": 44,
-"at": 45.961,
+"at": 58.048826086956524,
 "pos": 330,
-"first": 1098,
-"frames": 88
+"first": 1388,
+"frames": 133
 },
 {
 "line": "starts to melt",
 "set": "melt",
 "scene": "omens2",
 "shot": 45,
-"at": 49.226,
+"at": 63.1814347826087,
 "pos": 330,
-"first": 1176,
+"first": 1511,
 "frames": 94
 },
 {
-"line": "Jesus finds him",
+"line": "Jesus finds",
 "set": "gate",
 "scene": "omens2",
 "shot": 47,
-"at": 52.726,
+"at": 66.68143478260869,
 "pos": 330,
-"first": 1260,
-"frames": 79
+"first": 1595,
+"frames": 144
 },
 {
 "line": "And it ends there",
 "set": "still",
 "scene": "omens2",
 "shot": 48,
-"at": 55.599,
+"at": 72.24882608695651,
 "pos": 330,
-"first": 1329,
+"first": 1729,
 "frames": 59
 },
 {
@@ -229,9 +229,9 @@
 "set": "tracks",
 "scene": "omens2",
 "shot": 49,
-"at": 57.644999999999996,
+"at": 74.2948260869565,
 "pos": 330,
-"first": 1378,
+"first": 1778,
 "frames": 62
 },
 {
@@ -239,230 +239,230 @@
 "set": "gold",
 "scene": "omens2",
 "shot": 24,
-"at": 59.806999999999995,
+"at": 76.45682608695651,
 "pos": 330,
-"first": 1430,
-"frames": 95
+"first": 1830,
+"frames": 94
 },
 {
 "line": "You would think",
 "set": "evening",
 "scene": "omens2",
 "shot": 92,
-"at": 63.318,
+"at": 79.9678260869565,
 "pos": 330,
-"first": 1515,
-"frames": 53
+"first": 1914,
+"frames": 54
 },
 {
 "line": "Then God tells Jesus",
 "set": "mountain",
 "scene": "hira",
 "shot": 2,
-"at": 65.145,
+"at": 81.7948260869565,
 "pos": 330,
-"first": 1558,
-"frames": 97
+"first": 1958,
+"frames": 96
 },
 {
 "line": "Something is coming",
 "set": "gap",
 "scene": "omens2",
 "shot": 54,
-"at": 68.74499999999999,
+"at": 85.3948260869565,
 "pos": 330,
-"first": 1645,
+"first": 2044,
 "frames": 110
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Christians all over the world are waiting for him.",
-"sub": "المسيحيون في كل مكان ينتظرونه.",
+"text": "Christians all over the world are waiting for Jesus.",
+"sub": "المسيحيّون في كلّ العالم ينتظرون عيسى عليه السلام.",
 "at": 0.0,
-"secs": 2.308
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "And Muslims all over the world are waiting for him too.",
-"sub": "والمسلمون في كل مكان ينتظرونه أيضًا.",
-"at": 2.308,
-"secs": 2.763
+"text": "And Muslims all over the world are waiting for Jesus too.",
+"sub": "والمسلمون في كلّ العالم ينتظرونه أيضًا.",
+"at": 4.263,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "Most people do not know that.",
 "sub": "أكثر الناس لا يعرفون هذا.",
-"at": 5.071,
+"at": 9.396,
 "secs": 1.967
 },
 {
 "kind": "line",
 "text": "Jesus, the son of Mary. Peace be upon him.",
 "sub": "عيسى ابن مريم، عليه السلام.",
-"at": 7.358,
+"at": 11.683,
 "secs": 3.543
 },
 {
 "kind": "line",
 "text": "The Qur'an says his enemies did not kill him.",
 "sub": "يقول القرآن إن أعداءه لم يقتلوه.",
-"at": 10.901,
+"at": 15.226,
 "secs": 2.847
 },
 {
 "kind": "line",
 "text": "God raised him up.",
 "sub": "بل رفعه الله إليه.",
-"at": 13.748,
+"at": 18.073,
 "secs": 1.872
 },
 {
 "kind": "line",
-"text": "And the last Prophet told us how he comes back.",
-"sub": "وأخبرنا خاتم الأنبياء ﷺ كيف يعود.",
-"at": 15.94,
-"secs": 2.789
+"text": "And the Prophet Muhammad told us how Jesus comes back.",
+"sub": "وأخبرنا النبي محمد ﷺ كيف ينزل عيسى:",
+"at": 20.265,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "East of Damascus, by a white tower.",
 "sub": "شرقيّ دمشق، عند المنارة البيضاء.",
-"at": 18.729,
+"at": 24.962,
 "secs": 2.763
 },
 {
 "kind": "line",
 "text": "His hands on the wings of two angels.",
 "sub": "واضعًا كفّيه على أجنحة ملكين.",
-"at": 21.492,
+"at": 27.725,
 "secs": 3.055
 },
 {
 "kind": "line",
-"text": "When he lowers his head, drops of water fall.",
-"sub": "إذا خفض رأسه قطر منه الماء.",
-"at": 24.867,
-"secs": 2.915
+"text": "When Jesus lowers his head, drops of water fall.",
+"sub": "إذا طأطأ عيسى رأسه قطر،",
+"at": 31.1,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "When he lifts it, they shine like pearls.",
 "sub": "وإذا رفعه تحدّر منه مثل اللؤلؤ.",
-"at": 27.782,
+"at": 35.364,
 "secs": 3.463
 },
 {
 "kind": "line",
 "text": "The people are standing for the prayer.",
 "sub": "والناس يصطفّون للصلاة.",
-"at": 31.565,
+"at": 39.147,
 "secs": 2.266
 },
 {
 "kind": "line",
-"text": "Their leader steps back and says:",
-"sub": "فيتأخّر إمامهم ويقول له:",
-"at": 33.831,
-"secs": 1.737
+"text": "The leader of the prayer steps back and says to Jesus:",
+"sub": "فيتأخّر إمامهم ويقول لعيسى:",
+"at": 41.413,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "come, lead us.",
 "sub": "تعال صلّ لنا، أي كن إمامنا.",
-"at": 35.568,
+"at": 46.545,
 "secs": 2.333
 },
 {
 "kind": "line",
 "text": "And Jesus says no.",
 "sub": "فيقول عيسى: لا.",
-"at": 38.221,
+"at": 49.198,
 "secs": 1.408
 },
 {
 "kind": "line",
 "text": "You lead each other.",
 "sub": "إن بعضكم على بعض أمراء.",
-"at": 39.629,
+"at": 50.606,
 "secs": 1.235
 },
 {
 "kind": "line",
 "text": "It is an honour God gave this community.",
 "sub": "تكرمة الله هذه الأمة، أي إكرامًا من الله لها.",
-"at": 40.864,
+"at": 51.841,
 "secs": 2.929
 },
 {
 "kind": "line",
-"text": "Then he goes after the deceiver.",
-"sub": "ثم يطلب الدجّال.",
-"at": 44.113,
-"secs": 1.848
+"text": "Then Jesus goes after the deceiver.",
+"sub": "ثم يطلب عيسى الدجّال.",
+"at": 55.09,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "And the great liar, who told the world he was a god,",
-"sub": "والكذّاب الذي زعم أنه إله،",
-"at": 45.961,
-"secs": 3.265
+"text": "And the deceiver, who told the world he was a god,",
+"sub": "والدجّال الذي قال للناس إنه ربّهم",
+"at": 58.049,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "starts to melt away, like salt in water.",
 "sub": "يذوب كما يذوب الملح في الماء.",
-"at": 49.226,
+"at": 63.181,
 "secs": 3.18
 },
 {
 "kind": "line",
-"text": "Jesus finds him at the gate of a town called Ludd.",
-"sub": "فيدركه عند باب لُدّ.",
-"at": 52.726,
-"secs": 2.873
+"text": "Jesus finds the deceiver at the gate of a town called Ludd.",
+"sub": "فيدركه عيسى عند باب بلدة اسمها لُدّ.",
+"at": 66.681,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "And it ends there.",
 "sub": "وهناك ينتهي أمره.",
-"at": 55.599,
+"at": 72.249,
 "secs": 1.726
 },
 {
 "kind": "line",
 "text": "After that comes peace. Justice.",
 "sub": "ثم يأتي السلام، والعدل.",
-"at": 57.645,
+"at": 74.295,
 "secs": 2.162
 },
 {
 "kind": "line",
 "text": "So much money that nobody will take it.",
 "sub": "ويفيض المال حتى لا يقبله أحد.",
-"at": 59.807,
+"at": 76.457,
 "secs": 3.191
 },
 {
 "kind": "line",
 "text": "You would think the story is over.",
 "sub": "قد تظنّ أن القصة انتهت.",
-"at": 63.318,
+"at": 79.968,
 "secs": 1.827
 },
 {
 "kind": "line",
 "text": "Then God tells Jesus: take My people to the mountain.",
 "sub": "ثم يوحي الله إلى عيسى أن يأخذ عباده إلى الجبل.",
-"at": 65.145,
+"at": 81.795,
 "secs": 3.6
 },
 {
 "kind": "line",
 "text": "Something is coming that nobody can fight.",
 "sub": "فقد خرج قوم لا يقدر أحد على قتالهم.",
-"at": 68.745,
+"at": 85.395,
 "secs": 2.866
 }
 ]

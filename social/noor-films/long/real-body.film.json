@@ -1,117 +1,117 @@
 {
 "film": "real-body",
 "fps": 24,
-"frames": 1620,
+"frames": 2088,
 "fade": 10,
 "shots": [
 {
-"line": "Thirty photos.",
+"line": "You took",
 "set": "album",
 "scene": "ways",
 "shot": 2000,
 "at": 0.0,
 "pos": 760,
 "first": 0,
-"frames": 89
+"frames": 125
 },
 {
-"line": "A man from the desert",
+"line": "In the",
 "set": "stall",
 "scene": "ways",
 "shot": 2010,
-"at": 3.5,
+"at": 5.017826086956521,
 "pos": 230,
-"first": 79,
-"frames": 85
+"first": 115,
+"frames": 228
 },
 {
 "line": "The one who tells",
 "set": "goods",
 "scene": "ways",
 "shot": 2011,
-"at": 6.62,
+"at": 14.063478260869564,
 "pos": 230,
-"first": 154,
-"frames": 111
+"first": 333,
+"frames": 128
 },
 {
 "line": "And the Prophet,",
 "set": "gift",
 "scene": "ways",
 "shot": 2018,
-"at": 10.84,
+"at": 19.007391304347824,
 "pos": 230,
-"first": 255,
-"frames": 103
+"first": 451,
+"frames": 120
 },
 {
-"line": "Suddenly somebody",
+"line": "One day",
 "set": "bump",
 "scene": "ways",
 "shot": 2013,
-"at": 14.7,
+"at": 23.590434782608693,
 "pos": 230,
-"first": 348,
-"frames": 118
+"first": 561,
+"frames": 194
 },
 {
-"line": "He turned, and",
+"line": "Then Zahir",
 "set": "rest",
 "scene": "ways",
 "shot": 2014,
-"at": 19.2,
+"at": 31.246956521739126,
 "pos": 230,
-"first": 456,
-"frames": 137
+"first": 745,
+"frames": 191
 },
 {
-"line": "Who will buy",
+"line": "The Prophet",
 "set": "bell",
 "scene": "ways",
 "shot": 2015,
-"at": 24.490000000000002,
+"at": 38.78869565217391,
 "pos": 230,
-"first": 583,
-"frames": 93
+"first": 926,
+"frames": 123
 },
 {
-"line": "Then, by God,",
+"line": "Zahir said:",
 "set": "coins",
 "scene": "ways",
 "shot": 2016,
-"at": 27.950000000000003,
+"at": 43.486521739130424,
 "pos": 230,
-"first": 666,
-"frames": 142
+"first": 1039,
+"frames": 132
 },
 {
 "line": "You know that",
 "set": "circle",
 "scene": "ways",
 "shot": 2001,
-"at": 33.440000000000005,
+"at": 48.58565217391303,
 "pos": 230,
-"first": 798,
-"frames": 122
+"first": 1161,
+"frames": 158
 },
 {
-"line": "But with God,",
+"line": "But the",
 "set": "pan",
 "scene": "ways",
 "shot": 2017,
-"at": 38.14000000000001,
+"at": 54.74434782608695,
 "pos": 230,
-"first": 910,
-"frames": 112
+"first": 1309,
+"frames": 130
 },
 {
 "line": "God does not look",
 "set": "bag",
 "scene": "d_things",
 "shot": 10,
-"at": 42.36000000000001,
+"at": 59.762173913043476,
 "pos": 230,
-"first": 1012,
+"first": 1429,
 "frames": 73
 },
 {
@@ -119,19 +119,19 @@
 "set": "strap",
 "scene": "ways",
 "shot": 2012,
-"at": 44.980000000000004,
+"at": 62.382173913043474,
 "pos": 230,
-"first": 1075,
-"frames": 100
+"first": 1492,
+"frames": 101
 },
 {
 "line": "Before you leave",
 "set": "line",
 "scene": "ways",
 "shot": 2002,
-"at": 48.77,
+"at": 66.17217391304347,
 "pos": 230,
-"first": 1165,
+"first": 1583,
 "frames": 137
 },
 {
@@ -139,9 +139,9 @@
 "set": "cups",
 "scene": "life",
 "shot": 52,
-"at": 54.050000000000004,
+"at": 71.45217391304345,
 "pos": 230,
-"first": 1292,
+"first": 1710,
 "frames": 139
 },
 {
@@ -149,190 +149,190 @@
 "set": "lit",
 "scene": "ways",
 "shot": 521,
-"at": 59.43000000000001,
+"at": 76.83217391304345,
 "pos": 230,
-"first": 1421,
+"first": 1839,
 "frames": 76
 },
 {
-"line": "Precious.",
+"line": "Zahir was",
 "set": "evening",
 "scene": "ways",
 "shot": 2019,
-"at": 62.18000000000001,
+"at": 79.58217391304345,
 "pos": 230,
-"first": 1487,
-"frames": 133
+"first": 1905,
+"frames": 183
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Thirty photos. Thirty deleted.",
-"sub": "ثلاثون صورة. والثلاثون حُذفت.",
+"text": "You took thirty photos of yourself. You deleted all thirty.",
+"sub": "التقطتَ لنفسك ثلاثين صورة، وحذفتَها كلّها.",
 "at": 0.0,
-"secs": 3.18
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "A man from the desert was selling his things in a market.",
-"sub": "كان رجل من أهل البادية يبيع متاعه في السوق.",
-"at": 3.5,
-"secs": 3.12
+"text": "In the time of the Prophet, a man from the desert named Zahir was selling his things in a market.",
+"sub": "في زمن النبي ﷺ كان رجل من البادية اسمه زاهر يبيع متاعه في السوق.",
+"at": 5.018,
+"secs": 9.046
 },
 {
 "kind": "line",
 "text": "The one who tells the story says it plainly:",
 "sub": "ويقولها الراوي صراحة:",
-"at": 6.62,
+"at": 14.063,
 "secs": 2.42
 },
 {
 "kind": "line",
-"text": "he was not good looking.",
-"sub": "وكان رجلًا دميمًا.",
-"at": 9.04,
-"secs": 1.8
+"text": "Zahir was not good looking.",
+"sub": "كان زاهر رجلًا دميمًا.",
+"at": 16.483,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "And the Prophet, peace be upon him, loved him.",
-"sub": "وكان النبي ﷺ يحبّه.",
-"at": 10.84,
-"secs": 3.54
+"text": "And the Prophet, peace be upon him, loved Zahir.",
+"sub": "وكان النبي ﷺ يحبّ زاهرًا.",
+"at": 19.007,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "Suddenly somebody held him from behind.",
-"sub": "وفجأة احتضنه أحد من خلفه.",
-"at": 14.7,
-"secs": 2.62
+"text": "One day somebody held Zahir from behind.",
+"sub": "وفي يوم أمسك أحدهم زاهرًا من خلفه.",
+"at": 23.59,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "Who is this? Let me go!",
-"sub": "من هذا؟ أرسلني!",
-"at": 17.32,
-"secs": 1.88
+"text": "Zahir called out: who is this? Let me go!",
+"sub": "فصاح زاهر: من هذا؟ أرسلني!",
+"at": 26.984,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "He turned, and saw that it was the Prophet.",
-"sub": "فالتفت، فعرف النبي ﷺ.",
-"at": 19.2,
-"secs": 2.62
+"text": "Then Zahir turned, and saw that it was the Prophet.",
+"sub": "ثم التفت زاهر فعرف أنه النبي ﷺ،",
+"at": 31.247,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "And he leaned back, closer.",
-"sub": "فألصق ظهره به أكثر.",
-"at": 21.82,
-"secs": 2.35
+"text": "And Zahir leaned back, closer.",
+"sub": "فجعل زاهر يلصق ظهره به.",
+"at": 35.945,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "Who will buy this servant? the Prophet called, joking.",
-"sub": "وجعل النبي ﷺ يمازحه: من يشتري هذا العبد؟",
-"at": 24.49,
-"secs": 3.46
+"text": "The Prophet called out, joking: who will buy this servant?",
+"sub": "ونادى النبي ﷺ مازحًا: من يشتري هذا العبد؟",
+"at": 38.789,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "Then, by God, the man said,",
-"sub": "فقال الرجل: إذًا والله",
-"at": 27.95,
-"secs": 2.48
+"text": "Zahir said: by God,",
+"sub": "قال زاهر: إذًا والله",
+"at": 43.487,
+"secs": 2.089
 },
 {
 "kind": "line",
 "text": "I am goods that nobody buys.",
 "sub": "تجدني كاسدًا.",
-"at": 30.43,
+"at": 45.576,
 "secs": 2.69
 },
 {
 "kind": "line",
-"text": "You know that voice.",
-"sub": "أنت تعرف هذا الصوت.",
-"at": 33.44,
-"secs": 1.5
+"text": "You know that voice of Zahir's.",
+"sub": "أنت تعرف صوت زاهر هذا.",
+"at": 48.586,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "You used it today, in front of a mirror.",
 "sub": "سمعتَه من نفسك اليوم أمام المرآة.",
-"at": 34.94,
+"at": 51.544,
 "secs": 2.88
 },
 {
 "kind": "line",
-"text": "But with God, he was told, you are precious.",
-"sub": "فقال له: أنت عند الله غالٍ.",
-"at": 38.14,
-"secs": 3.9
+"text": "But the Prophet told Zahir: with God, you are precious.",
+"sub": "لكنّ النبي ﷺ قال لزاهر: لكنك عند الله غالٍ.",
+"at": 54.744,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "God does not look at your faces, the Prophet taught us.",
 "sub": "وعلّمنا النبي ﷺ: إن الله لا ينظر إلى صوركم.",
-"at": 42.36,
+"at": 59.762,
 "secs": 2.62
 },
 {
 "kind": "line",
 "text": "He looks at your hearts, and at what you do.",
 "sub": "ولكن ينظر إلى قلوبكم وأعمالكم.",
-"at": 44.98,
+"at": 62.382,
 "secs": 3.47
 },
 {
 "kind": "line",
 "text": "Before you leave that mirror,",
 "sub": "وقبل أن تترك تلك المرآة،",
-"at": 48.77,
+"at": 66.172,
 "secs": 1.6
 },
 {
 "kind": "line",
 "text": "thank God for one thing your body did today.",
 "sub": "اشكر الله على شيء واحد فعله جسدك اليوم.",
-"at": 50.37,
+"at": 67.772,
 "secs": 3.36
 },
 {
 "kind": "line",
 "text": "And if food or the mirror has become a daily fight,",
 "sub": "وإن صار الطعام أو المرآة معركة كل يوم،",
-"at": 54.05,
+"at": 71.452,
 "secs": 3.0
 },
 {
 "kind": "line",
 "text": "tell a doctor, or someone you trust.",
 "sub": "فأخبر طبيبًا، أو شخصًا تثق به.",
-"at": 57.05,
+"at": 74.452,
 "secs": 2.38
 },
 {
 "kind": "line",
 "text": "It is real, and there is help.",
 "sub": "هذا أمر حقيقي، وله علاج.",
-"at": 59.43,
+"at": 76.832,
 "secs": 2.43
 },
 {
 "kind": "line",
-"text": "Precious.",
-"sub": "غالٍ.",
-"at": 62.18,
-"secs": 1.14
+"text": "Zahir was precious.",
+"sub": "كان زاهر غاليًا.",
+"at": 79.582,
+"secs": 1.654
 },
 {
 "kind": "line",
-"text": "He said it out loud, in a market.",
-"sub": "قالها بصوت مسموع، في السوق.",
-"at": 63.32,
-"secs": 2.67
+"text": "The Prophet said it out loud, in a market.",
+"sub": "قالها النبي ﷺ بصوت عالٍ، في السوق.",
+"at": 81.237,
+"secs": 4.263
 }
 ]
 }

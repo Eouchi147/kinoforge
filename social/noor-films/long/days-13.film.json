@@ -1,127 +1,127 @@
 {
 "film": "days-13",
 "fps": 24,
-"frames": 1600,
+"frames": 1972,
 "fade": 10,
 "shots": [
 {
-"line": "Someone is already holding",
+"line": "An angel",
 "set": "ways:3130",
 "scene": "ways",
 "shot": 3130,
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 61
+"frames": 86
 },
 {
 "line": "The one that will",
 "set": "ways:3131",
 "scene": "ways",
 "shot": 3131,
-"at": 2.329,
+"at": 3.3934782608695655,
 "pos": 330,
-"first": 51,
-"frames": 75
+"first": 76,
+"frames": 76
 },
 {
 "line": "A man from the",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 5.055000000000001,
+"at": 6.119478260869566,
 "pos": 330,
-"first": 116,
-"frames": 92
+"first": 142,
+"frames": 91
 },
 {
 "line": "what is the trumpet?",
 "set": "omens2:50",
 "scene": "omens2",
 "shot": 50,
-"at": 8.451,
+"at": 9.515478260869566,
 "pos": 330,
-"first": 198,
-"frames": 39
+"first": 223,
+"frames": 40
 },
 {
-"line": "He said: a horn",
+"line": "The Prophet",
 "set": "omens2:51",
 "scene": "omens2",
 "shot": 51,
-"at": 9.666,
+"at": 10.730478260869566,
 "pos": 330,
-"first": 227,
-"frames": 97
+"first": 253,
+"frames": 120
 },
 {
-"line": "And once, he told",
+"line": "And once,",
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 13.271,
+"at": 15.313521739130437,
 "pos": 330,
-"first": 314,
-"frames": 95
+"first": 363,
+"frames": 122
 },
 {
 "line": "How can I enjoy",
 "set": "b_things:28",
 "scene": "b_things",
 "shot": 28,
-"at": 16.835,
+"at": 20.011347826086958,
 "pos": 330,
-"first": 399,
+"first": 475,
 "frames": 49
 },
 {
-"line": "when the one with",
+"line": "when the",
 "set": "omens2:54",
 "scene": "omens2",
 "shot": 54,
-"at": 18.447000000000003,
+"at": 21.623347826086956,
 "pos": 330,
-"first": 438,
-"frames": 69
+"first": 514,
+"frames": 133
 },
 {
-"line": "He has bent his",
+"line": "The angel",
 "set": "above:6",
 "scene": "above",
 "shot": 6,
-"at": 20.917,
+"at": 26.75595652173913,
 "pos": 330,
-"first": 497,
-"frames": 76
+"first": 637,
+"frames": 112
 },
 {
 "line": "He is waiting for",
 "set": "omens:12",
 "scene": "omens",
 "shot": 12,
-"at": 23.659000000000002,
+"at": 31.019,
 "pos": 330,
-"first": 563,
-"frames": 78
+"first": 739,
+"frames": 79
 },
 {
-"line": "He said that fourteen",
+"line": "The Prophet",
 "set": "omens:15",
 "scene": "omens",
 "shot": 15,
-"at": 26.51,
+"at": 33.87,
 "pos": 330,
-"first": 631,
-"frames": 101
+"first": 808,
+"frames": 109
 },
 {
 "line": "The first one to",
 "set": "omens2:123",
 "scene": "omens2",
 "shot": 123,
-"at": 30.309,
+"at": 38.01826086956522,
 "pos": 330,
-"first": 722,
+"first": 907,
 "frames": 113
 },
 {
@@ -129,9 +129,9 @@
 "set": "ways:2282",
 "scene": "ways",
 "shot": 2282,
-"at": 34.564,
+"at": 42.27326086956522,
 "pos": 330,
-"first": 825,
+"first": 1010,
 "frames": 51
 },
 {
@@ -139,9 +139,9 @@
 "set": "ways:2254",
 "scene": "ways",
 "shot": 2254,
-"at": 36.28,
+"at": 43.98926086956522,
 "pos": 330,
-"first": 866,
+"first": 1051,
 "frames": 54
 },
 {
@@ -149,39 +149,39 @@
 "set": "house:22",
 "scene": "house",
 "shot": 22,
-"at": 38.143,
+"at": 45.85226086956522,
 "pos": 330,
-"first": 910,
+"first": 1095,
 "frames": 58
 },
 {
-"line": "His friends asked: then",
+"line": "His friends",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 40.126,
+"at": 47.83526086956522,
 "pos": 330,
-"first": 958,
-"frames": 74
+"first": 1143,
+"frames": 123
 },
 {
-"line": "Say: God is enough",
+"line": "He answered:",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 42.79,
+"at": 52.53308695652174,
 "pos": 330,
-"first": 1022,
-"frames": 59
+"first": 1256,
+"frames": 102
 },
 {
 "line": "and He is the",
 "set": "hira:26",
 "scene": "hira",
 "shot": 26,
-"at": 44.841,
+"at": 56.36134782608696,
 "pos": 330,
-"first": 1071,
+"first": 1348,
 "frames": 80
 },
 {
@@ -189,49 +189,49 @@
 "set": "b_plain:13",
 "scene": "b_plain",
 "shot": 13,
-"at": 47.756,
+"at": 59.27634782608696,
 "pos": 330,
-"first": 1141,
-"frames": 66
+"first": 1418,
+"frames": 65
 },
 {
-"line": "Abraham said them when",
+"line": "Prophet Abraham",
 "set": "desert:2",
 "scene": "desert",
 "shot": 2,
-"at": 50.064,
+"at": 61.58434782608696,
 "pos": 330,
-"first": 1197,
-"frames": 64
+"first": 1473,
+"frames": 112
 },
 {
 "line": "And God told the",
 "set": "omens:36",
 "scene": "omens",
 "shot": 36,
-"at": 52.346000000000004,
+"at": 65.84739130434784,
 "pos": 330,
-"first": 1251,
+"first": 1575,
 "frames": 114
 },
 {
-"line": "If they are enough",
+"line": "If those",
 "set": "ways:3132",
 "scene": "ways",
 "shot": 3132,
-"at": 56.68300000000001,
+"at": 70.18439130434783,
 "pos": 330,
-"first": 1355,
-"frames": 54
+"first": 1679,
+"frames": 102
 },
 {
 "line": "they are enough for",
 "set": "d_today:4",
 "scene": "d_today",
 "shot": 4,
-"at": 58.510000000000005,
+"at": 74.01265217391304,
 "pos": 330,
-"first": 1399,
+"first": 1771,
 "frames": 66
 },
 {
@@ -239,9 +239,9 @@
 "set": "ways:3133",
 "scene": "ways",
 "shot": 3133,
-"at": 60.83800000000001,
+"at": 76.34065217391303,
 "pos": 330,
-"first": 1455,
+"first": 1827,
 "frames": 51
 },
 {
@@ -249,193 +249,193 @@
 "set": "ways:3134",
 "scene": "ways",
 "shot": 3134,
-"at": 62.53900000000001,
+"at": 78.04165217391302,
 "pos": 330,
-"first": 1496,
+"first": 1868,
 "frames": 104
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Someone is already holding the trumpet.",
-"sub": "هناك من يمسك بالصُّور منذ الآن.",
+"text": "An angel is already holding the trumpet.",
+"sub": "ملَك من الملائكة قد التقم الصور،",
 "at": 0.0,
-"secs": 2.329
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "The one that will end the world.",
 "sub": "الصُّور الذي تنتهي بنفخته الدنيا.",
-"at": 2.329,
+"at": 3.393,
 "secs": 2.406
 },
 {
 "kind": "line",
 "text": "A man from the desert asked the Prophet, peace be upon him:",
 "sub": "سأل أعرابيّ النبي ﷺ:",
-"at": 5.055,
+"at": 6.119,
 "secs": 3.396
 },
 {
 "kind": "line",
 "text": "what is the trumpet?",
 "sub": "ما الصُّور؟",
-"at": 8.451,
+"at": 9.515,
 "secs": 1.215
 },
 {
 "kind": "line",
-"text": "He said: a horn that is blown into.",
-"sub": "قال: قرن يُنفخ فيه.",
-"at": 9.666,
-"secs": 3.285
+"text": "The Prophet said: a horn that is blown into.",
+"sub": "قال النبي ﷺ: قرن يُنفخ فيه.",
+"at": 10.73,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "And once, he told his friends something very heavy.",
-"sub": "ومرّة قال لأصحابه كلامًا ثقل عليهم.",
-"at": 13.271,
-"secs": 3.564
+"text": "And once, the Prophet told his friends something very heavy.",
+"sub": "ومرّة قال النبي ﷺ لأصحابه كلامًا ثقيلًا:",
+"at": 15.314,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "How can I enjoy life,",
 "sub": "كيف أنعم،",
-"at": 16.835,
+"at": 20.011,
 "secs": 1.612
 },
 {
 "kind": "line",
-"text": "when the one with the horn has it at his lips?",
-"sub": "وقد التقم صاحب القرن القرن، أي وضعه على فمه،",
-"at": 18.447,
-"secs": 2.47
+"text": "when the angel with the horn has it at his lips?",
+"sub": "وصاحب القرن قد التقم القرن،",
+"at": 21.623,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "He has bent his forehead. He is listening.",
-"sub": "وحنى جبهته، وأصغى سمعه،",
-"at": 20.917,
-"secs": 2.742
+"text": "The angel has bent his forehead. He is listening.",
+"sub": "وحنى الملَك جبهته، وأصغى سمعه،",
+"at": 26.756,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "He is waiting for the order to blow.",
 "sub": "ينتظر أن يؤمر أن ينفخ؟",
-"at": 23.659,
+"at": 31.019,
 "secs": 2.531
 },
 {
 "kind": "line",
-"text": "He said that fourteen hundred years ago.",
-"sub": "قال ذلك قبل ألف وأربعمئة عام.",
-"at": 26.51,
-"secs": 3.479
+"text": "The Prophet said that fourteen hundred years ago.",
+"sub": "قال النبي ﷺ هذا قبل ألف وأربعمئة سنة.",
+"at": 33.87,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "The first one to hear it will be a man",
 "sub": "وأوّل من يسمعه رجل",
-"at": 30.309,
+"at": 38.018,
 "secs": 1.68
 },
 {
 "kind": "line",
 "text": "repairing the water basin for his camels.",
 "sub": "يصلح حوض إبله.",
-"at": 31.989,
+"at": 39.698,
 "secs": 2.575
 },
 {
 "kind": "line",
 "text": "Others will be busy arguing.",
 "sub": "والناس يختصمون.",
-"at": 34.564,
+"at": 42.273,
 "secs": 1.716
 },
 {
 "kind": "line",
 "text": "No time for a last message.",
 "sub": "فلا يستطيعون توصية،",
-"at": 36.28,
+"at": 43.989,
 "secs": 1.863
 },
 {
 "kind": "line",
 "text": "No time to go home.",
 "sub": "ولا إلى أهلهم يرجعون.",
-"at": 38.143,
+"at": 45.852,
 "secs": 1.663
 },
 {
 "kind": "line",
-"text": "His friends asked: then what should we say?",
-"sub": "قال أصحابه: فكيف نقول يا رسول الله؟",
-"at": 40.126,
-"secs": 2.664
+"text": "His friends asked the Prophet: then what should we say?",
+"sub": "قال أصحاب النبي ﷺ: فكيف نقول؟",
+"at": 47.835,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "Say: God is enough for us,",
-"sub": "قال: قولوا حسبنا الله،",
-"at": 42.79,
-"secs": 2.051
+"text": "He answered: say, God is enough for us,",
+"sub": "قال: قولوا حسبنا الله",
+"at": 52.533,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "and He is the best to trust.",
 "sub": "ونعم الوكيل.",
-"at": 44.841,
+"at": 56.361,
 "secs": 2.595
 },
 {
 "kind": "line",
 "text": "Those words had already been through a fire.",
 "sub": "وهذه الكلمات سبق أن مرّت بالنار.",
-"at": 47.756,
+"at": 59.276,
 "secs": 2.308
 },
 {
 "kind": "line",
-"text": "Abraham said them when he was thrown in.",
-"sub": "قالها إبراهيم عليه السلام حين أُلقي فيها.",
-"at": 50.064,
-"secs": 2.282
+"text": "Prophet Abraham said them when he was thrown in.",
+"sub": "قالها إبراهيم عليه السلام حين أُلقي في النار.",
+"at": 61.584,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "And God told the fire: be cool, and be safe for him.",
 "sub": "فقال الله للنار: كوني بردًا وسلامًا عليه.",
-"at": 52.346,
+"at": 65.847,
 "secs": 4.017
 },
 {
 "kind": "line",
-"text": "If they are enough for the trumpet,",
-"sub": "إن كانت تكفي لنفخة الصور،",
-"at": 56.683,
-"secs": 1.827
+"text": "If those words are enough for the trumpet,",
+"sub": "إن كانت هذه الكلمات تكفي للنفخ في الصور،",
+"at": 70.184,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "they are enough for tonight.",
 "sub": "فهي تكفي لهذه الليلة.",
-"at": 58.51,
+"at": 74.013,
 "secs": 2.008
 },
 {
 "kind": "line",
 "text": "Then the horn is blown a second time.",
 "sub": "ثم يُنفخ فيه مرّة أخرى.",
-"at": 60.838,
+"at": 76.341,
 "secs": 1.701
 },
 {
 "kind": "line",
 "text": "And you open your eyes.",
 "sub": "فتفتح عينيك.",
-"at": 62.539,
+"at": 78.042,
 "secs": 2.636
 }
 ]

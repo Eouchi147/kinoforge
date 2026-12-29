@@ -1,27 +1,27 @@
 {
 "film": "culture-widow",
 "fps": 24,
-"frames": 1618,
+"frames": 1994,
 "fade": 10,
 "shots": [
 {
-"line": "Her husband died",
+"line": "A woman's",
 "set": "black",
 "scene": "ways",
 "shot": 400,
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 99
+"frames": 137
 },
 {
 "line": "No colour.",
 "set": "along",
 "scene": "ways",
 "shot": 401,
-"at": 3.92,
+"at": 5.482608695652174,
 "pos": 200,
-"first": 89,
+"first": 127,
 "frames": 84
 },
 {
@@ -29,29 +29,29 @@
 "set": "yellow",
 "scene": "ways",
 "shot": 402,
-"at": 7.02,
+"at": 8.582608695652175,
 "pos": 200,
-"first": 163,
-"frames": 56
+"first": 201,
+"frames": 55
 },
 {
 "line": "God gave a widow",
 "set": "days",
 "scene": "omens",
 "shot": 14,
-"at": 8.9,
+"at": 10.462608695652175,
 "pos": 240,
-"first": 209,
-"frames": 130
+"first": 246,
+"frames": 131
 },
 {
 "line": "Or, if she",
 "set": "cradle",
 "scene": "house",
 "shot": 2,
-"at": 13.920000000000002,
+"at": 15.482608695652175,
 "pos": 330,
-"first": 329,
+"first": 367,
 "frames": 96
 },
 {
@@ -59,309 +59,309 @@
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 17.5,
+"at": 19.062608695652173,
 "pos": 330,
-"first": 415,
-"frames": 189
+"first": 453,
+"frames": 210
 },
 {
 "line": "In the time",
 "set": "city",
 "scene": "b_city",
 "shot": 9,
-"at": 24.95,
+"at": 27.43086956521739,
 "pos": 330,
-"first": 594,
-"frames": 107
+"first": 653,
+"frames": 175
 },
 {
 "line": "A few nights",
 "set": "r_palms:12",
 "scene": "r_palms",
 "shot": 12,
-"at": 29.009999999999998,
+"at": 34.30260869565217,
 "pos": 330,
-"first": 691,
-"frames": 74
+"first": 818,
+"frames": 113
 },
 {
-"line": "When she was well",
+"line": "When Subayah",
 "set": "kohl",
 "scene": "ways",
 "shot": 410,
-"at": 31.669999999999998,
+"at": 38.56565217391304,
 "pos": 330,
-"first": 755,
-"frames": 84
+"first": 921,
+"frames": 112
 },
 {
-"line": "A man saw her",
+"line": "A man",
 "set": "street",
 "scene": "r_palms",
 "shot": 8,
-"at": 34.75,
+"at": 42.828695652173906,
 "pos": 330,
-"first": 829,
-"frames": 168
+"first": 1023,
+"frames": 195
 },
 {
-"line": "He had asked",
+"line": "That man",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 41.33,
+"at": 50.52130434782608,
 "pos": 330,
-"first": 987,
-"frames": 103
+"first": 1208,
+"frames": 151
 },
 {
 "line": "That evening",
 "set": "gone",
 "scene": "ways",
 "shot": 411,
-"at": 45.199999999999996,
+"at": 56.40869565217391,
 "pos": 330,
-"first": 1080,
-"frames": 54
+"first": 1349,
+"frames": 81
 },
 {
 "line": "and went to ask",
 "set": "lane",
 "scene": "custom",
 "shot": 63,
-"at": 47.059999999999995,
+"at": 59.36739130434783,
 "pos": 330,
-"first": 1124,
-"frames": 65
+"first": 1420,
+"frames": 64
 },
 {
-"line": "His answer",
+"line": "The Prophet's",
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 49.31999999999999,
+"at": 61.627391304347825,
 "pos": 330,
-"first": 1179,
-"frames": 105
+"first": 1474,
+"frames": 144
 },
 {
 "line": "Marry, if you",
 "set": "mosque",
 "scene": "r_palms",
 "shot": 15,
-"at": 53.279999999999994,
+"at": 67.19478260869565,
 "pos": 330,
-"first": 1274,
+"first": 1608,
 "frames": 50
 },
 {
-"line": "If she wishes",
+"line": "If the",
 "set": "morning",
 "scene": "ways",
 "shot": 403,
-"at": 54.949999999999996,
+"at": 68.86478260869563,
 "pos": 240,
-"first": 1314,
-"frames": 40
+"first": 1648,
+"frames": 60
 },
 {
 "line": "Maybe never",
 "set": "near",
 "scene": "ways",
 "shot": 404,
-"at": 56.209999999999994,
+"at": 70.95391304347824,
 "pos": 240,
-"first": 1344,
+"first": 1698,
 "frames": 149
 },
 {
-"line": "She buried",
+"line": "The widow",
 "set": "row",
 "scene": "ways",
 "shot": 405,
-"at": 62.00999999999999,
+"at": 76.75391304347825,
 "pos": 240,
-"first": 1483,
-"frames": 49
+"first": 1837,
+"frames": 71
 },
 {
 "line": "Do not bury",
 "set": "last",
 "scene": "ways",
 "shot": 406,
-"at": 63.60999999999999,
+"at": 79.27782608695651,
 "pos": 240,
-"first": 1522,
+"first": 1898,
 "frames": 96
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Her husband died.",
-"sub": "مات زوجها.",
+"text": "A woman's husband died.",
+"sub": "امرأة مات زوجها.",
 "at": 0.0,
-"secs": 1.82
+"secs": 2.089
 },
 {
 "kind": "line",
-"text": "Now everyone watches what she wears.",
-"sub": "والآن يراقب الجميع ما تلبس.",
-"at": 1.82,
-"secs": 2.1
+"text": "Now everyone watches what the widow wears.",
+"sub": "والآن يراقب الجميع ما تلبس الأرملة.",
+"at": 2.089,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "No colour. No laughing. For life.",
 "sub": "لا ألوان، ولا ضحك، مدى الحياة.",
-"at": 3.92,
+"at": 5.483,
 "secs": 3.1
 },
 {
 "kind": "line",
 "text": "Who made that rule?",
 "sub": "من وضع هذه القاعدة؟",
-"at": 7.02,
+"at": 8.583,
 "secs": 1.56
 },
 {
 "kind": "line",
 "text": "God gave a widow a time to wait and to grieve.",
 "sub": "جعل الله للأرملة مدّة تنتظر فيها وتحزن.",
-"at": 8.9,
+"at": 10.463,
 "secs": 3.04
 },
 {
 "kind": "line",
 "text": "Four months and ten days.",
 "sub": "أربعة أشهر وعشرًا.",
-"at": 11.94,
+"at": 13.503,
 "secs": 1.98
 },
 {
 "kind": "line",
 "text": "Or, if she is expecting, until the baby is born.",
 "sub": "وإن كانت حاملًا، فحتى تضع حملها.",
-"at": 13.92,
+"at": 15.483,
 "secs": 3.58
 },
 {
 "kind": "line",
 "text": "After that, the Qur'an tells the family: no blame on you",
 "sub": "ثم يقول القرآن للأهل: فلا جناح عليكم",
-"at": 17.5,
+"at": 19.063,
 "secs": 4.22
 },
 {
 "kind": "line",
-"text": "for what she decently chooses for herself.",
-"sub": "فيما فعلن في أنفسهنّ بالمعروف.",
-"at": 21.72,
-"secs": 2.91
+"text": "for what the widow decently chooses for herself.",
+"sub": "فيما تختاره الأرملة لنفسها بالمعروف.",
+"at": 23.283,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "In the time of the Prophet, peace be upon him, a man died.",
-"sub": "في زمن النبي ﷺ، مات رجل.",
-"at": 24.95,
-"secs": 4.06
+"text": "In the time of the Prophet, peace be upon him, a man named Saad died.",
+"sub": "في زمن النبي ﷺ مات رجل اسمه سعد بن خولة.",
+"at": 27.431,
+"secs": 6.872
 },
 {
 "kind": "line",
-"text": "A few nights later, his wife gave birth.",
-"sub": "وبعد ليالٍ وضعت زوجته مولودها.",
-"at": 29.01,
-"secs": 2.66
+"text": "A few nights later, his wife Subayah gave birth.",
+"sub": "وبعد ليالٍ وضعت زوجته سُبيعة.",
+"at": 34.303,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "When she was well again, she made herself beautiful.",
-"sub": "فلمّا تعافت، تجمّلت.",
-"at": 31.67,
-"secs": 3.08
+"text": "When Subayah was well again, she made herself beautiful.",
+"sub": "ولمّا تعافت سُبيعة تجمّلت.",
+"at": 38.566,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "A man saw her and said: you cannot marry, by God,",
-"sub": "فرآها رجل فقال: والله ما أنتِ بناكح",
-"at": 34.75,
-"secs": 4.02
+"text": "A man saw Subayah and said: you cannot marry, by God,",
+"sub": "فرآها رجل وقال: والله ما أنتِ بناكح",
+"at": 42.829,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "not before four months and ten days.",
 "sub": "حتى تمرّ عليكِ أربعة أشهر وعشر.",
-"at": 38.77,
+"at": 47.961,
 "secs": 2.56
 },
 {
 "kind": "line",
-"text": "He had asked for her hand himself. She had said no.",
-"sub": "وكان هو نفسه قد خطبها فأبت.",
-"at": 41.33,
-"secs": 3.55
+"text": "That man had asked for her hand himself. Subayah had said no.",
+"sub": "وكان قد خطبها هو نفسه، فأبت سُبيعة.",
+"at": 50.521,
+"secs": 5.567
 },
 {
 "kind": "line",
-"text": "That evening she wrapped herself up",
-"sub": "فلمّا أمست، جمعت عليها ثيابها،",
-"at": 45.2,
-"secs": 1.86
+"text": "That evening Subayah wrapped herself up",
+"sub": "فلمّا أمسى جمعت سُبيعة عليها ثيابها",
+"at": 56.409,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "and went to ask the Prophet herself.",
 "sub": "وذهبت تسأل النبي ﷺ بنفسها.",
-"at": 47.06,
+"at": 59.367,
 "secs": 2.26
 },
 {
 "kind": "line",
-"text": "His answer: you were free the day your baby was born.",
-"sub": "فأفتاها أنها قد حلّت حين وضعت حملها.",
-"at": 49.32,
-"secs": 3.96
+"text": "The Prophet's answer: you were free the day your baby was born.",
+"sub": "فأفتاها النبي ﷺ بأنها قد حلّت حين وضعت حملها.",
+"at": 61.627,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "Marry, if you wish.",
 "sub": "وأن تتزوّج إن بدا لها.",
-"at": 53.28,
+"at": 67.195,
 "secs": 1.35
 },
 {
 "kind": "line",
-"text": "If she wishes.",
-"sub": "إن بدا لها.",
-"at": 54.95,
-"secs": 1.26
+"text": "If the widow wishes.",
+"sub": "إن شاءت الأرملة.",
+"at": 68.865,
+"secs": 2.089
 },
 {
 "kind": "line",
 "text": "Maybe never. Then leave her in peace.",
 "sub": "وربّما لا تريد أبدًا، فدعوها وشأنها.",
-"at": 56.21,
+"at": 70.954,
 "secs": 2.54
 },
 {
 "kind": "line",
 "text": "Maybe one day she does. Then be glad for her.",
 "sub": "وربّما أرادت يومًا، فافرحوا لها.",
-"at": 58.75,
+"at": 73.494,
 "secs": 3.26
 },
 {
 "kind": "line",
-"text": "She buried her husband.",
-"sub": "لقد دفنت زوجها.",
-"at": 62.01,
-"secs": 1.6
+"text": "The widow buried her husband.",
+"sub": "لقد دفنت الأرملة زوجها.",
+"at": 76.754,
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "Do not bury her with him.",
 "sub": "فلا تدفنوها معه.",
-"at": 63.61,
+"at": 79.278,
 "secs": 2.31
 }
 ]

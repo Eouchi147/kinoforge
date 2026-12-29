@@ -1,7 +1,7 @@
 {
 "film": "real-unanswered",
 "fps": 24,
-"frames": 2163,
+"frames": 2457,
 "fade": 10,
 "shots": [
 {
@@ -42,66 +42,66 @@
 "at": 6.8100000000000005,
 "pos": 230,
 "first": 158,
-"frames": 68
+"frames": 134
 },
 {
-"line": "His hair was",
+"line": "Zechariah's hair",
 "set": "white",
 "scene": "life",
 "shot": 84,
-"at": 9.190000000000001,
+"at": 11.942608695652174,
 "pos": 230,
-"first": 216,
-"frames": 81
+"first": 282,
+"frames": 102
 },
 {
 "line": "His wife had",
 "set": "r_palms:1",
 "scene": "r_palms",
 "shot": 1,
-"at": 12.170000000000002,
+"at": 15.770869565217392,
 "pos": 230,
-"first": 287,
+"first": 374,
 "frames": 85
 },
 {
-"line": "He was a",
+"line": "Zechariah was",
 "set": "r_light:0",
 "scene": "r_light",
 "shot": 0,
-"at": 15.300000000000002,
+"at": 18.90086956521739,
 "pos": 230,
-"first": 362,
-"frames": 86
+"first": 449,
+"frames": 81
 },
 {
-"line": "And he was",
+"line": "And Zechariah",
 "set": "lamp",
 "scene": "r_rooms",
 "shot": 3,
-"at": 18.46,
+"at": 21.859565217391303,
 "pos": 230,
-"first": 438,
-"frames": 63
+"first": 520,
+"frames": 78
 },
 {
 "line": "Listen to how",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 20.66,
+"at": 24.703478260869563,
 "pos": 230,
-"first": 491,
-"frames": 59
+"first": 588,
+"frames": 102
 },
 {
 "line": "my Lord, I",
 "set": "window",
 "scene": "house",
 "shot": 18,
-"at": 22.7,
+"at": 28.53173913043478,
 "pos": 230,
-"first": 540,
+"first": 680,
 "frames": 123
 },
 {
@@ -109,9 +109,9 @@
 "set": "round",
 "scene": "life",
 "shot": 85,
-"at": 27.4,
+"at": 33.23173913043478,
 "pos": 230,
-"first": 653,
+"first": 793,
 "frames": 472
 },
 {
@@ -119,69 +119,69 @@
 "set": "bark",
 "scene": "life",
 "shot": 98,
-"at": 46.660000000000004,
+"at": 52.49173913043479,
 "pos": 230,
-"first": 1115,
+"first": 1255,
 "frames": 74
 },
 {
-"line": "And he says",
+"line": "And Zechariah",
 "set": "bud",
 "scene": "life",
 "shot": 86,
-"at": 49.34,
+"at": 55.17173913043479,
 "pos": 230,
-"first": 1179,
-"frames": 98
+"first": 1319,
+"frames": 131
 },
 {
 "line": "And God gave",
 "set": "opens",
 "scene": "life",
 "shot": 87,
-"at": 52.970000000000006,
+"at": 60.18956521739131,
 "pos": 230,
-"first": 1267,
-"frames": 53
+"first": 1440,
+"frames": 81
 },
 {
-"line": "A prophet. John.",
+"line": "His son",
 "set": "desert:12",
 "scene": "desert",
 "shot": 12,
-"at": 54.77,
+"at": 63.14826086956523,
 "pos": 230,
-"first": 1310,
-"frames": 65
+"first": 1511,
+"frames": 99
 },
 {
 "line": "But what if",
 "set": "empty",
 "scene": "life",
 "shot": 89,
-"at": 57.06,
+"at": 66.86173913043478,
 "pos": 230,
-"first": 1365,
-"frames": 64
+"first": 1600,
+"frames": 63
 },
 {
 "line": "The Prophet, peace",
 "set": "gate",
 "scene": "b_city",
 "shot": 0,
-"at": 59.300000000000004,
+"at": 69.10173913043478,
 "pos": 230,
-"first": 1419,
-"frames": 76
+"first": 1653,
+"frames": 77
 },
 {
 "line": "when you ask,",
 "set": "three",
 "scene": "life",
 "shot": 90,
-"at": 62.080000000000005,
+"at": 71.88173913043478,
 "pos": 230,
-"first": 1485,
+"first": 1720,
 "frames": 116
 },
 {
@@ -189,59 +189,59 @@
 "set": "key",
 "scene": "life",
 "shot": 91,
-"at": 66.47,
+"at": 76.27173913043478,
 "pos": 230,
-"first": 1591,
-"frames": 47
+"first": 1826,
+"frames": 46
 },
 {
 "line": "Or He keeps",
 "set": "kept",
 "scene": "life",
 "shot": 92,
-"at": 68.01,
+"at": 77.81173913043479,
 "pos": 230,
-"first": 1628,
-"frames": 80
+"first": 1862,
+"frames": 81
 },
 {
 "line": "Or He turns",
 "set": "arrow",
 "scene": "life",
 "shot": 93,
-"at": 70.93,
+"at": 80.73173913043479,
 "pos": 230,
-"first": 1698,
+"first": 1933,
 "frames": 108
 },
 {
-"line": "His friends said",
+"line": "The Prophet's",
 "set": "many",
 "scene": "life",
 "shot": 94,
-"at": 75.04,
+"at": 84.84173913043479,
 "pos": 230,
-"first": 1796,
-"frames": 83
+"first": 2031,
+"frames": 133
 },
 {
-"line": "He said: God",
+"line": "The Prophet said:",
 "set": "more",
 "scene": "above",
 "shot": 1,
-"at": 78.08000000000001,
+"at": 89.97434782608696,
 "pos": 230,
-"first": 1869,
-"frames": 80
+"first": 2154,
+"frames": 89
 },
 {
 "line": "So no prayer",
 "set": "roots",
 "scene": "life",
 "shot": 95,
-"at": 81.0,
+"at": 93.25304347826086,
 "pos": 230,
-"first": 1939,
+"first": 2233,
 "frames": 91
 },
 {
@@ -249,9 +249,9 @@
 "set": "up",
 "scene": "life",
 "shot": 96,
-"at": 84.36,
+"at": 96.61304347826086,
 "pos": 230,
-"first": 2020,
+"first": 2314,
 "frames": 61
 },
 {
@@ -259,9 +259,9 @@
 "set": "tonight",
 "scene": "life",
 "shot": 97,
-"at": 86.5,
+"at": 98.75304347826086,
 "pos": 230,
-"first": 2071,
+"first": 2365,
 "frames": 92
 }
 ],
@@ -289,58 +289,58 @@
 },
 {
 "kind": "line",
-"text": "An old man once asked for a child.",
-"sub": "شيخ كبير دعا يومًا أن يُرزق بولد.",
+"text": "An old man named Zechariah once asked God for a child.",
+"sub": "سأل شيخ كبير اسمه زكريّا ربّه ولدًا.",
 "at": 6.81,
-"secs": 2.38
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "His hair was white. His bones were weak.",
-"sub": "شعره أبيض، وعظمه ضعيف.",
-"at": 9.19,
-"secs": 2.98
+"text": "Zechariah's hair was white. His bones were weak.",
+"sub": "اشتعل رأس زكريّا شيبًا، ووهن عظمه.",
+"at": 11.943,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "His wife had never been able to have children.",
 "sub": "وامرأته عاقر.",
-"at": 12.17,
+"at": 15.771,
 "secs": 2.81
 },
 {
 "kind": "line",
-"text": "He was a prophet. His name was Zechariah.",
-"sub": "كان نبيًّا، اسمه زكريا عليه السلام.",
-"at": 15.3,
-"secs": 3.16
+"text": "Zechariah was a prophet of God.",
+"sub": "وكان زكريّا نبيًّا.",
+"at": 18.901,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "And he was still waiting.",
-"sub": "وكان ما زال ينتظر.",
-"at": 18.46,
-"secs": 1.88
+"text": "And Zechariah was still waiting.",
+"sub": "وكان زكريّا ما زال ينتظر.",
+"at": 21.86,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "Listen to how he asked. In a whisper:",
-"sub": "اسمع كيف دعا. نداءً خفيًّا:",
-"at": 20.66,
-"secs": 2.04
+"text": "Listen to how Zechariah asked. In a whisper:",
+"sub": "اسمع كيف دعا زكريّا، في خفاء:",
+"at": 24.703,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "my Lord, I have never been unlucky when I called You.",
 "sub": "ولم أكن بدعائك ربّ شقيًّا.",
-"at": 22.7,
+"at": 28.532,
 "secs": 4.38
 },
 {
 "kind": "verse",
 "text": "@verse 19:4",
 "sub": "19:4",
-"at": 27.4,
+"at": 33.232,
 "secs": 18.94,
 "starts": [
 0.7
@@ -350,105 +350,105 @@
 "kind": "line",
 "text": "Old, tired, still waiting.",
 "sub": "شيخ، متعب، ما زال ينتظر.",
-"at": 46.66,
+"at": 52.492,
 "secs": 2.68
 },
 {
 "kind": "line",
-"text": "And he says: You have never let me down.",
-"sub": "ويقول: ما خيّبتني قطّ.",
-"at": 49.34,
-"secs": 3.31
+"text": "And Zechariah tells God: You have never let me down.",
+"sub": "ويقول زكريّا لربّه: لم تخيّبني قطّ.",
+"at": 55.172,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "And God gave him a son.",
-"sub": "فوهبه الله ولدًا.",
-"at": 52.97,
-"secs": 1.8
+"text": "And God gave Zechariah a son.",
+"sub": "فوهب الله لزكريّا ولدًا،",
+"at": 60.19,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "A prophet. John.",
-"sub": "نبيًّا، هو يحيى عليه السلام.",
-"at": 54.77,
-"secs": 1.97
+"text": "His son was a prophet too: John.",
+"sub": "وكان ابنه نبيًّا أيضًا: يحيى.",
+"at": 63.148,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "But what if the thing never comes?",
 "sub": "لكن ماذا لو لم يأتِ ما تطلبه؟",
-"at": 57.06,
+"at": 66.862,
 "secs": 2.24
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, said:",
 "sub": "قال النبي ﷺ:",
-"at": 59.3,
+"at": 69.102,
 "secs": 2.78
 },
 {
 "kind": "line",
 "text": "when you ask, God gives you one of three things.",
 "sub": "ما من مسلم يدعو إلا أعطاه الله إحدى ثلاث.",
-"at": 62.08,
+"at": 71.882,
 "secs": 4.07
 },
 {
 "kind": "line",
 "text": "What you asked for, soon.",
 "sub": "إما أن تُعجَّل له دعوته.",
-"at": 66.47,
+"at": 76.272,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "Or He keeps it for you, for the next life.",
 "sub": "وإما أن يدّخرها له في الآخرة.",
-"at": 68.01,
+"at": 77.812,
 "secs": 2.92
 },
 {
 "kind": "line",
 "text": "Or He turns away something bad, just as big.",
 "sub": "وإما أن يصرف عنه من السوء مثلها.",
-"at": 70.93,
+"at": 80.732,
 "secs": 3.79
 },
 {
 "kind": "line",
-"text": "His friends said: then we will ask for a lot.",
-"sub": "قالوا: إذن نُكثر.",
-"at": 75.04,
-"secs": 3.04
+"text": "The Prophet's friends said: then we will ask for a lot.",
+"sub": "قال أصحابه: إذًا نُكثر.",
+"at": 84.842,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "He said: God has more.",
-"sub": "قال: الله أكثر.",
-"at": 78.08,
-"secs": 2.6
+"text": "The Prophet said: God has more.",
+"sub": "قال النبي ﷺ: الله أكثر.",
+"at": 89.974,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "So no prayer you made was wasted. Not one.",
 "sub": "فلم تضع لك دعوة واحدة.",
-"at": 81.0,
+"at": 93.253,
 "secs": 3.36
 },
 {
 "kind": "line",
 "text": "The only mistake is to stop.",
 "sub": "الخطأ الوحيد أن تتوقّف.",
-"at": 84.36,
+"at": 96.613,
 "secs": 2.14
 },
 {
 "kind": "line",
 "text": "Tonight, ask again.",
 "sub": "الليلة، ادعُ من جديد.",
-"at": 86.5,
+"at": 98.753,
 "secs": 2.11
 }
 ]

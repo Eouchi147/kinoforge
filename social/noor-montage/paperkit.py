@@ -117,6 +117,7 @@ def tm(t, first=False):  # a time from a word of this scene
     if t is None: return -9
     if not isinstance(t, str): return f.start[f.k] + t if t >= 0 else f.end[f.k] + t
     m = re.match(r"([a-z']+)(?:~(\d))?(\+?-?[\d.]+)?$", t.lower()); assert m, t; n = int(m[2] or 1); d = float((m[3] or "0").replace("+-", "-")); hits = [f.talk.st[b] + x for b in f.shots[f.k] for x, w in f.talk.tk[b][1] if w == m[1]] if f.k < len(f.shots) else [f.start[f.k]]
+    if len(hits) < n and os.environ.get('MISSING'): sys.stderr.write(f"MISSING {f.name} {f.k} {t} | {' '.join(w for b in f.shots[f.k] for _, w in f.talk.tk[b][1])}\n"); return f.start[f.k] + .5  # MISSING=1: every cue word the voice no longer says
     if not hits: raise SystemExit(f"{f.name} scene {f.k}: no word '{m[1]}' in: " + ' '.join(w for b in f.shots[f.k] for _, w in f.talk.tk[b][1]))
     return round(hits[n - 1] + d, 3)
 def add(img, x, y, r=0, k=1., d=0., **q): c = XS[f.k]; s = S(img, c + (x - 540) / (1 + d), 960 + (y - 960) / (1 + d), r, k, d, **{'z': len(f.L), **q}); f.L.append(s); return s
@@ -144,6 +145,7 @@ def head(*lines, y=235, cols=None, size=None, keep=False, w=900, side=None, d=.1
         if key is not None: hits = [x for x, w_ in tk if w_ == key and x > t0 + .05]; t = hits[0] if hits else tm(key if not re.match(r'^-?[\d.]+$', key) else float(key))
         else:
             q = next((c for c in map(cl, s.split()) if c), ''); hits = [x for x, w_ in tk if w_ == q and x > t0 + .05]; 
+            if not hits and os.environ.get('MISSING'): sys.stderr.write(f"MISSING {f.name} {f.k} '{s}' stands on no word\n"); hits = [0]
             if not hits: raise SystemExit(f"{f.name} scene {f.k}: '{s}' lands on no word of: " + ' '.join(w_ for _, w_ in tk))
             t = hits[0]
         t0 = t; p = words(s, z, pal[i % len(pal)], w); hh, ww = p.shape[0] - 52, p.shape[1] - 52

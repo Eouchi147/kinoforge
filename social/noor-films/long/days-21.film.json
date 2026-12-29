@@ -1,167 +1,167 @@
 {
 "film": "days-21",
 "fps": 24,
-"frames": 1927,
+"frames": 2496,
 "fade": 10,
 "shots": [
 {
-"line": "The last man to",
+"line": "This is",
 "set": "ways:3090",
 "scene": "ways",
 "shot": 3090,
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 89
+"frames": 128
 },
 {
 "line": "He walks, he falls,",
 "set": "ways:3101",
 "scene": "ways",
 "shot": 3101,
-"at": 3.48,
+"at": 5.1326086956521735,
 "pos": 330,
-"first": 79,
-"frames": 100
+"first": 118,
+"frames": 101
 },
 {
-"line": "Once he is past",
+"line": "Once the",
 "set": "ways:3100",
 "scene": "ways",
 "shot": 3100,
-"at": 7.247999999999999,
+"at": 8.900608695652174,
 "pos": 330,
-"first": 169,
-"frames": 78
+"first": 209,
+"frames": 154
 },
 {
 "line": "blessed is the One",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 10.074,
+"at": 14.902782608695652,
 "pos": 330,
-"first": 237,
+"first": 353,
 "frames": 92
 },
 {
-"line": "Then he sees a",
+"line": "Then the",
 "set": "ways:3102",
 "scene": "ways",
 "shot": 3102,
-"at": 13.511,
+"at": 18.339782608695653,
 "pos": 330,
-"first": 319,
-"frames": 52
+"first": 435,
+"frames": 81
 },
 {
-"line": "Lord, bring me near",
+"line": "He says:",
 "set": "ways:3110",
 "scene": "ways",
 "shot": 3110,
-"at": 15.232999999999999,
+"at": 21.298478260869565,
 "pos": 330,
-"first": 361,
-"frames": 95
+"first": 506,
+"frames": 165
 },
 {
 "line": "God says: and then",
 "set": "ways:3111",
 "scene": "ways",
 "shot": 3111,
-"at": 18.790999999999997,
+"at": 27.735434782608696,
 "pos": 330,
-"first": 446,
-"frames": 150
+"first": 661,
+"frames": 153
 },
 {
-"line": "Then a second tree,",
+"line": "Then the",
 "set": "ways:3112",
 "scene": "ways",
 "shot": 3112,
-"at": 24.614999999999995,
+"at": 33.69834782608696,
 "pos": 330,
-"first": 586,
-"frames": 74
+"first": 804,
+"frames": 112
 },
 {
-"line": "Lord, only that one.",
+"line": "He says:",
 "set": "ways:3113",
 "scene": "ways",
 "shot": 3113,
-"at": 27.299999999999994,
+"at": 37.96139130434783,
 "pos": 330,
-"first": 650,
-"frames": 83
+"first": 906,
+"frames": 163
 },
 {
-"line": "And God excuses him,",
+"line": "And God",
 "set": "omens2:43",
 "scene": "omens2",
 "shot": 43,
-"at": 30.313999999999993,
+"at": 44.31356521739131,
 "pos": 330,
-"first": 723,
-"frames": 144
+"first": 1059,
+"frames": 164
 },
 {
-"line": "Then a third tree,",
+"line": "Then the",
 "set": "ways:3114",
 "scene": "ways",
 "shot": 3114,
-"at": 35.91799999999999,
+"at": 50.76747826086957,
 "pos": 330,
-"first": 857,
-"frames": 76
+"first": 1213,
+"frames": 144
 },
 {
 "line": "And from there, he",
 "set": "omens2:46",
 "scene": "omens2",
 "shot": 46,
-"at": 38.68699999999999,
+"at": 56.33486956521739,
 "pos": 330,
-"first": 923,
-"frames": 145
+"first": 1347,
+"frames": 161
 },
 {
 "line": "God says: son of",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 44.31199999999999,
+"at": 62.60656521739131,
 "pos": 330,
-"first": 1058,
-"frames": 102
+"first": 1498,
+"frames": 101
 },
 {
 "line": "Would you be happy",
 "set": "above:13",
 "scene": "above",
 "shot": 13,
-"at": 48.10599999999999,
+"at": 66.4005652173913,
 "pos": 330,
-"first": 1150,
+"first": 1589,
 "frames": 77
 },
 {
-"line": "Lord, are You making",
+"line": "The man",
 "set": "above:1",
 "scene": "above",
 "shot": 1,
-"at": 50.91099999999999,
+"at": 69.20556521739131,
 "pos": 330,
-"first": 1217,
-"frames": 124
+"first": 1656,
+"frames": 187
 },
 {
 "line": "The Prophet, peace be",
 "set": "omens:3",
 "scene": "omens",
 "shot": 3,
-"at": 55.64699999999999,
+"at": 76.56739130434782,
 "pos": 330,
-"first": 1331,
+"first": 1833,
 "frames": 103
 },
 {
@@ -169,59 +169,59 @@
 "set": "above:14",
 "scene": "above",
 "shot": 14,
-"at": 59.52499999999999,
+"at": 80.44539130434782,
 "pos": 330,
-"first": 1424,
-"frames": 83
+"first": 1926,
+"frames": 84
 },
 {
 "line": "But I can do",
 "set": "above:6",
 "scene": "above",
 "shot": 6,
-"at": 62.60199999999999,
+"at": 83.52239130434782,
 "pos": 330,
-"first": 1497,
-"frames": 68
+"first": 2000,
+"frames": 67
 },
 {
-"line": "His is the lowest",
+"line": "This man",
 "set": "ways:3114",
 "scene": "ways",
 "shot": 3114,
-"at": 65.01399999999998,
+"at": 85.93439130434781,
 "pos": 330,
-"first": 1555,
-"frames": 74
+"first": 2057,
+"frames": 102
 },
 {
 "line": "He broke his promise",
 "set": "ways:3110",
 "scene": "ways",
 "shot": 3110,
-"at": 67.67799999999998,
+"at": 89.76265217391303,
 "pos": 330,
-"first": 1619,
-"frames": 57
+"first": 2149,
+"frames": 58
 },
 {
 "line": "and he was still",
 "set": "ways:3113",
 "scene": "ways",
 "shot": 3113,
-"at": 69.64499999999998,
+"at": 91.72965217391302,
 "pos": 330,
-"first": 1666,
-"frames": 54
+"first": 2197,
+"frames": 53
 },
 {
 "line": "Ask God once more",
 "set": "life:5",
 "scene": "life",
 "shot": 5,
-"at": 71.44599999999998,
+"at": 93.53065217391303,
 "pos": 330,
-"first": 1710,
+"first": 2240,
 "frames": 79
 },
 {
@@ -229,224 +229,224 @@
 "set": "ways:3120",
 "scene": "ways",
 "shot": 3120,
-"at": 74.31799999999998,
+"at": 96.40265217391303,
 "pos": 330,
-"first": 1779,
-"frames": 63
+"first": 2309,
+"frames": 102
 },
 {
 "line": "Everyone there has seen",
 "set": "ways:3121",
 "scene": "ways",
 "shot": 3121,
-"at": 76.52099999999999,
+"at": 100.23091304347824,
 "pos": 330,
-"first": 1832,
+"first": 2401,
 "frames": 95
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "The last man to enter Paradise cannot stop asking.",
-"sub": "آخر رجل يدخل الجنة لا يكفّ عن السؤال.",
+"text": "This is the story of the last man to enter Paradise.",
+"sub": "هذه قصّة آخر رجل يدخل الجنة.",
 "at": 0.0,
-"secs": 3.48
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "He walks, he falls, the fire burns him.",
 "sub": "يمشي مرّة، ويقع مرّة، وتلفحه النار مرّة.",
-"at": 3.48,
+"at": 5.133,
 "secs": 3.768
 },
 {
 "kind": "line",
-"text": "Once he is past it, he turns and says:",
-"sub": "فإذا جاوزها التفت إليها فقال:",
-"at": 7.248,
-"secs": 2.826
+"text": "Once the man is past the fire, he turns and says to it:",
+"sub": "فإذا جاوز الرجل النار التفت إليها وقال:",
+"at": 8.901,
+"secs": 6.002
 },
 {
 "kind": "line",
 "text": "blessed is the One who saved me from you.",
 "sub": "تبارك الذي نجّاني منك.",
-"at": 10.074,
+"at": 14.903,
 "secs": 3.117
 },
 {
 "kind": "line",
-"text": "Then he sees a tree.",
-"sub": "فتُرفع له شجرة.",
-"at": 13.511,
-"secs": 1.722
+"text": "Then the man sees a tree.",
+"sub": "ثم يرى الرجل شجرة.",
+"at": 18.34,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "Lord, bring me near it. I want its shade and its water.",
-"sub": "أي ربّ، أدنني منها، أستظلّ بظلّها وأشرب من مائها.",
-"at": 15.233,
-"secs": 3.558
+"text": "He says: Lord, bring me near it. I want its shade and its water.",
+"sub": "فيقول: يا ربّ أدنني منها، أستظلّ بظلّها وأشرب من مائها.",
+"at": 21.298,
+"secs": 6.437
 },
 {
 "kind": "line",
 "text": "God says: and then you will ask Me for something else.",
 "sub": "فيقول: لعلّي إن أعطيتكها سألتني غيرها.",
-"at": 18.791,
+"at": 27.735,
 "secs": 3.119
 },
 {
 "kind": "line",
-"text": "No, Lord. He promises.",
-"sub": "لا يا ربّ. ويعاهده.",
-"at": 21.91,
-"secs": 2.385
+"text": "The man promises: no, Lord.",
+"sub": "فيعاهد الرجل ربّه: لا يا ربّ.",
+"at": 30.854,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "Then a second tree, more beautiful.",
-"sub": "ثم تُرفع له شجرة أحسن من الأولى.",
-"at": 24.615,
-"secs": 2.685
+"text": "Then the man sees a second tree, more beautiful.",
+"sub": "ثم يرى الرجل شجرة ثانية أحسن من الأولى.",
+"at": 33.698,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "Lord, only that one.",
-"sub": "أي ربّ، هذه، لا أسألك غيرها.",
-"at": 27.3,
-"secs": 1.842
+"text": "He says: Lord, only that one.",
+"sub": "فيقول: يا ربّ، هذه فقط.",
+"at": 37.961,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "Did you not promise Me?",
-"sub": "يا ابن آدم، ألم تعاهدني؟",
-"at": 29.142,
-"secs": 1.172
+"text": "God says: did you not promise Me?",
+"sub": "فيقول الله: ألم تعاهدني؟",
+"at": 40.92,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "And God excuses him,",
+"text": "And God excuses the man,",
 "sub": "وربّه يعذره،",
-"at": 30.314,
-"secs": 1.674
+"at": 44.314,
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "because He sees what the man cannot resist.",
 "sub": "لأنه يرى ما لا صبر له عليه.",
-"at": 31.988,
+"at": 46.837,
 "secs": 3.61
 },
 {
 "kind": "line",
-"text": "Then a third tree, at the gate of Paradise.",
-"sub": "ثم شجرة ثالثة، عند باب الجنة.",
-"at": 35.918,
-"secs": 2.769
+"text": "Then the man sees a third tree, at the gate of Paradise.",
+"sub": "ثم يرى الرجل شجرة ثالثة عند باب الجنة.",
+"at": 50.767,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "And from there, he hears the people inside.",
 "sub": "فيسمع أصوات أهل الجنة.",
-"at": 38.687,
+"at": 56.335,
 "secs": 2.993
 },
 {
 "kind": "line",
-"text": "Lord, let me in.",
-"sub": "أي ربّ، أدخلنيها.",
-"at": 41.68,
-"secs": 2.312
+"text": "He says: Lord, let me in.",
+"sub": "فيقول: يا ربّ أدخلنيها.",
+"at": 59.328,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "God says: son of Adam, what will end your asking?",
 "sub": "فيقول: يا ابن آدم، ما يصريني منك؟ (أي: ما يقطع سؤالك؟)",
-"at": 44.312,
+"at": 62.607,
 "secs": 3.794
 },
 {
 "kind": "line",
 "text": "Would you be happy with the world, and one more like it?",
 "sub": "أيرضيك أن أعطيك الدنيا ومثلها معها؟",
-"at": 48.106,
+"at": 66.401,
 "secs": 2.805
 },
 {
 "kind": "line",
-"text": "Lord, are You making fun of me?",
-"sub": "يا ربّ، أتستهزئ منّي،",
-"at": 50.911,
-"secs": 2.072
+"text": "The man asks: Lord, are You making fun of me?",
+"sub": "فيقول الرجل: يا ربّ أتستهزئ منّي",
+"at": 69.206,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "And You are the Lord of the worlds?",
 "sub": "وأنت ربّ العالمين؟",
-"at": 52.983,
+"at": 73.903,
 "secs": 2.344
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, laughed when he told this.",
 "sub": "وضحك النبي ﷺ وهو يحكيها.",
-"at": 55.647,
+"at": 76.567,
 "secs": 3.878
 },
 {
 "kind": "line",
 "text": "And God says: I am not making fun of you.",
 "sub": "فيقول الله: إني لا أستهزئ منك،",
-"at": 59.525,
+"at": 80.445,
 "secs": 3.077
 },
 {
 "kind": "line",
 "text": "But I can do whatever I will.",
 "sub": "ولكنّي على ما أشاء قادر.",
-"at": 62.602,
+"at": 83.522,
 "secs": 2.092
 },
 {
 "kind": "line",
-"text": "His is the lowest place in Paradise.",
-"sub": "وهو أدنى أهل الجنة منزلة.",
-"at": 65.014,
-"secs": 2.664
+"text": "This man has the lowest place in Paradise.",
+"sub": "هذا الرجل أدنى أهل الجنة منزلة.",
+"at": 85.934,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "He broke his promise three times,",
 "sub": "نقض عهده ثلاث مرّات،",
-"at": 67.678,
+"at": 89.763,
 "secs": 1.967
 },
 {
 "kind": "line",
 "text": "and he was still let in.",
 "sub": "ومع ذلك أُدخل الجنة.",
-"at": 69.645,
+"at": 91.73,
 "secs": 1.801
 },
 {
 "kind": "line",
 "text": "Ask God once more tonight.",
 "sub": "فاسأل الله الليلة مرّة أخرى.",
-"at": 71.446,
+"at": 93.531,
 "secs": 2.552
 },
 {
 "kind": "line",
-"text": "Now one last thing is brought out.",
-"sub": "والآن يُؤتى بشيء أخير.",
-"at": 74.318,
-"secs": 2.203
+"text": "Now one last thing is brought out: death.",
+"sub": "والآن يؤتى بشيء أخير: الموت.",
+"at": 96.403,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "Everyone there has seen it before.",
 "sub": "وكلّهم قد رآه من قبل.",
-"at": 76.521,
+"at": 100.231,
 "secs": 2.26
 }
 ]

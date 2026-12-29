@@ -1,7 +1,7 @@
 {
 "film": "days-10",
 "fps": 24,
-"frames": 1568,
+"frames": 1682,
 "fade": 10,
 "shots": [
 {
@@ -55,63 +55,63 @@
 "frames": 61
 },
 {
-"line": "It goes and bows",
+"line": "The Prophet",
 "set": "gone",
 "scene": "omens2",
 "shot": 103,
 "at": 12.873,
 "pos": 330,
 "first": 304,
-"frames": 101
+"frames": 164
 },
 {
 "line": "And every day",
 "set": "heads",
 "scene": "omens2",
 "shot": 105,
-"at": 16.666999999999998,
+"at": 19.30995652173913,
 "pos": 330,
-"first": 395,
-"frames": 63
+"first": 458,
+"frames": 64
 },
 {
 "line": "Until one day",
 "set": "night",
 "scene": "omens2",
 "shot": 106,
-"at": 18.886,
+"at": 21.528956521739133,
 "pos": 330,
-"first": 448,
-"frames": 70
+"first": 512,
+"frames": 91
 },
 {
 "line": "go back the way",
 "set": "back",
 "scene": "omens2",
 "shot": 107,
-"at": 21.377,
+"at": 24.922434782608697,
 "pos": 330,
-"first": 508,
+"first": 593,
 "frames": 63
 },
 {
-"line": "And it rises from",
+"line": "And the",
 "set": "west",
 "scene": "omens2",
 "shot": 108,
-"at": 23.58,
+"at": 27.125434782608696,
 "pos": 330,
-"first": 561,
-"frames": 70
+"first": 646,
+"frames": 99
 },
 {
 "line": "On that morning",
 "set": "town",
 "scene": "omens2",
 "shot": 109,
-"at": 26.081999999999997,
+"at": 30.83891304347826,
 "pos": 330,
-"first": 621,
+"first": 735,
 "frames": 76
 },
 {
@@ -119,9 +119,9 @@
 "set": "doors",
 "scene": "omens2",
 "shot": 110,
-"at": 28.83,
+"at": 33.58691304347826,
 "pos": 330,
-"first": 687,
+"first": 801,
 "frames": 30
 },
 {
@@ -129,9 +129,9 @@
 "set": "boat",
 "scene": "omens2",
 "shot": 111,
-"at": 29.645999999999997,
+"at": 34.402913043478264,
 "pos": 330,
-"first": 707,
+"first": 821,
 "frames": 67
 },
 {
@@ -139,29 +139,29 @@
 "set": "bright",
 "scene": "omens2",
 "shot": 112,
-"at": 32.026999999999994,
+"at": 36.783913043478265,
 "pos": 330,
-"first": 764,
-"frames": 32
+"first": 878,
+"frames": 33
 },
 {
 "line": "Because nobody needs",
 "set": "sunlit",
 "scene": "omens2",
 "shot": 113,
-"at": 32.974999999999994,
+"at": 37.731913043478265,
 "pos": 330,
-"first": 786,
-"frames": 73
+"first": 901,
+"frames": 72
 },
 {
 "line": "Faith was for before",
 "set": "lamp",
 "scene": "omens2",
 "shot": 114,
-"at": 35.590999999999994,
+"at": 40.347913043478265,
 "pos": 330,
-"first": 849,
+"first": 963,
 "frames": 99
 },
 {
@@ -169,9 +169,9 @@
 "set": "door",
 "scene": "omens2",
 "shot": 115,
-"at": 39.300999999999995,
+"at": 44.057913043478266,
 "pos": 330,
-"first": 938,
+"first": 1052,
 "frames": 87
 },
 {
@@ -179,29 +179,29 @@
 "set": "garden",
 "scene": "omens2",
 "shot": 116,
-"at": 42.48799999999999,
+"at": 47.24491304347826,
 "pos": 330,
-"first": 1015,
-"frames": 51
+"first": 1129,
+"frames": 52
 },
 {
 "line": "That morning, it closes",
 "set": "close",
 "scene": "omens2",
 "shot": 117,
-"at": 44.224999999999994,
+"at": 48.981913043478265,
 "pos": 330,
-"first": 1056,
-"frames": 73
+"first": 1171,
+"frames": 72
 },
 {
 "line": "Now look outside",
 "set": "window",
 "scene": "omens2",
 "shot": 118,
-"at": 46.846999999999994,
+"at": 51.603913043478265,
 "pos": 330,
-"first": 1119,
+"first": 1233,
 "frames": 46
 },
 {
@@ -209,9 +209,9 @@
 "set": "east",
 "scene": "omens2",
 "shot": 119,
-"at": 48.33899999999999,
+"at": 53.09591304347826,
 "pos": 330,
-"first": 1155,
+"first": 1269,
 "frames": 73
 },
 {
@@ -219,9 +219,9 @@
 "set": "open",
 "scene": "omens2",
 "shot": 120,
-"at": 50.959999999999994,
+"at": 55.716913043478264,
 "pos": 330,
-"first": 1218,
+"first": 1332,
 "frames": 57
 },
 {
@@ -229,9 +229,9 @@
 "set": "step",
 "scene": "omens2",
 "shot": 121,
-"at": 52.91199999999999,
+"at": 57.66891304347826,
 "pos": 330,
-"first": 1265,
+"first": 1379,
 "frames": 59
 },
 {
@@ -239,9 +239,9 @@
 "set": "turn",
 "scene": "omens2",
 "shot": 122,
-"at": 54.94799999999999,
+"at": 59.704913043478264,
 "pos": 330,
-"first": 1314,
+"first": 1428,
 "frames": 85
 },
 {
@@ -249,9 +249,9 @@
 "set": "basin",
 "scene": "omens2",
 "shot": 123,
-"at": 58.092999999999996,
+"at": 62.84991304347827,
 "pos": 330,
-"first": 1389,
+"first": 1503,
 "frames": 108
 },
 {
@@ -259,9 +259,9 @@
 "set": "sound",
 "scene": "omens2",
 "shot": 124,
-"at": 62.175,
+"at": 66.93191304347826,
 "pos": 330,
-"first": 1487,
+"first": 1601,
 "frames": 81
 }
 ],
@@ -303,149 +303,149 @@
 },
 {
 "kind": "line",
-"text": "It goes and bows, and asks permission to rise again.",
-"sub": "تذهب فتسجد، وتستأذن أن تطلع.",
+"text": "The Prophet said: the sun goes and bows, and asks permission to rise again.",
+"sub": "قال النبي ﷺ: تذهب الشمس فتسجد، وتستأذن أن تطلع.",
 "at": 12.873,
-"secs": 3.794
+"secs": 6.437
 },
 {
 "kind": "line",
 "text": "And every day, permission is given.",
 "sub": "وكل يوم، يُؤذن لها.",
-"at": 16.667,
+"at": 19.31,
 "secs": 2.219
 },
 {
 "kind": "line",
-"text": "Until one day, it is told:",
-"sub": "حتى يُقال لها يومًا:",
-"at": 18.886,
-"secs": 2.491
+"text": "Until one day, the sun is told:",
+"sub": "حتى يقال لها يومًا:",
+"at": 21.529,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "go back the way you came.",
 "sub": "ارجعي من حيث جئت.",
-"at": 21.377,
+"at": 24.922,
 "secs": 1.883
 },
 {
 "kind": "line",
-"text": "And it rises from the west.",
-"sub": "فتطلع من مغربها.",
-"at": 23.58,
-"secs": 2.182
+"text": "And the sun rises from the west.",
+"sub": "فتطلع الشمس من مغربها.",
+"at": 27.125,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "On that morning, everybody will believe.",
 "sub": "في ذلك الصباح، سيؤمن الجميع.",
-"at": 26.082,
+"at": 30.839,
 "secs": 2.748
 },
 {
 "kind": "line",
 "text": "Everybody.",
 "sub": "الجميع.",
-"at": 28.83,
+"at": 33.587,
 "secs": 0.816
 },
 {
 "kind": "line",
 "text": "And it will not help them.",
 "sub": "ولن ينفعهم ذلك.",
-"at": 29.646,
+"at": 34.403,
 "secs": 2.061
 },
 {
 "kind": "line",
 "text": "Why not?",
 "sub": "لماذا؟",
-"at": 32.027,
+"at": 36.784,
 "secs": 0.948
 },
 {
 "kind": "line",
 "text": "Because nobody needs faith to see the sun.",
 "sub": "لأن رؤية الشمس لا تحتاج إلى إيمان.",
-"at": 32.975,
+"at": 37.732,
 "secs": 2.616
 },
 {
 "kind": "line",
 "text": "Faith was for before. When you had a choice.",
 "sub": "الإيمان كان قبلها، حين كان لك الخيار.",
-"at": 35.591,
+"at": 40.348,
 "secs": 3.39
 },
 {
 "kind": "line",
 "text": "All your life, a door was open behind you.",
 "sub": "طوال حياتك، كان خلفك باب مفتوح.",
-"at": 39.301,
+"at": 44.058,
 "secs": 3.187
 },
 {
 "kind": "line",
 "text": "The door back to God.",
 "sub": "باب الرجوع إلى الله.",
-"at": 42.488,
+"at": 47.245,
 "secs": 1.737
 },
 {
 "kind": "line",
 "text": "That morning, it closes.",
 "sub": "وفي ذلك الصباح، يُغلق.",
-"at": 44.225,
+"at": 48.982,
 "secs": 2.302
 },
 {
 "kind": "line",
 "text": "Now look outside.",
 "sub": "والآن انظر من النافذة.",
-"at": 46.847,
+"at": 51.604,
 "secs": 1.492
 },
 {
 "kind": "line",
 "text": "Where did the sun come up today?",
 "sub": "من أين أشرقت الشمس اليوم؟",
-"at": 48.339,
+"at": 53.096,
 "secs": 2.301
 },
 {
 "kind": "line",
 "text": "Then the door is still open.",
 "sub": "إذن، ما زال الباب مفتوحًا.",
-"at": 50.96,
+"at": 55.717,
 "secs": 1.952
 },
 {
 "kind": "line",
 "text": "What are you waiting for?",
 "sub": "فماذا تنتظر؟",
-"at": 52.912,
+"at": 57.669,
 "secs": 1.716
 },
 {
 "kind": "line",
 "text": "After that morning, the world goes on for a little while.",
 "sub": "وبعد ذلك الصباح، تمضي الدنيا قليلًا.",
-"at": 54.948,
+"at": 59.705,
 "secs": 3.145
 },
 {
 "kind": "line",
 "text": "People go to the market. A man repairs the water basin for his camels.",
 "sub": "يذهب الناس إلى السوق، ويصلح رجل حوض إبله.",
-"at": 58.093,
+"at": 62.85,
 "secs": 4.082
 },
 {
 "kind": "line",
 "text": "Then they hear a sound.",
 "sub": "ثم يسمعون صوتًا.",
-"at": 62.175,
+"at": 66.932,
 "secs": 1.653
 }
 ]

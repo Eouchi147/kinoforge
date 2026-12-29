@@ -1,7 +1,7 @@
 {
 "film": "real-compare",
 "fps": 24,
-"frames": 1287,
+"frames": 1777,
 "fade": 10,
 "shots": [
 {
@@ -15,103 +15,103 @@
 "frames": 84
 },
 {
-"line": "She has two",
+"line": "The stranger",
 "set": "white",
 "scene": "ways",
 "shot": 2171,
 "at": 3.3,
 "pos": 230,
 "first": 74,
-"frames": 43
+"frames": 71
 },
 {
 "line": "You have one,",
 "set": "oven",
 "scene": "ways",
 "shot": 2172,
-"at": 4.66,
+"at": 5.82391304347826,
 "pos": 230,
-"first": 107,
+"first": 135,
 "frames": 85
 },
 {
-"line": "A man once",
+"line": "After the",
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 7.800000000000001,
+"at": 8.96391304347826,
 "pos": 230,
-"first": 182,
-"frames": 200
+"first": 210,
+"frames": 348
 },
 {
-"line": "He got a",
+"line": "Abdullah asked",
 "set": "b_city:1",
 "scene": "b_city",
 "shot": 1,
-"at": 15.72,
+"at": 23.027391304347823,
 "pos": 230,
-"first": 372,
-"frames": 115
+"first": 548,
+"frames": 193
 },
 {
-"line": "Is there a",
+"line": "Abdullah asked:",
 "set": "shelf",
 "scene": "house",
 "shot": 5,
-"at": 20.080000000000002,
+"at": 30.683913043478256,
 "pos": 230,
-"first": 477,
-"frames": 64
+"first": 731,
+"frames": 173
 },
 {
-"line": "Then you are one of the rich.",
+"line": "Abdullah said:",
 "set": "gold",
 "scene": "r_rooms",
 "shot": 9,
-"at": 22.32,
+"at": 37.47086956521739,
 "pos": 230,
-"first": 531,
-"frames": 73
+"first": 894,
+"frames": 120
 },
 {
 "line": "The man said:",
 "set": "cups",
 "scene": "house",
 "shot": 7,
-"at": 24.96,
+"at": 42.05391304347826,
 "pos": 230,
-"first": 594,
+"first": 1004,
 "frames": 80
 },
 {
-"line": "Then you are one of the kings.",
+"line": "Abdullah said:",
 "set": "hall",
 "scene": "life",
 "shot": 70,
-"at": 27.880000000000003,
+"at": 44.97391304347826,
 "pos": 230,
-"first": 664,
-"frames": 78
+"first": 1074,
+"frames": 120
 },
 {
 "line": "You have a servant,",
 "set": "wash",
 "scene": "ways",
 "shot": 2173,
-"at": 30.720000000000002,
+"at": 49.55695652173913,
 "pos": 230,
-"first": 732,
-"frames": 137
+"first": 1184,
+"frames": 175
 },
 {
 "line": "And the woman",
 "set": "wider",
 "scene": "ways",
 "shot": 2174,
-"at": 36.0,
+"at": 56.41478260869565,
 "pos": 230,
-"first": 859,
+"first": 1349,
 "frames": 149
 },
 {
@@ -119,9 +119,9 @@
 "set": "dark",
 "scene": "ways",
 "shot": 2175,
-"at": 41.8,
+"at": 62.21478260869565,
 "pos": 230,
-"first": 998,
+"first": 1488,
 "frames": 135
 },
 {
@@ -129,9 +129,9 @@
 "set": "wall",
 "scene": "ways",
 "shot": 2176,
-"at": 46.99,
+"at": 67.40478260869564,
 "pos": 230,
-"first": 1123,
+"first": 1613,
 "frames": 164
 }
 ],
@@ -145,142 +145,142 @@
 },
 {
 "kind": "line",
-"text": "She has two ovens.",
-"sub": "عندها فرنان.",
+"text": "The stranger has two ovens.",
+"sub": "عند تلك المرأة فرنان.",
 "at": 3.3,
-"secs": 1.36
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "You have one, and you have to kick it.",
 "sub": "وعندك فرن واحد، لا يعمل إلا بركلة.",
-"at": 4.66,
+"at": 5.824,
 "secs": 2.82
 },
 {
 "kind": "line",
-"text": "A man once came to a friend of the Prophet, peace be upon him.",
-"sub": "جاء رجل إلى أحد أصحاب النبي ﷺ،",
-"at": 7.8,
-"secs": 3.66
+"text": "After the Prophet's time, a poor man came to Abdullah, a friend of the Prophet, peace be upon him.",
+"sub": "بعد زمن النبي ﷺ جاء رجل فقير إلى عبد الله بن عمرو، صاحب النبي ﷺ.",
+"at": 8.964,
+"secs": 8.611
 },
 {
 "kind": "line",
-"text": "He said: we are the poor ones, aren't we?",
-"sub": "فقال: ألسنا من فقراء المهاجرين؟",
-"at": 11.46,
-"secs": 3.94
+"text": "The poor man said: we are the poor ones, aren't we?",
+"sub": "قال الرجل: ألسنا من الفقراء؟",
+"at": 17.575,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "He got a question back. Is there a wife you go home to?",
-"sub": "فقال له: ألك امرأة تأوي إليها؟",
-"at": 15.72,
-"secs": 3.58
+"text": "Abdullah asked him: do you have a wife you go home to?",
+"sub": "فسأله عبد الله: ألك امرأة تأوي إليها؟",
+"at": 23.027,
+"secs": 5.567
 },
 {
 "kind": "line",
-"text": "Yes.",
-"sub": "قال: نعم.",
-"at": 19.3,
-"secs": 0.78
+"text": "The man said: yes.",
+"sub": "قال الرجل: نعم.",
+"at": 28.595,
+"secs": 2.089
 },
 {
 "kind": "line",
-"text": "Is there a house you live in?",
-"sub": "قال: ألك مسكن تسكنه؟",
-"at": 20.08,
-"secs": 1.36
+"text": "Abdullah asked: do you have a house you live in?",
+"sub": "قال عبد الله: ألك مسكن تسكنه؟",
+"at": 30.684,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "Yes.",
-"sub": "قال: نعم.",
-"at": 21.44,
-"secs": 0.88
+"text": "The man said: yes.",
+"sub": "قال الرجل: نعم.",
+"at": 35.382,
+"secs": 2.089
 },
 {
 "kind": "line",
-"text": "Then you are one of the rich.",
-"sub": "قال: فأنت من الأغنياء.",
-"at": 22.32,
-"secs": 2.32
+"text": "Abdullah said: then you are one of the rich.",
+"sub": "قال عبد الله: فأنت من الأغنياء.",
+"at": 37.471,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "The man said: I have a servant, too.",
 "sub": "قال: فإنّ لي خادمًا.",
-"at": 24.96,
+"at": 42.054,
 "secs": 2.92
 },
 {
 "kind": "line",
-"text": "Then you are one of the kings.",
-"sub": "قال: فأنت من الملوك.",
-"at": 27.88,
-"secs": 2.52
+"text": "Abdullah said: then you are one of the kings.",
+"sub": "قال عبد الله: فأنت من الملوك.",
+"at": 44.974,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "You have a servant, too.",
 "sub": "وأنت أيضًا عندك من يخدمك.",
-"at": 30.72,
+"at": 49.557,
 "secs": 1.84
 },
 {
 "kind": "line",
-"text": "It is washing your clothes while you scroll.",
-"sub": "غسّالة تغسل ثيابك، وأنت تقلّب هاتفك.",
-"at": 32.56,
-"secs": 3.12
+"text": "Your washing machine is washing your clothes while you scroll.",
+"sub": "غسّالتك تغسل ثيابك وأنت تقلّب الشاشة.",
+"at": 51.397,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "And the woman with two ovens? You saw her best minute.",
-"sub": "وصاحبة الفرنين؟ رأيتَ أجمل دقيقة في يومها.",
-"at": 36.0,
+"sub": "وصاحبة الفرنين؟ رأيتَ أجمل دقيقة عندها.",
+"at": 56.415,
 "secs": 3.3
 },
 {
 "kind": "line",
 "text": "You put it beside your whole day.",
 "sub": "ووضعتَها بجانب يومك كله.",
-"at": 39.3,
+"at": 59.715,
 "secs": 2.18
 },
 {
 "kind": "line",
 "text": "The Qur'an says: do not stretch your eyes",
 "sub": "يقول القرآن: ولا تمدّنّ عينيك",
-"at": 41.8,
+"at": 62.215,
 "secs": 2.84
 },
 {
 "kind": "line",
 "text": "to what We gave some of them.",
 "sub": "إلى ما متّعنا به أزواجًا منهم.",
-"at": 44.64,
+"at": 65.055,
 "secs": 2.03
 },
 {
 "kind": "line",
 "text": "So let your eyes come home.",
 "sub": "فدع عينيك تعودان إلى بيتك.",
-"at": 46.99,
+"at": 67.405,
 "secs": 1.62
 },
 {
 "kind": "line",
 "text": "Find three things in this room",
 "sub": "وابحث في هذه الغرفة عن ثلاثة أشياء",
-"at": 48.61,
+"at": 69.025,
 "secs": 1.52
 },
 {
 "kind": "line",
 "text": "that you once prayed for.",
 "sub": "دعوتَ الله بها يومًا.",
-"at": 50.13,
+"at": 70.545,
 "secs": 1.99
 }
 ]

@@ -1,7 +1,7 @@
 {
 "film": "days-5",
 "fps": 24,
-"frames": 1617,
+"frames": 1705,
 "fade": 10,
 "shots": [
 {
@@ -115,23 +115,23 @@
 "frames": 36
 },
 {
-"line": "He did not say: run",
+"line": "The Prophet",
 "set": "road",
 "scene": "r_land",
 "shot": 7,
 "at": 31.1,
 "pos": 330,
 "first": 741,
-"frames": 68
+"frames": 81
 },
 {
 "line": "He did not say: it is too",
 "set": "glass",
 "scene": "omens",
 "shot": 12,
-"at": 33.507000000000005,
+"at": 34.05869565217392,
 "pos": 330,
-"first": 799,
+"first": 812,
 "frames": 71
 },
 {
@@ -139,29 +139,29 @@
 "set": "wet",
 "scene": "omens",
 "shot": 26,
-"at": 36.040000000000006,
+"at": 36.59169565217392,
 "pos": 330,
-"first": 860,
-"frames": 69
+"first": 873,
+"frames": 70
 },
 {
 "line": "Because you were",
 "set": "earth",
 "scene": "above",
 "shot": 13,
-"at": 38.51500000000001,
+"at": 39.06669565217392,
 "pos": 1200,
-"first": 919,
-"frames": 80
+"first": 933,
+"frames": 79
 },
 {
 "line": "You were asked",
 "set": "wet",
 "scene": "omens",
 "shot": 34,
-"at": 41.409000000000006,
+"at": 41.96069565217392,
 "pos": 330,
-"first": 989,
+"first": 1002,
 "frames": 104
 },
 {
@@ -169,39 +169,39 @@
 "set": "phone",
 "scene": "b_today",
 "shot": 5,
-"at": 45.339000000000006,
+"at": 45.89069565217392,
 "pos": 1120,
-"first": 1083,
-"frames": 55
+"first": 1096,
+"frames": 56
 },
 {
 "line": "and it makes you",
 "set": "spade",
 "scene": "omens",
 "shot": 28,
-"at": 47.22800000000001,
+"at": 47.77969565217392,
 "pos": 330,
-"first": 1128,
-"frames": 53
+"first": 1142,
+"frames": 52
 },
 {
-"line": "he did not learn",
+"line": "you did",
 "set": "mosque",
 "scene": "r_palms",
 "shot": 15,
-"at": 48.98700000000001,
+"at": 49.53869565217392,
 "pos": 330,
-"first": 1171,
-"frames": 74
+"first": 1184,
+"frames": 109
 },
 {
 "line": "What is in your",
 "set": "table",
 "scene": "b_today",
 "shot": 1,
-"at": 51.68100000000001,
+"at": 53.68695652173914,
 "pos": 1180,
-"first": 1235,
+"first": 1283,
 "frames": 121
 },
 {
@@ -209,9 +209,9 @@
 "set": "morning",
 "scene": "omens",
 "shot": 27,
-"at": 56.27100000000001,
+"at": 58.27695652173914,
 "pos": 330,
-"first": 1346,
+"first": 1394,
 "frames": 44
 },
 {
@@ -219,30 +219,30 @@
 "set": "roots",
 "scene": "omens",
 "shot": 29,
-"at": 57.70900000000001,
+"at": 59.71495652173914,
 "pos": 330,
-"first": 1380,
-"frames": 62
+"first": 1428,
+"frames": 63
 },
 {
 "line": "Because next",
 "set": "valley",
 "scene": "r_land",
 "shot": 10,
-"at": 59.89100000000001,
+"at": 61.89695652173914,
 "pos": 330,
-"first": 1432,
-"frames": 81
+"first": 1481,
+"frames": 80
 },
 {
-"line": "Every prophet warned",
+"line": "The great",
 "set": "gate",
 "scene": "r_land",
 "shot": 6,
-"at": 62.82200000000001,
+"at": 64.82795652173914,
 "pos": 1180,
-"first": 1503,
-"frames": 114
+"first": 1551,
+"frames": 154
 }
 ],
 "words": [
@@ -346,101 +346,101 @@
 },
 {
 "kind": "line",
-"text": "He did not say: run.",
-"sub": "لم يقل: اهرب.",
+"text": "The Prophet did not say: run.",
+"sub": "لم يقل النبي ﷺ: اهرب.",
 "at": 31.1,
-"secs": 2.407
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "He did not say: it is too late.",
 "sub": "ولم يقل: فات الأوان.",
-"at": 33.507,
+"at": 34.059,
 "secs": 2.533
 },
 {
 "kind": "line",
 "text": "He said: plant it.",
 "sub": "بل قال: اغرسها.",
-"at": 36.04,
+"at": 36.592,
 "secs": 2.155
 },
 {
 "kind": "line",
 "text": "Because you were never asked to save the world.",
 "sub": "لأنه لم يُطلب منك أن تنقذ العالم.",
-"at": 38.515,
+"at": 39.067,
 "secs": 2.894
 },
 {
 "kind": "line",
 "text": "You were asked to do the good thing in your hand.",
 "sub": "بل أن تفعل الخير الذي في يدك.",
-"at": 41.409,
+"at": 41.961,
 "secs": 3.61
 },
 {
 "kind": "line",
 "text": "So if someone tells you the end is near,",
 "sub": "فإن قال لك أحد إن النهاية قريبة،",
-"at": 45.339,
+"at": 45.891,
 "secs": 1.889
 },
 {
 "kind": "line",
 "text": "and it makes you give up,",
 "sub": "فجعلك ذلك تستسلم،",
-"at": 47.228,
+"at": 47.78,
 "secs": 1.759
 },
 {
 "kind": "line",
-"text": "he did not learn it from the Prophet.",
-"sub": "فلم يتعلّم ذلك من النبي ﷺ.",
-"at": 48.987,
-"secs": 2.374
+"text": "you did not hear that from the Prophet.",
+"sub": "فليس هذا من كلام النبي ﷺ.",
+"at": 49.539,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "What is in your hand today?",
 "sub": "ماذا في يدك اليوم؟",
-"at": 51.681,
+"at": 53.687,
 "secs": 1.827
 },
 {
 "kind": "line",
 "text": "A phone call? An exam? A child?",
 "sub": "مكالمة؟ امتحان؟ طفل؟",
-"at": 53.508,
+"at": 55.514,
 "secs": 2.763
 },
 {
 "kind": "line",
 "text": "Plant it.",
 "sub": "اغرسه.",
-"at": 56.271,
+"at": 58.277,
 "secs": 1.118
 },
 {
 "kind": "line",
 "text": "And you will need strong roots.",
 "sub": "وستحتاج إلى جذور قوية.",
-"at": 57.709,
+"at": 59.715,
 "secs": 2.182
 },
 {
 "kind": "line",
 "text": "Because next comes the greatest test of all.",
 "sub": "لأن القادم أعظم فتنة على الإطلاق.",
-"at": 59.891,
+"at": 61.897,
 "secs": 2.931
 },
 {
 "kind": "line",
-"text": "Every prophet warned his people about it.",
-"sub": "فتنة حذّر منها كل نبيّ.",
-"at": 62.822,
-"secs": 3.044
+"text": "The great deceiver. Every prophet warned his people about him.",
+"sub": "الدجّال. حذّر كلّ نبيّ قومه منه.",
+"at": 64.828,
+"secs": 4.698
 }
 ]
 }

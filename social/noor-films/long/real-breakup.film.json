@@ -1,37 +1,37 @@
 {
 "film": "real-breakup",
 "fps": 24,
-"frames": 1601,
+"frames": 2062,
 "fade": 10,
 "shots": [
 {
-"line": "A grown man",
+"line": "In Madinah,",
 "set": "drops",
 "scene": "ways",
 "shot": 2250,
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 191
+"frames": 312
 },
 {
-"line": "She had been",
+"line": "Barira had",
 "set": "r_palms:12",
 "scene": "r_palms",
 "shot": 12,
-"at": 7.74,
+"at": 12.78913043478261,
 "pos": 230,
-"first": 181,
-"frames": 114
+"first": 302,
+"frames": 181
 },
 {
 "line": "The Prophet, peace",
 "set": "r_palms:8",
 "scene": "r_palms",
 "shot": 8,
-"at": 12.090000000000002,
+"at": 19.896086956521742,
 "pos": 230,
-"first": 285,
+"first": 473,
 "frames": 93
 },
 {
@@ -39,69 +39,69 @@
 "set": "day",
 "scene": "r_town",
 "shot": 6,
-"at": 15.55,
+"at": 23.356086956521743,
 "pos": 230,
-"first": 368,
-"frames": 132
+"first": 556,
+"frames": 201
 },
 {
-"line": "And he said to",
+"line": "And the",
 "set": "b_city:1",
 "scene": "b_city",
 "shot": 1,
-"at": 20.61,
+"at": 31.332608695652176,
 "pos": 230,
-"first": 490,
-"frames": 131
+"first": 747,
+"frames": 215
 },
 {
-"line": "No. I am",
+"line": "The Prophet",
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 25.65,
+"at": 39.85869565217392,
 "pos": 230,
-"first": 611,
-"frames": 78
+"first": 952,
+"frames": 133
 },
 {
-"line": "Then I do not",
+"line": "Barira said:",
 "set": "shut",
 "scene": "house",
 "shot": 8,
-"at": 28.509999999999998,
+"at": 44.991304347826095,
 "pos": 230,
-"first": 679,
-"frames": 84
+"first": 1075,
+"frames": 109
 },
 {
-"line": "The best man",
+"line": "The Prophet",
 "set": "city",
 "scene": "b_city",
 "shot": 9,
-"at": 31.57,
+"at": 49.139565217391315,
 "pos": 230,
-"first": 753,
-"frames": 110
+"first": 1174,
+"frames": 134
 },
 {
 "line": "So stop looking",
 "set": "message",
 "scene": "ways",
 "shot": 2254,
-"at": 35.73,
+"at": 54.29304347826088,
 "pos": 230,
-"first": 853,
-"frames": 129
+"first": 1298,
+"frames": 130
 },
 {
 "line": "The Qur'an says:",
 "set": "rain",
 "scene": "ways",
 "shot": 2257,
-"at": 40.72,
+"at": 59.28304347826088,
 "pos": 230,
-"first": 972,
+"first": 1418,
 "frames": 192
 },
 {
@@ -109,29 +109,29 @@
 "set": "on",
 "scene": "ways",
 "shot": 2252,
-"at": 48.300000000000004,
+"at": 66.86304347826088,
 "pos": 230,
-"first": 1154,
-"frames": 76
+"first": 1600,
+"frames": 91
 },
 {
 "line": "But stop following.",
 "set": "photo",
 "scene": "ways",
 "shot": 2255,
-"at": 51.06,
+"at": 70.25652173913045,
 "pos": 230,
-"first": 1220,
-"frames": 98
+"first": 1681,
+"frames": 97
 },
 {
 "line": "And if your",
 "set": "mum",
 "scene": "ways",
 "shot": 2256,
-"at": 54.690000000000005,
+"at": 73.88652173913044,
 "pos": 230,
-"first": 1308,
+"first": 1768,
 "frames": 188
 },
 {
@@ -139,186 +139,186 @@
 "set": "tea",
 "scene": "life",
 "shot": 52,
-"at": 62.11000000000001,
+"at": 81.30652173913043,
 "pos": 230,
-"first": 1486,
-"frames": 115
+"first": 1946,
+"frames": 116
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "A grown man walked through the city, crying.",
-"sub": "كان رجل يطوف في طرقات المدينة وهو يبكي.",
+"text": "In Madinah, a man named Mughith walked through the city, crying.",
+"sub": "في المدينة، كان رجل اسمه مغيث يمشي وهو يبكي.",
 "at": 0.0,
-"secs": 3.24
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "The tears ran down into his beard.",
-"sub": "ودموعه تسيل على لحيته.",
-"at": 3.24,
-"secs": 2.3
+"text": "The tears ran down into Mughith's beard.",
+"sub": "ودموع مغيث تسيل على لحيته.",
+"at": 5.133,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "Ahead of him walked the woman he loved.",
-"sub": "وأمامه تمشي المرأة التي يحبّها.",
-"at": 5.54,
-"secs": 2.2
+"text": "Ahead of him walked Barira, the woman he loved.",
+"sub": "وأمامه تمشي بريرة، المرأة التي يحبّها.",
+"at": 8.526,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "She had been his wife.",
-"sub": "كانت زوجته.",
-"at": 7.74,
-"secs": 1.22
+"text": "Barira had been his wife.",
+"sub": "كانت بريرة زوجته.",
+"at": 12.789,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "She had the right to go. And she went.",
-"sub": "وكان لها أن تختار، فاختارت الرحيل.",
-"at": 8.96,
-"secs": 2.81
+"text": "Barira had the right to go. And she went.",
+"sub": "وكان لبريرة الحقّ في أن تفارقه، ففارقته.",
+"at": 15.313,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, said to his uncle:",
 "sub": "قال النبي ﷺ لعمّه: يا عباس،",
-"at": 12.09,
+"at": 19.896,
 "secs": 3.46
 },
 {
 "kind": "line",
-"text": "are you not amazed how much he loves her,",
+"text": "are you not amazed how much Mughith loves Barira,",
 "sub": "ألا تعجب من حبّ مغيث بريرة،",
-"at": 15.55,
-"secs": 2.42
+"at": 23.356,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "and how much she cannot stand him?",
+"text": "and how much Barira cannot stand Mughith?",
 "sub": "ومن بغض بريرة مغيثًا؟",
-"at": 17.97,
-"secs": 2.32
+"at": 27.619,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "And he said to her: what if you took him back?",
-"sub": "ثم قال لها: لو راجعتِه؟",
-"at": 20.61,
-"secs": 3.08
+"text": "And the Prophet said to Barira: what if you took him back?",
+"sub": "وقال النبي ﷺ لبريرة: لو راجعتِه؟",
+"at": 31.333,
+"secs": 5.567
 },
 {
 "kind": "line",
-"text": "She asked: is that an order?",
-"sub": "قالت: تأمرني؟",
-"at": 23.69,
-"secs": 1.96
+"text": "Barira asked: is that an order?",
+"sub": "قالت بريرة: أتأمرني؟",
+"at": 36.9,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "No. I am only speaking up for him.",
-"sub": "قال: إنما أنا أشفع.",
-"at": 25.65,
-"secs": 2.86
+"text": "The Prophet said: no. I am only speaking up for him.",
+"sub": "قال النبي ﷺ: إنما أنا أشفع.",
+"at": 39.859,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "Then I do not need him, she said.",
-"sub": "قالت: لا حاجة لي فيه.",
-"at": 28.51,
-"secs": 2.74
+"text": "Barira said: then I do not need him.",
+"sub": "قالت بريرة: لا حاجة لي فيه.",
+"at": 44.991,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "The best man in the city had asked for him.",
-"sub": "شفع له خير الناس.",
-"at": 31.57,
-"secs": 2.4
+"text": "The Prophet himself had asked for Mughith.",
+"sub": "لقد شفع النبي ﷺ نفسه لمغيث،",
+"at": 49.14,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "And the answer was still no.",
 "sub": "وظلّ الجواب: لا.",
-"at": 33.97,
+"at": 52.533,
 "secs": 1.76
 },
 {
 "kind": "line",
 "text": "So stop looking for the perfect message.",
 "sub": "فلا تبحث عن الرسالة المثالية.",
-"at": 35.73,
+"at": 54.293,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "A heart cannot be ordered.",
 "sub": "فالقلب لا يُؤمر.",
-"at": 38.19,
+"at": 56.753,
 "secs": 2.21
 },
 {
 "kind": "line",
 "text": "The Qur'an says: you may love a thing,",
 "sub": "يقول القرآن: وعسى أن تحبّوا شيئًا",
-"at": 40.72,
+"at": 59.283,
 "secs": 2.56
 },
 {
 "kind": "line",
 "text": "and it is bad for you.",
 "sub": "وهو شرّ لكم.",
-"at": 43.28,
+"at": 61.843,
 "secs": 1.74
 },
 {
 "kind": "line",
 "text": "God knows, and you do not know.",
 "sub": "والله يعلم وأنتم لا تعلمون.",
-"at": 45.02,
+"at": 63.583,
 "secs": 2.96
 },
 {
 "kind": "line",
-"text": "So cry. He did, in the street.",
-"sub": "فابكِ. لقد بكى هو في الطريق.",
-"at": 48.3,
-"secs": 2.76
+"text": "So cry. Mughith did, in the street.",
+"sub": "فابكِ. لقد بكى مغيث في الطريق.",
+"at": 66.863,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "But stop following. On the screen, too.",
 "sub": "لكن توقّف عن الملاحقة. وعلى الشاشة أيضًا.",
-"at": 51.06,
+"at": 70.257,
 "secs": 3.31
 },
 {
 "kind": "line",
 "text": "And if your thoughts turn dark, don't sit alone with them.",
 "sub": "وإن أظلمت أفكارك، فلا تبقَ معها وحدك.",
-"at": 54.69,
+"at": 73.887,
 "secs": 3.1
 },
 {
 "kind": "line",
 "text": "Wake somebody up.",
 "sub": "أيقظ أحدًا.",
-"at": 57.79,
+"at": 76.987,
 "secs": 1.22
 },
 {
 "kind": "line",
 "text": "Call a crisis line, or a doctor. Now.",
 "sub": "اتّصل بخطّ الدعم النفسي، أو بطبيب. الآن.",
-"at": 59.01,
+"at": 78.207,
 "secs": 3.1
 },
 {
 "kind": "line",
 "text": "One person left. You stay.",
 "sub": "رحل شخص واحد. أما أنت، فابقَ.",
-"at": 62.11,
+"at": 81.307,
 "secs": 3.09
 }
 ]

@@ -1,37 +1,37 @@
 {
 "film": "days-15",
 "fps": 24,
-"frames": 1867,
+"frames": 2365,
 "fade": 10,
 "shots": [
 {
-"line": "The sun is one",
+"line": "On the",
 "set": "ways:3003",
 "scene": "ways",
 "shot": 3003,
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 53
+"frames": 118
 },
 {
 "line": "It comes that close",
 "set": "ways:3004",
 "scene": "ways",
 "shot": 3004,
-"at": 2.015,
+"at": 4.697826086956521,
 "pos": 330,
-"first": 43,
-"frames": 58
+"first": 108,
+"frames": 60
 },
 {
 "line": "the Prophet, peace be",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
-"at": 3.983,
+"at": 6.78695652173913,
 "pos": 330,
-"first": 91,
+"first": 158,
 "frames": 67
 },
 {
@@ -39,9 +39,9 @@
 "set": "ways:3010",
 "scene": "ways",
 "shot": 3010,
-"at": 6.369,
+"at": 9.172956521739131,
 "pos": 330,
-"first": 148,
+"first": 215,
 "frames": 79
 },
 {
@@ -49,9 +49,9 @@
 "set": "ways:3011",
 "scene": "ways",
 "shot": 3011,
-"at": 9.257,
+"at": 12.060956521739131,
 "pos": 330,
-"first": 217,
+"first": 284,
 "frames": 107
 },
 {
@@ -59,9 +59,9 @@
 "set": "ways:3002",
 "scene": "ways",
 "shot": 3002,
-"at": 13.292,
+"at": 16.09595652173913,
 "pos": 330,
-"first": 314,
+"first": 381,
 "frames": 89
 },
 {
@@ -69,9 +69,9 @@
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 16.563,
+"at": 19.36695652173913,
 "pos": 330,
-"first": 393,
+"first": 460,
 "frames": 75
 },
 {
@@ -79,9 +79,9 @@
 "set": "ways:3040",
 "scene": "ways",
 "shot": 3040,
-"at": 19.279,
+"at": 22.08295652173913,
 "pos": 330,
-"first": 458,
+"first": 525,
 "frames": 55
 },
 {
@@ -89,9 +89,9 @@
 "set": "custom:21",
 "scene": "custom",
 "shot": 21,
-"at": 21.147,
+"at": 23.95095652173913,
 "pos": 330,
-"first": 503,
+"first": 570,
 "frames": 64
 },
 {
@@ -99,9 +99,9 @@
 "set": "omens2:38",
 "scene": "omens2",
 "shot": 38,
-"at": 23.407999999999998,
+"at": 26.21195652173913,
 "pos": 330,
-"first": 557,
+"first": 624,
 "frames": 65
 },
 {
@@ -109,9 +109,9 @@
 "set": "house:9",
 "scene": "house",
 "shot": 9,
-"at": 25.711,
+"at": 28.51495652173913,
 "pos": 330,
-"first": 612,
+"first": 679,
 "frames": 85
 },
 {
@@ -119,19 +119,19 @@
 "set": "r_rooms:13",
 "scene": "r_rooms",
 "shot": 13,
-"at": 28.834,
+"at": 31.63795652173913,
 "pos": 330,
-"first": 687,
-"frames": 81
+"first": 754,
+"frames": 82
 },
 {
 "line": "who said: I fear",
 "set": "house:19",
 "scene": "house",
 "shot": 19,
-"at": 31.812,
+"at": 34.61595652173913,
 "pos": 330,
-"first": 758,
+"first": 826,
 "frames": 74
 },
 {
@@ -139,19 +139,19 @@
 "set": "house:22",
 "scene": "house",
 "shot": 22,
-"at": 34.47,
+"at": 37.27395652173913,
 "pos": 330,
-"first": 822,
-"frames": 45
+"first": 890,
+"frames": 44
 },
 {
 "line": "that his left hand",
 "set": "d_things:28",
 "scene": "d_things",
 "shot": 28,
-"at": 35.914,
+"at": 38.71795652173913,
 "pos": 330,
-"first": 857,
+"first": 924,
 "frames": 84
 },
 {
@@ -159,79 +159,79 @@
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 38.991,
+"at": 41.79495652173913,
 "pos": 330,
-"first": 931,
+"first": 998,
 "frames": 100
 },
 {
-"line": "Years later, a friend",
+"line": "Years later,",
 "set": "r_town:12",
 "scene": "r_town",
 "shot": 12,
-"at": 42.743,
+"at": 45.54695652173913,
 "pos": 330,
-"first": 1021,
-"frames": 91
+"first": 1088,
+"frames": 165
 },
 {
-"line": "The man was hiding,",
+"line": "The man",
 "set": "ways:1820",
 "scene": "ways",
 "shot": 1820,
-"at": 46.119,
+"at": 51.98391304347827,
 "pos": 330,
-"first": 1102,
-"frames": 82
+"first": 1243,
+"frames": 175
 },
 {
-"line": "He came out and",
+"line": "The man came",
 "set": "ways:820",
 "scene": "ways",
 "shot": 820,
-"at": 49.133,
+"at": 58.85565217391305,
 "pos": 330,
-"first": 1174,
-"frames": 93
+"first": 1408,
+"frames": 120
 },
 {
-"line": "So the friend wiped",
+"line": "So Abul",
 "set": "d_things:38",
 "scene": "d_things",
 "shot": 38,
-"at": 52.591,
+"at": 63.43869565217392,
 "pos": 330,
-"first": 1257,
-"frames": 90
+"first": 1518,
+"frames": 133
 },
 {
-"line": "If you find the",
+"line": "He said:",
 "set": "ways:1821",
 "scene": "ways",
 "shot": 1821,
-"at": 55.904,
+"at": 68.5713043478261,
 "pos": 330,
-"first": 1337,
-"frames": 96
+"first": 1641,
+"frames": 175
 },
 {
-"line": "He had heard the",
+"line": "Abul Yasar",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 59.483000000000004,
+"at": 75.44304347826088,
 "pos": 330,
-"first": 1423,
-"frames": 49
+"first": 1806,
+"frames": 91
 },
 {
 "line": "give a poor man",
 "set": "omens:12",
 "scene": "omens",
 "shot": 12,
-"at": 61.137,
+"at": 78.83652173913045,
 "pos": 330,
-"first": 1462,
+"first": 1887,
 "frames": 70
 },
 {
@@ -239,9 +239,9 @@
 "set": "omens2:33",
 "scene": "omens2",
 "shot": 33,
-"at": 63.627,
+"at": 81.32652173913044,
 "pos": 330,
-"first": 1522,
+"first": 1947,
 "frames": 81
 },
 {
@@ -249,9 +249,9 @@
 "set": "house:11",
 "scene": "house",
 "shot": 11,
-"at": 66.58399999999999,
+"at": 84.28352173913044,
 "pos": 330,
-"first": 1593,
+"first": 2018,
 "frames": 70
 },
 {
@@ -259,227 +259,227 @@
 "set": "ways:2130",
 "scene": "ways",
 "shot": 2130,
-"at": 69.10099999999998,
+"at": 86.80052173913043,
 "pos": 330,
-"first": 1653,
-"frames": 82
+"first": 2078,
+"frames": 99
 },
 {
-"line": "But the others are",
+"line": "But other",
 "set": "ways:3003",
 "scene": "ways",
 "shot": 3003,
-"at": 72.07899999999998,
+"at": 90.514,
 "pos": 330,
-"first": 1725,
-"frames": 57
+"first": 2167,
+"frames": 113
 },
 {
 "line": "And they start to",
 "set": "ways:3012",
 "scene": "ways",
 "shot": 3012,
-"at": 74.03099999999998,
+"at": 94.77704347826086,
 "pos": 330,
-"first": 1772,
+"first": 2270,
 "frames": 95
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "The sun is one mile away.",
-"sub": "الشمس على بعد ميل.",
+"text": "On the last day, the sun is one mile away.",
+"sub": "في يوم القيامة تدنو الشمس حتى تكون كمقدار ميل.",
 "at": 0.0,
-"secs": 2.015
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "It comes that close on that day,",
-"sub": "إلى هذا الحدّ تُدنى يوم القيامة،",
-"at": 2.015,
-"secs": 1.968
+"text": "It comes that close,",
+"sub": "هكذا تدنو،",
+"at": 4.698,
+"secs": 2.089
 },
 {
 "kind": "line",
 "text": "the Prophet, peace be upon him, said.",
 "sub": "كما أخبر النبي ﷺ.",
-"at": 3.983,
+"at": 6.787,
 "secs": 2.386
 },
 {
 "kind": "line",
 "text": "People stand in sweat, as deep as what they did.",
 "sub": "والناس في العرق على قدر أعمالهم.",
-"at": 6.369,
+"at": 9.173,
 "secs": 2.888
 },
 {
 "kind": "line",
 "text": "For some, to the ankles. For some, to the mouth.",
 "sub": "يبلغ العرق من بعضهم الكعبين، ومن بعضهم الفم.",
-"at": 9.257,
+"at": 12.061,
 "secs": 3.715
 },
 {
 "kind": "line",
 "text": "There is only one shade, and it is God's.",
 "sub": "ولا ظلّ يومئذ إلا ظلّ الله.",
-"at": 13.292,
+"at": 16.096,
 "secs": 3.271
 },
 {
 "kind": "line",
 "text": "Seven kinds of people are in it.",
 "sub": "وفيه سبعة.",
-"at": 16.563,
+"at": 19.367,
 "secs": 2.396
 },
 {
 "kind": "line",
 "text": "A ruler who was fair.",
 "sub": "إمام عادل.",
-"at": 19.279,
+"at": 22.083,
 "secs": 1.868
 },
 {
 "kind": "line",
 "text": "Someone who grew up worshipping God.",
 "sub": "وشابّ نشأ في عبادة ربّه.",
-"at": 21.147,
+"at": 23.951,
 "secs": 2.261
 },
 {
 "kind": "line",
 "text": "Someone whose heart stays in the mosque.",
 "sub": "ورجل قلبه معلّق في المساجد.",
-"at": 23.408,
+"at": 26.212,
 "secs": 2.303
 },
 {
 "kind": "line",
 "text": "Two friends who loved each other for God.",
 "sub": "ورجلان تحابّا في الله.",
-"at": 25.711,
+"at": 28.515,
 "secs": 2.803
 },
 {
 "kind": "line",
 "text": "A man called by a beautiful, powerful woman,",
 "sub": "ورجل طلبته امرأة ذات منصب وجمال،",
-"at": 28.834,
+"at": 31.638,
 "secs": 2.978
 },
 {
 "kind": "line",
 "text": "who said: I fear God.",
 "sub": "فقال: إني أخاف الله.",
-"at": 31.812,
+"at": 34.616,
 "secs": 2.658
 },
 {
 "kind": "line",
 "text": "Someone who gave so secretly",
 "sub": "ورجل تصدّق فأخفى،",
-"at": 34.47,
+"at": 37.274,
 "secs": 1.444
 },
 {
 "kind": "line",
 "text": "that his left hand did not know about his right.",
 "sub": "حتى لا تعلم شماله ما تنفق يمينه.",
-"at": 35.914,
+"at": 38.718,
 "secs": 3.077
 },
 {
 "kind": "line",
 "text": "And someone who remembered God alone, and wept.",
 "sub": "ورجل ذكر الله خاليًا ففاضت عيناه.",
-"at": 38.991,
+"at": 41.795,
 "secs": 3.432
 },
 {
 "kind": "line",
-"text": "Years later, a friend of the Prophet went to collect a debt.",
-"sub": "وبعد سنين، ذهب أحد أصحاب النبي ﷺ يطلب دينًا له.",
-"at": 42.743,
-"secs": 3.376
+"text": "Years later, Abul Yasar, a friend of the Prophet, went to collect a debt.",
+"sub": "وبعد سنين ذهب أبو اليَسَر، صاحب النبي ﷺ، ليطلب دَينًا له.",
+"at": 45.547,
+"secs": 6.437
 },
 {
 "kind": "line",
-"text": "The man was hiding, but his young son told on him.",
-"sub": "فاختبأ الرجل، ودلّ عليه ابنه.",
-"at": 46.119,
-"secs": 3.014
+"text": "The man who owed the money was hiding, but his young son told on him.",
+"sub": "اختبأ المدين، لكنّ ابنه الصغير دلّ عليه.",
+"at": 51.984,
+"secs": 6.872
 },
 {
 "kind": "line",
-"text": "He came out and said: I have nothing.",
-"sub": "فخرج وقال: كنت والله معسرًا.",
-"at": 49.133,
-"secs": 3.138
+"text": "The man came out and said: I have nothing.",
+"sub": "فخرج المدين وقال: ما عندي شيء.",
+"at": 58.856,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "So the friend wiped the paper clean, with his own hand.",
-"sub": "فأخذ الصحيفة ومحاها بيده.",
-"at": 52.591,
-"secs": 3.313
+"text": "So Abul Yasar wiped the paper clean, with his own hand.",
+"sub": "فمحا أبو اليَسَر الصحيفة بيده.",
+"at": 63.439,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "If you find the money, pay me. If not, you owe me nothing.",
-"sub": "وقال: إن وجدت قضاءً فاقضني، وإلا فأنت في حلّ.",
-"at": 55.904,
-"secs": 3.579
+"text": "He said: if you find the money, pay me. If not, you owe me nothing.",
+"sub": "وقال: إن وجدتَ قضاءً فاقضني، وإلا فأنت في حلّ.",
+"at": 68.571,
+"secs": 6.872
 },
 {
 "kind": "line",
-"text": "He had heard the Prophet say:",
-"sub": "فقد سمع النبي ﷺ يقول:",
-"at": 59.483,
-"secs": 1.654
+"text": "Abul Yasar had heard the Prophet say:",
+"sub": "وكان أبو اليَسَر قد سمع النبي ﷺ يقول:",
+"at": 75.443,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "give a poor man time, or let it go,",
 "sub": "من أنظر معسرًا، أي أمهله، أو وضع عنه،",
-"at": 61.137,
+"at": 78.837,
 "secs": 2.49
 },
 {
 "kind": "line",
 "text": "and God will shade you in His shade.",
 "sub": "أظلّه الله في ظلّه.",
-"at": 63.627,
+"at": 81.327,
 "secs": 2.637
 },
 {
 "kind": "line",
 "text": "So there is room for more than seven.",
 "sub": "فالظلّ يتّسع لأكثر من سبعة.",
-"at": 66.584,
+"at": 84.284,
 "secs": 2.517
 },
 {
 "kind": "line",
-"text": "Who owes you something they cannot pay?",
-"sub": "من الذي لك عليه شيء لا يقدر على ردّه؟",
-"at": 69.101,
-"secs": 2.658
+"text": "Who owes you something, and cannot pay?",
+"sub": "فمن عليه لك دَين لا يستطيع سداده؟",
+"at": 86.801,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "But the others are still out in the sun.",
-"sub": "أمّا الباقون فما زالوا تحت الشمس.",
-"at": 72.079,
-"secs": 1.952
+"text": "But other people are still out in the sun.",
+"sub": "لكنّ آخرين ما زالوا تحت الشمس.",
+"at": 90.514,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "And they start to look for help.",
 "sub": "وقد بدؤوا يبحثون عمّن يشفع لهم.",
-"at": 74.031,
+"at": 94.777,
 "secs": 2.281
 }
 ]

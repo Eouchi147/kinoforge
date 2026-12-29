@@ -1,7 +1,7 @@
 {
 "film": "culture-trade",
 "fps": 24,
-"frames": 1376,
+"frames": 1815,
 "fade": 10,
 "shots": [
 {
@@ -22,157 +22,157 @@
 "at": 3.54,
 "pos": 240,
 "first": 80,
-"frames": 114
+"frames": 141
 },
 {
 "line": "It was years",
 "set": "makkah",
 "scene": "makkah",
 "shot": 16,
-"at": 7.87,
+"at": 8.992608695652173,
 "pos": 330,
-"first": 184,
+"first": 211,
 "frames": 84
 },
 {
-"line": "Makkah had a",
+"line": "In Makkah",
 "set": "store",
 "scene": "ways",
 "shot": 1510,
-"at": 10.97,
+"at": 12.092608695652173,
 "pos": 240,
-"first": 258,
-"frames": 74
+"first": 285,
+"frames": 123
 },
 {
-"line": "She hired men",
+"line": "Khadijah hired",
 "set": "scales",
 "scene": "ways",
 "shot": 1511,
-"at": 13.610000000000001,
+"at": 16.790434782608692,
 "pos": 240,
-"first": 322,
-"frames": 111
+"first": 398,
+"frames": 162
 },
 {
-"line": "Then she heard",
+"line": "Then Khadijah",
 "set": "makkah:15",
 "scene": "makkah",
 "shot": 15,
-"at": 17.840000000000003,
+"at": 23.11260869565217,
 "pos": 240,
-"first": 423,
-"frames": 89
+"first": 550,
+"frames": 143
 },
 {
-"line": "Take my goods",
+"line": "Khadijah asked",
 "set": "many",
 "scene": "b_caravan",
 "shot": 0,
-"at": 21.120000000000005,
+"at": 28.679999999999996,
 "pos": 330,
-"first": 502,
-"frames": 67
+"first": 683,
+"frames": 102
 },
 {
 "line": "I will pay",
 "set": "road",
 "scene": "desert",
 "shot": 8,
-"at": 23.520000000000003,
+"at": 32.50826086956521,
 "pos": 330,
-"first": 559,
+"first": 775,
 "frames": 64
 },
 {
-"line": "He said yes",
+"line": "Muhammad said",
 "set": "first",
 "scene": "desert",
 "shot": 3,
-"at": 25.760000000000005,
+"at": 34.748260869565215,
 "pos": 330,
-"first": 613,
-"frames": 95
+"first": 829,
+"frames": 139
 },
 {
 "line": "\"That was before",
 "set": "grove",
 "scene": "ways",
 "shot": 1520,
-"at": 29.290000000000003,
+"at": 40.116086956521734,
 "pos": 1240,
-"first": 698,
-"frames": 103
+"first": 958,
+"frames": 102
 },
 {
 "line": "Years later, a",
 "set": "trees",
 "scene": "r_palms",
 "shot": 5,
-"at": 33.150000000000006,
+"at": 43.97608695652173,
 "pos": 240,
-"first": 791,
-"frames": 103
-},
-{
-"line": "Her own trees",
-"set": "bar",
-"scene": "ways",
-"shot": 1521,
-"at": 37.03000000000001,
-"pos": 1240,
-"first": 884,
+"first": 1050,
 "frames": 104
 },
 {
-"line": "She went and",
+"line": "A man",
+"set": "bar",
+"scene": "ways",
+"shot": 1521,
+"at": 47.856086956521736,
+"pos": 1240,
+"first": 1144,
+"frames": 101
+},
+{
+"line": "The woman",
 "set": "mosque",
 "scene": "r_palms",
 "shot": 15,
-"at": 40.970000000000006,
+"at": 51.684347826086956,
 "pos": 330,
-"first": 978,
-"frames": 51
+"first": 1235,
+"frames": 92
 },
 {
-"line": "Yes, he said",
+"line": "The Prophet",
 "set": "free",
 "scene": "ways",
 "shot": 1523,
-"at": 42.650000000000006,
+"at": 55.07782608695652,
 "pos": 1240,
-"first": 1019,
-"frames": 74
+"first": 1317,
+"frames": 112
 },
 {
 "line": "Maybe you will",
 "set": "basket",
 "scene": "ways",
 "shot": 1522,
-"at": 45.330000000000005,
+"at": 59.34086956521739,
 "pos": 240,
-"first": 1083,
+"first": 1419,
 "frames": 89
 },
 {
-"line": "Ask about her",
+"line": "So when",
 "set": "day",
 "scene": "ways",
 "shot": 1502,
-"at": 48.620000000000005,
+"at": 62.63086956521739,
 "pos": 240,
-"first": 1162,
-"frames": 106
+"first": 1498,
+"frames": 210
 },
 {
 "line": "Then go in",
 "set": "price",
 "scene": "ways",
 "shot": 1503,
-"at": 52.64000000000001,
+"at": 70.94782608695651,
 "pos": 1240,
-"first": 1258,
-"frames": 118
+"first": 1698,
+"frames": 117
 }
 ],
 "words": [
@@ -185,128 +185,128 @@
 },
 {
 "kind": "line",
-"text": "Well. The Prophet, peace be upon him, worked for one.",
-"sub": "عجبًا! فالنبي ﷺ نفسه عمل في تجارة امرأة.",
+"text": "Well. The Prophet, peace be upon him, worked for a woman.",
+"sub": "لكنّ النبي ﷺ عمل عند امرأة.",
 "at": 3.54,
-"secs": 4.01
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "It was years before the first verse came.",
 "sub": "كان ذلك قبل نزول أوّل آية بسنوات.",
-"at": 7.87,
+"at": 8.993,
 "secs": 3.1
 },
 {
 "kind": "line",
-"text": "Makkah had a trader, respected and rich.",
-"sub": "كانت في مكّة امرأة تاجرة، ذات شرف ومال.",
-"at": 10.97,
-"secs": 2.64
+"text": "In Makkah lived a trader named Khadijah, respected and rich.",
+"sub": "كانت في مكة تاجرة اسمها خديجة، ذات شرف ومال.",
+"at": 12.093,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "She hired men to carry her goods, for a share of the profit.",
-"sub": "تستأجر الرجال في مالها، ولهم نصيب من الربح.",
-"at": 13.61,
-"secs": 3.91
+"text": "Khadijah hired men to carry her goods, for a share of the profit.",
+"sub": "تستأجر خديجة الرجال في مالها بنصيب من الربح.",
+"at": 16.79,
+"secs": 6.002
 },
 {
 "kind": "line",
-"text": "Then she heard about a young man known for his honesty.",
-"sub": "ثم بلغها صدق حديث شابّ وعظم أمانته.",
-"at": 17.84,
-"secs": 3.28
+"text": "Then Khadijah heard about Muhammad, a young man known for his honesty.",
+"sub": "ثم سمعت خديجة عن محمد ﷺ، شابّ عُرف بصدقه.",
+"at": 23.113,
+"secs": 5.567
 },
 {
 "kind": "line",
-"text": "Take my goods to Syria, she offered.",
-"sub": "فعرضت عليه أن يخرج في مالها إلى الشام،",
-"at": 21.12,
-"secs": 2.4
+"text": "Khadijah asked Muhammad: take my goods to Syria.",
+"sub": "فعرضت خديجة على محمد ﷺ أن يخرج في مالها إلى الشام.",
+"at": 28.68,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "I will pay you more than I pay the others.",
 "sub": "وتعطيه أفضل ما كانت تعطي غيره.",
-"at": 23.52,
+"at": 32.508,
 "secs": 2.24
 },
 {
 "kind": "line",
-"text": "He said yes.",
-"sub": "فقبل.",
-"at": 25.76,
-"secs": 1.06
+"text": "Muhammad said yes.",
+"sub": "فقبل محمد ﷺ.",
+"at": 34.748,
+"secs": 1.654
 },
 {
 "kind": "line",
-"text": "And later, they were married.",
-"sub": "ثم تزوّجا بعد ذلك.",
-"at": 26.82,
-"secs": 2.15
+"text": "And later, Khadijah and Muhammad were married.",
+"sub": "ثم تزوّج محمد ﷺ خديجة.",
+"at": 36.403,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "\"That was before Islam.\" Good, then listen to this.",
 "sub": "\"كان ذلك قبل الإسلام.\" إذن فاسمع هذه.",
-"at": 29.29,
+"at": 40.116,
 "secs": 3.86
 },
 {
 "kind": "line",
 "text": "Years later, a newly divorced woman wanted to pick her dates.",
 "sub": "بعد سنوات، أرادت امرأة طُلّقت أن تجني ثمر نخلها.",
-"at": 33.15,
+"at": 43.976,
 "secs": 3.88
 },
 {
 "kind": "line",
-"text": "Her own trees. A man told her: stay at home.",
-"sub": "نخلها هي. فزجرها رجل أن تخرج.",
-"at": 37.03,
-"secs": 3.94
+"text": "A man told this woman: stay at home.",
+"sub": "فقال لها رجل: لا تخرجي.",
+"at": 47.856,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "She went and asked the Prophet.",
-"sub": "فأتت النبي ﷺ.",
-"at": 40.97,
-"secs": 1.68
+"text": "The woman went and asked the Prophet.",
+"sub": "فذهبت المرأة وسألت النبي ﷺ.",
+"at": 51.684,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "Yes, he said, go and pick your dates.",
-"sub": "فقال: بلى، فجُدّي نخلك،",
-"at": 42.65,
-"secs": 2.68
+"text": "The Prophet said: yes, go and pick your dates.",
+"sub": "قال النبي ﷺ: بلى، فجُدّي نخلك،",
+"at": 55.078,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "Maybe you will give some away, or do some good.",
 "sub": "فإنك عسى أن تصدّقي أو تفعلي معروفًا.",
-"at": 45.33,
+"at": 59.341,
 "secs": 2.97
 },
 {
 "kind": "line",
-"text": "Ask about her shop what you ask about his.",
-"sub": "اسأل عن متجرها ما تسأله عن متجره.",
-"at": 48.62,
-"secs": 2.14
+"text": "So when a woman opens a shop, ask what you would ask a man.",
+"sub": "فإذا فتحت امرأة متجرًا، فاسأل عنه ما تسأل عن متجر الرجل:",
+"at": 62.631,
+"secs": 6.437
 },
 {
 "kind": "line",
 "text": "Is it honest? Is it clean?",
 "sub": "أهو صادق؟ أهو حلال؟",
-"at": 50.76,
+"at": 69.068,
 "secs": 1.88
 },
 {
 "kind": "line",
 "text": "Then go in, and pay the full price.",
 "sub": "ثم ادخل، وادفع السعر كاملًا.",
-"at": 52.64,
+"at": 70.948,
 "secs": 3.19
 }
 ]

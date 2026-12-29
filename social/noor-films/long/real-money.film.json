@@ -1,27 +1,27 @@
 {
 "film": "real-money",
 "fps": 24,
-"frames": 1618,
+"frames": 2170,
 "fade": 10,
 "shots": [
 {
-"line": "The letter is",
+"line": "A letter",
 "set": "pile",
 "scene": "ways",
 "shot": 2130,
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 47
+"frames": 128
 },
 {
 "line": "You already know",
 "set": "stripe",
 "scene": "ways",
 "shot": 2131,
-"at": 1.74,
+"at": 5.1326086956521735,
 "pos": 230,
-"first": 37,
+"first": 118,
 "frames": 118
 },
 {
@@ -29,9 +29,9 @@
 "set": "iron",
 "scene": "ways",
 "shot": 210,
-"at": 6.24,
+"at": 9.632608695652173,
 "pos": 230,
-"first": 145,
+"first": 226,
 "frames": 91
 },
 {
@@ -39,49 +39,49 @@
 "set": "leaves",
 "scene": "r_rooms",
 "shot": 7,
-"at": 9.620000000000001,
+"at": 13.012608695652172,
 "pos": 230,
-"first": 226,
+"first": 307,
 "frames": 51
 },
 {
-"line": "So he left",
+"line": "So the",
 "set": "rings",
 "scene": "ways",
 "shot": 211,
-"at": 11.32,
+"at": 14.712608695652172,
 "pos": 230,
-"first": 267,
-"frames": 55
+"first": 348,
+"frames": 144
 },
 {
 "line": "and took home",
 "set": "sacks",
 "scene": "ways",
 "shot": 1510,
-"at": 13.22,
+"at": 20.279999999999998,
 "pos": 230,
-"first": 312,
+"first": 482,
 "frames": 66
 },
 {
-"line": "When he died,",
+"line": "When the",
 "set": "peg",
 "scene": "ways",
 "shot": 214,
-"at": 15.56,
+"at": 22.619999999999997,
 "pos": 230,
-"first": 368,
-"frames": 68
+"first": 538,
+"frames": 112
 },
 {
 "line": "The best man",
 "set": "bread",
 "scene": "house",
 "shot": 22,
-"at": 17.96,
+"at": 26.883043478260866,
 "pos": 230,
-"first": 426,
+"first": 640,
 "frames": 85
 },
 {
@@ -89,79 +89,79 @@
 "set": "scales",
 "scene": "ways",
 "shot": 1511,
-"at": 21.080000000000002,
+"at": 30.003043478260867,
 "pos": 230,
-"first": 501,
+"first": 715,
 "frames": 91
 },
 {
-"line": "But he knew",
+"line": "But the",
 "set": "buzz",
 "scene": "ways",
 "shot": 2132,
-"at": 24.46,
+"at": 33.383043478260866,
 "pos": 230,
-"first": 582,
-"frames": 143
+"first": 796,
+"frames": 225
 },
 {
 "line": "He promises, and",
 "set": "coin",
 "scene": "d_things",
 "shot": 28,
-"at": 29.98,
+"at": 42.34391304347825,
 "pos": 230,
-"first": 715,
+"first": 1011,
 "frames": 136
 },
 {
-"line": "In his time,",
+"line": "In the",
 "set": "fruit",
 "scene": "ways",
 "shot": 2150,
-"at": 35.23,
+"at": 47.59391304347826,
 "pos": 230,
-"first": 841,
-"frames": 128
+"first": 1137,
+"frames": 175
 },
 {
 "line": "The Prophet told",
 "set": "gave",
 "scene": "ways",
 "shot": 2151,
-"at": 40.15,
+"at": 54.46565217391304,
 "pos": 230,
-"first": 959,
-"frames": 119
+"first": 1302,
+"frames": 183
 },
 {
-"line": "So he told",
+"line": "So the",
 "set": "level",
 "scene": "objects",
 "shot": 3,
-"at": 44.69,
+"at": 61.68739130434783,
 "pos": 230,
-"first": 1068,
-"frames": 134
+"first": 1475,
+"frames": 182
 },
 {
-"line": "So open it.",
+"line": "So open",
 "set": "sheet",
 "scene": "ways",
 "shot": 2133,
-"at": 49.88,
+"at": 68.83521739130434,
 "pos": 230,
-"first": 1192,
-"frames": 128
+"first": 1647,
+"frames": 204
 },
 {
 "line": "Look for a",
 "set": "chairs",
 "scene": "ways",
 "shot": 520,
-"at": 54.78000000000001,
+"at": 76.92652173913044,
 "pos": 230,
-"first": 1310,
+"first": 1841,
 "frames": 85
 },
 {
@@ -169,207 +169,207 @@
 "set": "door",
 "scene": "eid",
 "shot": 5,
-"at": 57.900000000000006,
+"at": 80.04652173913044,
 "pos": 230,
-"first": 1385,
-"frames": 84
+"first": 1916,
+"frames": 85
 },
 {
 "line": "A closed letter",
 "set": "pile2",
 "scene": "ways",
 "shot": 2130,
-"at": 61.00000000000001,
+"at": 83.14652173913043,
 "pos": 230,
-"first": 1459,
+"first": 1991,
 "frames": 67
 },
 {
-"line": "An open one",
+"line": "An open",
 "set": "flat",
 "scene": "ways",
 "shot": 2134,
-"at": 63.38000000000001,
+"at": 85.52652173913043,
 "pos": 230,
-"first": 1516,
-"frames": 102
+"first": 2048,
+"frames": 122
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "The letter is still closed.",
-"sub": "الرسالة ما زالت مغلقة.",
+"text": "A letter about your debt lies on the table, still closed.",
+"sub": "على الطاولة رسالة عن ديونك، ما زالت مغلقة.",
 "at": 0.0,
-"secs": 1.74
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "You already know the number.",
 "sub": "وأنت تعرف الرقم من قبل أن تفتحها.",
-"at": 1.74,
+"at": 5.133,
 "secs": 1.44
 },
 {
 "kind": "line",
 "text": "And with the number comes the shame.",
 "sub": "ومع الرقم يأتي الخجل.",
-"at": 3.18,
+"at": 6.573,
 "secs": 2.74
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, had a coat of iron.",
 "sub": "كانت للنبي ﷺ درع من حديد.",
-"at": 6.24,
+"at": 9.633,
 "secs": 3.38
 },
 {
 "kind": "line",
 "text": "His family needed food.",
 "sub": "واحتاج أهله إلى الطعام.",
-"at": 9.62,
+"at": 13.013,
 "secs": 1.7
 },
 {
 "kind": "line",
-"text": "So he left the coat with a man in the city,",
-"sub": "فرهنها عند رجل في المدينة،",
-"at": 11.32,
-"secs": 1.9
+"text": "So the Prophet left the coat with a man in the city,",
+"sub": "فرهن النبي ﷺ الدرع عند رجل في المدينة،",
+"at": 14.713,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "and took home barley.",
 "sub": "وأخذ شعيرًا لأهله.",
-"at": 13.22,
+"at": 20.28,
 "secs": 2.02
 },
 {
 "kind": "line",
-"text": "When he died, it was still there.",
-"sub": "وتوفّي ﷺ ودرعه ما زالت مرهونة.",
-"at": 15.56,
-"secs": 2.4
+"text": "When the Prophet died, his coat was still there.",
+"sub": "ومات النبي ﷺ ودرعه ما زالت مرهونة.",
+"at": 22.62,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "The best man who ever lived had a debt, for bread.",
 "sub": "خير الناس كان عليه دَين من أجل الخبز.",
-"at": 17.96,
+"at": 26.883,
 "secs": 3.12
 },
 {
 "kind": "line",
 "text": "So a debt does not tell you what you are worth.",
 "sub": "فالدَّين لا يحدّد قيمتك.",
-"at": 21.08,
+"at": 30.003,
 "secs": 3.06
 },
 {
 "kind": "line",
-"text": "But he knew what debt does to people.",
-"sub": "لكنه كان يعرف ما يفعله الدَّين بالناس.",
-"at": 24.46,
-"secs": 2.22
+"text": "But the Prophet knew what debt does to people.",
+"sub": "لكنّ النبي ﷺ عرف ماذا يفعل الدَّين بالناس.",
+"at": 33.383,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "A man in debt speaks, he said, and he lies.",
-"sub": "قال: إن الرجل إذا غرم حدّث فكذب،",
-"at": 26.68,
-"secs": 3.3
+"text": "He said: a man in debt speaks, and he lies.",
+"sub": "قال ﷺ إن الرجل إذا غرم حدّث فكذب،",
+"at": 37.646,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "He promises, and he breaks it.",
 "sub": "ووعد فأخلف.",
-"at": 29.98,
+"at": 42.344,
 "secs": 2.02
 },
 {
 "kind": "line",
 "text": "I'll pay you on Friday. You know that voice.",
 "sub": "سأدفع لك يوم الجمعة. أنت تعرف هذه النبرة.",
-"at": 32.0,
+"at": 44.364,
 "secs": 2.91
 },
 {
 "kind": "line",
-"text": "In his time, a man bought fruit, and lost on it. His debts grew.",
-"sub": "وأصيب رجل في ثمار اشتراها، فكثر دَينه.",
-"at": 35.23,
-"secs": 4.92
+"text": "In the Prophet's time, a man bought fruit, and lost on it. His debts grew.",
+"sub": "في زمن النبي ﷺ اشترى رجل ثمارًا فخسر فيها، وكثر دَينه.",
+"at": 47.594,
+"secs": 6.872
 },
 {
 "kind": "line",
-"text": "The Prophet told the people: give to him.",
-"sub": "فقال النبي ﷺ: تصدّقوا عليه.",
-"at": 40.15,
-"secs": 2.44
+"text": "The Prophet told the people: give to this man.",
+"sub": "فقال النبي ﷺ للناس: تصدّقوا عليه.",
+"at": 54.466,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "They did. It was not enough.",
-"sub": "فتصدّقوا، فلم يبلغ ذلك وفاء دَينه.",
-"at": 42.59,
-"secs": 2.1
+"text": "They gave. It was not enough.",
+"sub": "فتصدّقوا، ولم يكفِ ذلك.",
+"at": 58.729,
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "So he told the lenders: take what you find.",
-"sub": "فقال لغرمائه: خذوا ما وجدتم،",
-"at": 44.69,
-"secs": 2.74
+"text": "So the Prophet told the lenders: take what you find.",
+"sub": "فقال النبي ﷺ لأصحاب الدَّين: خذوا ما وجدتم،",
+"at": 61.687,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "There is nothing more for you.",
 "sub": "وليس لكم إلا ذلك.",
-"at": 47.43,
+"at": 66.385,
 "secs": 2.13
 },
 {
 "kind": "line",
-"text": "So open it. Write every number on one page.",
-"sub": "فافتحها، واكتب كل الأرقام في ورقة واحدة.",
-"at": 49.88,
-"secs": 3.38
+"text": "So open your letter. Write every debt on one page.",
+"sub": "فافتح رسالتك، واكتب كلّ ديونك في صفحة.",
+"at": 68.835,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "Call them before they call you.",
-"sub": "واتّصل بهم قبل أن يتّصلوا بك.",
-"at": 53.26,
-"secs": 1.52
+"text": "Call the lenders before they call you.",
+"sub": "واتّصل بأصحاب الدَّين قبل أن يتّصلوا بك.",
+"at": 73.533,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "Look for a free debt adviser. Ask at your mosque.",
 "sub": "ابحث عن مستشار ديون مجاني، واسأل في مسجدك.",
-"at": 54.78,
+"at": 76.927,
 "secs": 3.12
 },
 {
 "kind": "line",
 "text": "Charity is for people in debt, too.",
 "sub": "ففي الزكاة نصيب لمن أثقلهم الدَّين.",
-"at": 57.9,
+"at": 80.047,
 "secs": 2.78
 },
 {
 "kind": "line",
 "text": "A closed letter grows in the dark.",
 "sub": "الرسالة المغلقة تكبر في الظلام.",
-"at": 61.0,
+"at": 83.147,
 "secs": 2.38
 },
 {
 "kind": "line",
-"text": "An open one is only a number.",
-"sub": "والمفتوحة مجرّد رقم.",
-"at": 63.38,
-"secs": 2.54
+"text": "An open letter is only a number.",
+"sub": "أما الرسالة المفتوحة فهي مجرّد رقم.",
+"at": 85.527,
+"secs": 3.393
 }
 ]
 }

@@ -1,7 +1,7 @@
 {
 "film": "real-anger",
 "fps": 24,
-"frames": 1639,
+"frames": 1924,
 "fade": 10,
 "shots": [
 {
@@ -45,43 +45,43 @@
 "frames": 77
 },
 {
-"line": "He said: give",
+"line": "The man",
 "set": "shoes",
 "scene": "omens",
 "shot": 3,
 "at": 9.5,
 "pos": 230,
 "first": 223,
-"frames": 64
+"frames": 81
 },
 {
-"line": "He got one",
+"line": "The Prophet",
 "set": "gas",
 "scene": "life",
 "shot": 33,
-"at": 11.74,
+"at": 12.458695652173914,
 "pos": 230,
-"first": 277,
-"frames": 106
+"first": 294,
+"frames": 141
 },
 {
-"line": "He asked again",
+"line": "The man",
 "set": "sing",
 "scene": "life",
 "shot": 34,
-"at": 15.77,
+"at": 17.91130434782609,
 "pos": 230,
-"first": 373,
-"frames": 42
+"first": 425,
+"frames": 60
 },
 {
 "line": "Do not get",
 "set": "lid",
 "scene": "life",
 "shot": 35,
-"at": 17.09,
+"at": 20.000434782608696,
 "pos": 230,
-"first": 405,
+"first": 475,
 "frames": 47
 },
 {
@@ -89,9 +89,9 @@
 "set": "spout",
 "scene": "life",
 "shot": 36,
-"at": 18.63,
+"at": 21.540434782608695,
 "pos": 230,
-"first": 442,
+"first": 512,
 "frames": 35
 },
 {
@@ -99,9 +99,9 @@
 "set": "boil",
 "scene": "life",
 "shot": 37,
-"at": 19.669999999999998,
+"at": 22.580434782608695,
 "pos": 230,
-"first": 467,
+"first": 537,
 "frames": 64
 },
 {
@@ -109,9 +109,9 @@
 "set": "brim",
 "scene": "life",
 "shot": 38,
-"at": 21.909999999999997,
+"at": 24.820434782608693,
 "pos": 230,
-"first": 521,
+"first": 591,
 "frames": 61
 },
 {
@@ -119,29 +119,29 @@
 "set": "heart",
 "scene": "life",
 "shot": 39,
-"at": 24.029999999999998,
+"at": 26.940434782608694,
 "pos": 230,
-"first": 572,
-"frames": 72
+"first": 642,
+"frames": 71
 },
 {
-"line": "He did not",
+"line": "The Prophet",
 "set": "yard",
 "scene": "omens",
 "shot": 2,
-"at": 26.61,
+"at": 29.520434782608696,
 "pos": 230,
-"first": 634,
-"frames": 61
+"first": 703,
+"frames": 113
 },
 {
 "line": "He gave us",
 "set": "stand",
 "scene": "life",
 "shot": 40,
-"at": 28.75,
+"at": 33.783478260869565,
 "pos": 230,
-"first": 685,
+"first": 806,
 "frames": 89
 },
 {
@@ -149,9 +149,9 @@
 "set": "sit",
 "scene": "life",
 "shot": 41,
-"at": 32.06,
+"at": 37.09347826086957,
 "pos": 230,
-"first": 764,
+"first": 885,
 "frames": 71
 },
 {
@@ -159,19 +159,19 @@
 "set": "lie",
 "scene": "life",
 "shot": 42,
-"at": 34.580000000000005,
+"at": 39.61347826086957,
 "pos": 230,
-"first": 825,
-"frames": 65
+"first": 946,
+"frames": 64
 },
 {
 "line": "Try to shout",
 "set": "back2",
 "scene": "life",
 "shot": 43,
-"at": 36.86000000000001,
+"at": 41.89347826086957,
 "pos": 230,
-"first": 880,
+"first": 1000,
 "frames": 69
 },
 {
@@ -179,19 +179,19 @@
 "set": "under",
 "scene": "life",
 "shot": 44,
-"at": 39.32000000000001,
+"at": 44.35347826086957,
 "pos": 230,
-"first": 939,
-"frames": 63
+"first": 1059,
+"frames": 64
 },
 {
 "line": "And say: I",
 "set": "tap",
 "scene": "d_today",
 "shot": 0,
-"at": 41.550000000000004,
+"at": 46.58347826086957,
 "pos": 230,
-"first": 992,
+"first": 1113,
 "frames": 84
 },
 {
@@ -199,9 +199,9 @@
 "set": "flame",
 "scene": "life",
 "shot": 45,
-"at": 44.63,
+"at": 49.66347826086957,
 "pos": 230,
-"first": 1066,
+"first": 1187,
 "frames": 61
 },
 {
@@ -209,69 +209,69 @@
 "set": "off",
 "scene": "life",
 "shot": 46,
-"at": 46.75,
+"at": 51.783478260869565,
 "pos": 230,
-"first": 1117,
-"frames": 73
+"first": 1238,
+"frames": 72
 },
 {
-"line": "Then he changed",
+"line": "Then the",
 "set": "aside",
 "scene": "life",
 "shot": 48,
-"at": 49.36,
+"at": 54.393478260869564,
 "pos": 230,
-"first": 1180,
-"frames": 68
+"first": 1300,
+"frames": 92
 },
 {
-"line": "The strong one",
+"line": "The strong",
 "set": "thrown",
 "scene": "life",
 "shot": 47,
-"at": 51.78,
+"at": 57.78695652173913,
 "pos": 230,
-"first": 1238,
-"frames": 76
+"first": 1382,
+"frames": 133
 },
 {
-"line": "The strong one",
+"line": "The strong",
 "set": "holds",
 "scene": "life",
 "shot": 49,
-"at": 54.54,
+"at": 62.9195652173913,
 "pos": 230,
-"first": 1304,
-"frames": 61
+"first": 1505,
+"frames": 112
 },
 {
 "line": "when he is",
 "set": "rests",
 "scene": "life",
 "shot": 50,
-"at": 56.66,
+"at": 67.18260869565218,
 "pos": 230,
-"first": 1355,
-"frames": 66
+"first": 1607,
+"frames": 67
 },
 {
 "line": "So the next",
 "set": "chair",
 "scene": "life",
 "shot": 51,
-"at": 59.019999999999996,
+"at": 69.54260869565218,
 "pos": 230,
-"first": 1411,
-"frames": 91
+"first": 1664,
+"frames": 123
 },
 {
 "line": "And if you",
 "set": "mended",
 "scene": "life",
 "shot": 52,
-"at": 62.36,
+"at": 74.2404347826087,
 "pos": 230,
-"first": 1492,
+"first": 1777,
 "frames": 74
 },
 {
@@ -279,9 +279,9 @@
 "set": "two",
 "scene": "life",
 "shot": 53,
-"at": 65.04,
+"at": 76.92043478260871,
 "pos": 230,
-"first": 1556,
+"first": 1841,
 "frames": 83
 }
 ],
@@ -316,170 +316,170 @@
 },
 {
 "kind": "line",
-"text": "He said: give me advice.",
-"sub": "وقال: أوصني.",
+"text": "The man said: give me advice.",
+"sub": "قال الرجل: أوصني.",
 "at": 9.5,
-"secs": 2.24
+"secs": 2.959
 },
 {
 "kind": "line",
-"text": "He got one short line. Do not get angry.",
-"sub": "فأجابه: لا تغضب.",
-"at": 11.74,
-"secs": 3.71
+"text": "The Prophet gave him one short line. Do not get angry.",
+"sub": "فأوصاه النبي ﷺ بجملة قصيرة: لا تغضب.",
+"at": 12.459,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "He asked again.",
-"sub": "فأعاد السؤال.",
-"at": 15.77,
-"secs": 1.32
+"text": "The man asked again.",
+"sub": "فأعاد الرجل السؤال،",
+"at": 17.911,
+"secs": 2.089
 },
 {
 "kind": "line",
 "text": "Do not get angry.",
 "sub": "لا تغضب.",
-"at": 17.09,
+"at": 20.0,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "And again.",
 "sub": "ثم أعاده.",
-"at": 18.63,
+"at": 21.54,
 "secs": 1.04
 },
 {
 "kind": "line",
 "text": "Do not get angry.",
 "sub": "لا تغضب.",
-"at": 19.67,
+"at": 22.58,
 "secs": 1.92
 },
 {
 "kind": "line",
 "text": "Nice idea. But how?",
 "sub": "كلام جميل. لكن كيف؟",
-"at": 21.91,
+"at": 24.82,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "Your heart is already racing.",
 "sub": "وقلبك قد بدأ يخفق بقوة.",
-"at": 24.03,
+"at": 26.94,
 "secs": 2.26
 },
 {
 "kind": "line",
-"text": "He did not only say what to do.",
-"sub": "لم يكتفِ بأن يقول ماذا تفعل.",
-"at": 26.61,
-"secs": 2.14
+"text": "The Prophet did not only say what to do.",
+"sub": "لم يقل النبي ﷺ ماذا نفعل فقط،",
+"at": 29.52,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "He gave us steps. For the body.",
 "sub": "بل أعطانا خطوات للجسد.",
-"at": 28.75,
+"at": 33.783,
 "secs": 2.99
 },
 {
 "kind": "line",
 "text": "If you are standing, sit down.",
 "sub": "إن كنت قائمًا فاجلس.",
-"at": 32.06,
+"at": 37.093,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "If it is still there, lie down.",
 "sub": "فإن بقي الغضب فاضطجع.",
-"at": 34.58,
+"at": 39.613,
 "secs": 2.28
 },
 {
 "kind": "line",
 "text": "Try to shout at someone while lying on the floor.",
 "sub": "جرّب أن تصرخ في أحد وأنت مستلقٍ على الأرض.",
-"at": 36.86,
+"at": 41.893,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "It is very difficult.",
 "sub": "الأمر صعب جدًّا.",
-"at": 39.32,
+"at": 44.353,
 "secs": 1.91
 },
 {
 "kind": "line",
 "text": "And say: I ask God to protect me from Satan.",
 "sub": "وقل: أعوذ بالله من الشيطان.",
-"at": 41.55,
+"at": 46.583,
 "secs": 3.08
 },
 {
 "kind": "line",
 "text": "Because someone enjoys this fight.",
 "sub": "لأن هناك من يستمتع بهذا الشجار.",
-"at": 44.63,
+"at": 49.663,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "And it is not you.",
 "sub": "وليس أنت.",
-"at": 46.75,
+"at": 51.783,
 "secs": 2.29
 },
 {
 "kind": "line",
-"text": "Then he changed what strong means.",
-"sub": "ثم غيّر معنى القوة.",
-"at": 49.36,
-"secs": 2.42
+"text": "Then the Prophet changed what strong means.",
+"sub": "ثم غيّر النبي ﷺ معنى القوّة.",
+"at": 54.393,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "The strong one is not the one who throws people down.",
-"sub": "ليس الشديد بالصُّرَعة.",
-"at": 51.78,
-"secs": 2.76
+"text": "The strong man is not the one who throws people down.",
+"sub": "ليس الشديد بالصُّرَعة،",
+"at": 57.787,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "The strong one is the one who holds himself,",
+"text": "The strong man is the one who holds himself,",
 "sub": "إنما الشديد الذي يملك نفسه",
-"at": 54.54,
-"secs": 2.12
+"at": 62.92,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "when he is angry.",
 "sub": "عند الغضب.",
-"at": 56.66,
+"at": 67.183,
 "secs": 2.04
 },
 {
 "kind": "line",
-"text": "So the next time it rises, don't speak. Sit.",
-"sub": "ففي المرة القادمة، لا تتكلّم. اجلس.",
-"at": 59.02,
-"secs": 3.34
+"text": "So the next time your anger rises, don't speak. Sit.",
+"sub": "فإذا ثار غضبك في المرّة القادمة، فلا تتكلّم، واجلس.",
+"at": 69.543,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "And if you already said it, go and say sorry.",
 "sub": "وإن كنت قد قلتها، فاذهب واعتذر.",
-"at": 62.36,
+"at": 74.24,
 "secs": 2.68
 },
 {
 "kind": "line",
 "text": "That is strong too.",
 "sub": "فتلك قوة أيضًا.",
-"at": 65.04,
+"at": 76.92,
 "secs": 1.75
 }
 ]

@@ -1,47 +1,47 @@
 {
 "film": "days-12",
 "fps": 24,
-"frames": 1542,
+"frames": 1896,
 "fade": 10,
 "shots": [
 {
-"line": "Many people asked him",
+"line": "Many people",
 "set": "omens:1",
 "scene": "omens",
 "shot": 1,
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 68
+"frames": 128
 },
 {
-"line": "This man was one",
+"line": "One of",
 "set": "omens:3",
 "scene": "omens",
 "shot": 3,
-"at": 2.643,
+"at": 5.1326086956521735,
 "pos": 330,
-"first": 58,
-"frames": 70
+"first": 118,
+"frames": 120
 },
 {
-"line": "He came from the",
+"line": "The man",
 "set": "desert:3",
 "scene": "desert",
 "shot": 3,
-"at": 5.139,
+"at": 9.715652173913043,
 "pos": 330,
-"first": 118,
-"frames": 66
+"first": 228,
+"frames": 102
 },
 {
 "line": "when is the last",
 "set": "d_things:0",
 "scene": "d_things",
 "shot": 0,
-"at": 7.468,
+"at": 13.543913043478259,
 "pos": 330,
-"first": 174,
+"first": 320,
 "frames": 69
 },
 {
@@ -49,9 +49,9 @@
 "set": "omens:13",
 "scene": "omens",
 "shot": 13,
-"at": 9.932,
+"at": 16.007913043478258,
 "pos": 330,
-"first": 233,
+"first": 379,
 "frames": 77
 },
 {
@@ -59,9 +59,9 @@
 "set": "omens:14",
 "scene": "omens",
 "shot": 14,
-"at": 12.701,
+"at": 18.77691304347826,
 "pos": 330,
-"first": 300,
+"first": 446,
 "frames": 60
 },
 {
@@ -69,59 +69,59 @@
 "set": "ways:3180",
 "scene": "ways",
 "shot": 3180,
-"at": 14.799000000000001,
+"at": 20.87491304347826,
 "pos": 330,
-"first": 350,
-"frames": 100
+"first": 496,
+"frames": 133
 },
 {
 "line": "He said: and what",
 "set": "ways:2204",
 "scene": "ways",
 "shot": 2204,
-"at": 18.551000000000002,
+"at": 26.007521739130432,
 "pos": 330,
-"first": 440,
+"first": 619,
 "frames": 92
 },
 {
-"line": "The man went quiet.",
+"line": "The man",
 "set": "desert:0",
 "scene": "desert",
 "shot": 0,
-"at": 21.947000000000003,
+"at": 29.403521739130433,
 "pos": 330,
-"first": 522,
-"frames": 48
+"first": 701,
+"frames": 91
 },
 {
 "line": "He did not have",
 "set": "ways:1440",
 "scene": "ways",
 "shot": 1440,
-"at": 23.522000000000002,
+"at": 32.797,
 "pos": 330,
-"first": 560,
-"frames": 48
+"first": 782,
+"frames": 49
 },
 {
 "line": "He said: not many",
 "set": "life:6",
 "scene": "life",
 "shot": 6,
-"at": 25.134,
+"at": 34.409,
 "pos": 330,
-"first": 598,
-"frames": 72
+"first": 821,
+"frames": 71
 },
 {
 "line": "Not a lot of",
 "set": "b_today:7",
 "scene": "b_today",
 "shot": 7,
-"at": 27.688,
+"at": 36.963,
 "pos": 330,
-"first": 660,
+"first": 882,
 "frames": 45
 },
 {
@@ -129,9 +129,9 @@
 "set": "d_things:28",
 "scene": "d_things",
 "shot": 28,
-"at": 29.153,
+"at": 38.428000000000004,
 "pos": 330,
-"first": 695,
+"first": 917,
 "frames": 45
 },
 {
@@ -139,9 +139,9 @@
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 30.618,
+"at": 39.89300000000001,
 "pos": 330,
-"first": 730,
+"first": 952,
 "frames": 91
 },
 {
@@ -149,49 +149,49 @@
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
-"at": 33.983,
+"at": 43.25800000000001,
 "pos": 330,
-"first": 811,
-"frames": 44
+"first": 1033,
+"frames": 102
 },
 {
 "line": "that made a whole",
 "set": "omens:10",
 "scene": "omens",
 "shot": 10,
-"at": 35.433,
+"at": 47.08626086956523,
 "pos": 330,
-"first": 845,
-"frames": 68
+"first": 1125,
+"frames": 67
 },
 {
-"line": "You will be with",
+"line": "He said:",
 "set": "above:3",
 "scene": "above",
 "shot": 3,
-"at": 37.819,
+"at": 49.47226086956523,
 "pos": 330,
-"first": 903,
-"frames": 76
+"first": 1182,
+"frames": 120
 },
 {
-"line": "One of them said:",
+"line": "Anas, who",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 40.587,
+"at": 54.0553043478261,
 "pos": 330,
-"first": 969,
-"frames": 40
+"first": 1292,
+"frames": 71
 },
 {
 "line": "after becoming Muslims, nothing",
 "set": "omens:0",
 "scene": "omens",
 "shot": 0,
-"at": 41.848000000000006,
+"at": 56.57921739130436,
 "pos": 330,
-"first": 999,
+"first": 1353,
 "frames": 118
 },
 {
@@ -199,49 +199,49 @@
 "set": "omens2:50",
 "scene": "omens2",
 "shot": 50,
-"at": 46.343,
+"at": 61.07421739130436,
 "pos": 330,
-"first": 1107,
-"frames": 70
+"first": 1461,
+"frames": 69
 },
 {
 "line": "The towers, the deceiver,",
 "set": "towers2:2",
 "scene": "towers2",
 "shot": 2,
-"at": 48.818000000000005,
+"at": 63.54921739130436,
 "pos": 330,
-"first": 1167,
-"frames": 90
+"first": 1520,
+"frames": 91
 },
 {
 "line": "All of it is",
 "set": "omens2:112",
 "scene": "omens2",
 "shot": 112,
-"at": 52.168000000000006,
+"at": 66.89921739130436,
 "pos": 330,
-"first": 1247,
-"frames": 89
+"first": 1601,
+"frames": 88
 },
 {
 "line": "This question does.",
 "set": "ways:2188",
 "scene": "ways",
 "shot": 2188,
-"at": 55.45400000000001,
+"at": 70.18521739130436,
 "pos": 330,
-"first": 1326,
-"frames": 60
+"first": 1679,
+"frames": 61
 },
 {
 "line": "What have you prepared",
 "set": "house:12",
 "scene": "house",
 "shot": 12,
-"at": 57.54200000000001,
+"at": 72.27321739130436,
 "pos": 330,
-"first": 1376,
+"first": 1730,
 "frames": 51
 },
 {
@@ -249,203 +249,203 @@
 "set": "ways:2016",
 "scene": "ways",
 "shot": 2016,
-"at": 59.26400000000001,
+"at": 73.99521739130435,
 "pos": 330,
-"first": 1417,
-"frames": 52
+"first": 1771,
+"frames": 51
 },
 {
 "line": "But start tonight.",
 "set": "life:107",
 "scene": "life",
 "shot": 107,
-"at": 60.98000000000001,
+"at": 75.71121739130434,
 "pos": 330,
-"first": 1459,
-"frames": 83
+"first": 1812,
+"frames": 84
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Many people asked him about the end of the world.",
-"sub": "كثيرون سألوا النبي ﷺ عن نهاية العالم.",
+"text": "Many people asked the Prophet about the end of the world.",
+"sub": "سأل كثيرون النبي ﷺ عن الساعة.",
 "at": 0.0,
-"secs": 2.643
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "This man was one of them.",
-"sub": "وكان هذا الرجل واحدًا منهم.",
-"at": 2.643,
-"secs": 2.176
+"text": "One of them was a man from the desert.",
+"sub": "وكان أحدهم رجلًا من أهل البادية.",
+"at": 5.133,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "He came from the desert, and he said:",
-"sub": "جاء من البادية وقال:",
-"at": 5.139,
-"secs": 2.329
+"text": "The man came to Madinah, and he said:",
+"sub": "جاء الرجل إلى المدينة فقال:",
+"at": 9.716,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "when is the last hour?",
 "sub": "متى الساعة؟",
-"at": 7.468,
+"at": 13.544,
 "secs": 2.144
 },
 {
 "kind": "line",
 "text": "By now you know what the answer will not be.",
 "sub": "أنت تعرف الآن أيّ جواب لن يأتي.",
-"at": 9.932,
+"at": 16.008,
 "secs": 2.769
 },
 {
 "kind": "line",
 "text": "It will not be a date.",
 "sub": "لن يكون تاريخًا.",
-"at": 12.701,
+"at": 18.777,
 "secs": 1.778
 },
 {
 "kind": "line",
-"text": "The Prophet, peace be upon him, turned the question around.",
-"sub": "قلب النبي ﷺ السؤال عليه.",
-"at": 14.799,
-"secs": 3.752
+"text": "The Prophet, peace be upon him, turned the man's question around.",
+"sub": "فردّ النبي ﷺ السؤال على الرجل.",
+"at": 20.875,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "He said: and what have you prepared for it?",
 "sub": "قال: وماذا أعددت لها؟",
-"at": 18.551,
+"at": 26.008,
 "secs": 3.076
 },
 {
 "kind": "line",
-"text": "The man went quiet.",
+"text": "The man from the desert went quiet.",
 "sub": "سكت الرجل.",
-"at": 21.947,
-"secs": 1.575
+"at": 29.404,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "He did not have a long list.",
 "sub": "لم تكن عنده قائمة طويلة.",
-"at": 23.522,
+"at": 32.797,
 "secs": 1.612
 },
 {
 "kind": "line",
 "text": "He said: not many prayers.",
 "sub": "قال: ما أعددت لها من كثير صلاة،",
-"at": 25.134,
+"at": 34.409,
 "secs": 2.554
 },
 {
 "kind": "line",
 "text": "Not a lot of fasting.",
 "sub": "ولا صوم،",
-"at": 27.688,
+"at": 36.963,
 "secs": 1.465
 },
 {
 "kind": "line",
 "text": "Not much charity.",
 "sub": "ولا صدقة.",
-"at": 29.153,
+"at": 38.428,
 "secs": 1.465
 },
 {
 "kind": "line",
 "text": "But I love God, and I love His messenger.",
 "sub": "ولكني أحبّ الله ورسوله.",
-"at": 30.618,
+"at": 39.893,
 "secs": 3.045
 },
 {
 "kind": "line",
-"text": "And the Prophet gave him an answer",
+"text": "And the Prophet gave the man an answer",
 "sub": "فأجابه النبي ﷺ بجواب",
-"at": 33.983,
-"secs": 1.45
+"at": 43.258,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "that made a whole city happy.",
 "sub": "أفرح مدينة كاملة.",
-"at": 35.433,
+"at": 47.086,
 "secs": 2.386
 },
 {
 "kind": "line",
-"text": "You will be with those you love.",
-"sub": "أنت مع من أحببت.",
-"at": 37.819,
-"secs": 2.448
+"text": "He said: you will be with those you love.",
+"sub": "قال: أنت مع من أحببت.",
+"at": 49.472,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "One of them said:",
-"sub": "قال أحدهم:",
-"at": 40.587,
-"secs": 1.261
+"text": "Anas, who was there, said:",
+"sub": "قال أنس، وكان حاضرًا:",
+"at": 54.055,
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "after becoming Muslims, nothing ever made us happier than that.",
 "sub": "ما فرحنا بعد الإسلام فرحًا أشدّ من فرحنا بهذا.",
-"at": 41.848,
+"at": 56.579,
 "secs": 4.175
 },
 {
 "kind": "line",
 "text": "So you came here to learn about the end.",
 "sub": "جئت إلى هنا لتعرف عن النهاية.",
-"at": 46.343,
+"at": 61.074,
 "secs": 2.475
 },
 {
 "kind": "line",
 "text": "The towers, the deceiver, the sun.",
 "sub": "الأبراج، والدجّال، والشمس.",
-"at": 48.818,
+"at": 63.549,
 "secs": 3.35
 },
 {
 "kind": "line",
 "text": "All of it is true. And none of it has your name on it.",
 "sub": "كل ذلك حقّ، وليس عليه اسمك.",
-"at": 52.168,
+"at": 66.899,
 "secs": 3.286
 },
 {
 "kind": "line",
 "text": "This question does.",
 "sub": "أما هذا السؤال، فعليه اسمك.",
-"at": 55.454,
+"at": 70.185,
 "secs": 1.768
 },
 {
 "kind": "line",
 "text": "What have you prepared for it?",
 "sub": "ماذا أعددت لها؟",
-"at": 57.542,
+"at": 72.273,
 "secs": 1.722
 },
 {
 "kind": "line",
 "text": "It does not have to be a lot.",
 "sub": "ليس شرطًا أن يكون كثيرًا.",
-"at": 59.264,
+"at": 73.995,
 "secs": 1.716
 },
 {
 "kind": "line",
 "text": "But start tonight.",
 "sub": "لكن ابدأ الليلة.",
-"at": 60.98,
+"at": 75.711,
 "secs": 1.779
 }
 ]

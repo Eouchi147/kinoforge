@@ -1,7 +1,7 @@
 {
 "film": "culture-waste",
 "fps": 24,
-"frames": 1698,
+"frames": 1958,
 "fade": 10,
 "shots": [
 {
@@ -82,36 +82,36 @@
 "at": 22.760000000000005,
 "pos": 330,
 "first": 541,
-"frames": 185
+"frames": 314
 },
 {
-"line": "They went to",
+"line": "The three",
 "set": "garden",
 "scene": "r_palms",
 "shot": 1,
-"at": 30.03000000000001,
+"at": 35.434347826086956,
 "pos": 330,
-"first": 716,
-"frames": 144
+"first": 845,
+"frames": 246
 },
 {
-"line": "He brought dates",
+"line": "The man brought",
 "set": "r_palms:16",
 "scene": "r_palms",
 "shot": 16,
-"at": 35.61000000000001,
+"at": 45.264782608695654,
 "pos": 330,
-"first": 850,
-"frames": 83
+"first": 1081,
+"frames": 113
 },
 {
 "line": "They ate until",
 "set": "dates",
 "scene": "ways",
 "shot": 1021,
-"at": 38.67000000000001,
+"at": 49.52782608695652,
 "pos": 330,
-"first": 923,
+"first": 1184,
 "frames": 52
 },
 {
@@ -119,19 +119,19 @@
 "set": "water",
 "scene": "ways",
 "shot": 1022,
-"at": 40.43000000000001,
+"at": 51.28782608695652,
 "pos": 330,
-"first": 965,
-"frames": 144
+"first": 1226,
+"frames": 143
 },
 {
 "line": "@verse",
 "set": "after",
 "scene": "ways",
 "shot": 1023,
-"at": 45.99000000000001,
+"at": 56.84782608695652,
 "pos": 230,
-"first": 1099,
+"first": 1359,
 "frames": 319
 },
 {
@@ -139,19 +139,19 @@
 "set": "boxes",
 "scene": "ways",
 "shot": 1003,
-"at": 58.86000000000001,
+"at": 69.71782608695652,
 "pos": 240,
-"first": 1408,
-"frames": 129
+"first": 1668,
+"frames": 130
 },
 {
 "line": "And know who",
 "set": "near",
 "scene": "ways",
 "shot": 1004,
-"at": 63.84,
+"at": 74.69782608695652,
 "pos": 240,
-"first": 1527,
+"first": 1788,
 "frames": 65
 },
 {
@@ -159,10 +159,10 @@
 "set": "door",
 "scene": "ways",
 "shot": 1005,
-"at": 66.14,
+"at": 76.99782608695652,
 "pos": 240,
-"first": 1582,
-"frames": 116
+"first": 1843,
+"frames": 115
 }
 ],
 "words": [
@@ -217,72 +217,72 @@
 },
 {
 "kind": "line",
-"text": "He found his two closest friends outside.",
-"sub": "فإذا هو بأقرب صاحبين له.",
+"text": "He found his two closest friends, Abu Bakr and Umar, outside.",
+"sub": "فوجد أقرب صاحبين إليه، أبا بكر وعمر، خارج بيتيهما.",
 "at": 22.76,
-"secs": 2.66
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "What brought you out? Hunger, they said.",
-"sub": "قال: ما أخرجكما؟ قالا: الجوع.",
-"at": 25.42,
-"secs": 2.62
+"text": "The Prophet asked: what brought you out? They said: hunger.",
+"sub": "قال النبي ﷺ: ما أخرجكما؟ قالا: الجوع.",
+"at": 27.893,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "Me too, he said.",
-"sub": "قال: وأنا، أخرجني الذي أخرجكما.",
-"at": 28.04,
-"secs": 1.67
+"text": "Me too, said the Prophet.",
+"sub": "قال النبي ﷺ: وأنا كذلك.",
+"at": 32.59,
+"secs": 2.524
 },
 {
 "kind": "line",
-"text": "They went to the house of a man in Madinah.",
-"sub": "فأتوا بيت رجل من الأنصار.",
-"at": 30.03,
-"secs": 2.64
+"text": "The three went to the house of a man in Madinah.",
+"sub": "فذهب الثلاثة إلى بيت رجل من الأنصار.",
+"at": 35.434,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "Nobody has better guests than me today, he said.",
-"sub": "فقال: ما أحد اليوم أكرم أضيافًا منّي.",
-"at": 32.67,
-"secs": 2.94
+"text": "The man said: nobody has better guests than me today.",
+"sub": "قال الرجل: ما أحد اليوم أكرم أضيافًا منّي.",
+"at": 40.567,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "He brought dates, then meat, and fresh water.",
-"sub": "وجاءهم برُطب ولحم وماء عذب.",
-"at": 35.61,
-"secs": 3.06
+"text": "The man brought dates, then meat, and fresh water.",
+"sub": "فجاءهم الرجل بتمر، ثم بلحم وماء عذب.",
+"at": 45.265,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "They ate until they were full.",
 "sub": "فأكلوا حتى شبعوا.",
-"at": 38.67,
+"at": 49.528,
 "secs": 1.76
 },
 {
 "kind": "line",
 "text": "Then the Prophet told his friends:",
 "sub": "ثم قال النبي ﷺ لصاحبيه:",
-"at": 40.43,
+"at": 51.288,
 "secs": 2.0
 },
 {
 "kind": "line",
 "text": "on the last day, you will be asked about this.",
 "sub": "لتُسألُنّ عن هذا النعيم يوم القيامة.",
-"at": 42.43,
+"at": 53.288,
 "secs": 3.24
 },
 {
 "kind": "verse",
 "text": "@verse 102:8",
 "sub": "102:8",
-"at": 45.99,
+"at": 56.848,
 "secs": 12.55,
 "starts": [
 1.4
@@ -292,28 +292,28 @@
 "kind": "line",
 "text": "And that was one meal, after hunger.",
 "sub": "وكانت تلك وجبة واحدة، بعد جوع.",
-"at": 58.86,
+"at": 69.718,
 "secs": 2.4
 },
 {
 "kind": "line",
 "text": "When you order the food, order the boxes too.",
 "sub": "حين تطلبون الطعام، اطلبوا معه العلب.",
-"at": 61.26,
+"at": 72.118,
 "secs": 2.58
 },
 {
 "kind": "line",
 "text": "And know who gets them before the party starts.",
 "sub": "واعرفوا لمن ستذهب قبل أن يبدأ الحفل.",
-"at": 63.84,
+"at": 74.698,
 "secs": 2.3
 },
 {
 "kind": "line",
 "text": "Let your last guest be the one nobody invited.",
 "sub": "وليكن آخر ضيوفكم من لم يدعُه أحد.",
-"at": 66.14,
+"at": 76.998,
 "secs": 3.09
 }
 ]

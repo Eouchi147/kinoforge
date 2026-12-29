@@ -1,27 +1,27 @@
 {
 "film": "days-18",
 "fps": 24,
-"frames": 1892,
+"frames": 2280,
 "fade": 10,
 "shots": [
 {
-"line": "Everyone who ever lived",
+"line": "On the",
 "set": "ways:3014",
 "scene": "ways",
 "shot": 3014,
 "at": 0.0,
 "pos": 330,
 "first": 0,
-"frames": 77
+"frames": 128
 },
 {
 "line": "Who will speak to",
 "set": "ways:3012",
 "scene": "ways",
 "shot": 3012,
-"at": 2.999,
+"at": 5.1326086956521735,
 "pos": 330,
-"first": 67,
+"first": 118,
 "frames": 60
 },
 {
@@ -29,49 +29,49 @@
 "set": "ways:3003",
 "scene": "ways",
 "shot": 3003,
-"at": 5.071,
+"at": 7.2046086956521735,
 "pos": 330,
-"first": 117,
+"first": 168,
 "frames": 84
 },
 {
-"line": "Go to Adam, they",
+"line": "They say:",
 "set": "ways:3000",
 "scene": "ways",
 "shot": 3000,
-"at": 8.163,
+"at": 10.296608695652173,
 "pos": 330,
-"first": 191,
-"frames": 80
+"first": 242,
+"frames": 112
 },
 {
 "line": "Adam says: today my",
 "set": "ways:3004",
 "scene": "ways",
 "shot": 3004,
-"at": 11.099,
+"at": 14.559652173913044,
 "pos": 330,
-"first": 261,
+"first": 344,
 "frames": 102
 },
 {
-"line": "He told me to",
+"line": "God told",
 "set": "ways:3112",
 "scene": "ways",
 "shot": 3112,
-"at": 14.929,
+"at": 18.389652173913042,
 "pos": 330,
-"first": 353,
-"frames": 70
+"first": 436,
+"frames": 123
 },
 {
 "line": "Myself, myself. Go to",
 "set": "above:5",
 "scene": "above",
 "shot": 5,
-"at": 17.399,
+"at": 23.087478260869563,
 "pos": 330,
-"first": 413,
+"first": 549,
 "frames": 124
 },
 {
@@ -79,9 +79,9 @@
 "set": "ways:3153",
 "scene": "ways",
 "shot": 3153,
-"at": 22.156000000000002,
+"at": 27.844478260869565,
 "pos": 330,
-"first": 527,
+"first": 663,
 "frames": 65
 },
 {
@@ -89,9 +89,9 @@
 "set": "ways:3154",
 "scene": "ways",
 "shot": 3154,
-"at": 24.443,
+"at": 30.131478260869564,
 "pos": 330,
-"first": 582,
+"first": 718,
 "frames": 65
 },
 {
@@ -99,19 +99,19 @@
 "set": "ways:3150",
 "scene": "ways",
 "shot": 3150,
-"at": 26.746000000000002,
+"at": 32.43447826086956,
 "pos": 330,
-"first": 637,
-"frames": 76
+"first": 773,
+"frames": 77
 },
 {
 "line": "Abraham sends them to",
 "set": "ways:2221",
 "scene": "ways",
 "shot": 2221,
-"at": 29.514000000000003,
+"at": 35.20247826086956,
 "pos": 330,
-"first": 703,
+"first": 840,
 "frames": 56
 },
 {
@@ -119,129 +119,129 @@
 "set": "omens2:33",
 "scene": "omens2",
 "shot": 33,
-"at": 31.424000000000003,
+"at": 37.11247826086956,
 "pos": 330,
-"first": 749,
+"first": 886,
 "frames": 58
 },
 {
-"line": "They are among the",
+"line": "These prophets",
 "set": "above:4",
 "scene": "above",
 "shot": 4,
-"at": 33.434000000000005,
+"at": 39.122478260869556,
 "pos": 330,
-"first": 797,
-"frames": 76
+"first": 934,
+"frames": 123
 },
 {
 "line": "And each one says:",
 "set": "ways:3016",
 "scene": "ways",
 "shot": 3016,
-"at": 36.155,
+"at": 43.82030434782608,
 "pos": 330,
-"first": 863,
+"first": 1047,
 "frames": 97
 },
 {
-"line": "Then they come to",
+"line": "Then the",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 39.812000000000005,
+"at": 47.477304347826085,
 "pos": 330,
-"first": 950,
-"frames": 68
+"first": 1134,
+"frames": 123
 },
 {
-"line": "He goes, and bows",
+"line": "Muhammad goes,",
 "set": "above:6",
 "scene": "above",
 "shot": 6,
-"at": 42.225,
+"at": 52.1751304347826,
 "pos": 330,
-"first": 1008,
-"frames": 92
+"first": 1247,
+"frames": 113
 },
 {
-"line": "Until he is told:",
+"line": "Until God",
 "set": "above:14",
 "scene": "above",
 "shot": 14,
-"at": 45.616,
+"at": 56.43817391304347,
 "pos": 330,
-"first": 1090,
-"frames": 120
+"first": 1350,
+"frames": 139
 },
 {
-"line": "And he says: my",
+"line": "And Muhammad",
 "set": "b_today:6",
 "scene": "b_today",
 "shot": 6,
-"at": 50.221,
+"at": 61.84165217391303,
 "pos": 330,
-"first": 1200,
+"first": 1479,
 "frames": 110
 },
 {
-"line": "Every prophet, he once",
+"line": "Every prophet,",
 "set": "ways:3140",
 "scene": "ways",
 "shot": 3140,
-"at": 54.391,
+"at": 65.98991304347824,
 "pos": 330,
-"first": 1300,
-"frames": 133
+"first": 1579,
+"frames": 141
 },
 {
-"line": "They all used theirs.",
+"line": "The other",
 "set": "ways:3141",
 "scene": "ways",
 "shot": 3141,
-"at": 59.504,
+"at": 71.46482608695649,
 "pos": 330,
-"first": 1423,
-"frames": 143
+"first": 1710,
+"frames": 177
 },
 {
-"line": "He was driven out",
+"line": "Muhammad was",
 "set": "hira:14",
 "scene": "hira",
 "shot": 14,
-"at": 65.056,
+"at": 78.4055217391304,
 "pos": 330,
-"first": 1556,
-"frames": 60
+"first": 1877,
+"frames": 102
 },
 {
 "line": "He buried his little",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 67.134,
+"at": 82.23378260869562,
 "pos": 330,
-"first": 1606,
-"frames": 52
+"first": 1969,
+"frames": 51
 },
 {
 "line": "And he still kept",
 "set": "ways:3142",
 "scene": "ways",
 "shot": 3142,
-"at": 68.871,
+"at": 83.97078260869561,
 "pos": 330,
-"first": 1648,
-"frames": 56
+"first": 2010,
+"frames": 81
 },
 {
 "line": "For people who were",
 "set": "house:2",
 "scene": "house",
 "shot": 2,
-"at": 70.776,
+"at": 86.92947826086953,
 "pos": 330,
-"first": 1694,
+"first": 2081,
 "frames": 75
 },
 {
@@ -249,224 +249,224 @@
 "set": "ways:3015",
 "scene": "ways",
 "shot": 3015,
-"at": 73.49199999999999,
+"at": 89.64547826086952,
 "pos": 330,
-"first": 1759,
-"frames": 53
+"first": 2146,
+"frames": 54
 },
 {
 "line": "And the books are",
 "set": "ways:3028",
 "scene": "ways",
 "shot": 3028,
-"at": 75.29799999999999,
+"at": 91.45147826086952,
 "pos": 330,
-"first": 1802,
+"first": 2190,
 "frames": 90
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Everyone who ever lived is asking one thing.",
-"sub": "كل من عاش على الأرض يسأل سؤالًا واحدًا.",
+"text": "On the last day, everyone who ever lived asks one thing.",
+"sub": "في يوم القيامة يسأل الناس كلّهم سؤالًا واحدًا:",
 "at": 0.0,
-"secs": 2.999
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "Who will speak to God for us?",
 "sub": "من يشفع لنا إلى ربّنا؟",
-"at": 2.999,
+"at": 5.133,
 "secs": 2.072
 },
 {
 "kind": "line",
 "text": "They cannot bear that day any longer.",
 "sub": "فقد بلغ بهم الكرب ما لا يطيقون.",
-"at": 5.071,
+"at": 7.205,
 "secs": 2.772
 },
 {
 "kind": "line",
-"text": "Go to Adam, they say. He is our father.",
-"sub": "قالوا: عليكم بآدم، فهو أبو البشر.",
-"at": 8.163,
-"secs": 2.936
+"text": "They say: go to Adam. He is our father.",
+"sub": "فيقولون: ائتوا آدم، فهو أبونا.",
+"at": 10.297,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "Adam says: today my Lord is angry as never before.",
 "sub": "فيقول آدم: إن ربّي غضب اليوم غضبًا لم يغضب قبله مثله.",
-"at": 11.099,
+"at": 14.56,
 "secs": 3.83
 },
 {
 "kind": "line",
-"text": "He told me to leave the tree, and I ate.",
-"sub": "ونهاني عن الشجرة فعصيته.",
-"at": 14.929,
-"secs": 2.47
+"text": "God told me to leave the tree, and I ate.",
+"sub": "نهاني الله عن الشجرة فأكلتُ.",
+"at": 18.39,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "Myself, myself. Go to someone else. Go to Noah.",
 "sub": "نفسي نفسي، اذهبوا إلى غيري، اذهبوا إلى نوح.",
-"at": 17.399,
+"at": 23.087,
 "secs": 4.437
 },
 {
 "kind": "line",
 "text": "Noah says: I had one prayer,",
 "sub": "ويقول نوح: كانت لي دعوة،",
-"at": 22.156,
+"at": 27.844,
 "secs": 2.287
 },
 {
 "kind": "line",
 "text": "and I used it against my people.",
 "sub": "دعوتها على قومي.",
-"at": 24.443,
+"at": 30.131,
 "secs": 2.303
 },
 {
 "kind": "line",
 "text": "Go to someone else. Go to Abraham.",
 "sub": "اذهبوا إلى غيري، اذهبوا إلى إبراهيم.",
-"at": 26.746,
+"at": 32.434,
 "secs": 2.448
 },
 {
 "kind": "line",
 "text": "Abraham sends them to Moses.",
 "sub": "فيرسلهم إبراهيم إلى موسى،",
-"at": 29.514,
+"at": 35.202,
 "secs": 1.91
 },
 {
 "kind": "line",
 "text": "Moses sends them to Jesus.",
 "sub": "ويرسلهم موسى إلى عيسى.",
-"at": 31.424,
+"at": 37.112,
 "secs": 2.01
 },
 {
 "kind": "line",
-"text": "They are among the best people who ever lived.",
-"sub": "وهم عليهم السلام من خير من مشى على الأرض.",
-"at": 33.434,
-"secs": 2.721
+"text": "These prophets are among the best people who ever lived.",
+"sub": "هؤلاء الأنبياء من خير من عاش على الأرض.",
+"at": 39.122,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "And each one says: go to someone else.",
 "sub": "وكلّ منهم يقول: اذهبوا إلى غيري.",
-"at": 36.155,
+"at": 43.82,
 "secs": 3.337
 },
 {
 "kind": "line",
-"text": "Then they come to Muhammad, peace be upon him.",
-"sub": "فيأتون محمدًا ﷺ.",
-"at": 39.812,
-"secs": 2.413
+"text": "Then the people come to Muhammad, peace be upon him.",
+"sub": "ثم يأتي الناس محمدًا ﷺ.",
+"at": 47.477,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "He goes, and bows his face down before God.",
-"sub": "فينطلق، فيقع ساجدًا لربّه.",
-"at": 42.225,
-"secs": 3.391
+"text": "Muhammad goes, and bows his face down before God.",
+"sub": "فينطلق محمد ﷺ فيقع ساجدًا لربّه،",
+"at": 52.175,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "Until he is told: raise your head.",
-"sub": "حتى يُقال له: ارفع رأسك،",
-"at": 45.616,
-"secs": 2.595
+"text": "Until God tells him: raise your head.",
+"sub": "حتى يقول الله له: ارفع رأسك،",
+"at": 56.438,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "Ask, and you will be given.",
 "sub": "سل تُعطه.",
-"at": 48.211,
+"at": 59.832,
 "secs": 2.01
 },
 {
 "kind": "line",
-"text": "And he says: my people, Lord. My people.",
-"sub": "فيقول: أمّتي يا ربّ، أمّتي يا ربّ.",
-"at": 50.221,
-"secs": 3.85
+"text": "And Muhammad says: my people, Lord. My people.",
+"sub": "فيقول محمد ﷺ: أمّتي يا ربّ، أمّتي.",
+"at": 61.842,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "Every prophet, he once said,",
-"sub": "وكان ﷺ قد قال في الدنيا:",
-"at": 54.391,
-"secs": 2.162
+"text": "Every prophet, Muhammad once said,",
+"sub": "قال محمد ﷺ مرّة: لكلّ نبيّ",
+"at": 65.99,
+"secs": 2.524
 },
 {
 "kind": "line",
 "text": "is given one prayer that is surely answered.",
 "sub": "لكل نبيّ دعوة مستجابة.",
-"at": 56.553,
+"at": 68.514,
 "secs": 2.951
 },
 {
 "kind": "line",
-"text": "They all used theirs.",
-"sub": "فتعجّل كل نبيّ دعوته.",
-"at": 59.504,
-"secs": 1.57
+"text": "The other prophets all used theirs.",
+"sub": "فتعجّل كلّ نبيّ دعوته،",
+"at": 71.465,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "I have hidden mine, for my people, for that day.",
 "sub": "وإني اختبأت دعوتي شفاعة لأمّتي يوم القيامة.",
-"at": 61.074,
+"at": 74.424,
 "secs": 3.662
 },
 {
 "kind": "line",
-"text": "He was driven out of his city.",
-"sub": "أُخرج من مدينته.",
-"at": 65.056,
-"secs": 2.078
+"text": "Muhammad was driven out of his city, Makkah.",
+"sub": "أُخرج محمد ﷺ من مدينته مكة،",
+"at": 78.406,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "He buried his little son.",
-"sub": "ودفن ابنه الصغير.",
-"at": 67.134,
+"sub": "ودفن ابنه الصغير،",
+"at": 82.234,
 "secs": 1.737
 },
 {
 "kind": "line",
-"text": "And he still kept it.",
-"sub": "وظلّ يدّخرها.",
-"at": 68.871,
-"secs": 1.905
+"text": "And he still kept that prayer.",
+"sub": "ومع ذلك ادّخر تلك الدعوة",
+"at": 83.971,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "For people who were not born yet.",
 "sub": "لأناس لم يولدوا بعد.",
-"at": 70.776,
+"at": 86.929,
 "secs": 2.396
 },
 {
 "kind": "line",
 "text": "And so the judgement begins.",
 "sub": "وهكذا يبدأ الحساب.",
-"at": 73.492,
+"at": 89.645,
 "secs": 1.806
 },
 {
 "kind": "line",
 "text": "And the books are opened.",
 "sub": "وتُفتح الكتب.",
-"at": 75.298,
+"at": 91.451,
 "secs": 2.029
 }
 ]

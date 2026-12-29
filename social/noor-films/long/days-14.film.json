@@ -1,7 +1,7 @@
 {
 "film": "days-14",
 "fps": 24,
-"frames": 2196,
+"frames": 2363,
 "fade": 10,
 "shots": [
 {
@@ -75,23 +75,23 @@
 "frames": 76
 },
 {
-"line": "When he said this,",
+"line": "When the",
 "set": "omens:2",
 "scene": "omens",
 "shot": 2,
 "at": 21.779,
 "pos": 330,
 "first": 518,
-"frames": 59
+"frames": 112
 },
 {
 "line": "the question you are",
 "set": "r_rooms:1",
 "scene": "r_rooms",
 "shot": 1,
-"at": 23.815,
+"at": 26.04204347826087,
 "pos": 330,
-"first": 567,
+"first": 620,
 "frames": 58
 },
 {
@@ -99,29 +99,29 @@
 "set": "ways:3003",
 "scene": "ways",
 "shot": 3003,
-"at": 25.824,
+"at": 28.05104347826087,
 "pos": 330,
-"first": 615,
+"first": 668,
 "frames": 66
 },
 {
-"line": "He said: that day",
+"line": "The Prophet",
 "set": "ways:2286",
 "scene": "ways",
 "shot": 2286,
-"at": 28.148000000000003,
+"at": 30.37504347826087,
 "pos": 330,
-"first": 671,
-"frames": 104
+"first": 724,
+"frames": 130
 },
 {
 "line": "All of humanity, and",
 "set": "ways:3015",
 "scene": "ways",
 "shot": 3015,
-"at": 32.077000000000005,
+"at": 35.39286956521739,
 "pos": 330,
-"first": 765,
+"first": 844,
 "frames": 69
 },
 {
@@ -129,19 +129,19 @@
 "set": "b_plain:21",
 "scene": "b_plain",
 "shot": 21,
-"at": 34.532000000000004,
+"at": 37.84786956521739,
 "pos": 330,
-"first": 824,
-"frames": 86
+"first": 903,
+"frames": 87
 },
 {
 "line": "A man sees his",
 "set": "ways:3012",
 "scene": "ways",
 "shot": 3012,
-"at": 37.713,
+"at": 41.028869565217384,
 "pos": 330,
-"first": 900,
+"first": 980,
 "frames": 154
 },
 {
@@ -149,19 +149,19 @@
 "set": "ways:3001",
 "scene": "ways",
 "shot": 3001,
-"at": 43.714999999999996,
+"at": 47.03086956521738,
 "pos": 330,
-"first": 1044,
-"frames": 83
+"first": 1124,
+"frames": 88
 },
 {
 "line": "the man they once",
 "set": "desert:2",
 "scene": "desert",
 "shot": 2,
-"at": 46.73499999999999,
+"at": 50.28121739130433,
 "pos": 330,
-"first": 1117,
+"first": 1202,
 "frames": 75
 },
 {
@@ -169,29 +169,29 @@
 "set": "ways:3016",
 "scene": "ways",
 "shot": 3016,
-"at": 49.47099999999999,
+"at": 53.01721739130433,
 "pos": 330,
-"first": 1182,
-"frames": 66
+"first": 1267,
+"frames": 123
 },
 {
-"line": "Look who comes to",
+"line": "Angels come",
 "set": "above:6",
 "scene": "above",
 "shot": 6,
-"at": 51.79999999999999,
+"at": 57.71504347826085,
 "pos": 330,
-"first": 1238,
-"frames": 66
+"first": 1380,
+"frames": 78
 },
 {
 "line": "@verse",
 "set": "above:14",
 "scene": "above",
 "shot": 14,
-"at": 54.12799999999999,
+"at": 60.55895652173911,
 "pos": 330,
-"first": 1294,
+"first": 1448,
 "frames": 551
 },
 {
@@ -199,39 +199,39 @@
 "set": "ways:3014",
 "scene": "ways",
 "shot": 3014,
-"at": 76.66799999999998,
+"at": 83.0989565217391,
 "pos": 330,
-"first": 1835,
+"first": 1989,
 "frames": 83
 },
 {
-"line": "One is terrified. One",
+"line": "One person",
 "set": "ways:3013",
 "scene": "ways",
 "shot": 3013,
-"at": 79.68799999999997,
+"at": 86.1189565217391,
 "pos": 330,
-"first": 1908,
-"frames": 79
+"first": 2062,
+"frames": 91
 },
 {
 "line": "You get ready for",
 "set": "life:8",
 "scene": "life",
 "shot": 8,
-"at": 82.57599999999998,
+"at": 89.51243478260866,
 "pos": 330,
-"first": 1977,
-"frames": 108
+"first": 2143,
+"frames": 109
 },
 {
 "line": "Now look up.",
 "set": "above:5",
 "scene": "above",
 "shot": 5,
-"at": 86.67299999999997,
+"at": 93.60943478260866,
 "pos": 330,
-"first": 2075,
+"first": 2242,
 "frames": 40
 },
 {
@@ -239,9 +239,9 @@
 "set": "ways:3004",
 "scene": "ways",
 "shot": 3004,
-"at": 87.93399999999997,
+"at": 94.87043478260865,
 "pos": 330,
-"first": 2105,
+"first": 2272,
 "frames": 91
 }
 ],
@@ -304,100 +304,100 @@
 },
 {
 "kind": "line",
-"text": "When he said this, his wife asked",
-"sub": "فلمّا قال ذلك، سألت زوجته عائشة رضي الله عنها",
+"text": "When the Prophet said this, his wife Aishah asked",
+"sub": "ولمّا قال النبي ﷺ هذا، سألته زوجته عائشة",
 "at": 21.779,
-"secs": 2.036
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "the question you are thinking now.",
 "sub": "السؤال الذي يدور في رأسك الآن.",
-"at": 23.815,
+"at": 26.042,
 "secs": 2.009
 },
 {
 "kind": "line",
 "text": "Men and women? Will they look at each other?",
 "sub": "الرجال والنساء، ينظر بعضهم إلى بعض؟",
-"at": 25.824,
+"at": 28.051,
 "secs": 2.324
 },
 {
 "kind": "line",
-"text": "He said: that day is too heavy for that.",
-"sub": "قال: الأمر أشدّ من أن يهمّهم ذاك.",
-"at": 28.148,
-"secs": 3.609
+"text": "The Prophet said: that day is too heavy for that.",
+"sub": "قال النبي ﷺ: الأمر أشدّ من أن يهمّهم ذاك.",
+"at": 30.375,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "All of humanity, and nobody shouts.",
 "sub": "البشر جميعًا، ولا أحد يرفع صوته.",
-"at": 32.077,
+"at": 35.393,
 "secs": 2.455
 },
 {
 "kind": "line",
 "text": "The Qur'an says: you will hear only a whisper.",
 "sub": "يقول القرآن: فلا تسمع إلا همسًا.",
-"at": 34.532,
+"at": 37.848,
 "secs": 3.181
 },
 {
 "kind": "line",
 "text": "A man sees his brother, his mother, his father,",
 "sub": "يرى المرء أخاه وأمّه وأباه،",
-"at": 37.713,
+"at": 41.029,
 "secs": 3.349
 },
 {
 "kind": "line",
 "text": "and he runs from them.",
 "sub": "فيفرّ منهم.",
-"at": 41.062,
+"at": 44.378,
 "secs": 2.333
 },
 {
 "kind": "line",
 "text": "The first person to be given clothes",
 "sub": "وأوّل من يُكسى يوم القيامة",
-"at": 43.715,
+"at": 47.031,
 "secs": 1.596
 },
 {
 "kind": "line",
-"text": "is Abraham,",
-"sub": "إبراهيم عليه السلام،",
-"at": 45.311,
-"secs": 1.424
+"text": "is Prophet Abraham,",
+"sub": "هو إبراهيم عليه السلام،",
+"at": 48.627,
+"secs": 1.654
 },
 {
 "kind": "line",
 "text": "the man they once threw into a fire.",
 "sub": "الذي ألقاه قومه يومًا في النار.",
-"at": 46.735,
+"at": 50.281,
 "secs": 2.416
 },
 {
 "kind": "line",
-"text": "And some people are not shaken by any of it.",
-"sub": "وهناك من لا يحزنهم ذلك الفزع.",
-"at": 49.471,
-"secs": 2.329
+"text": "And some people are not afraid of any of it.",
+"sub": "وبعض الناس لا يخافون من ذلك كلّه.",
+"at": 53.017,
+"secs": 4.698
 },
 {
 "kind": "line",
-"text": "Look who comes to meet them.",
-"sub": "انظر من يستقبلهم.",
-"at": 51.8,
-"secs": 2.008
+"text": "Angels come to meet them.",
+"sub": "تتلقّاهم الملائكة.",
+"at": 57.715,
+"secs": 2.524
 },
 {
 "kind": "verse",
 "text": "@verse 21:103",
 "sub": "21:103",
-"at": 54.128,
+"at": 60.559,
 "secs": 22.22,
 "starts": [
 1.4
@@ -407,35 +407,35 @@
 "kind": "line",
 "text": "The same ground. The same morning.",
 "sub": "الأرض نفسها، والصباح نفسه.",
-"at": 76.668,
+"at": 83.099,
 "secs": 3.02
 },
 {
 "kind": "line",
-"text": "One is terrified. One is welcomed.",
-"sub": "هذا في فزع، وذاك يُستقبل.",
-"at": 79.688,
-"secs": 2.888
+"text": "One person is terrified. Another is welcomed.",
+"sub": "واحد مرعوب، وآخر يُرحَّب به.",
+"at": 86.119,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "You get ready for that welcome on ordinary days. Like today.",
 "sub": "ولذلك الاستقبال يستعدّ المرء في أيّام عاديّة، كهذا اليوم.",
-"at": 82.576,
+"at": 89.512,
 "secs": 3.777
 },
 {
 "kind": "line",
 "text": "Now look up.",
 "sub": "والآن، ارفع رأسك.",
-"at": 86.673,
+"at": 93.609,
 "secs": 1.261
 },
 {
 "kind": "line",
 "text": "The sun is coming closer.",
 "sub": "الشمس تقترب.",
-"at": 87.934,
+"at": 94.87,
 "secs": 2.082
 }
 ]

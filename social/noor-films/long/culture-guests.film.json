@@ -1,27 +1,27 @@
 {
 "film": "culture-guests",
 "fps": 24,
-"frames": 1395,
+"frames": 1712,
 "fade": 10,
 "shots": [
 {
-"line": "Fourteen dishes.",
+"line": "A woman",
 "set": "table",
 "scene": "ways",
 "shot": 600,
 "at": 0.0,
 "pos": 240,
 "first": 0,
-"frames": 74
+"frames": 97
 },
 {
 "line": "And at the door",
 "set": "near",
 "scene": "ways",
 "shot": 604,
-"at": 2.86,
+"at": 3.8282608695652174,
 "pos": 240,
-"first": 64,
+"first": 87,
 "frames": 114
 },
 {
@@ -29,9 +29,9 @@
 "set": "apron",
 "scene": "ways",
 "shot": 601,
-"at": 7.2,
+"at": 8.168260869565216,
 "pos": 240,
-"first": 168,
+"first": 191,
 "frames": 117
 },
 {
@@ -39,9 +39,9 @@
 "set": "shoes",
 "scene": "eid",
 "shot": 2,
-"at": 11.66,
+"at": 12.628260869565217,
 "pos": 330,
-"first": 275,
+"first": 298,
 "frames": 150
 },
 {
@@ -49,9 +49,9 @@
 "set": "book",
 "scene": "d_today",
 "shot": 1,
-"at": 17.5,
+"at": 18.468260869565217,
 "pos": 330,
-"first": 415,
+"first": 438,
 "frames": 121
 },
 {
@@ -59,9 +59,9 @@
 "set": "again",
 "scene": "ways",
 "shot": 605,
-"at": 22.12,
+"at": 23.088260869565218,
 "pos": 240,
-"first": 526,
+"first": 549,
 "frames": 96
 },
 {
@@ -69,235 +69,235 @@
 "set": "b_city:4",
 "scene": "b_city",
 "shot": 4,
-"at": 25.71,
+"at": 26.678260869565218,
 "pos": 330,
-"first": 612,
-"frames": 98
+"first": 635,
+"frames": 175
 },
 {
-"line": "Is there any",
+"line": "The Prophet",
 "set": "r_palms:8",
 "scene": "r_palms",
 "shot": 8,
-"at": 29.37,
+"at": 33.55,
 "pos": 330,
-"first": 700,
-"frames": 60
+"first": 800,
+"frames": 113
 },
 {
 "line": "Three loaves",
 "set": "loaves",
 "scene": "ways",
 "shot": 610,
-"at": 31.450000000000003,
+"at": 37.813043478260866,
 "pos": 330,
-"first": 750,
+"first": 903,
 "frames": 42
 },
 {
-"line": "One for himself",
+"line": "One for",
 "set": "half",
 "scene": "ways",
 "shot": 611,
-"at": 32.790000000000006,
+"at": 39.15304347826087,
 "pos": 330,
-"first": 782,
-"frames": 152
+"first": 935,
+"frames": 176
 },
 {
-"line": "Anything to eat",
+"line": "The Prophet",
 "set": "dish",
 "scene": "ways",
 "shot": 612,
-"at": 38.7,
+"at": 46.09652173913043,
 "pos": 330,
-"first": 924,
-"frames": 145
+"first": 1101,
+"frames": 257
 },
 {
 "line": "That was the whole",
 "set": "whole",
 "scene": "ways",
 "shot": 613,
-"at": 44.32,
+"at": 56.35739130434782,
 "pos": 330,
-"first": 1059,
-"frames": 60
+"first": 1348,
+"frames": 59
 },
 {
-"line": "And the guest?",
+"line": "And Jabir,",
 "set": "late",
 "scene": "ways",
 "shot": 602,
-"at": 46.4,
+"at": 58.43739130434782,
 "pos": 240,
-"first": 1109,
-"frames": 137
+"first": 1397,
+"frames": 166
 },
 {
 "line": "Nobody will",
 "set": "two",
 "scene": "ways",
 "shot": 603,
-"at": 51.72,
+"at": 64.92565217391304,
 "pos": 240,
-"first": 1236,
+"first": 1553,
 "frames": 159
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Fourteen dishes. Six guests.",
-"sub": "أربعة عشر طبقًا، وستّة ضيوف.",
+"text": "A woman cooks fourteen dishes for six guests.",
+"sub": "امرأة تطبخ أربعة عشر صنفًا لستّة ضيوف.",
 "at": 0.0,
-"secs": 2.86
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "And at the door she still says:",
 "sub": "ومع ذلك تقول عند الباب:",
-"at": 2.86,
+"at": 3.828,
 "secs": 1.96
 },
 {
 "kind": "line",
 "text": "forgive us, there is almost nothing.",
 "sub": "سامحونا على التقصير.",
-"at": 4.82,
+"at": 5.788,
 "secs": 2.38
 },
 {
 "kind": "line",
 "text": "She has been standing since dawn. The meat is on credit.",
 "sub": "وهي واقفة منذ الفجر، واللحم بالدَّين.",
-"at": 7.2,
+"at": 8.168,
 "secs": 4.14
 },
 {
 "kind": "line",
 "text": "Honour your guest. That one is true.",
 "sub": "أكرم ضيفك. هذا حقّ.",
-"at": 11.66,
+"at": 12.628,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, tied it to faith itself.",
 "sub": "وقد ربطه النبي ﷺ بالإيمان نفسه.",
-"at": 14.02,
+"at": 14.988,
 "secs": 3.48
 },
 {
 "kind": "line",
 "text": "And the Qur'an praises people who spend in the middle.",
 "sub": "والقرآن يمدح الذين إذا أنفقوا",
-"at": 17.5,
+"at": 18.468,
 "secs": 2.64
 },
 {
 "kind": "line",
 "text": "Not wasteful. Not tight.",
 "sub": "لم يسرفوا ولم يقتروا.",
-"at": 20.14,
+"at": 21.108,
 "secs": 1.98
 },
 {
 "kind": "line",
 "text": "So who told us that honour is counted in dishes?",
 "sub": "فمن قال لنا إن الكرم يُعدّ بالأطباق؟",
-"at": 22.12,
+"at": 23.088,
 "secs": 3.27
 },
 {
 "kind": "line",
-"text": "One day the Prophet took a friend by the hand and brought him home.",
-"sub": "أخذ النبي ﷺ يومًا بيد صاحب له، وانطلق به إلى بيته.",
-"at": 25.71,
-"secs": 3.66
+"text": "One day the Prophet took his friend Jabir by the hand and brought him home.",
+"sub": "أخذ النبي ﷺ يومًا بيد صاحبه جابر إلى بيته.",
+"at": 26.678,
+"secs": 6.872
 },
 {
 "kind": "line",
-"text": "Is there any lunch? he asked.",
-"sub": "فقال: هل من غداء؟",
-"at": 29.37,
-"secs": 2.08
+"text": "The Prophet asked his family: is there any lunch?",
+"sub": "وسأل النبي ﷺ أهله: هل من غداء؟",
+"at": 33.55,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "Three loaves came.",
 "sub": "فأُتي بثلاثة أقراص.",
-"at": 31.45,
+"at": 37.813,
 "secs": 1.34
 },
 {
 "kind": "line",
-"text": "One for himself. One for his guest.",
-"sub": "وضع قرصًا بين يديه، وقرصًا بين يدي ضيفه.",
-"at": 32.79,
-"secs": 2.36
+"text": "One for the Prophet. One for Jabir.",
+"sub": "وضع واحدًا أمامه، وواحدًا أمام جابر،",
+"at": 39.153,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "And the third he broke in two, half and half.",
 "sub": "ثم كسر الثالث نصفين، نصفًا له ونصفًا لضيفه.",
-"at": 35.15,
+"at": 42.547,
 "secs": 3.23
 },
 {
 "kind": "line",
-"text": "Anything to eat with it?",
-"sub": "قال: هل من أُدُم، أي شيء يؤكل مع الخبز؟",
-"at": 38.7,
-"secs": 1.3
+"text": "The Prophet asked: anything to eat with it?",
+"sub": "وسأل النبي ﷺ: هل من أُدم؟",
+"at": 46.097,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "Only a little vinegar.",
 "sub": "قالوا: لا، إلا شيء من خلّ.",
-"at": 40.0,
+"at": 49.925,
 "secs": 1.3
 },
 {
 "kind": "line",
-"text": "Bring it, he said. It goes so well with bread.",
-"sub": "قال: هاتوه، فنعم الأُدُم هو.",
-"at": 41.3,
-"secs": 3.02
+"text": "Bring it, said the Prophet. It goes so well with bread.",
+"sub": "قال النبي ﷺ: هاتوه، فنعم الأُدم هو.",
+"at": 51.225,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "That was the whole table.",
 "sub": "وكانت تلك المائدة كلّها.",
-"at": 44.32,
+"at": 56.357,
 "secs": 1.76
 },
 {
 "kind": "line",
-"text": "And the guest? He told people later:",
-"sub": "والضيف؟ قال بعد ذلك:",
-"at": 46.4,
-"secs": 2.66
+"text": "And Jabir, the guest? He told people later:",
+"sub": "وجابر، الضيف؟ قال فيما بعد:",
+"at": 58.437,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "I have loved vinegar ever since that day.",
 "sub": "فما زلت أحبّ الخلّ منذ سمعتها من نبيّ الله ﷺ.",
-"at": 49.06,
+"at": 62.266,
 "secs": 2.66
 },
 {
 "kind": "line",
 "text": "Nobody will remember your fourteenth dish.",
 "sub": "لن يتذكّر أحد طبقك الرابع عشر.",
-"at": 51.72,
+"at": 64.926,
 "secs": 2.34
 },
 {
 "kind": "line",
 "text": "They will remember that you sat down with them.",
 "sub": "سيتذكّرون أنك جلست معهم.",
-"at": 54.06,
+"at": 67.266,
 "secs": 2.58
 }
 ]

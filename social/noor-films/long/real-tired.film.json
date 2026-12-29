@@ -1,7 +1,7 @@
 {
 "film": "real-tired",
 "fps": 24,
-"frames": 1497,
+"frames": 1702,
 "fade": 10,
 "shots": [
 {
@@ -22,16 +22,16 @@
 "at": 2.54,
 "pos": 230,
 "first": 56,
-"frames": 143
+"frames": 164
 },
 {
 "line": "One day the",
 "set": "mosque",
 "scene": "omens",
 "shot": 1,
-"at": 8.09,
+"at": 8.948260869565217,
 "pos": 230,
-"first": 189,
+"first": 210,
 "frames": 93
 },
 {
@@ -39,39 +39,39 @@
 "set": "rope",
 "scene": "ways",
 "shot": 2361,
-"at": 11.55,
+"at": 12.408260869565218,
 "pos": 230,
-"first": 272,
-"frames": 147
+"first": 293,
+"frames": 168
 },
 {
-"line": "They told him:",
+"line": "The people",
 "set": "worn",
 "scene": "ways",
 "shot": 2362,
-"at": 17.240000000000002,
+"at": 18.981739130434782,
 "pos": 230,
-"first": 409,
-"frames": 193
+"first": 451,
+"frames": 237
 },
 {
-"line": "He said: no.",
+"line": "The Prophet",
 "set": "falls",
 "scene": "ways",
 "shot": 2363,
-"at": 24.89,
+"at": 28.444347826086954,
 "pos": 230,
-"first": 592,
-"frames": 116
+"first": 678,
+"frames": 123
 },
 {
 "line": "And when you",
 "set": "lies",
 "scene": "ways",
 "shot": 2364,
-"at": 29.290000000000003,
+"at": 33.16304347826087,
 "pos": 230,
-"first": 698,
+"first": 791,
 "frames": 80
 },
 {
@@ -79,9 +79,9 @@
 "set": "cable",
 "scene": "ways",
 "shot": 2365,
-"at": 32.21,
+"at": 36.08304347826087,
 "pos": 230,
-"first": 768,
+"first": 861,
 "frames": 107
 },
 {
@@ -89,9 +89,9 @@
 "set": "yes",
 "scene": "ways",
 "shot": 2367,
-"at": 36.25,
+"at": 40.12304347826087,
 "pos": 230,
-"first": 865,
+"first": 958,
 "frames": 70
 },
 {
@@ -99,9 +99,9 @@
 "set": "off",
 "scene": "ways",
 "shot": 2366,
-"at": 38.74,
+"at": 42.61304347826087,
 "pos": 230,
-"first": 925,
+"first": 1018,
 "frames": 125
 },
 {
@@ -109,40 +109,40 @@
 "set": "hall",
 "scene": "ways",
 "shot": 2369,
-"at": 43.53,
+"at": 47.40304347826087,
 "pos": 230,
-"first": 1040,
-"frames": 136
+"first": 1133,
+"frames": 195
 },
 {
 "line": "The first word",
 "set": "line",
 "scene": "desert",
 "shot": 3,
-"at": 48.809999999999995,
+"at": 55.13043478260869,
 "pos": 230,
-"first": 1166,
-"frames": 99
+"first": 1318,
+"frames": 98
 },
 {
 "line": "But if it",
 "set": "desk",
 "scene": "life",
 "shot": 78,
-"at": 52.48,
+"at": 58.80043478260869,
 "pos": 230,
-"first": 1255,
-"frames": 105
+"first": 1406,
+"frames": 106
 },
 {
 "line": "Your body has",
 "set": "r_palms:12",
 "scene": "r_palms",
 "shot": 12,
-"at": 56.459999999999994,
+"at": 62.78043478260869,
 "pos": 230,
-"first": 1350,
-"frames": 147
+"first": 1502,
+"frames": 200
 }
 ],
 "words": [
@@ -162,149 +162,149 @@
 },
 {
 "kind": "line",
-"text": "And when they ask, you say: I'm fine.",
-"sub": "ويسألونك، فتقول: أنا بخير.",
+"text": "And when people ask, you say: I'm fine.",
+"sub": "وحين يسألك الناس تقول: أنا بخير.",
 "at": 4.8,
-"secs": 2.97
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "One day the Prophet, peace be upon him, came into the mosque",
 "sub": "دخل النبي ﷺ المسجد يومًا،",
-"at": 8.09,
+"at": 8.948,
 "secs": 3.46
 },
 {
 "kind": "line",
 "text": "and saw a rope, tied between two posts.",
 "sub": "فإذا حبل ممدود بين ساريتين.",
-"at": 11.55,
+"at": 12.408,
 "secs": 2.86
 },
 {
 "kind": "line",
-"text": "He asked: what is this rope?",
-"sub": "فقال: ما هذا الحبل؟",
-"at": 14.41,
-"secs": 2.51
+"text": "The Prophet asked: what is this rope?",
+"sub": "سأل النبي ﷺ: ما هذا الحبل؟",
+"at": 15.268,
+"secs": 3.393
 },
 {
 "kind": "line",
-"text": "They told him: it belongs to one of the women.",
-"sub": "قالوا: هذا حبل لزينب،",
-"at": 17.24,
-"secs": 3.32
+"text": "The people told him: it belongs to one of the women.",
+"sub": "قال الناس: هذا حبل لإحدى النساء،",
+"at": 18.982,
+"secs": 5.133
 },
 {
 "kind": "line",
 "text": "When she is too tired to stand in prayer, she holds on to it.",
 "sub": "فإذا فترتْ تعلّقت.",
-"at": 20.56,
+"at": 24.114,
 "secs": 4.01
 },
 {
 "kind": "line",
-"text": "He said: no. Untie it.",
-"sub": "فقال: لا، حُلّوه.",
-"at": 24.89,
-"secs": 2.64
+"text": "The Prophet said: no. Untie it.",
+"sub": "قال النبي ﷺ: لا، حُلّوه.",
+"at": 28.444,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "Pray while you have the strength.",
 "sub": "ليصلِّ أحدكم نشاطه،",
-"at": 27.53,
+"at": 31.403,
 "secs": 1.76
 },
 {
 "kind": "line",
 "text": "And when you are tired, sit down.",
 "sub": "فإذا فتر فليقعد.",
-"at": 29.29,
+"at": 33.163,
 "secs": 2.6
 },
 {
 "kind": "line",
 "text": "So what is your rope?",
 "sub": "فما حبلك أنت؟",
-"at": 32.21,
+"at": 36.083,
 "secs": 1.32
 },
 {
 "kind": "line",
 "text": "The fourth coffee. The phone at two in the morning.",
 "sub": "فنجان القهوة الرابع. الهاتف في الثانية ليلًا.",
-"at": 33.53,
+"at": 37.403,
 "secs": 2.72
 },
 {
 "kind": "line",
 "text": "The yes you say to everybody.",
 "sub": "وكلمة نعم التي تقولها للجميع.",
-"at": 36.25,
+"at": 40.123,
 "secs": 2.17
 },
 {
 "kind": "line",
 "text": "Untie one of them tonight.",
 "sub": "حُلّ واحدًا منها الليلة.",
-"at": 38.74,
+"at": 42.613,
 "secs": 1.8
 },
 {
 "kind": "line",
 "text": "Turn the light off one hour earlier.",
 "sub": "وأطفئ النور قبل موعدك بساعة.",
-"at": 40.54,
+"at": 44.413,
 "secs": 2.67
 },
 {
 "kind": "line",
 "text": "And the tired days are not lost.",
 "sub": "وأيام التعب لا تضيع.",
-"at": 43.53,
+"at": 47.403,
 "secs": 2.16
 },
 {
 "kind": "line",
-"text": "He once told us what God wipes our sins away with.",
-"sub": "فقد ذكر لنا ما يكفّر الله به خطايانا.",
-"at": 45.69,
-"secs": 3.12
+"text": "The Prophet once told us what God wipes our sins away with.",
+"sub": "أخبرنا النبي ﷺ بما يمحو الله به خطايانا.",
+"at": 49.563,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "The first word on that list is: tired.",
 "sub": "وأول كلمة في القائمة: النَّصَب، أي التعب.",
-"at": 48.81,
+"at": 55.13,
 "secs": 3.35
 },
 {
 "kind": "line",
 "text": "But if it has been weeks, and you don't know why,",
 "sub": "لكن إن طال الأمر أسابيع، ولا تعرف السبب،",
-"at": 52.48,
+"at": 58.8,
 "secs": 2.62
 },
 {
 "kind": "line",
 "text": "see a doctor.",
 "sub": "فاذهب إلى الطبيب.",
-"at": 55.1,
+"at": 61.42,
 "secs": 1.36
 },
 {
 "kind": "line",
-"text": "Your body has a right over you, he said.",
-"sub": "فقد قال ﷺ: إن لجسدك عليك حقًّا.",
-"at": 56.46,
-"secs": 2.48
+"text": "Your body has a right over you, the Prophet said.",
+"sub": "قال النبي ﷺ: إن لجسدك عليك حقًّا.",
+"at": 62.78,
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "It may be asking for it.",
 "sub": "ولعلّه يطلب حقّه الآن.",
-"at": 58.94,
+"at": 67.478,
 "secs": 1.94
 }
 ]

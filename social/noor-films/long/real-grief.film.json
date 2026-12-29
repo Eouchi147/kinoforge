@@ -1,97 +1,97 @@
 {
 "film": "real-grief",
 "fps": 24,
-"frames": 1554,
+"frames": 2059,
 "fade": 10,
 "shots": [
 {
-"line": "His number is",
+"line": "Your father",
 "set": "dad",
 "scene": "ways",
 "shot": 2300,
 "at": 0.0,
 "pos": 230,
 "first": 0,
-"frames": 124
+"frames": 186
 },
 {
-"line": "There was a",
+"line": "In Madinah,",
 "set": "r_palms:15",
 "scene": "r_palms",
 "shot": 15,
-"at": 4.94,
+"at": 7.5578260869565215,
 "pos": 230,
-"first": 114,
-"frames": 73
+"first": 176,
+"frames": 134
 },
 {
 "line": "Her father was very",
 "set": "r_palms:12",
 "scene": "r_palms",
 "shot": 12,
-"at": 7.58,
+"at": 12.690434782608694,
 "pos": 230,
-"first": 177,
-"frames": 128
+"first": 300,
+"frames": 157
 },
 {
-"line": "He told her:",
+"line": "Her father told",
 "set": "b_city:9",
 "scene": "b_city",
 "shot": 9,
-"at": 12.5,
+"at": 18.81869565217391,
 "pos": 230,
-"first": 295,
-"frames": 122
+"first": 447,
+"frames": 145
 },
 {
-"line": "Then he died,",
+"line": "Then the",
 "set": "omens2:42",
 "scene": "omens2",
 "shot": 42,
-"at": 17.16,
+"at": 24.477391304347822,
 "pos": 230,
-"first": 407,
-"frames": 67
+"first": 582,
+"frames": 113
 },
 {
-"line": "And she asked",
+"line": "And Fatimah",
 "set": "r_palms:10",
 "scene": "r_palms",
 "shot": 10,
-"at": 19.54,
+"at": 28.74043478260869,
 "pos": 230,
-"first": 464,
-"frames": 146
+"first": 685,
+"frames": 217
 },
 {
-"line": "Her father was Muhammad,",
+"line": "Fatimah's father",
 "set": "mosque",
 "scene": "r_palms",
 "shot": 15,
-"at": 25.21,
+"at": 37.357826086956514,
 "pos": 230,
-"first": 600,
-"frames": 134
+"first": 892,
+"frames": 193
 },
 {
 "line": "And it still",
 "set": "drip",
 "scene": "life",
 "shot": 14,
-"at": 30.369999999999997,
+"at": 45.014347826086954,
 "pos": 230,
-"first": 724,
-"frames": 71
+"first": 1075,
+"frames": 99
 },
 {
 "line": "So your tears",
 "set": "still",
 "scene": "life",
 "shot": 15,
-"at": 32.91,
+"at": 48.72782608695652,
 "pos": 230,
-"first": 785,
+"first": 1164,
 "frames": 62
 },
 {
@@ -99,29 +99,29 @@
 "set": "cup",
 "scene": "ways",
 "shot": 2303,
-"at": 35.06999999999999,
+"at": 50.88782608695652,
 "pos": 230,
-"first": 837,
-"frames": 66
+"first": 1216,
+"frames": 67
 },
 {
 "line": "But something still",
 "set": "valley",
 "scene": "r_land",
 "shot": 10,
-"at": 37.419999999999995,
+"at": 53.237826086956524,
 "pos": 230,
-"first": 893,
-"frames": 70
+"first": 1273,
+"frames": 112
 },
 {
 "line": "When a person",
 "set": "sprout",
 "scene": "life",
 "shot": 96,
-"at": 39.919999999999995,
+"at": 57.50086956521739,
 "pos": 230,
-"first": 953,
+"first": 1375,
 "frames": 170
 },
 {
@@ -129,9 +129,9 @@
 "set": "dawn",
 "scene": "desert",
 "shot": 3,
-"at": 46.58,
+"at": 64.1608695652174,
 "pos": 230,
-"first": 1113,
+"first": 1535,
 "frames": 72
 },
 {
@@ -139,9 +139,9 @@
 "set": "words",
 "scene": "ways",
 "shot": 2304,
-"at": 49.16,
+"at": 66.7408695652174,
 "pos": 230,
-"first": 1175,
+"first": 1597,
 "frames": 187
 },
 {
@@ -149,211 +149,211 @@
 "set": "chairs",
 "scene": "ways",
 "shot": 520,
-"at": 56.559999999999995,
+"at": 74.14086956521739,
 "pos": 230,
-"first": 1352,
-"frames": 129
+"first": 1774,
+"frames": 183
 },
 {
-"line": "Say his name",
+"line": "Say your",
 "set": "cup2",
 "scene": "ways",
 "shot": 2303,
-"at": 61.49999999999999,
+"at": 81.33434782608697,
 "pos": 230,
-"first": 1471,
-"frames": 83
+"first": 1947,
+"frames": 112
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "His number is still in your phone.",
-"sub": "رقمه ما زال في هاتفك.",
+"text": "Your father died. His number is still in your phone.",
+"sub": "مات أبوك، وما زال رقمه في هاتفك.",
 "at": 0.0,
-"secs": 2.08
+"secs": 4.698
 },
 {
 "kind": "line",
 "text": "You can't delete it. You can't call it.",
 "sub": "لا تستطيع أن تحذفه، ولا أن تتّصل به.",
-"at": 2.08,
+"at": 4.698,
 "secs": 2.54
 },
 {
 "kind": "line",
-"text": "There was a daughter in Medina who knew this day.",
-"sub": "كانت في المدينة ابنة عرفت هذا اليوم.",
-"at": 4.94,
-"secs": 2.64
+"text": "In Madinah, Fatimah, the daughter of the Prophet, knew this day.",
+"sub": "في المدينة عرفت فاطمة بنت النبي ﷺ هذا اليوم.",
+"at": 7.558,
+"secs": 5.133
 },
 {
 "kind": "line",
-"text": "Her father was very ill, and she said:",
-"sub": "اشتدّ المرض على أبيها، فقالت:",
-"at": 7.58,
-"secs": 2.62
+"text": "Her father was very ill, and Fatimah said:",
+"sub": "كان أبوها مريضًا جدًّا، فقالت فاطمة:",
+"at": 12.69,
+"secs": 3.828
 },
 {
 "kind": "line",
 "text": "oh, how my father is suffering.",
 "sub": "واكربَ أباه.",
-"at": 10.2,
+"at": 16.519,
 "secs": 2.3
 },
 {
 "kind": "line",
-"text": "He told her: after today,",
-"sub": "فقال لها:",
-"at": 12.5,
-"secs": 1.96
+"text": "Her father told Fatimah: after today,",
+"sub": "فقال أبوها ﷺ لفاطمة:",
+"at": 18.819,
+"secs": 2.959
 },
 {
 "kind": "line",
 "text": "your father will not suffer again.",
 "sub": "ليس على أبيكِ كربٌ بعد اليوم.",
-"at": 14.46,
+"at": 21.777,
 "secs": 2.38
 },
 {
 "kind": "line",
-"text": "Then he died, and they buried him.",
-"sub": "ثم مات، ودفنوه.",
-"at": 17.16,
-"secs": 2.38
+"text": "Then the Prophet died, and his friends buried him.",
+"sub": "ثم مات النبي ﷺ، ودفنه أصحابه.",
+"at": 24.477,
+"secs": 4.263
 },
 {
 "kind": "line",
-"text": "And she asked one of them: how could your hearts bear",
-"sub": "فقالت لأحدهم: أطابت أنفسكم",
-"at": 19.54,
-"secs": 2.62
+"text": "And Fatimah asked one of them, Anas: how could your hearts bear",
+"sub": "فقالت فاطمة لأحدهم، أنس: أطابت أنفسكم",
+"at": 28.74,
+"secs": 5.567
 },
 {
 "kind": "line",
 "text": "to throw earth on the Messenger of God?",
 "sub": "أن تحثوا على رسول الله ﷺ التراب؟",
-"at": 22.16,
+"at": 34.308,
 "secs": 2.73
 },
 {
 "kind": "line",
-"text": "Her father was Muhammad, peace be upon him.",
-"sub": "كان أبوها محمدًا ﷺ.",
-"at": 25.21,
-"secs": 2.9
+"text": "Fatimah's father was Muhammad, peace be upon him.",
+"sub": "كان أبو فاطمة محمدًا ﷺ.",
+"at": 37.358,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "She had said that Paradise was his home.",
-"sub": "وكانت قد قالت إن الجنة مأواه.",
-"at": 28.11,
-"secs": 2.26
+"text": "Fatimah had said that Paradise was his home.",
+"sub": "وقد قالت فاطمة إن الجنة مأواه.",
+"at": 41.186,
+"secs": 3.828
 },
 {
 "kind": "line",
-"text": "And it still hurt like this.",
-"sub": "ومع ذلك آلمها الفراق كل هذا الألم.",
-"at": 30.37,
-"secs": 2.22
+"text": "And it still hurt Fatimah like this.",
+"sub": "ومع ذلك آلمها الفراق هكذا.",
+"at": 45.014,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "So your tears are not weak faith.",
 "sub": "فدموعك ليست ضعف إيمان.",
-"at": 32.91,
+"at": 48.728,
 "secs": 2.16
 },
 {
 "kind": "line",
 "text": "You lost your father.",
 "sub": "لقد فقدتَ أباك.",
-"at": 35.07,
+"at": 50.888,
 "secs": 2.03
 },
 {
 "kind": "line",
-"text": "But something still goes from you to him.",
-"sub": "لكن شيئًا منك ما زال يصل إليه.",
-"at": 37.42,
-"secs": 2.5
+"text": "But something still goes from you to your father.",
+"sub": "لكنّ شيئًا ما زال يصل منك إلى أبيك.",
+"at": 53.238,
+"secs": 4.263
 },
 {
 "kind": "line",
 "text": "When a person dies, their work stops,",
 "sub": "إذا مات الإنسان انقطع عنه عمله،",
-"at": 39.92,
+"at": 57.501,
 "secs": 2.52
 },
 {
 "kind": "line",
 "text": "except three things. One of them",
 "sub": "إلا من ثلاثة، منها",
-"at": 42.44,
+"at": 60.021,
 "secs": 2.0
 },
 {
 "kind": "line",
 "text": "is a good child who prays for them.",
 "sub": "ولد صالح يدعو له.",
-"at": 44.44,
+"at": 62.021,
 "secs": 2.14
 },
 {
 "kind": "line",
 "text": "You are still his child.",
 "sub": "وأنت ما زلتَ ولده.",
-"at": 46.58,
+"at": 64.161,
 "secs": 2.26
 },
 {
 "kind": "line",
 "text": "Say what the Qur'an teaches us to say:",
 "sub": "فقل ما علّمنا القرآن أن نقول:",
-"at": 49.16,
+"at": 66.741,
 "secs": 1.88
 },
 {
 "kind": "line",
 "text": "my Lord, have mercy on him,",
 "sub": "ربّ ارحمه",
-"at": 51.04,
+"at": 68.621,
 "secs": 2.34
 },
 {
 "kind": "line",
 "text": "as he raised me when I was small.",
 "sub": "كما ربّاني صغيرًا.",
-"at": 53.38,
+"at": 70.961,
 "secs": 2.86
 },
 {
 "kind": "line",
 "text": "And don't carry this alone.",
 "sub": "ولا تحمل هذا وحدك.",
-"at": 56.56,
+"at": 74.141,
 "secs": 1.9
 },
 {
 "kind": "line",
-"text": "Talk to someone who knew him,",
-"sub": "تحدّث إلى شخص كان يعرفه،",
-"at": 58.46,
-"secs": 1.14
+"text": "Talk to someone who knew your father,",
+"sub": "تحدّث مع من عرف أباك،",
+"at": 76.041,
+"secs": 3.393
 },
 {
 "kind": "line",
 "text": "or to a grief counsellor.",
 "sub": "أو إلى مختصّ يفهم الحزن.",
-"at": 59.6,
+"at": 79.434,
 "secs": 1.9
 },
 {
 "kind": "line",
-"text": "Say his name out loud.",
-"sub": "وانطق اسمه بصوت مسموع.",
-"at": 61.5,
-"secs": 1.77
+"text": "Say your father's name out loud.",
+"sub": "واذكر اسم أبيك بصوت مسموع.",
+"at": 81.334,
+"secs": 2.959
 }
 ]
 }
