@@ -1,57 +1,62 @@
 {
 "voice": "d",
-"text": "Smell your jacket. It knows who you sat with tonight.",
-"duration": 3.17,
-"heard": "Smell your jacket. It knows who you sat with tonight.",
+"text": "Smell your jacket. The smell shows who you sat with tonight.",
+"duration": 3.77,
+"heard": "Smell your jacket. The smell shows who you sat with tonight.",
 "words": [
 [
 0.0,
-0.54,
+0.56,
 "Smell"
 ],
 [
-0.54,
-0.64,
+0.56,
+0.68,
 "your"
 ],
 [
-0.64,
-0.96,
+0.68,
+1.0,
 "jacket."
 ],
 [
-1.4,
-1.54,
-"It"
+1.56,
+1.82,
+"The"
 ],
 [
-1.54,
-1.76,
-"knows"
+1.82,
+2.02,
+"smell"
 ],
 [
-1.76,
-1.96,
+2.02,
+2.34,
+"shows"
+],
+[
+2.34,
+2.58,
 "who"
 ],
 [
-1.96,
-2.04,
+2.58,
+2.7,
 "you"
 ],
 [
-2.04,
-2.2,
+2.7,
+2.88,
 "sat"
 ],
 [
-2.2,
-2.42,
+2.88,
+3.08,
 "with"
 ],
 [
-2.42,
-2.66,
+3.08,
+3.38,
 "tonight."
 ]
 ]

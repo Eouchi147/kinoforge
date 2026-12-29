@@ -1,37 +1,37 @@
 {
 "voice": "f",
-"text": "A short time later, he died.",
-"duration": 2.01,
-"heard": "A short time later, he died.",
+"text": "A short time later, Waraqah died.",
+"duration": 2.56,
+"heard": "A short time later, Warwicka died.",
 "words": [
 [
 0.0,
-0.16,
+0.38,
 "A"
 ],
 [
-0.16,
-0.32,
+0.38,
+0.52,
 "short"
 ],
 [
-0.32,
 0.52,
+0.72,
 "time"
 ],
 [
-0.52,
-0.8,
+0.72,
+1.04,
 "later,"
 ],
 [
-1.16,
-1.26,
-"he"
+1.54,
+1.9,
+"Warwicka"
 ],
 [
-1.26,
-1.48,
+1.9,
+2.1,
 "died."
 ]
 ]

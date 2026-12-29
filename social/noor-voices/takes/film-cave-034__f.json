@@ -1,32 +1,32 @@
 {
 "voice": "f",
-"text": "He is not alone any more.",
-"duration": 1.73,
-"heard": "he is not alone anymore.",
+"text": "Muhammad is not alone any more.",
+"duration": 2.48,
+"heard": "Muhammad is not alone anymore.",
 "words": [
 [
 0.0,
-0.2,
-"he"
+0.6,
+"Muhammad"
 ],
 [
-0.2,
-0.32,
+0.6,
+0.94,
 "is"
 ],
 [
-0.32,
-0.58,
+0.94,
+1.28,
 "not"
 ],
 [
-0.58,
-0.86,
+1.28,
+1.56,
 "alone"
 ],
 [
-0.86,
-1.16,
+1.56,
+1.94,
 "anymore."
 ]
 ]

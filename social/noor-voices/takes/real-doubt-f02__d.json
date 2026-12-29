@@ -1,8 +1,8 @@
 {
 "voice": "d",
-"text": "And he said: that is clear faith.",
-"duration": 3.17,
-"heard": "And he said, that is clear faith.",
+"text": "And the Prophet said: that is clear faith.",
+"duration": 3.42,
+"heard": "And the Prophet said, That is clear faith.",
 "words": [
 [
 0.0,
@@ -11,32 +11,37 @@
 ],
 [
 0.38,
-0.52,
-"he"
+0.46,
+"the"
 ],
 [
-0.52,
-0.78,
+0.46,
+0.72,
+"Prophet"
+],
+[
+0.72,
+1.04,
 "said,"
 ],
 [
-1.2,
-1.58,
-"that"
+1.5,
+1.88,
+"That"
 ],
 [
-1.58,
-1.86,
+1.88,
+2.22,
 "is"
 ],
 [
-1.86,
-2.3,
+2.22,
+2.62,
 "clear"
 ],
 [
-2.3,
-2.64,
+2.62,
+2.94,
 "faith."
 ]
 ]

@@ -1,52 +1,57 @@
 {
 "voice": "f",
-"text": "They looked around at the empty desert. Towers? Here?",
-"duration": 3.91,
-"heard": "They looked around at the empty desert. Towers? Here?",
+"text": "His friends looked around at the empty desert. Towers? Here?",
+"duration": 4.11,
+"heard": "His friends looked around at the empty desert. Towers? Here?",
 "words": [
 [
 0.0,
 0.42,
-"They"
+"His"
 ],
 [
 0.42,
-0.6,
+0.7,
+"friends"
+],
+[
+0.7,
+0.92,
 "looked"
 ],
 [
-0.6,
-0.96,
+0.92,
+1.24,
 "around"
 ],
 [
-0.96,
-1.16,
+1.24,
+1.4,
 "at"
 ],
 [
-1.16,
-1.24,
+1.4,
+1.5,
 "the"
 ],
 [
-1.24,
-1.48,
+1.5,
+1.7,
 "empty"
 ],
 [
-1.48,
-1.82,
+1.7,
+2.02,
 "desert."
 ],
 [
-2.26,
-2.76,
+2.42,
+3.02,
 "Towers?"
 ],
 [
-3.14,
 3.4,
+3.64,
 "Here?"
 ]
 ]

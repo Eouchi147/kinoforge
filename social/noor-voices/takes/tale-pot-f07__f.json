@@ -1,0 +1,58 @@
+{
+"voice": "f",
+"text": "The judge asked them one question. Do you have children?",
+"duration": 3.33,
+"heard": "The judge asked them one question, do you have children?",
+"words": [
+[
+0.0,
+0.38,
+"The"
+],
+[
+0.38,
+0.58,
+"judge"
+],
+[
+0.58,
+0.9,
+"asked"
+],
+[
+0.9,
+1.1,
+"them"
+],
+[
+1.1,
+1.38,
+"one"
+],
+[
+1.38,
+1.82,
+"question,"
+],
+[
+2.34,
+2.5,
+"do"
+],
+[
+2.5,
+2.58,
+"you"
+],
+[
+2.58,
+2.68,
+"have"
+],
+[
+2.68,
+2.94,
+"children?"
+]
+]
+}

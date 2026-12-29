@@ -1,47 +1,52 @@
 {
 "voice": "d",
-"text": "They waited. And they waited. And they waited!",
-"duration": 3.52,
-"heard": "They waited. And they waited. And they waited!",
+"text": "The people waited. And they waited. And they waited!",
+"duration": 3.63,
+"heard": "The people waited. And they waited. And they waited!",
 "words": [
 [
 0.0,
-0.42,
-"They"
+0.38,
+"The"
 ],
 [
-0.42,
-0.68,
+0.38,
+0.62,
+"people"
+],
+[
+0.62,
+0.94,
 "waited."
 ],
 [
-1.14,
-1.36,
+1.48,
+1.74,
 "And"
 ],
 [
-1.36,
-1.5,
+1.74,
+1.86,
 "they"
 ],
 [
-1.5,
-1.78,
+1.86,
+2.12,
 "waited."
 ],
 [
-2.16,
-2.4,
+2.6,
+2.82,
 "And"
 ],
 [
-2.4,
-2.54,
+2.82,
+2.94,
 "they"
 ],
 [
-2.54,
-2.96,
+2.94,
+3.22,
 "waited!"
 ]
 ]

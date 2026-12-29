@@ -1,52 +1,67 @@
 {
 "voice": "d",
-"text": "Precious. He said it out loud, in a market.",
-"duration": 3.46,
-"heard": "Precious. He said it out loud in a market.",
+"text": "Zahir was precious. The Prophet said it out loud, in a market.",
+"duration": 4.63,
+"heard": "Zaheer was precious. The Prophet said it out loud in a market.",
 "words": [
 [
 0.0,
-0.88,
-"Precious."
+0.76,
+"Zaheer"
 ],
 [
-1.26,
-1.44,
-"He"
+0.76,
+0.94,
+"was"
 ],
 [
-1.44,
-1.62,
+0.94,
+1.46,
+"precious."
+],
+[
+2.14,
+2.32,
+"The"
+],
+[
+2.32,
+2.6,
+"Prophet"
+],
+[
+2.6,
+2.84,
 "said"
 ],
 [
-1.62,
-1.76,
+2.84,
+2.98,
 "it"
 ],
 [
-1.76,
-1.86,
+2.98,
+3.1,
 "out"
 ],
 [
-1.86,
-2.2,
+3.1,
+3.4,
 "loud"
 ],
 [
-2.2,
-2.6,
+3.4,
+3.82,
 "in"
 ],
 [
-2.6,
-2.68,
+3.82,
+3.9,
 "a"
 ],
 [
-2.68,
-2.96,
+3.9,
+4.18,
 "market."
 ]
 ]

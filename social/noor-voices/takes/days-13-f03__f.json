@@ -1,42 +1,47 @@
 {
 "voice": "f",
-"text": "He said that fourteen hundred years ago.",
-"duration": 2.99,
-"heard": "He said that 1 ,400 years ago.",
+"text": "The Prophet said that fourteen hundred years ago.",
+"duration": 3.46,
+"heard": "The prophet said that 1 ,400 years ago.",
 "words": [
 [
 0.0,
-0.4,
-"He"
+0.38,
+"The"
 ],
 [
-0.4,
-0.6,
+0.38,
+0.66,
+"prophet"
+],
+[
+0.66,
+0.96,
 "said"
 ],
 [
-0.6,
-0.82,
+0.96,
+1.24,
 "that"
 ],
 [
-0.82,
-1.16,
+1.24,
+1.84,
 "1"
 ],
 [
-1.16,
-1.7,
+1.84,
+2.3,
 ",400"
 ],
 [
-1.7,
-2.34,
+2.3,
+2.82,
 "years"
 ],
 [
-2.34,
-2.64,
+2.82,
+3.1,
 "ago."
 ]
 ]

@@ -1,8 +1,8 @@
 {
 "voice": "d",
-"text": "The wrong was still wrong. But he saw something under it.",
-"duration": 4.27,
-"heard": "The wrong was still wrong, but he saw something under it.",
+"text": "The wrong was still wrong. But the Prophet saw something good in Abdullah's heart.",
+"duration": 4.65,
+"heard": "The wrong was still wrong, but the Prophet saw something good in Abdullah's heart.",
 "words": [
 [
 0.0,
@@ -11,53 +11,68 @@
 ],
 [
 0.4,
-0.76,
+0.7,
 "wrong"
 ],
 [
-0.76,
-1.2,
+0.7,
+0.94,
 "was"
 ],
 [
-1.2,
-1.52,
+0.94,
+1.22,
 "still"
 ],
 [
-1.52,
-1.94,
+1.22,
+1.6,
 "wrong,"
 ],
 [
-2.38,
-2.66,
+1.92,
+2.2,
 "but"
 ],
 [
-2.66,
-2.8,
-"he"
+2.2,
+2.3,
+"the"
 ],
 [
-2.8,
-3.08,
+2.3,
+2.58,
+"Prophet"
+],
+[
+2.58,
+2.86,
 "saw"
 ],
 [
-3.08,
-3.44,
+2.86,
+3.16,
 "something"
 ],
 [
-3.44,
-3.7,
-"under"
+3.16,
+3.48,
+"good"
 ],
 [
-3.7,
-3.92,
-"it."
+3.48,
+3.64,
+"in"
+],
+[
+3.64,
+4.08,
+"Abdullah's"
+],
+[
+4.08,
+4.28,
+"heart."
 ]
 ]
 }

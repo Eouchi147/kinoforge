@@ -1,0 +1,28 @@
+{
+"voice": "f",
+"text": "The third man said: I was blind, and God gave me my sight. I was poor, and God made me rich. Take as many sheep as you want.",
+"duration": 8.69,
+"heard": "The third man said,",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.58,
+"third"
+],
+[
+0.58,
+0.8,
+"man"
+],
+[
+0.8,
+1.14,
+"said,"
+]
+]
+}

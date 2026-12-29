@@ -1,38 +1,58 @@
 {
 "voice": "d",
-"text": "Not angry that you returned. Happy.",
-"duration": 2.56,
-"heard": "Not angry that you returned. Happy.",
+"text": "God is not angry that you returned. He is happy.",
+"duration": 3.6,
+"heard": "God is not angry that you returned. He is happy.",
 "words": [
 [
 0.0,
 0.42,
-"Not"
+"God"
 ],
 [
 0.42,
-0.76,
+0.56,
+"is"
+],
+[
+0.56,
+0.7,
+"not"
+],
+[
+0.7,
+1.12,
 "angry"
 ],
 [
-0.76,
-0.94,
+1.12,
+1.36,
 "that"
 ],
 [
-0.94,
-1.04,
+1.36,
+1.46,
 "you"
 ],
 [
-1.04,
-1.42,
+1.46,
+1.84,
 "returned."
 ],
 [
-1.96,
-2.3,
-"Happy."
+2.36,
+2.58,
+"He"
+],
+[
+2.58,
+2.72,
+"is"
+],
+[
+2.72,
+3.08,
+"happy."
 ]
 ]
 }

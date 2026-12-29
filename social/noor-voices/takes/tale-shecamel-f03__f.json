@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "The sign was a camel. And Salih told them the rule:",
+"duration": 3.58,
+"heard": "The sign was a camel, and Solly told them the rule.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.76,
+"sign"
+],
+[
+0.76,
+0.96,
+"was"
+],
+[
+0.96,
+1.08,
+"a"
+],
+[
+1.08,
+1.38,
+"camel,"
+],
+[
+2.02,
+2.1,
+"and"
+],
+[
+2.1,
+2.5,
+"Solly"
+],
+[
+2.5,
+2.7,
+"told"
+],
+[
+2.7,
+2.9,
+"them"
+],
+[
+2.9,
+3.02,
+"the"
+],
+[
+3.02,
+3.22,
+"rule."
+]
+]
+}

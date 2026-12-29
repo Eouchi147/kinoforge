@@ -1,28 +1,58 @@
 {
 "voice": "d",
-"text": "Thirty photos. Thirty deleted.",
-"duration": 2.83,
-"heard": "30 photos, 30 deleted.",
+"text": "You took thirty photos of yourself. You deleted all thirty.",
+"duration": 4.27,
+"heard": "You took 30 photos of yourself. You deleted all 30.",
 "words": [
 [
 0.0,
-0.52,
+0.38,
+"You"
+],
+[
+0.38,
+0.6,
+"took"
+],
+[
+0.6,
+1.06,
 "30"
 ],
 [
-0.52,
-0.92,
-"photos,"
+1.06,
+1.42,
+"photos"
 ],
 [
-1.46,
-1.88,
-"30"
+1.42,
+1.66,
+"of"
 ],
 [
-1.88,
-2.32,
-"deleted."
+1.66,
+2.0,
+"yourself."
+],
+[
+2.5,
+2.66,
+"You"
+],
+[
+2.66,
+3.02,
+"deleted"
+],
+[
+3.02,
+3.5,
+"all"
+],
+[
+3.5,
+3.84,
+"30."
 ]
 ]
 }

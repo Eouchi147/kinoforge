@@ -1,8 +1,8 @@
 {
 "voice": "d",
-"text": "Choose one name tonight. And keep the secret.",
-"duration": 3.17,
-"heard": "Choose one name tonight and keep the secret",
+"text": "Choose one name tonight. Pray for that person. And keep the secret.",
+"duration": 4.79,
+"heard": "Choose one name tonight pray for that person and keep the secret",
 "words": [
 [
 0.0,
@@ -11,37 +11,57 @@
 ],
 [
 0.48,
-0.9,
+0.84,
 "one"
 ],
 [
-0.9,
-1.14,
+0.84,
+1.08,
 "name"
 ],
 [
-1.14,
-1.48,
+1.08,
+1.44,
 "tonight"
 ],
 [
-1.48,
-2.06,
+1.44,
+2.26,
+"pray"
+],
+[
+2.26,
+2.44,
+"for"
+],
+[
+2.44,
+2.58,
+"that"
+],
+[
+2.58,
+2.94,
+"person"
+],
+[
+2.94,
+3.58,
 "and"
 ],
 [
-2.06,
-2.26,
+3.58,
+3.82,
 "keep"
 ],
 [
-2.26,
-2.44,
+3.82,
+3.98,
 "the"
 ],
 [
-2.44,
-2.7,
+3.98,
+4.26,
 "secret"
 ]
 ]

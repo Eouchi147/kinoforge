@@ -1,47 +1,52 @@
 {
 "voice": "d",
-"text": "And then He tells him what to do.",
-"duration": 2.24,
-"heard": "And then he tells him what to do.",
+"text": "And then God tells the Prophet what to do.",
+"duration": 2.64,
+"heard": "And then God tells the prophet what to do.",
 "words": [
 [
 0.0,
-0.4,
+0.42,
 "And"
 ],
 [
-0.4,
-0.62,
+0.42,
+0.64,
 "then"
 ],
 [
-0.62,
-0.98,
-"he"
+0.64,
+0.92,
+"God"
 ],
 [
-0.98,
+0.92,
 1.24,
 "tells"
 ],
 [
 1.24,
 1.44,
-"him"
+"the"
 ],
 [
 1.44,
-1.58,
+1.74,
+"prophet"
+],
+[
+1.74,
+1.98,
 "what"
 ],
 [
-1.58,
-1.72,
+1.98,
+2.14,
 "to"
 ],
 [
-1.72,
-1.9,
+2.14,
+2.32,
 "do."
 ]
 ]

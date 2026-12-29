@@ -1,8 +1,8 @@
 {
 "voice": "f",
-"text": "If they are enough for the trumpet, they are enough for tonight.",
-"duration": 3.33,
-"heard": "If they are enough for the trumpet, they are enough for tonight.",
+"text": "If those words are enough for the trumpet, they are enough for tonight.",
+"duration": 3.68,
+"heard": "If those words are enough for the trumpet, they are enough for tonight.",
 "words": [
 [
 0.0,
@@ -11,57 +11,62 @@
 ],
 [
 0.4,
-0.58,
-"they"
+0.62,
+"those"
 ],
 [
-0.58,
-0.7,
+0.62,
+0.92,
+"words"
+],
+[
+0.92,
+1.1,
 "are"
 ],
 [
-0.7,
-0.94,
+1.1,
+1.32,
 "enough"
 ],
 [
-0.94,
-1.14,
+1.32,
+1.48,
 "for"
 ],
 [
-1.14,
-1.22,
+1.48,
+1.56,
 "the"
 ],
 [
-1.22,
-1.54,
+1.56,
+1.86,
 "trumpet,"
 ],
 [
-1.86,
-2.04,
+2.2,
+2.4,
 "they"
 ],
 [
-2.04,
-2.18,
+2.4,
+2.54,
 "are"
 ],
 [
-2.18,
-2.42,
+2.54,
+2.8,
 "enough"
 ],
 [
-2.42,
-2.6,
+2.8,
+2.98,
 "for"
 ],
 [
-2.6,
-2.86,
+2.98,
+3.24,
 "tonight."
 ]
 ]

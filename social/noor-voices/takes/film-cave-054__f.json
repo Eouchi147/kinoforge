@@ -1,8 +1,8 @@
 {
 "voice": "f",
-"text": "Remember her name. The first person on earth to believe him was a woman.",
-"duration": 4.48,
-"heard": "Remember her name, the first person on earth to believe him was a woman.",
+"text": "Remember her name: Khadijah. The first person on earth to believe Muhammad was a woman.",
+"duration": 5.42,
+"heard": "Remember her name, Khadija, the first person on Earth to believe Muhammad was a woman.",
 "words": [
 [
 0.0,
@@ -16,62 +16,67 @@
 ],
 [
 0.7,
-0.92,
+0.96,
 "name,"
 ],
 [
-1.4,
-1.64,
+1.38,
+1.74,
+"Khadija,"
+],
+[
+2.26,
+2.5,
 "the"
 ],
 [
-1.64,
-1.98,
+2.5,
+2.82,
 "first"
 ],
 [
-1.98,
-2.36,
+2.82,
+3.22,
 "person"
 ],
 [
-2.36,
-2.5,
+3.22,
+3.4,
 "on"
 ],
 [
-2.5,
-2.74,
-"earth"
+3.4,
+3.7,
+"Earth"
 ],
 [
-2.74,
-2.92,
+3.7,
+3.9,
 "to"
 ],
 [
-2.92,
-3.16,
+3.9,
+4.12,
 "believe"
 ],
 [
-3.16,
-3.42,
-"him"
+4.12,
+4.48,
+"Muhammad"
 ],
 [
-3.42,
-3.76,
+4.48,
+4.74,
 "was"
 ],
 [
-3.76,
-3.86,
+4.74,
+4.82,
 "a"
 ],
 [
-3.86,
-4.08,
+4.82,
+5.02,
 "woman."
 ]
 ]

@@ -1,8 +1,8 @@
 {
 "voice": "d",
-"text": "It says God will give each of them enough, from His plenty.",
-"duration": 3.76,
-"heard": "It says God will give each of them enough from His plenty.",
+"text": "It says God will give the man and the woman enough, from His plenty.",
+"duration": 4.61,
+"heard": "It says God will give the man and the woman enough from his plenty.",
 "words": [
 [
 0.0,
@@ -11,57 +11,67 @@
 ],
 [
 0.38,
-0.56,
+0.58,
 "says"
 ],
 [
-0.56,
-0.96,
+0.58,
+1.02,
 "God"
 ],
 [
-0.96,
-1.18,
+1.02,
+1.26,
 "will"
 ],
 [
-1.18,
-1.38,
+1.26,
+1.44,
 "give"
 ],
 [
-1.38,
-1.72,
-"each"
+1.44,
+1.62,
+"the"
 ],
 [
-1.72,
-1.86,
-"of"
+1.62,
+1.98,
+"man"
 ],
 [
-1.86,
-2.04,
-"them"
+1.98,
+2.18,
+"and"
 ],
 [
-2.04,
-2.38,
+2.18,
+2.3,
+"the"
+],
+[
+2.3,
+2.54,
+"woman"
+],
+[
+2.54,
+3.08,
 "enough"
 ],
 [
-2.38,
-2.82,
+3.08,
+3.62,
 "from"
 ],
 [
-2.82,
-2.98,
-"His"
+3.62,
+3.86,
+"his"
 ],
 [
-2.98,
-3.3,
+3.86,
+4.2,
 "plenty."
 ]
 ]

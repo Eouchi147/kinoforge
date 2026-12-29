@@ -1,21 +1,21 @@
 {
 "voice": "f",
-"text": "And some people are not shaken by any of it. Look who comes to meet them.",
-"duration": 3.81,
-"heard": "And some people are not shaken by any of it. Look who comes to meet them.",
+"text": "And some people are not afraid of any of it. Angels come to meet them.",
+"duration": 4.01,
+"heard": "And some people are not afraid of any of it. Angels come to meet them.",
 "words": [
 [
 0.0,
-0.42,
+0.38,
 "And"
 ],
 [
-0.42,
-0.6,
+0.38,
+0.56,
 "some"
 ],
 [
-0.6,
+0.56,
 0.8,
 "people"
 ],
@@ -26,21 +26,21 @@
 ],
 [
 0.94,
-1.06,
+1.1,
 "not"
 ],
 [
-1.06,
-1.34,
-"shaken"
+1.1,
+1.42,
+"afraid"
 ],
 [
-1.34,
-1.56,
-"by"
+1.42,
+1.58,
+"of"
 ],
 [
-1.56,
+1.58,
 1.74,
 "any"
 ],
@@ -55,33 +55,28 @@
 "it."
 ],
 [
-2.34,
-2.62,
-"Look"
+2.46,
+2.82,
+"Angels"
 ],
 [
-2.62,
-2.78,
-"who"
-],
-[
-2.78,
-3.0,
-"comes"
-],
-[
-3.0,
+2.82,
 3.14,
+"come"
+],
+[
+3.14,
+3.3,
 "to"
 ],
 [
-3.14,
-3.28,
+3.3,
+3.48,
 "meet"
 ],
 [
-3.28,
-3.46,
+3.48,
+3.66,
 "them."
 ]
 ]

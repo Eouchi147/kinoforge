@@ -1,32 +1,32 @@
 {
 "voice": "f",
-"text": "He says: I cannot read.",
-"duration": 2.33,
-"heard": "He says, I cannot read.",
+"text": "Muhammad says: I cannot read.",
+"duration": 2.44,
+"heard": "Muhammad says, I cannot read.",
 "words": [
 [
 0.0,
-0.2,
-"He"
+0.36,
+"Muhammad"
 ],
 [
-0.2,
-0.44,
+0.36,
+0.7,
 "says,"
 ],
 [
-1.02,
-1.26,
+1.08,
+1.34,
 "I"
 ],
 [
-1.26,
-1.54,
+1.34,
+1.62,
 "cannot"
 ],
 [
-1.54,
-1.86,
+1.62,
+1.94,
 "read."
 ]
 ]

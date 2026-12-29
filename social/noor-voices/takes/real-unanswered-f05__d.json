@@ -1,52 +1,72 @@
 {
 "voice": "d",
-"text": "And God gave him a son. A prophet. John.",
-"duration": 3.42,
-"heard": "and God gave him a son, a prophet, John.",
+"text": "And God gave Zechariah a son. His son was a prophet too: John.",
+"duration": 4.81,
+"heard": "And God gave Zechariah a son. His son was a prophet too, John.",
 "words": [
 [
 0.0,
-0.4,
-"and"
+0.42,
+"And"
 ],
 [
-0.4,
-0.68,
+0.42,
+0.66,
 "God"
 ],
 [
-0.68,
-0.94,
+0.66,
+0.88,
 "gave"
 ],
 [
-0.94,
-1.1,
-"him"
+0.88,
+1.54,
+"Zechariah"
 ],
 [
-1.1,
-1.18,
+1.54,
+1.66,
 "a"
 ],
 [
-1.18,
-1.52,
-"son,"
+1.66,
+1.98,
+"son."
 ],
 [
-1.92,
-2.08,
+2.46,
+2.58,
+"His"
+],
+[
+2.58,
+2.84,
+"son"
+],
+[
+2.84,
+2.98,
+"was"
+],
+[
+2.98,
+3.08,
 "a"
 ],
 [
-2.08,
-2.42,
-"prophet,"
+3.08,
+3.34,
+"prophet"
 ],
 [
-2.68,
-3.0,
+3.34,
+3.66,
+"too,"
+],
+[
+4.04,
+4.34,
 "John."
 ]
 ]

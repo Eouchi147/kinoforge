@@ -1,26 +1,26 @@
 {
 "voice": "d",
-"text": "Put the phone face down. And tell Him the thing you keep turning over.",
-"duration": 4.02,
-"heard": "Put the phone face down and tell him the thing you keep turning over.",
+"text": "Put the phone face down. And tell God the thing you keep turning over.",
+"duration": 4.07,
+"heard": "Put the phone face down and tell God the thing you keep turning over.",
 "words": [
 [
 0.0,
-0.38,
+0.4,
 "Put"
 ],
 [
-0.38,
-0.5,
+0.4,
+0.52,
 "the"
 ],
 [
-0.5,
-0.74,
+0.52,
+0.76,
 "phone"
 ],
 [
-0.74,
+0.76,
 1.0,
 "face"
 ],
@@ -31,47 +31,47 @@
 ],
 [
 1.34,
-2.02,
+2.0,
 "and"
 ],
 [
-2.02,
-2.26,
+2.0,
+2.2,
 "tell"
 ],
 [
-2.26,
-2.42,
-"him"
+2.2,
+2.52,
+"God"
 ],
 [
-2.42,
-2.54,
+2.52,
+2.7,
 "the"
 ],
 [
-2.54,
-2.74,
+2.7,
+2.88,
 "thing"
 ],
 [
-2.74,
-2.9,
+2.88,
+3.0,
 "you"
 ],
 [
-2.9,
-3.1,
+3.0,
+3.18,
 "keep"
 ],
 [
-3.1,
-3.34,
+3.18,
+3.4,
 "turning"
 ],
 [
-3.34,
-3.64,
+3.4,
+3.68,
 "over."
 ]
 ]

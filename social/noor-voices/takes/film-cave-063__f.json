@@ -1,57 +1,67 @@
 {
 "voice": "f",
-"text": "But this time, he may not stay under the blanket.",
-"duration": 3.07,
-"heard": "But this time, he may not stay under the blanket.",
+"text": "But this time, God does not let him stay under the blanket.",
+"duration": 3.5,
+"heard": "But this time, God does not let him stay under the blanket.",
 "words": [
 [
 0.0,
-0.4,
+0.38,
 "But"
 ],
 [
-0.4,
+0.38,
 0.6,
 "this"
 ],
 [
 0.6,
-0.9,
+0.92,
 "time,"
 ],
 [
-1.34,
-1.5,
-"he"
+1.24,
+1.48,
+"God"
 ],
 [
-1.5,
-1.62,
-"may"
+1.48,
+1.68,
+"does"
 ],
 [
-1.62,
-1.8,
+1.68,
+1.92,
 "not"
 ],
 [
-1.8,
-2.06,
+1.92,
+2.14,
+"let"
+],
+[
+2.14,
+2.28,
+"him"
+],
+[
+2.28,
+2.48,
 "stay"
 ],
 [
-2.06,
-2.24,
+2.48,
+2.66,
 "under"
 ],
 [
-2.24,
-2.36,
+2.66,
+2.8,
 "the"
 ],
 [
-2.36,
-2.64,
+2.8,
+3.08,
 "blanket."
 ]
 ]

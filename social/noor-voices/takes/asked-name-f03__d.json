@@ -1,8 +1,8 @@
 {
 "voice": "d",
-"text": "And what did the father hear? Use my name.",
-"duration": 3.52,
-"heard": "And what did the father hear? Use my name.",
+"text": "And what did the Prophet tell the father? Use my name.",
+"duration": 3.89,
+"heard": "And what did the Prophet tell the Father? Use my name.",
 "words": [
 [
 0.0,
@@ -26,27 +26,37 @@
 ],
 [
 0.84,
-1.06,
-"father"
+1.12,
+"Prophet"
 ],
 [
-1.06,
+1.12,
 1.36,
-"hear?"
+"tell"
 ],
 [
-1.98,
-2.38,
+1.36,
+1.5,
+"the"
+],
+[
+1.5,
+1.74,
+"Father?"
+],
+[
+2.6,
+2.9,
 "Use"
 ],
 [
-2.38,
-2.74,
+2.9,
+3.16,
 "my"
 ],
 [
-2.74,
-3.0,
+3.16,
+3.4,
 "name."
 ]
 ]

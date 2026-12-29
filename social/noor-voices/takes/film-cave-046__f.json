@@ -1,67 +1,67 @@
 {
 "voice": "f",
-"text": "Then he is alone again. And nothing will ever be the same.",
-"duration": 3.55,
-"heard": "Then he is alone again, and nothing will ever be the same.",
+"text": "Then Muhammad is alone again. And nothing will ever be the same.",
+"duration": 4.27,
+"heard": "Then, Muhammad is alone again, and nothing will ever be the same.",
 "words": [
 [
 0.0,
-0.42,
-"Then"
+0.5,
+"Then,"
 ],
 [
-0.42,
-0.56,
-"he"
+0.62,
+0.9,
+"Muhammad"
 ],
 [
-0.56,
-0.66,
+0.9,
+1.08,
 "is"
 ],
 [
-0.66,
-0.86,
+1.08,
+1.28,
 "alone"
 ],
 [
-0.86,
-1.12,
+1.28,
+1.56,
 "again,"
 ],
 [
-1.36,
-1.72,
+2.18,
+2.36,
 "and"
 ],
 [
-1.72,
-2.1,
+2.36,
+2.76,
 "nothing"
 ],
 [
-2.1,
-2.42,
+2.76,
+3.06,
 "will"
 ],
 [
-2.42,
-2.64,
+3.06,
+3.36,
 "ever"
 ],
 [
-2.64,
-2.82,
+3.36,
+3.54,
 "be"
 ],
 [
-2.82,
-2.94,
+3.54,
+3.68,
 "the"
 ],
 [
-2.94,
-3.16,
+3.68,
+3.9,
 "same."
 ]
 ]
