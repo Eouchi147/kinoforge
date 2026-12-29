@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 29 Dec 2026
+- 01:45 UTC, The Cave: cut again on its new words (10.6 minutes, 134 pictures). Seven pictures that became too short are drawn once more, longer (valley2, idols3, caravan2, door2, hill2, card2); the card with the first believers now follows the new voice. Smaller gaps are closed in the cut. Cost 0.
 - 01:35 UTC, The Story: all 40 films have their new voices and are timed to them (69 minutes); the first six are sent to be drawn, the other 34 follow. juz24 drawn again: half a frame of rounding between draw.sh and the page stopped its last piece. Draft and sound for line-greet. Cost 0.
 - 00:07 UTC, Voices of the night of Dec 29: job 36, 935 takes (The Story, The Cave, Real Life, Last Days, Faith or Culture, You Asked in the clear telling; four Arabic takes to choose from). Free, 0.
 

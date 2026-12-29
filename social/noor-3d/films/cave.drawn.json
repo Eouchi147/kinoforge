@@ -202,5 +202,24 @@
  },
  "hills3": {
   "morning": 34.125
+ },
+ "valley2": {
+  "wall": 5.0
+ },
+ "idols3": {
+  "rows": 3.75
+ },
+ "caravan2": {
+  "load": 4.75
+ },
+ "door2": {
+  "door": 5.75
+ },
+ "hill2": {
+  "crowd": 7.25,
+  "turn": 7.0
+ },
+ "card2": {
+  "seven": 15.0
  }
 }
