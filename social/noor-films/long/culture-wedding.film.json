@@ -77,8 +77,8 @@
 {
 "line": "Only the clothes",
 "set": "cloak",
-"scene": "r_rooms",
-"shot": 18,
+"scene": "b_city",
+"shot": 3,
 "at": 29.0,
 "pos": 330,
 "first": 691,
@@ -97,8 +97,8 @@
 {
 "line": "And with that",
 "set": "cups",
-"scene": "house",
-"shot": 9,
+"scene": "r_palms",
+"shot": 8,
 "at": 36.42,
 "pos": 330,
 "first": 869,

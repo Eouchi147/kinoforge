@@ -56,9 +56,9 @@
 },
 {
 "line": "And the Prophet",
-"set": "custom:64",
-"scene": "custom",
-"shot": 64,
+"set": "b_city:4",
+"scene": "b_city",
+"shot": 4,
 "at": 23.963043478260868,
 "pos": 240,
 "first": 570,

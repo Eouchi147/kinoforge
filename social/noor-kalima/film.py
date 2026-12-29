@@ -67,7 +67,7 @@ def make(film):
             if (i, j) in C['draw']: a = rows[-1]['t']; rows.append(dict(draw=C['draw'][i, j], t=[round(a[0] + .15, 3), round(max(a[1] + .35, a[0] + 1.7), 3)]))
         t += d + .5
         if i == C['verse'][0]:
-            _, tx, sura, c0, c1, en, ref = C['verse']; t += .25; rows.append(dict(verse=tx, size=300 if max(map(len, tx)) < 22 else 250, t=[round(t, 3), round(t + c1 - c0, 3)])); ens = en.split('||'); m = [0, *C.get('turn', []), c1 - c0 + .5]; [say.append([round(t + m[q], 2), round(t + m[q + 1] - (0 if q + 1 == len(ens) else .1), 2), x, ref] + ([C['lower']] if 'lower' in C else [])) for q, x in enumerate(ens)]; quiet.append([round(t - .15, 2), round(t + c1 - c0 + .2, 2)]); rec = (sura if '-' in sura else f'hudhaify-{sura}', c0, c1, round(t, 2)); t += c1 - c0 + .8
+            _, tx, sura, c0, c1, en, ref = C['verse']; t += .25; rows.append(dict(verse=tx, size=300 if max(map(len, tx)) < 22 else 250, t=[round(t, 3), round(t + c1 - c0, 3)])); ens = en.split('||'); m = [0, *C.get('turn', []), c1 - c0 + .5]; [say.append([round(t + m[q], 2), round(t + m[q + 1] - (0 if q + 1 == len(ens) else .1), 2), x, ref] + ([C['lower']] if 'lower' in C else [])) for q, x in enumerate(ens)]; quiet.append([round(t - .15, 2), round(t + c1 - c0 + .2, 2)]); rec = (sura if '-' in sura else sura if '-' in sura else f'hudhaify-{sura}', c0, c1, round(t, 2)); t += c1 - c0 + .8
     if C['verse'][0] != len(B) - 1:  # the word comes back at the end
         ws = C['word'].split(); words([[w, round(t + .45 * n, 3), round(t + .45 * n + .8, 3)] for n, w in enumerate(ws)], 1); t += .45 * len(ws) + .5
     for a, b in zip(say, say[1:] + [[t + .4]]):

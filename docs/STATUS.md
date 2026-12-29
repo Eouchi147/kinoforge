@@ -2,7 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 29 Dec 2026, 02:05 UTC.
+State 29 Dec 2026, 02:49 UTC.
 - **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
 - Posting: one approved film a day, `social/noor-launch/manifest.json`; the calendar in `captions/` is set to 24 Mar 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec after eight clean private tests; YouTube blocked the others. Of the 38 approved films with a verse 28 are back on the calendar with his recitation; 12 stay `held:` until their new picture is drawn and looked at; a finished film over a minute goes through `noor-launch/private.json` first.
 - Finished with sound: The Story 36, Creations of Allah (new) 10, The Names 28, Tonight's Juz 29, Myth or Truth 33 and the older ones of the other series. Sam marks them on five films pages.

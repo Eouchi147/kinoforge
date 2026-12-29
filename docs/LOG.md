@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 29 Dec 2026
+- 02:49 UTC, 72 films of Faith or Culture, The Last Days, Real Life and Little Lantern sent to be drawn with their new voices (14 only in part), the wedding film first (two pictures replaced: no cups for two, no bright doorway under a line about a Companion); a lone bag with a stick taken out of four films. creations-jinn and asked-white joined again with their corrected pictures. kalima-falaq with Aaqib Azeez and its new first line sent. thread-zubaydah finished. Cost 0.
 - 02:05 UTC, The Story: the other 34 films sent to be drawn, in two runs. Ten You Asked films fitted to their new voices: words on screen changed where the voice changed, names written (Umar, Amr, Abdullah). myth-moon drawn whole (an old piece list stopped it). The Last Days, Faith or Culture, Real Life: 74 films planned on the new voices. Cost 0.
 - 01:45 UTC, The Cave: cut again on its new words (10.6 minutes, 134 pictures). Seven pictures that became too short are drawn once more, longer (valley2, idols3, caravan2, door2, hill2, card2); the card with the first believers now follows the new voice. Smaller gaps are closed in the cut. Cost 0.
 - 01:35 UTC, The Story: all 40 films have their new voices and are timed to them (69 minutes); the first six are sent to be drawn, the other 34 follow. juz24 drawn again: half a frame of rounding between draw.sh and the page stopped its last piece. Draft and sound for line-greet. Cost 0.
