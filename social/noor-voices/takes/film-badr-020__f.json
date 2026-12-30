@@ -1,32 +1,37 @@
 {
 "voice": "f",
-"text": "And his face lit up.",
-"duration": 1.47,
-"heard": "and his face lit up.",
+"text": "And the Prophet's face lit up.",
+"duration": 2.39,
+"heard": "and the Prophet's face lit up.",
 "words": [
 [
 0.0,
-0.26,
+0.42,
 "and"
 ],
 [
-0.26,
-0.38,
-"his"
+0.42,
+0.5,
+"the"
 ],
 [
-0.38,
-0.6,
+0.5,
+1.02,
+"Prophet's"
+],
+[
+1.02,
+1.24,
 "face"
 ],
 [
-0.6,
-0.86,
+1.24,
+1.86,
 "lit"
 ],
 [
-0.86,
-1.0,
+1.86,
+2.02,
 "up."
 ]
 ]

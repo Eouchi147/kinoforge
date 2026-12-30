@@ -1,8 +1,8 @@
 {
 "voice": "a",
-"text": "Today there are only ruins. The gold is gone. We still talk about the clothes.",
-"duration": 5.2,
-"heard": "Today there are only ruins. The gold is gone. We still talk about the clothes.",
+"text": "Today there are only ruins. The gold is gone. We still talk about the good king's clothes.",
+"duration": 5.93,
+"heard": "Today there are only ruins. The gold is gone. We still talk about the good king's clothes.",
 "words": [
 [
 0.0,
@@ -26,7 +26,7 @@
 ],
 [
 1.0,
-1.42,
+1.4,
 "ruins."
 ],
 [
@@ -50,33 +50,43 @@
 "gone."
 ],
 [
-3.32,
-3.46,
+3.4,
+3.56,
 "We"
 ],
 [
-3.46,
-3.7,
+3.56,
+3.8,
 "still"
 ],
 [
-3.7,
-4.0,
+3.8,
+4.12,
 "talk"
 ],
 [
-4.0,
-4.18,
+4.12,
+4.32,
 "about"
 ],
 [
-4.18,
-4.34,
+4.32,
+4.48,
 "the"
 ],
 [
-4.34,
-4.62,
+4.48,
+4.68,
+"good"
+],
+[
+4.68,
+5.1,
+"king's"
+],
+[
+5.1,
+5.38,
 "clothes."
 ]
 ]

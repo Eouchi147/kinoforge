@@ -1,8 +1,8 @@
 {
 "voice": "a",
-"text": "Tonight you will be taken, and you will let it happen.",
-"duration": 3.34,
-"heard": "Tonight you will be taken and you will let it happen.",
+"text": "Tonight you will fall asleep, and God will take your soul.",
+"duration": 3.79,
+"heard": "Tonight you will fall asleep and God will take your soul.",
 "words": [
 [
 0.0,
@@ -11,53 +11,53 @@
 ],
 [
 0.3,
-0.6,
+0.7,
 "you"
 ],
 [
-0.6,
 0.7,
+0.8,
 "will"
 ],
 [
-0.7,
-0.84,
-"be"
+0.8,
+1.1,
+"fall"
 ],
 [
-0.84,
-1.24,
-"taken"
+1.1,
+1.48,
+"asleep"
 ],
 [
-1.24,
-1.8,
+1.48,
+2.0,
 "and"
 ],
 [
-1.8,
-2.02,
-"you"
+2.0,
+2.34,
+"God"
 ],
 [
-2.02,
-2.16,
+2.34,
+2.54,
 "will"
 ],
 [
-2.16,
-2.4,
-"let"
-],
-[
-2.4,
-2.52,
-"it"
-],
-[
-2.52,
+2.54,
 2.86,
-"happen."
+"take"
+],
+[
+2.86,
+3.06,
+"your"
+],
+[
+3.06,
+3.38,
+"soul."
 ]
 ]
 }

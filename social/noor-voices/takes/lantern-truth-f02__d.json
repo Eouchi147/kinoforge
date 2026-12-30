@@ -1,8 +1,8 @@
 {
 "voice": "d",
-"text": "Who ate it? asked Grandma. The boy said: the fish. Blub, said the fish.",
-"duration": 5.57,
-"heard": "Who ate it? asked Grandma. The boy said, the fish. Blubb said the fish.",
+"text": "Who ate it? asked Grandma. A boy said: the fish. Blub, said the fish.",
+"duration": 5.65,
+"heard": "Who ate it? asked Grandma. A boy said, the fish. Blubb said the fish.",
 "words": [
 [
 0.0,
@@ -11,67 +11,67 @@
 ],
 [
 0.42,
-0.6,
+0.62,
 "ate"
 ],
 [
-0.6,
-0.8,
+0.62,
+0.78,
 "it?"
 ],
 [
 1.0,
-1.28,
+1.16,
 "asked"
 ],
 [
-1.28,
-1.58,
+1.16,
+1.46,
 "Grandma."
 ],
 [
-2.12,
-2.22,
-"The"
+2.14,
+2.28,
+"A"
 ],
 [
-2.22,
-2.38,
+2.28,
+2.46,
 "boy"
 ],
 [
-2.38,
-2.68,
+2.46,
+2.78,
 "said,"
 ],
 [
-2.98,
-3.14,
+3.08,
+3.24,
 "the"
 ],
 [
-3.14,
-3.4,
+3.24,
+3.48,
 "fish."
 ],
 [
-4.08,
-4.6,
+3.94,
+4.42,
 "Blubb"
 ],
 [
-4.6,
-4.86,
+4.42,
+4.7,
 "said"
 ],
 [
-4.86,
-5.02,
+4.7,
+4.88,
 "the"
 ],
 [
-5.02,
-5.22,
+4.88,
+5.06,
 "fish."
 ]
 ]

@@ -1,41 +1,41 @@
 {
 "voice": "a",
-"text": "There was a ring here, for tying up animals. The prophets used it.",
-"duration": 3.94,
-"heard": "There was a ring here for tying up animals. The prophets used it.",
+"text": "There was a ring here, for tying up animals. The prophets of long ago used it.",
+"duration": 4.78,
+"heard": "There was a ring here for tying up animals. The prophets of long ago used it.",
 "words": [
 [
 0.0,
-0.14,
+0.12,
 "There"
 ],
 [
-0.14,
+0.12,
 0.28,
 "was"
 ],
 [
 0.28,
-0.38,
+0.36,
 "a"
 ],
 [
-0.38,
-0.68,
+0.36,
+0.66,
 "ring"
 ],
 [
-0.68,
-0.96,
+0.66,
+0.94,
 "here"
 ],
 [
-0.96,
-1.26,
+0.94,
+1.24,
 "for"
 ],
 [
-1.26,
+1.24,
 1.56,
 "tying"
 ],
@@ -46,27 +46,42 @@
 ],
 [
 1.74,
-2.14,
+2.16,
 "animals."
 ],
 [
-2.62,
-2.7,
+2.66,
+2.76,
 "The"
 ],
 [
-2.7,
-3.04,
+2.76,
+3.12,
 "prophets"
 ],
 [
-3.04,
-3.38,
+3.12,
+3.34,
+"of"
+],
+[
+3.34,
+3.6,
+"long"
+],
+[
+3.6,
+3.84,
+"ago"
+],
+[
+3.84,
+4.22,
 "used"
 ],
 [
-3.38,
-3.6,
+4.22,
+4.4,
 "it."
 ]
 ]

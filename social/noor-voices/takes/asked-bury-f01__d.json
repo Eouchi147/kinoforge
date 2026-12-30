@@ -1,8 +1,8 @@
 {
 "voice": "d",
-"text": "His sons did it. Remember him.",
-"duration": 2.62,
-"heard": "His sons did it. Remember him.",
+"text": "His sons did it. Remember this man.",
+"duration": 2.82,
+"heard": "His sons did it. Remember this man.",
 "words": [
 [
 0.0,
@@ -11,28 +11,33 @@
 ],
 [
 0.44,
-0.74,
+0.78,
 "sons"
 ],
 [
-0.74,
-1.02,
+0.78,
+1.04,
 "did"
 ],
 [
-1.02,
+1.04,
 1.18,
 "it."
 ],
 [
-1.5,
-1.8,
+1.44,
+1.76,
 "Remember"
 ],
 [
-1.8,
-2.22,
-"him."
+1.76,
+2.12,
+"this"
+],
+[
+2.12,
+2.36,
+"man."
 ]
 ]
 }

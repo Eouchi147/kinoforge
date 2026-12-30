@@ -1,28 +1,28 @@
 {
 "voice": "d",
-"text": "And God heard him.",
-"duration": 1.58,
-"heard": "and God heard him.",
+"text": "And God heard Jonah.",
+"duration": 1.71,
+"heard": "and God heard Jonah.",
 "words": [
 [
 0.0,
-0.2,
+0.22,
 "and"
 ],
 [
-0.2,
-0.46,
+0.22,
+0.5,
 "God"
 ],
 [
-0.46,
-0.72,
+0.5,
+0.78,
 "heard"
 ],
 [
-0.72,
-0.94,
-"him."
+0.78,
+1.1,
+"Jonah."
 ]
 ]
 }

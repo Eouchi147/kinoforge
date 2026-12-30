@@ -1,8 +1,8 @@
 {
 "voice": "a",
-"text": "These stairs killed an emperor.",
-"duration": 2.51,
-"heard": "These stares killed an emperor.",
+"text": "These stairs killed an emperor named Humayun.",
+"duration": 3.0,
+"heard": "These stares killed an emperor named Humayun.",
 "words": [
 [
 0.0,
@@ -11,23 +11,33 @@
 ],
 [
 0.22,
-0.8,
+0.7,
 "stares"
 ],
 [
-0.8,
-1.26,
+0.7,
+1.02,
 "killed"
 ],
 [
-1.26,
-1.54,
+1.02,
+1.18,
 "an"
 ],
 [
-1.54,
-1.88,
-"emperor."
+1.18,
+1.6,
+"emperor"
+],
+[
+1.6,
+1.92,
+"named"
+],
+[
+1.92,
+2.64,
+"Humayun."
 ]
 ]
 }

@@ -1,42 +1,47 @@
 {
 "voice": "d",
-"text": "We know one line about her. One.",
-"duration": 2.86,
-"heard": "We know one line about her. One.",
+"text": "We know one line about this woman. One.",
+"duration": 3.18,
+"heard": "We know one line about this woman. One.",
 "words": [
 [
 0.0,
-0.42,
+0.4,
 "We"
 ],
 [
-0.42,
-0.62,
+0.4,
+0.58,
 "know"
 ],
 [
-0.62,
+0.58,
 0.94,
 "one"
 ],
 [
 0.94,
-1.26,
+1.24,
 "line"
 ],
 [
-1.26,
-1.46,
+1.24,
+1.44,
 "about"
 ],
 [
-1.46,
-1.74,
-"her."
+1.44,
+1.66,
+"this"
 ],
 [
-2.04,
-2.42,
+1.66,
+1.9,
+"woman."
+],
+[
+2.28,
+2.72,
 "One."
 ]
 ]

@@ -1,67 +1,62 @@
 {
 "voice": "d",
-"text": "They dressed a mother in iron, and left her in the sun.",
-"duration": 3.29,
-"heard": "They dressed a mother in iron and left her in the sun.",
+"text": "They dressed Sumayyah in iron, and left her in the sun.",
+"duration": 3.63,
+"heard": "They dressed Sumaya in iron and left her in the sun.",
 "words": [
 [
 0.0,
-0.4,
+0.44,
 "They"
 ],
 [
-0.4,
-0.72,
+0.44,
+0.8,
 "dressed"
 ],
 [
-0.72,
-0.9,
-"a"
+0.8,
+1.36,
+"Sumaya"
 ],
 [
-0.9,
-1.06,
-"mother"
-],
-[
-1.06,
-1.26,
+1.36,
+1.6,
 "in"
 ],
 [
-1.26,
-1.62,
+1.6,
+2.0,
 "iron"
 ],
 [
-1.62,
-2.04,
+2.0,
+2.42,
 "and"
 ],
 [
-2.04,
-2.28,
+2.42,
+2.68,
 "left"
 ],
 [
-2.28,
-2.44,
+2.68,
+2.84,
 "her"
 ],
 [
-2.44,
-2.54,
+2.84,
+2.94,
 "in"
 ],
 [
-2.54,
-2.62,
+2.94,
+3.04,
 "the"
 ],
 [
-2.62,
-2.88,
+3.04,
+3.28,
 "sun."
 ]
 ]

@@ -1,8 +1,8 @@
 {
 "voice": "a",
-"text": "The first killer on earth had a problem. The body.",
-"duration": 3.66,
-"heard": "The first killer on earth had a problem. The body.",
+"text": "The first killer on earth, a son of Adam, had a problem. The body of his brother.",
+"duration": 5.46,
+"heard": "The first killer on Earth, a son of Adam, had a problem, the body of his brother.",
 "words": [
 [
 0.0,
@@ -11,11 +11,11 @@
 ],
 [
 0.12,
-0.44,
+0.46,
 "first"
 ],
 [
-0.44,
+0.46,
 0.8,
 "killer"
 ],
@@ -26,33 +26,68 @@
 ],
 [
 1.06,
-1.34,
-"earth"
+1.36,
+"Earth,"
 ],
 [
-1.34,
-1.58,
-"had"
-],
-[
-1.58,
-1.68,
+1.66,
+1.76,
 "a"
 ],
 [
-1.68,
-2.06,
-"problem."
+1.76,
+2.02,
+"son"
 ],
 [
-2.54,
-2.78,
-"The"
+2.02,
+2.14,
+"of"
+],
+[
+2.14,
+2.5,
+"Adam,"
 ],
 [
 2.78,
-3.1,
-"body."
+2.88,
+"had"
+],
+[
+2.88,
+2.96,
+"a"
+],
+[
+2.96,
+3.36,
+"problem,"
+],
+[
+3.9,
+4.02,
+"the"
+],
+[
+4.02,
+4.36,
+"body"
+],
+[
+4.36,
+4.6,
+"of"
+],
+[
+4.6,
+4.72,
+"his"
+],
+[
+4.72,
+5.04,
+"brother."
 ]
 ]
 }

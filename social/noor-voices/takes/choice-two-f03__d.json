@@ -1,43 +1,63 @@
 {
 "voice": "d",
-"text": "And the judge gave him to her.",
-"duration": 2.52,
-"heard": "and the judge gave him to her.",
+"text": "And the judge gave the baby back to his real mother.",
+"duration": 2.82,
+"heard": "and the judge gave the baby back to his real mother.",
 "words": [
 [
 0.0,
-0.4,
+0.38,
 "and"
 ],
 [
-0.4,
+0.38,
 0.48,
 "the"
 ],
 [
 0.48,
-0.76,
+0.7,
 "judge"
 ],
 [
-0.76,
-1.12,
+0.7,
+0.96,
 "gave"
 ],
 [
-1.12,
-1.4,
-"him"
+0.96,
+1.1,
+"the"
 ],
 [
-1.4,
-1.88,
+1.1,
+1.32,
+"baby"
+],
+[
+1.32,
+1.6,
+"back"
+],
+[
+1.6,
+1.78,
 "to"
 ],
 [
-1.88,
+1.78,
+1.9,
+"his"
+],
+[
+1.9,
 2.16,
-"her."
+"real"
+],
+[
+2.16,
+2.44,
+"mother."
 ]
 ]
 }

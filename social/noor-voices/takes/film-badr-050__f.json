@@ -1,47 +1,52 @@
 {
 "voice": "f",
-"text": "They did all that in their first Ramadan.",
-"duration": 2.52,
-"heard": "They did all that in their first Ramadan.",
+"text": "The Muslims did all that in their first Ramadan.",
+"duration": 3.07,
+"heard": "The Muslims did all that in their first Ramadan.",
 "words": [
 [
 0.0,
 0.4,
-"They"
+"The"
 ],
 [
 0.4,
-0.52,
+0.68,
+"Muslims"
+],
+[
+0.68,
+1.02,
 "did"
 ],
 [
-0.52,
-0.76,
+1.02,
+1.32,
 "all"
 ],
 [
-0.76,
-1.0,
+1.32,
+1.56,
 "that"
 ],
 [
-1.0,
-1.24,
+1.56,
+1.8,
 "in"
 ],
 [
-1.24,
-1.36,
+1.8,
+1.94,
 "their"
 ],
 [
-1.36,
-1.66,
+1.94,
+2.2,
 "first"
 ],
 [
-1.66,
-1.98,
+2.2,
+2.52,
 "Ramadan."
 ]
 ]

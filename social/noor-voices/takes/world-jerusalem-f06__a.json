@@ -1,8 +1,8 @@
 {
 "voice": "a",
-"text": "And this week, somebody in Jerusalem will stir her soup.",
-"duration": 3.58,
-"heard": "And this week, somebody in Jerusalem will stir her soup.",
+"text": "And this week, somebody in Jerusalem will stir Hurrem's soup.",
+"duration": 4.13,
+"heard": "And this week, somebody in Jerusalem will stir harem's soup.",
 "words": [
 [
 0.0,
@@ -11,47 +11,47 @@
 ],
 [
 0.14,
-0.36,
+0.38,
 "this"
 ],
 [
-0.36,
-0.62,
+0.38,
+0.66,
 "week,"
 ],
 [
-0.9,
-1.28,
+0.98,
+1.38,
 "somebody"
 ],
 [
-1.28,
-1.48,
+1.38,
+1.58,
 "in"
 ],
 [
-1.48,
-1.98,
+1.58,
+2.08,
 "Jerusalem"
 ],
 [
-1.98,
-2.28,
+2.08,
+2.44,
 "will"
 ],
 [
-2.28,
-2.66,
+2.44,
+2.82,
 "stir"
 ],
 [
-2.66,
-2.88,
-"her"
+2.82,
+3.5,
+"harem's"
 ],
 [
-2.88,
-3.16,
+3.5,
+3.68,
 "soup."
 ]
 ]

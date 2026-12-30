@@ -1,8 +1,8 @@
 {
 "voice": "f",
-"text": "The messenger was gone. But the message was still in the room.",
+"text": "The Prophet was gone. But the Qur'an was still in the room.",
 "duration": 3.76,
-"heard": "The messenger was gone, but the message was still in the room.",
+"heard": "The prophet was gone, but the Quran was still in the room.",
 "words": [
 [
 0.0,
@@ -12,56 +12,56 @@
 [
 0.4,
 0.68,
-"messenger"
+"prophet"
 ],
 [
 0.68,
-0.94,
+0.88,
 "was"
 ],
 [
-0.94,
-1.16,
+0.88,
+1.14,
 "gone,"
 ],
 [
-1.44,
-1.98,
+1.68,
+1.94,
 "but"
 ],
 [
-1.98,
-2.08,
+1.94,
+2.04,
 "the"
 ],
 [
-2.08,
-2.4,
-"message"
+2.04,
+2.34,
+"Quran"
 ],
 [
-2.4,
-2.64,
+2.34,
+2.68,
 "was"
 ],
 [
-2.64,
-2.92,
+2.68,
+2.94,
 "still"
 ],
 [
-2.92,
-3.1,
+2.94,
+3.08,
 "in"
 ],
 [
-3.1,
-3.18,
+3.08,
+3.16,
 "the"
 ],
 [
-3.18,
-3.4,
+3.16,
+3.38,
 "room."
 ]
 ]

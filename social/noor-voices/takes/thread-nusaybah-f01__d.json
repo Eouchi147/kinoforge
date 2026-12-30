@@ -1,47 +1,72 @@
 {
 "voice": "d",
-"text": "That morning she had gone out with water.",
-"duration": 2.56,
-"heard": "That morning, she had gone out with water.",
+"text": "On the day of the battle of Uhud, Nusaybah went out with water.",
+"duration": 3.76,
+"heard": "On the day of the Battle of Uhud, Nusaiba went out with water.",
 "words": [
 [
 0.0,
-0.44,
-"That"
+0.38,
+"On"
 ],
 [
-0.44,
-0.78,
-"morning,"
+0.38,
+0.48,
+"the"
 ],
 [
-0.94,
-1.14,
-"she"
+0.48,
+0.72,
+"day"
 ],
 [
-1.14,
-1.28,
-"had"
+0.72,
+0.82,
+"of"
 ],
 [
-1.28,
-1.48,
-"gone"
+0.82,
+0.9,
+"the"
 ],
 [
-1.48,
-1.68,
+0.9,
+1.16,
+"Battle"
+],
+[
+1.16,
+1.32,
+"of"
+],
+[
+1.32,
+1.72,
+"Uhud,"
+],
+[
+2.1,
+2.56,
+"Nusaiba"
+],
+[
+2.56,
+2.78,
+"went"
+],
+[
+2.78,
+2.98,
 "out"
 ],
 [
-1.68,
-1.84,
+2.98,
+3.14,
 "with"
 ],
 [
-1.84,
-2.12,
+3.14,
+3.4,
 "water."
 ]
 ]

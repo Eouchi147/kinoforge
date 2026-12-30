@@ -1,43 +1,68 @@
 {
 "voice": "d",
-"text": "There were three of us that day.",
-"duration": 1.94,
-"heard": "There were three of us that day.",
+"text": "There were three of us that day, in a house in Madinah.",
+"duration": 3.33,
+"heard": "There were three of us that day in a house in Medina.",
 "words": [
 [
 0.0,
-0.42,
+0.4,
 "There"
 ],
 [
-0.42,
-0.56,
+0.4,
+0.54,
 "were"
 ],
 [
-0.56,
-0.84,
+0.54,
+0.82,
 "three"
 ],
 [
-0.84,
-1.0,
+0.82,
+0.96,
 "of"
 ],
 [
-1.0,
-1.16,
+0.96,
+1.12,
 "us"
 ],
 [
-1.16,
-1.36,
+1.12,
+1.32,
 "that"
 ],
 [
-1.36,
+1.32,
 1.6,
-"day."
+"day"
+],
+[
+1.6,
+2.04,
+"in"
+],
+[
+2.04,
+2.14,
+"a"
+],
+[
+2.14,
+2.42,
+"house"
+],
+[
+2.42,
+2.58,
+"in"
+],
+[
+2.58,
+2.96,
+"Medina."
 ]
 ]
 }

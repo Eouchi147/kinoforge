@@ -1,67 +1,67 @@
 {
 "voice": "d",
-"text": "And he says: yes. From what God wrote, to what God wrote.",
-"duration": 4.62,
-"heard": "And he says, yes, from what God wrote to what God wrote.",
+"text": "And Umar says: yes. From what God wrote, to what God wrote.",
+"duration": 4.99,
+"heard": "And Umar says, yes, from what God wrote to what God wrote.",
 "words": [
 [
 0.0,
-0.4,
+0.38,
 "And"
 ],
 [
-0.4,
-0.5,
-"he"
+0.38,
+0.7,
+"Umar"
 ],
 [
-0.5,
-0.74,
+0.7,
+0.96,
 "says,"
 ],
 [
-1.12,
-1.52,
+1.36,
+1.72,
 "yes,"
 ],
 [
-2.02,
-2.26,
+2.18,
+2.44,
 "from"
 ],
 [
-2.26,
-2.42,
+2.44,
+2.68,
 "what"
 ],
 [
-2.42,
-2.66,
+2.68,
+2.9,
 "God"
 ],
 [
-2.66,
-2.98,
+2.9,
+3.24,
 "wrote"
 ],
 [
-2.98,
-3.46,
+3.24,
+3.76,
 "to"
 ],
 [
-3.46,
-3.66,
+3.76,
+4.04,
 "what"
 ],
 [
-3.66,
-3.9,
+4.04,
+4.3,
 "God"
 ],
 [
-3.9,
-4.16,
+4.3,
+4.56,
 "wrote."
 ]
 ]

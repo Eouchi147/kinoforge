@@ -1,8 +1,8 @@
 {
 "voice": "a",
-"text": "This kitchen opened in 1552. It is still cooking.",
-"duration": 4.36,
-"heard": "This kitchen opened in 1552. It is still cooking.",
+"text": "This kitchen in Jerusalem opened in 1552. It is still cooking.",
+"duration": 5.2,
+"heard": "This kitchen in Jerusalem opened in 1552. It is still cooking.",
 "words": [
 [
 0.0,
@@ -11,42 +11,52 @@
 ],
 [
 0.2,
-0.52,
+0.54,
 "kitchen"
 ],
 [
-0.52,
-0.94,
-"opened"
-],
-[
-0.94,
-1.18,
+0.54,
+0.78,
 "in"
 ],
 [
-1.18,
-2.36,
+0.78,
+1.22,
+"Jerusalem"
+],
+[
+1.22,
+1.72,
+"opened"
+],
+[
+1.72,
+1.96,
+"in"
+],
+[
+1.96,
+3.16,
 "1552."
 ],
 [
-2.88,
-3.0,
+3.54,
+3.78,
 "It"
 ],
 [
-3.0,
-3.14,
+3.78,
+3.92,
 "is"
 ],
 [
-3.14,
-3.48,
+3.92,
+4.26,
 "still"
 ],
 [
-3.48,
-3.86,
+4.26,
+4.66,
 "cooking."
 ]
 ]

@@ -1,57 +1,57 @@
 {
 "voice": "d",
-"text": "Then she said: shhh! To herself! She had heard something.",
+"text": "Then Hagar said: shhh! To herself! Hagar had heard something.",
 "duration": 4.53,
-"heard": "Then she said, shh, to herself, she had heard something.",
+"heard": "Then Hagar said, shh, to herself! Hagar had heard something.",
 "words": [
 [
 0.0,
-0.44,
+0.46,
 "Then"
 ],
 [
-0.44,
-0.62,
-"she"
+0.46,
+0.82,
+"Hagar"
 ],
 [
-0.62,
-0.88,
+0.82,
+1.1,
 "said,"
 ],
 [
-1.2,
-1.66,
+1.5,
+1.94,
 "shh,"
 ],
 [
-1.9,
-2.0,
+2.12,
+2.2,
 "to"
 ],
 [
-2.0,
-2.46,
-"herself,"
+2.2,
+2.6,
+"herself!"
 ],
 [
-3.02,
-3.28,
-"she"
+3.16,
+3.54,
+"Hagar"
 ],
 [
-3.28,
-3.38,
+3.54,
+3.68,
 "had"
 ],
 [
-3.38,
-3.6,
+3.68,
+3.9,
 "heard"
 ],
 [
-3.6,
-3.94,
+3.9,
+4.22,
 "something."
 ]
 ]

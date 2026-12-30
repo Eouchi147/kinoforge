@@ -1,62 +1,72 @@
 {
 "voice": "a",
-"text": "A king cut this into a hill, to catch the sun.",
-"duration": 3.19,
-"heard": "A king cut this into a hill to catch the sun.",
+"text": "A king named Ulugh Beg cut this into a hill, to catch the sun.",
+"duration": 4.18,
+"heard": "A king named Ulubeg cut this into a hill to catch the sun.",
 "words": [
 [
 0.0,
-0.08,
+0.1,
 "A"
 ],
 [
-0.08,
+0.1,
 0.4,
 "king"
 ],
 [
 0.4,
-0.72,
+0.68,
+"named"
+],
+[
+0.68,
+1.5,
+"Ulubeg"
+],
+[
+1.5,
+1.82,
 "cut"
 ],
 [
-0.72,
-0.96,
+1.82,
+2.06,
 "this"
 ],
 [
-0.96,
-1.2,
+2.06,
+2.3,
 "into"
 ],
 [
-1.2,
-1.38,
+2.3,
+2.5,
 "a"
 ],
 [
-1.38,
-1.68,
+2.5,
+2.78,
 "hill"
 ],
 [
-1.68,
-1.98,
+2.78,
+3.06,
 "to"
 ],
 [
-1.98,
-2.26,
+3.06,
+3.32,
 "catch"
 ],
 [
-2.26,
-2.5,
+3.32,
+3.54,
 "the"
 ],
 [
-2.5,
-2.76,
+3.54,
+3.8,
 "sun."
 ]
 ]

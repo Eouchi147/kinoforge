@@ -1,8 +1,8 @@
 {
 "voice": "a",
-"text": "The Qur'an praises people who give away their food to the poor, to the orphan, and to the captive. She had been a captive.",
-"duration": 6.92,
-"heard": "The Quran praises people who give away their food to the poor, to the orphan, and to the captive. She had been a captive.",
+"text": "The Qur'an praises people who give away their food to the poor, to the orphan, and to the captive. Hurrem had been a captive.",
+"duration": 7.29,
+"heard": "The Quran praises people who give away their food to the poor, to the orphan, and to the captive. Huram had been a captive.",
 "words": [
 [
 0.0,
@@ -11,11 +11,11 @@
 ],
 [
 0.1,
-0.44,
+0.42,
 "Quran"
 ],
 [
-0.44,
+0.42,
 0.96,
 "praises"
 ],
@@ -65,63 +65,63 @@
 "poor,"
 ],
 [
-3.38,
-3.42,
+3.4,
+3.46,
 "to"
 ],
 [
-3.42,
-3.54,
+3.46,
+3.58,
 "the"
 ],
 [
-3.54,
-3.86,
+3.58,
+3.9,
 "orphan,"
 ],
 [
-4.22,
-4.28,
+4.26,
+4.32,
 "and"
 ],
 [
-4.28,
-4.38,
+4.32,
+4.44,
 "to"
 ],
 [
-4.38,
-4.48,
+4.44,
+4.52,
 "the"
 ],
 [
-4.48,
-4.84,
+4.52,
+4.88,
 "captive."
 ],
 [
-5.54,
-5.74,
-"She"
+5.56,
+6.02,
+"Huram"
 ],
 [
-5.74,
-5.88,
+6.02,
+6.16,
 "had"
 ],
 [
-5.88,
-6.0,
+6.16,
+6.32,
 "been"
 ],
 [
-6.0,
-6.08,
+6.32,
+6.4,
 "a"
 ],
 [
-6.08,
-6.38,
+6.4,
+6.72,
 "captive."
 ]
 ]

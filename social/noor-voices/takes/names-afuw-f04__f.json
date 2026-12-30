@@ -1,8 +1,8 @@
 {
 "voice": "f",
-"text": "And he is afraid that the big ones will come next.",
-"duration": 3.29,
-"heard": "and he is afraid that the big ones will come next.",
+"text": "And the man is afraid that his big sins will come next.",
+"duration": 3.33,
+"heard": "and the man is afraid that his big sins will come next.",
 "words": [
 [
 0.0,
@@ -11,52 +11,57 @@
 ],
 [
 0.4,
-0.58,
-"he"
-],
-[
-0.58,
-0.7,
-"is"
-],
-[
-0.7,
-1.04,
-"afraid"
-],
-[
-1.04,
-1.52,
-"that"
-],
-[
-1.52,
-1.62,
+0.48,
 "the"
 ],
 [
-1.62,
-1.9,
+0.48,
+0.66,
+"man"
+],
+[
+0.66,
+0.8,
+"is"
+],
+[
+0.8,
+1.14,
+"afraid"
+],
+[
+1.14,
+1.38,
+"that"
+],
+[
+1.38,
+1.5,
+"his"
+],
+[
+1.5,
+1.8,
 "big"
 ],
 [
-1.9,
-2.12,
-"ones"
+1.8,
+2.16,
+"sins"
 ],
 [
-2.12,
-2.36,
+2.16,
+2.42,
 "will"
 ],
 [
-2.36,
-2.56,
+2.42,
+2.64,
 "come"
 ],
 [
-2.56,
-2.9,
+2.64,
+2.92,
 "next."
 ]
 ]

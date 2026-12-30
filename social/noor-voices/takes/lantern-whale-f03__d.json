@@ -1,57 +1,57 @@
 {
 "voice": "d",
-"text": "No lamp. No window. Who could hear him in there?",
-"duration": 3.84,
-"heard": "No lamp, no window, who could hear him in there?",
+"text": "No lamp. No window. Who could hear Jonah in there?",
+"duration": 3.78,
+"heard": "No lamp, no window. Who could hear Jonah in there?",
 "words": [
 [
 0.0,
-0.44,
+0.42,
 "No"
 ],
 [
-0.44,
-0.78,
+0.42,
+0.74,
 "lamp,"
 ],
 [
-1.28,
-1.44,
+1.14,
+1.32,
 "no"
 ],
 [
-1.44,
-1.78,
-"window,"
+1.32,
+1.62,
+"window."
 ],
 [
+2.14,
+2.3,
+"Who"
+],
+[
+2.3,
 2.46,
-2.64,
-"who"
-],
-[
-2.64,
-2.8,
 "could"
 ],
 [
-2.8,
-2.98,
+2.46,
+2.6,
 "hear"
 ],
 [
-2.98,
-3.16,
-"him"
+2.6,
+2.94,
+"Jonah"
 ],
 [
-3.16,
-3.3,
+2.94,
+3.18,
 "in"
 ],
 [
-3.3,
-3.48,
+3.18,
+3.32,
 "there?"
 ]
 ]

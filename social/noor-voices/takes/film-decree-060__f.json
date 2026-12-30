@@ -1,8 +1,8 @@
 {
 "voice": "f",
-"text": "It could be tonight. Peace. Until the first light.",
-"duration": 3.73,
-"heard": "It could be tonight, peace, until the first light.",
+"text": "It could be tonight, the Night of Decree. Peace. Until the first light.",
+"duration": 4.86,
+"heard": "It could be tonight, the night of decree, peace, until the first light.",
 "words": [
 [
 0.0,
@@ -11,42 +11,62 @@
 ],
 [
 0.38,
-0.5,
+0.48,
 "could"
 ],
 [
-0.5,
-0.62,
+0.48,
+0.6,
 "be"
 ],
 [
-0.62,
+0.6,
 0.88,
 "tonight,"
 ],
 [
-1.36,
-1.54,
-"peace,"
-],
-[
-2.38,
-2.66,
-"until"
-],
-[
-2.66,
-2.8,
+1.24,
+1.28,
 "the"
 ],
 [
-2.8,
-2.96,
+1.28,
+1.46,
+"night"
+],
+[
+1.46,
+1.54,
+"of"
+],
+[
+1.54,
+1.84,
+"decree,"
+],
+[
+2.34,
+2.64,
+"peace,"
+],
+[
+3.34,
+3.64,
+"until"
+],
+[
+3.64,
+3.82,
+"the"
+],
+[
+3.82,
+4.12,
 "first"
 ],
 [
-2.96,
-3.2,
+4.12,
+4.46,
 "light."
 ]
 ]

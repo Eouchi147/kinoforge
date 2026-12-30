@@ -1,38 +1,63 @@
 {
 "voice": "d",
-"text": "The rock moved. Somebody did know.",
-"duration": 3.04,
-"heard": "The rock moved. Somebody did know.",
+"text": "The rock moved. God did know what the farmer had done.",
+"duration": 3.72,
+"heard": "The rock moved. God did know what the farmer had done.",
 "words": [
 [
 0.0,
-0.4,
+0.36,
 "The"
 ],
 [
-0.4,
+0.36,
 0.64,
 "rock"
 ],
 [
 0.64,
-1.06,
+1.08,
 "moved."
 ],
 [
-1.56,
-1.96,
-"Somebody"
+1.54,
+1.82,
+"God"
 ],
 [
-1.96,
-2.34,
+1.82,
+2.12,
 "did"
 ],
 [
-2.34,
-2.64,
-"know."
+2.12,
+2.38,
+"know"
+],
+[
+2.38,
+2.56,
+"what"
+],
+[
+2.56,
+2.66,
+"the"
+],
+[
+2.66,
+2.92,
+"farmer"
+],
+[
+2.92,
+3.12,
+"had"
+],
+[
+3.12,
+3.38,
+"done."
 ]
 ]
 }

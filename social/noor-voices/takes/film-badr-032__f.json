@@ -1,27 +1,32 @@
 {
 "voice": "f",
-"text": "Then the lines meet.",
-"duration": 1.43,
-"heard": "then the lines meet.",
+"text": "Then the two armies meet.",
+"duration": 1.83,
+"heard": "then the two armies meet.",
 "words": [
 [
 0.0,
-0.2,
+0.28,
 "then"
 ],
 [
-0.2,
-0.32,
+0.28,
+0.44,
 "the"
 ],
 [
-0.32,
-0.54,
-"lines"
+0.44,
+0.6,
+"two"
 ],
 [
-0.54,
-0.78,
+0.6,
+0.88,
+"armies"
+],
+[
+0.88,
+1.16,
 "meet."
 ]
 ]

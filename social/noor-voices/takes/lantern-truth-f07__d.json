@@ -1,52 +1,57 @@
 {
 "voice": "d",
-"text": "So he said, very quietly: it was me. Whoosh!",
-"duration": 4.29,
-"heard": "So he said, very quietly, it was me. Whoosh!",
+"text": "So the boy said, very quietly: it was me. Whoosh!",
+"duration": 4.86,
+"heard": "So the boy said, very quietly, it was me. Whoosh!",
 "words": [
 [
 0.0,
-0.42,
+0.38,
 "So"
 ],
 [
-0.42,
-0.58,
-"he"
+0.38,
+0.48,
+"the"
 ],
 [
-0.58,
-0.94,
+0.48,
+0.66,
+"boy"
+],
+[
+0.66,
+1.02,
 "said,"
 ],
 [
-1.18,
-1.42,
+1.3,
+1.62,
 "very"
 ],
 [
-1.42,
-1.86,
+1.62,
+2.1,
 "quietly,"
 ],
 [
-2.48,
-2.62,
+2.78,
+2.94,
 "it"
 ],
 [
-2.62,
-2.76,
+2.94,
+3.1,
 "was"
 ],
 [
-2.76,
-2.98,
+3.1,
+3.32,
 "me."
 ],
 [
-3.5,
-3.92,
+4.04,
+4.54,
 "Whoosh!"
 ]
 ]

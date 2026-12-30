@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "Happy Eid. May God accept it, from you, and from us.",
+"duration": 4.27,
+"heard": "Happy Eid. May God accept it from you and from us.",
+"words": [
+[
+0.0,
+0.54,
+"Happy"
+],
+[
+0.54,
+0.9,
+"Eid."
+],
+[
+1.38,
+1.46,
+"May"
+],
+[
+1.46,
+1.66,
+"God"
+],
+[
+1.66,
+1.98,
+"accept"
+],
+[
+1.98,
+2.24,
+"it"
+],
+[
+2.24,
+2.58,
+"from"
+],
+[
+2.58,
+2.88,
+"you"
+],
+[
+2.88,
+3.48,
+"and"
+],
+[
+3.48,
+3.68,
+"from"
+],
+[
+3.68,
+3.88,
+"us."
+]
+]
+}

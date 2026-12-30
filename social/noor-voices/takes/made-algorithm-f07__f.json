@@ -1,8 +1,8 @@
 {
 "voice": "f",
-"text": "Say his name the way they did in Latin. Algorithm.",
-"duration": 3.17,
-"heard": "Say his name the way they did in Latin. Algorithm.",
+"text": "Say the name al-Khwarizmi the way they did in Latin. Algorithm.",
+"duration": 4.27,
+"heard": "Say the name al -hwarizmi, the way they did in Latin, algorithm.",
 "words": [
 [
 0.0,
@@ -11,48 +11,58 @@
 ],
 [
 0.42,
-0.58,
-"his"
-],
-[
-0.58,
-0.8,
-"name"
-],
-[
-0.8,
-0.96,
+0.56,
 "the"
 ],
 [
-0.96,
-1.06,
+0.56,
+0.78,
+"name"
+],
+[
+0.78,
+1.14,
+"al"
+],
+[
+1.14,
+1.88,
+"-hwarizmi,"
+],
+[
+2.14,
+2.14,
+"the"
+],
+[
+2.14,
+2.26,
 "way"
 ],
 [
-1.06,
-1.18,
+2.26,
+2.38,
 "they"
 ],
 [
-1.18,
-1.36,
+2.38,
+2.56,
 "did"
 ],
 [
-1.36,
-1.44,
+2.56,
+2.64,
 "in"
 ],
 [
-1.44,
-1.74,
-"Latin."
+2.64,
+2.92,
+"Latin,"
 ],
 [
-2.5,
-2.86,
-"Algorithm."
+3.38,
+3.7,
+"algorithm."
 ]
 ]
 }

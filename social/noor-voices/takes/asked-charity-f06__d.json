@@ -1,57 +1,62 @@
 {
 "voice": "d",
-"text": "He said: all of it is left. Except the shoulder.",
-"duration": 3.76,
-"heard": "He said, all of it is left, except the shoulder.",
+"text": "The Prophet said: all of it is left. Except the shoulder.",
+"duration": 4.14,
+"heard": "The Prophet said, All of it is left, except the shoulder.",
 "words": [
 [
 0.0,
-0.4,
-"He"
+0.38,
+"The"
 ],
 [
-0.4,
-0.64,
+0.38,
+0.66,
+"Prophet"
+],
+[
+0.66,
+1.0,
 "said,"
 ],
 [
-1.08,
-1.54,
-"all"
+1.38,
+1.82,
+"All"
 ],
 [
-1.54,
-1.66,
+1.82,
+1.92,
 "of"
 ],
 [
-1.66,
-1.76,
+1.92,
+2.02,
 "it"
 ],
 [
-1.76,
-1.88,
+2.02,
+2.14,
 "is"
 ],
 [
-1.88,
-2.2,
+2.14,
+2.46,
 "left,"
 ],
 [
-2.52,
-2.88,
+3.04,
+3.34,
 "except"
 ],
 [
-2.88,
-3.08,
+3.34,
+3.54,
 "the"
 ],
 [
-3.08,
-3.3,
+3.54,
+3.76,
 "shoulder."
 ]
 ]

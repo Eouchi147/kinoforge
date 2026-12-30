@@ -1,58 +1,63 @@
 {
 "voice": "d",
-"text": "He had better have a good reason, said the king.",
-"duration": 3.1,
-"heard": "He had better have a good reason, said the king.",
+"text": "The hoopoe had better have a good reason, said King Solomon.",
+"duration": 3.52,
+"heard": "The Hupo had better have a good reason,\" said King Solomon.",
 "words": [
 [
 0.0,
-0.44,
-"He"
+0.4,
+"The"
 ],
 [
-0.44,
-0.62,
+0.4,
+0.72,
+"Hupo"
+],
+[
+0.72,
+0.86,
 "had"
 ],
 [
-0.62,
-0.84,
+0.86,
+1.1,
 "better"
 ],
 [
-0.84,
-1.0,
+1.1,
+1.28,
 "have"
 ],
 [
-1.0,
-1.1,
+1.28,
+1.36,
 "a"
 ],
 [
-1.1,
-1.4,
+1.36,
+1.5,
 "good"
 ],
 [
-1.4,
-1.84,
-"reason,"
+1.5,
+2.12,
+"reason,\""
 ],
 [
-2.14,
-2.34,
+2.12,
+2.38,
 "said"
 ],
 [
-2.34,
-2.48,
-"the"
+2.38,
+2.62,
+"King"
 ],
 [
-2.48,
-2.68,
-"king."
+2.62,
+2.96,
+"Solomon."
 ]
 ]
 }

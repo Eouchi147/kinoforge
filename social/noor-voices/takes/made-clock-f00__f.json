@@ -1,52 +1,62 @@
 {
 "voice": "f",
-"text": "Do not blink. This happens once every half hour.",
-"duration": 3.63,
-"heard": "Do not blink. This happens once every half hour.",
+"text": "Do not blink. This clock does this once every half hour.",
+"duration": 4.14,
+"heard": "Do not blink. This clock does this once every half hour.",
 "words": [
 [
 0.0,
-0.42,
+0.36,
 "Do"
 ],
 [
-0.42,
-0.66,
+0.36,
+0.56,
 "not"
 ],
 [
-0.66,
-0.94,
+0.56,
+0.8,
 "blink."
 ],
 [
-1.44,
-1.6,
+1.54,
+1.86,
 "This"
 ],
 [
-1.6,
-1.92,
-"happens"
+1.86,
+2.1,
+"clock"
 ],
 [
-1.92,
-2.3,
+2.1,
+2.34,
+"does"
+],
+[
+2.34,
+2.56,
+"this"
+],
+[
+2.56,
+2.92,
 "once"
 ],
 [
-2.3,
-2.72,
+2.92,
+3.28,
 "every"
 ],
 [
-2.72,
-3.0,
+3.28,
+3.54,
 "half"
 ],
 [
-3.0,
-3.26,
+3.54,
+3.78,
 "hour."
 ]
 ]

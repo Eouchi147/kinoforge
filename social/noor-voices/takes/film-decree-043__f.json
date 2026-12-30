@@ -1,33 +1,48 @@
 {
 "voice": "f",
-"text": "So, which night is it?",
-"duration": 1.88,
-"heard": "So, which night is it?",
+"text": "So, which night is the Night of Decree?",
+"duration": 2.77,
+"heard": "So, which night is the night of decree?",
 "words": [
 [
 0.0,
-0.22,
+0.44,
 "So,"
 ],
 [
-0.66,
 0.84,
+1.08,
 "which"
 ],
 [
-0.84,
-1.04,
+1.08,
+1.38,
 "night"
 ],
 [
-1.04,
-1.22,
+1.38,
+1.72,
 "is"
 ],
 [
-1.22,
-1.36,
-"it?"
+1.72,
+1.84,
+"the"
+],
+[
+1.84,
+2.02,
+"night"
+],
+[
+2.02,
+2.12,
+"of"
+],
+[
+2.12,
+2.32,
+"decree?"
 ]
 ]
 }

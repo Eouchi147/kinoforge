@@ -1,57 +1,57 @@
 {
 "voice": "d",
-"text": "She climbed a hill to look. Is anybody there? Nobody.",
-"duration": 4.22,
-"heard": "She climbed a hill to look. Is anybody there? Nobody.",
+"text": "Hagar climbed a hill to look. Is anybody there? Nobody.",
+"duration": 3.99,
+"heard": "Hagar climbed a hill to look. Is anybody there? Nobody.",
 "words": [
 [
 0.0,
-0.42,
-"She"
+0.6,
+"Hagar"
 ],
 [
-0.42,
-0.72,
+0.6,
+0.88,
 "climbed"
 ],
 [
-0.72,
 0.88,
+1.04,
 "a"
 ],
 [
-0.88,
-1.06,
+1.04,
+1.22,
 "hill"
 ],
 [
-1.06,
-1.2,
+1.22,
+1.36,
 "to"
 ],
 [
-1.2,
-1.44,
+1.36,
+1.6,
 "look."
 ],
 [
-2.0,
-2.1,
+2.06,
+2.14,
 "Is"
 ],
 [
-2.1,
-2.38,
+2.14,
+2.4,
 "anybody"
 ],
 [
-2.38,
-2.64,
+2.4,
+2.68,
 "there?"
 ],
 [
-3.3,
-3.7,
+3.14,
+3.44,
 "Nobody."
 ]
 ]

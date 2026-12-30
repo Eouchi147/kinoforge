@@ -1,57 +1,57 @@
 {
 "voice": "a",
-"text": "He accepts. He forgives. And He knows. In that order.",
-"duration": 4.55,
-"heard": "He accepts, he forgives, and he knows in that order.",
+"text": "God accepts. God forgives. And God knows. In that order.",
+"duration": 5.25,
+"heard": "God accepts, God forgives, and God knows in that order.",
 "words": [
 [
 0.0,
-0.12,
-"He"
+0.26,
+"God"
 ],
 [
-0.12,
-0.56,
+0.26,
+0.76,
 "accepts,"
 ],
 [
-1.06,
-1.14,
-"he"
+1.46,
+1.58,
+"God"
 ],
 [
-1.14,
-1.78,
+1.58,
+2.3,
 "forgives,"
 ],
 [
-2.16,
-2.24,
+2.68,
+2.74,
 "and"
 ],
 [
-2.24,
-2.4,
-"he"
+2.74,
+3.04,
+"God"
 ],
 [
-2.4,
-2.78,
+3.04,
+3.46,
 "knows"
 ],
 [
-2.78,
 3.46,
+4.16,
 "in"
 ],
 [
-3.46,
-3.7,
+4.16,
+4.4,
 "that"
 ],
 [
-3.7,
-4.0,
+4.4,
+4.72,
 "order."
 ]
 ]
