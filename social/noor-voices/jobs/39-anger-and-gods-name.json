@@ -1,0 +1,27 @@
+{
+ "texts": {
+  "dua-angry-f00": {
+   "text": "When you feel anger rising.",
+   "lang": "en"
+  },
+  "dua-eat-f00": {
+   "text": "You forgot to say God's name before you ate?",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "d": {
+   "narrator": "d"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "dua-angry-f00"
+  ],
+  [
+   "d",
+   "dua-eat-f00"
+  ]
+ ]
+}
