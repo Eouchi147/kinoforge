@@ -1,7 +1,7 @@
 {
 "film": "made-water",
 "fps": 24,
-"frames": 1630,
+"frames": 1637,
 "fade": 10,
 "shots": [
 {
@@ -112,46 +112,46 @@
 "at": 33.041000000000004,
 "pos": 1290,
 "first": 788,
-"frames": 63
+"frames": 67
 },
 {
 "line": "The river there",
 "set": "made:71",
 "scene": "made",
 "shot": 71,
-"at": 35.24400000000001,
+"at": 35.412000000000006,
 "pos": 1290,
-"first": 841,
-"frames": 69
+"first": 845,
+"frames": 66
 },
 {
 "line": "In Arabic,",
 "set": "made:72",
 "scene": "made",
 "shot": 72,
-"at": 37.714000000000006,
+"at": 37.73500000000001,
 "pos": 1290,
-"first": 900,
-"frames": 83
+"first": 901,
+"frames": 81
 },
 {
-"line": "He wrote:",
+"line": "The poet",
 "set": "made:73",
 "scene": "made",
 "shot": 73,
-"at": 40.77,
+"at": 40.70700000000001,
 "pos": 1290,
-"first": 973,
-"frames": 109
+"first": 972,
+"frames": 116
 },
 {
 "line": "It felt sorry",
 "set": "made:74",
 "scene": "made",
 "shot": 74,
-"at": 44.894000000000005,
+"at": 45.14500000000001,
 "pos": 1290,
-"first": 1072,
+"first": 1078,
 "frames": 166
 },
 {
@@ -159,9 +159,9 @@
 "set": "made:76",
 "scene": "made",
 "shot": 76,
-"at": 51.367000000000004,
+"at": 51.63900000000001,
 "pos": 1290,
-"first": 1228,
+"first": 1234,
 "frames": 119
 },
 {
@@ -169,30 +169,30 @@
 "set": "made:77",
 "scene": "made",
 "shot": 77,
-"at": 55.915000000000006,
+"at": 56.18700000000001,
 "pos": 1290,
-"first": 1337,
-"frames": 71
+"first": 1343,
+"frames": 72
 },
 {
 "line": "Then the rain",
 "set": "made:78",
 "scene": "made",
 "shot": 78,
-"at": 58.46300000000001,
+"at": 58.735000000000014,
 "pos": 1290,
-"first": 1398,
-"frames": 106
+"first": 1405,
+"frames": 105
 },
 {
 "line": "In this town, silence",
 "set": "made:79",
 "scene": "made",
 "shot": 79,
-"at": 62.446000000000005,
+"at": 62.71800000000001,
 "pos": 1290,
-"first": 1494,
-"frames": 136
+"first": 1500,
+"frames": 137
 }
 ],
 "words": [
@@ -271,69 +271,69 @@
 "text": "Then a poet came down the road.",
 "sub": "ثم أقبل شاعر من بعيد.",
 "at": 33.041,
-"secs": 2.203
+"secs": 2.371
 },
 {
 "kind": "line",
 "text": "The river there is called the Rebel.",
-"sub": "واسم النهر هناك: العاصي.",
-"at": 35.244,
-"secs": 2.47
+"sub": "والنهر هناك اسمه العاصي.",
+"at": 35.412,
+"secs": 2.323
 },
 {
 "kind": "line",
 "text": "In Arabic, that is also the word for a sinner.",
 "sub": "والعاصي هو أيضًا المذنب.",
-"at": 37.714,
-"secs": 3.056
+"at": 37.735,
+"secs": 2.972
 },
 {
 "kind": "line",
-"text": "He wrote: the wheel saw me coming, with all my sins.",
-"sub": "فكتب: وناعورةٍ رقّت لعِظم خطيئتي،",
-"at": 40.77,
-"secs": 4.124
+"text": "The poet wrote: the wheel saw me coming, with all my sins.",
+"sub": "كتب الشاعر: رأت الناعورة ذنوبي،",
+"at": 40.707,
+"secs": 4.438
 },
 {
 "kind": "line",
 "text": "It felt sorry for me, and it wept.",
 "sub": "بكت رحمةً لي ثم باحت بشجوها،",
-"at": 44.894,
-"secs": 2.512
+"at": 45.145,
+"secs": 2.47
 },
 {
 "kind": "line",
-"text": "Even wood, he said, can cry for a sinner.",
-"sub": "وحسبُك أنّ الخُشبَ تبكي على العاصي.",
-"at": 47.406,
-"secs": 3.641
+"text": "Even wood, the poet said, can cry for a sinner.",
+"sub": "حتى الخشب، قال الشاعر، يبكي على العاصي.",
+"at": 47.615,
+"secs": 3.704
 },
 {
 "kind": "line",
 "text": "In 2025 came a great drought. The river ran dry.",
 "sub": "في عام 2025 اشتدّ الجفاف، حتى نضب النهر.",
-"at": 51.367,
+"at": 51.639,
 "secs": 4.548
 },
 {
 "kind": "line",
 "text": "And the wheels went silent.",
 "sub": "وسكتت النواعير.",
-"at": 55.915,
+"at": 56.187,
 "secs": 2.228
 },
 {
 "kind": "line",
 "text": "Then the rain came back. And the crying began again.",
 "sub": "ثم عاد المطر، وعاد معه البكاء.",
-"at": 58.463,
+"at": 58.735,
 "secs": 3.983
 },
 {
 "kind": "line",
 "text": "In this town, silence is the bad news.",
 "sub": "في هذه المدينة، الصمت هو الخبر السيّئ.",
-"at": 62.446,
+"at": 62.718,
 "secs": 3.274
 }
 ]

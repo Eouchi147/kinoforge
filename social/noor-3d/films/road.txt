@@ -1,14 +1,14 @@
 # The Road (14 February), the living look: which lines of long/film-road.film.json stay, and the pictures over them. (Signs: see cave.txt.)
 1 2 : sand:noon
 3 4 : sand:rope | sand:stone
-5 6 : sand:men
+5 6 : sand:men | sand:men~b
 7 : +
 8 9 10 : sand:stone2
 11 12 : sand:heat
 title: The Road | الطريق
 13 14 : city:gate
 chapter: Across the water | عبر البحر
-15 16 17 : market:poor3
+15 16 17 : market:poor3 | market:poor3~b
 25 : lane:evening
 26 27 : map:sea
 28 : hall:outside
@@ -28,7 +28,7 @@ chapter: Across the water | عبر البحر
 52 : table:meal
 53 : night:doors
 55 : shore:sail2
-56 57 58 59 : hall:lamps
+56 57 58 59 : hall:lamps | hall:lamps~b
 verse 60 2 : hall:still
 61 62 : hall:floor
 63 64 : hall:lamp
@@ -51,12 +51,12 @@ chapter: The garden | البستان
 106 : taif:stones
 108 : taif:wall
 111 112 : taif:shade
-113 114 115 : taif:grapes
-116 : +
+113 114 : taif:grapes
+115 116 : taif:grapes~b
 119 120 : taif:vines
-121 122 123 : taif:plate
+121 122 123 : taif:plate | taif:plate~b
 126 127 : taif:town
-132 133 134 135 : peaks:light
+132 133 134 135 : peaks:light | peaks:light~b
 136 : peaks:two
 137 139 : +
 140 141 : peaks:quiet
@@ -70,7 +70,7 @@ verse 152 : sky:stars
 155 : jerusalem:night
 156 : sky:up
 157 158 : sky:cloud1
-165 166 167 168 : sky:cloud3
+165 166 167 168 : sky:cloud3 | sky:cloud3~b
 171 172 173 : court:mats
 174 175 176 : card:five
 177 178 : +
@@ -89,7 +89,7 @@ chapter: The empty bed | الفراش الخالي
 213 214 : lane:guard
 215 216 : home:cover
 217 218 : night:back
-219 220 : +
+219 220 : night:back~b
 chapter: The third in the cave | ثالث الغار
 224 225 226 : map:south | mountain:night2
 227 228 : cave:three
@@ -100,7 +100,7 @@ chapter: The third in the cave | ثالث الغار
 235 : hunt:ridge
 236 237 : mouth:steps
 238 239 : mouth:feet
-240 241 242 : +
+240 241 242 : mouth:feet~b | mouth:feet~c
 243 244 : mouth:dark
 verse 245 first : mouth:quiet
 chapter: The rider | الفارس

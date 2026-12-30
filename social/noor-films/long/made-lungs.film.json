@@ -1,7 +1,7 @@
 {
 "film": "made-lungs",
 "fps": 24,
-"frames": 1522,
+"frames": 1617,
 "fade": 10,
 "shots": [
 {
@@ -72,46 +72,46 @@
 "at": 16.243,
 "pos": 1290,
 "first": 385,
-"frames": 118
+"frames": 150
 },
 {
-"line": "He wrote: there is",
+"line": "Ibn al-Nafis",
 "set": "made:547",
 "scene": "made",
 "shot": 547,
-"at": 20.77,
+"at": 22.067999999999998,
 "pos": 1290,
-"first": 493,
-"frames": 94
+"first": 525,
+"frames": 115
 },
 {
 "line": "No hole you can",
 "set": "made:548",
 "scene": "made",
 "shot": 548,
-"at": 24.265,
+"at": 26.441999999999997,
 "pos": 1290,
-"first": 577,
-"frames": 110
+"first": 630,
+"frames": 111
 },
 {
 "line": "So the blood must",
 "set": "made:549",
 "scene": "made",
 "shot": 549,
-"at": 28.415,
+"at": 30.685999999999996,
 "pos": 1290,
-"first": 677,
-"frames": 83
+"first": 731,
+"frames": 84
 },
 {
 "line": "Out of the heart.",
 "set": "made:550",
 "scene": "made",
 "shot": 550,
-"at": 31.477,
+"at": 33.748,
 "pos": 1290,
-"first": 750,
+"first": 805,
 "frames": 71
 },
 {
@@ -119,9 +119,9 @@
 "set": "made:551",
 "scene": "made",
 "shot": 551,
-"at": 34.009,
+"at": 36.28,
 "pos": 1290,
-"first": 811,
+"first": 866,
 "frames": 107
 },
 {
@@ -129,69 +129,69 @@
 "set": "made:552",
 "scene": "made",
 "shot": 552,
-"at": 38.054,
+"at": 40.325,
 "pos": 1290,
-"first": 908,
-"frames": 85
+"first": 963,
+"frames": 89
 },
 {
 "line": "Had anyone there seen",
 "set": "made:553",
 "scene": "made",
 "shot": 553,
-"at": 41.178000000000004,
+"at": 43.638000000000005,
 "pos": 1290,
-"first": 983,
-"frames": 72
+"first": 1042,
+"frames": 98
 },
 {
 "line": "Most of the world",
 "set": "made:554",
 "scene": "made",
 "shot": 554,
-"at": 43.75300000000001,
+"at": 47.301,
 "pos": 1290,
-"first": 1045,
-"frames": 74
+"first": 1130,
+"frames": 71
 },
 {
 "line": "Then, in 1924, a",
 "set": "made:555",
 "scene": "made",
 "shot": 555,
-"at": 46.41100000000001,
+"at": 49.833,
 "pos": 1290,
-"first": 1109,
-"frames": 126
+"first": 1191,
+"frames": 119
 },
 {
 "line": "In a library in",
 "set": "made:556",
 "scene": "made",
 "shot": 556,
-"at": 51.24600000000001,
+"at": 54.355,
 "pos": 1290,
-"first": 1225,
-"frames": 107
+"first": 1300,
+"frames": 96
 },
 {
-"line": "And there it was.",
+"line": "And there",
 "set": "made:557",
 "scene": "made",
 "shot": 557,
-"at": 55.30700000000001,
+"at": 57.976,
 "pos": 1290,
-"first": 1322,
-"frames": 54
+"first": 1386,
+"frames": 85
 },
 {
 "line": "Breathe in.",
 "set": "made:558",
 "scene": "made",
 "shot": 558,
-"at": 57.14400000000001,
+"at": 61.1,
 "pos": 1290,
-"first": 1366,
+"first": 1461,
 "frames": 39
 },
 {
@@ -199,9 +199,9 @@
 "set": "made:559",
 "scene": "made",
 "shot": 559,
-"at": 58.34300000000001,
+"at": 62.299,
 "pos": 1290,
-"first": 1395,
+"first": 1490,
 "frames": 127
 }
 ],
@@ -250,100 +250,100 @@
 },
 {
 "kind": "line",
-"text": "Then, in Cairo, a doctor of twenty nine was explaining an old medical book.",
-"sub": "ثم كان في القاهرة طبيب في التاسعة والعشرين، يشرح كتابًا قديمًا في الطب.",
+"text": "Then, in Cairo, a young doctor named Ibn al-Nafis was explaining an old medical book.",
+"sub": "ثم في القاهرة كان طبيب شابّ اسمه ابن النفيس يشرح كتاب طبّ قديمًا.",
 "at": 16.243,
-"secs": 4.527
+"secs": 5.825
 },
 {
 "kind": "line",
-"text": "He wrote: there is no opening. The wall is solid.",
-"sub": "فكتب: ليس بينهما منفذ، فإن جِرم القلب هناك مصمت.",
-"at": 20.77,
-"secs": 3.495
+"text": "Ibn al-Nafis wrote: there is no opening. The wall is solid.",
+"sub": "فكتب ابن النفيس: لا منفذ هناك، والجدار مصمت،",
+"at": 22.068,
+"secs": 4.374
 },
 {
 "kind": "line",
 "text": "No hole you can see. And no hole you cannot see.",
 "sub": "لا منفذ ظاهر، ولا منفذ غير ظاهر.",
-"at": 24.265,
-"secs": 3.83
+"at": 26.442,
+"secs": 3.924
 },
 {
 "kind": "line",
 "text": "So the blood must go the long way round.",
 "sub": "فلا بدّ أن يسلك الدم الطريق الأطول.",
-"at": 28.415,
+"at": 30.686,
 "secs": 3.062
 },
 {
 "kind": "line",
 "text": "Out of the heart. Into the lungs.",
 "sub": "يخرج من القلب إلى الرئة،",
-"at": 31.477,
+"at": 33.748,
 "secs": 2.532
 },
 {
 "kind": "line",
 "text": "It meets the air. And it comes back on the other side.",
 "sub": "فيخالط الهواء، ثم يعود من الجهة الأخرى.",
-"at": 34.009,
+"at": 36.28,
 "secs": 3.725
 },
 {
 "kind": "line",
 "text": "Three hundred years later, Europe worked it out too.",
 "sub": "وبعد ثلاثمئة عام، توصّلت أوروبا إلى ذلك أيضًا.",
-"at": 38.054,
-"secs": 3.124
+"at": 40.325,
+"secs": 3.313
 },
 {
 "kind": "line",
-"text": "Had anyone there seen his page? Nobody knows.",
-"sub": "هل رأى أحد هناك صفحته؟ لا أحد يعلم.",
-"at": 41.178,
-"secs": 2.575
+"text": "Had anyone there seen the page of Ibn al-Nafis? Nobody knows.",
+"sub": "هل رأى أحد هناك صفحة ابن النفيس؟ لا أحد يعلم.",
+"at": 43.638,
+"secs": 3.663
 },
 {
 "kind": "line",
 "text": "Most of the world forgot it had ever been written.",
 "sub": "ونسي أكثر العالم أنها كُتبت أصلًا.",
-"at": 43.753,
-"secs": 2.658
+"at": 47.301,
+"secs": 2.532
 },
 {
 "kind": "line",
 "text": "Then, in 1924, a young Egyptian was studying in Germany.",
 "sub": "ثم في عام 1924، كان شابّ مصري يدرس في ألمانيا.",
-"at": 46.411,
-"secs": 4.835
+"at": 49.833,
+"secs": 4.522
 },
 {
 "kind": "line",
 "text": "In a library in Berlin, he opened an old Arabic book.",
 "sub": "وفي مكتبة في برلين، فتح كتابًا عربيًّا قديمًا.",
-"at": 51.246,
-"secs": 4.061
+"at": 54.355,
+"secs": 3.621
 },
 {
 "kind": "line",
-"text": "And there it was.",
-"sub": "فإذا هي أمامه.",
-"at": 55.307,
-"secs": 1.517
+"text": "And there was the page of Ibn al-Nafis.",
+"sub": "وفيه صفحة ابن النفيس.",
+"at": 57.976,
+"secs": 2.804
 },
 {
 "kind": "line",
 "text": "Breathe in.",
 "sub": "خذ نفسًا.",
-"at": 57.144,
+"at": 61.1,
 "secs": 1.199
 },
 {
 "kind": "line",
 "text": "Your blood just took the long way round.",
 "sub": "لقد سلك دمك الآن الطريق الأطول.",
-"at": 58.343,
+"at": 62.299,
 "secs": 2.877
 }
 ]

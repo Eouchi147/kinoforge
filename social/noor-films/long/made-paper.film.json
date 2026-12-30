@@ -1,7 +1,7 @@
 {
 "film": "made-paper",
 "fps": 24,
-"frames": 1492,
+"frames": 1505,
 "fade": 10,
 "shots": [
 {
@@ -122,66 +122,66 @@
 "at": 29.964000000000002,
 "pos": 1290,
 "first": 714,
-"frames": 89
+"frames": 82
 },
 {
 "line": "And one old",
 "set": "made:252",
 "scene": "made",
 "shot": 252,
-"at": 33.235,
+"at": 32.942,
 "pos": 1290,
-"first": 793,
-"frames": 86
+"first": 786,
+"frames": 115
 },
 {
 "line": "Write on paper",
 "set": "made:253",
 "scene": "made",
 "shot": 253,
-"at": 36.437,
+"at": 37.337,
 "pos": 1290,
-"first": 869,
-"frames": 63
+"first": 891,
+"frames": 61
 },
 {
 "line": "Was it cheaper?",
 "set": "made:254",
 "scene": "made",
 "shot": 254,
-"at": 38.629999999999995,
+"at": 39.467000000000006,
 "pos": 1290,
-"first": 922,
-"frames": 104
+"first": 942,
+"frames": 109
 },
 {
 "line": "Try to rub",
 "set": "made:255",
 "scene": "made",
 "shot": 255,
-"at": 42.528999999999996,
+"at": 43.575,
 "pos": 1290,
-"first": 1016,
-"frames": 79
+"first": 1041,
+"frames": 72
 },
 {
 "line": "Try to scrape",
 "set": "made:256",
 "scene": "made",
 "shot": 256,
-"at": 45.416999999999994,
+"at": 46.150000000000006,
 "pos": 1290,
-"first": 1085,
-"frames": 90
+"first": 1103,
+"frames": 85
 },
 {
 "line": "So the road",
 "set": "made:257",
 "scene": "made",
 "shot": 257,
-"at": 48.751,
+"at": 49.284000000000006,
 "pos": 1290,
-"first": 1165,
+"first": 1178,
 "frames": 111
 },
 {
@@ -189,20 +189,20 @@
 "set": "made:258",
 "scene": "made",
 "shot": 258,
-"at": 52.964,
+"at": 53.49700000000001,
 "pos": 1290,
-"first": 1266,
-"frames": 96
+"first": 1279,
+"frames": 95
 },
 {
 "line": "Trust the page",
 "set": "made:259",
 "scene": "made",
 "shot": 259,
-"at": 56.522,
+"at": 57.05500000000001,
 "pos": 1290,
-"first": 1352,
-"frames": 140
+"first": 1364,
+"frames": 141
 }
 ],
 "words": [
@@ -288,62 +288,62 @@
 "text": "In Baghdad they made it from old rags and rope.",
 "sub": "وصنعوه في بغداد من خِرَق وحبال قديمة.",
 "at": 29.964,
-"secs": 3.271
+"secs": 2.978
 },
 {
 "kind": "line",
-"text": "And one old writer says the ruler gave an order.",
-"sub": "ويروي كاتب قديم أن الخليفة أمر",
-"at": 33.235,
-"secs": 3.202
+"text": "And one old writer says Harun, the ruler, gave an order.",
+"sub": "ويقول كاتب قديم إن الحاكم هارون الرشيد أمر:",
+"at": 32.942,
+"secs": 4.395
 },
 {
 "kind": "line",
 "text": "Write on paper only.",
 "sub": "ألّا يكتب الناس إلا في الورق.",
-"at": 36.437,
-"secs": 1.873
+"at": 37.337,
+"secs": 1.81
 },
 {
 "kind": "line",
-"text": "Was it cheaper? Lighter? He gives another reason.",
-"sub": "ألأنه أرخص؟ ألأنه أخفّ؟ يذكر سببًا آخر:",
-"at": 38.63,
-"secs": 3.899
+"text": "Was it cheaper? Lighter? The old writer gives another reason.",
+"sub": "هل كان أرخص؟ أخفّ؟ يذكر الكاتب القديم سببًا آخر:",
+"at": 39.467,
+"secs": 4.108
 },
 {
 "kind": "line",
 "text": "Try to rub out a word, and you spoil the page.",
 "sub": "متى مُحي منه فسد،",
-"at": 42.529,
-"secs": 2.888
+"at": 43.575,
+"secs": 2.575
 },
 {
 "kind": "line",
 "text": "Try to scrape it, and the scraping shows.",
 "sub": "وإن كُشط ظهر كشطه.",
-"at": 45.417,
-"secs": 3.014
+"at": 46.15,
+"secs": 2.814
 },
 {
 "kind": "line",
 "text": "So the road went on, to Cairo, to Fez, to Spain.",
 "sub": "ثم مضى الطريق إلى القاهرة، ففاس، فالأندلس.",
-"at": 48.751,
+"at": 49.284,
 "secs": 4.213
 },
 {
 "kind": "line",
 "text": "A big pack of it still has its Arabic name: a ream.",
 "sub": "وما زالت الحزمة منه تحمل اسمها العربي: رِزمة.",
-"at": 52.964,
+"at": 53.497,
 "secs": 3.558
 },
 {
 "kind": "line",
 "text": "Trust the page that cannot hide its scars.",
 "sub": "ثِق بالورقة التي لا تستطيع أن تخفي ندوبها.",
-"at": 56.522,
+"at": 57.055,
 "secs": 3.463
 }
 ]

@@ -1,7 +1,7 @@
 {
 "film": "lantern-spring",
 "fps": 24,
-"frames": 1886,
+"frames": 1919,
 "fade": 10,
 "shots": [
 {
@@ -13,94 +13,94 @@
 "pos": 130,
 "ink": "ink",
 "first": 0,
-"frames": 69
+"frames": 64
 },
 {
-"line": "Only a mama, and her baby, Ishmael.",
+"line": "Only a",
 "set": "felt:751",
 "scene": "felt",
 "shot": 751,
-"at": 2.68,
+"at": 2.44,
 "pos": 130,
 "ink": "ink",
-"first": 59,
-"frames": 98
+"first": 54,
+"frames": 108
 },
 {
 "line": "And their water was all gone. Waaah!",
 "set": "felt:752",
 "scene": "felt",
 "shot": 752,
-"at": 6.34,
+"at": 6.5600000000000005,
 "pos": 130,
 "ink": "ink",
-"first": 147,
-"frames": 80
+"first": 152,
+"frames": 78
 },
 {
-"line": "But she had said: God will not forget us.",
+"line": "But Hagar",
 "set": "felt:753",
 "scene": "felt",
 "shot": 753,
-"at": 9.24,
+"at": 9.38,
 "pos": 130,
 "ink": "ink",
-"first": 217,
-"frames": 103
+"first": 220,
+"frames": 98
 },
 {
-"line": "She climbed a hill to look.",
+"line": "Hagar climbed",
 "set": "felt:754",
 "scene": "felt",
 "shot": 754,
-"at": 13.11,
+"at": 13.030000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 310,
-"frames": 55
+"first": 308,
+"frames": 56
 },
 {
 "line": "Is anybody there? Nobody.",
 "set": "felt:755",
 "scene": "felt",
 "shot": 755,
-"at": 14.989999999999998,
+"at": 14.97,
 "pos": 130,
 "ink": "ink",
-"first": 355,
-"frames": 82
+"first": 354,
+"frames": 76
 },
 {
-"line": "She ran down, and across, and up the other hill.",
+"line": "Hagar ran",
 "set": "felt:756",
 "scene": "felt",
 "shot": 756,
-"at": 18.0,
+"at": 17.69,
 "pos": 130,
 "ink": "ink",
-"first": 427,
-"frames": 96
+"first": 420,
+"frames": 100
 },
 {
 "line": "Is anybody there? Nobody.",
 "set": "felt:757",
 "scene": "felt",
 "shot": 757,
-"at": 21.6,
+"at": 21.450000000000003,
 "pos": 130,
 "ink": "ink",
-"first": 513,
-"frames": 77
+"first": 510,
+"frames": 72
 },
 {
 "line": "That was one. And back again!",
 "set": "felt:758",
 "scene": "felt",
 "shot": 758,
-"at": 24.360000000000003,
+"at": 24.03,
 "pos": 130,
 "ink": "ink",
-"first": 580,
+"first": 572,
 "frames": 62
 },
 {
@@ -108,10 +108,10 @@
 "set": "felt:759",
 "scene": "felt",
 "shot": 759,
-"at": 26.540000000000003,
+"at": 26.21,
 "pos": 130,
 "ink": "ink",
-"first": 632,
+"first": 624,
 "frames": 93
 },
 {
@@ -119,43 +119,43 @@
 "set": "felt:760",
 "scene": "felt",
 "shot": 760,
-"at": 29.980000000000004,
+"at": 29.650000000000002,
 "pos": 130,
 "ink": "ink",
-"first": 715,
+"first": 707,
 "frames": 76
 },
 {
-"line": "Then she said: shhh! To herself!",
+"line": "Then Hagar",
 "set": "felt:761",
 "scene": "felt",
 "shot": 761,
-"at": 32.75000000000001,
+"at": 32.42,
 "pos": 130,
 "ink": "ink",
-"first": 781,
-"frames": 80
+"first": 773,
+"frames": 83
 },
 {
-"line": "She had heard something.",
+"line": "Hagar had",
 "set": "felt:762",
 "scene": "felt",
 "shot": 762,
-"at": 35.650000000000006,
+"at": 35.46,
 "pos": 130,
 "ink": "ink",
-"first": 851,
-"frames": 65
+"first": 846,
+"frames": 62
 },
 {
 "line": "God had sent an angel.",
 "set": "felt:763",
 "scene": "felt",
 "shot": 763,
-"at": 37.95,
+"at": 37.620000000000005,
 "pos": 130,
 "ink": "ink",
-"first": 906,
+"first": 898,
 "frames": 40
 },
 {
@@ -163,10 +163,10 @@
 "set": "felt:764",
 "scene": "felt",
 "shot": 764,
-"at": 39.190000000000005,
+"at": 38.86000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 936,
+"first": 928,
 "frames": 67
 },
 {
@@ -174,43 +174,43 @@
 "set": "felt:765",
 "scene": "felt",
 "shot": 765,
-"at": 41.59,
+"at": 41.260000000000005,
 "pos": 130,
 "ink": "ink",
-"first": 993,
+"first": 985,
 "frames": 76
 },
 {
-"line": "Quick, quick! She made a wall around it.",
+"line": "Quick, quick!",
 "set": "felt:766",
 "scene": "felt",
 "shot": 766,
-"at": 44.35,
+"at": 44.02,
 "pos": 130,
 "ink": "ink",
-"first": 1059,
-"frames": 77
+"first": 1051,
+"frames": 88
 },
 {
-"line": "She drank, and she fed her baby.",
+"line": "She drank,",
 "set": "felt:767",
 "scene": "felt",
 "shot": 767,
-"at": 47.13,
+"at": 47.24,
 "pos": 130,
 "ink": "ink",
-"first": 1126,
-"frames": 79
+"first": 1129,
+"frames": 86
 },
 {
 "line": "A bird came, and flew round and round.",
 "set": "felt:768",
 "scene": "felt",
 "shot": 768,
-"at": 50.010000000000005,
+"at": 50.410000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 1195,
+"first": 1205,
 "frames": 88
 },
 {
@@ -218,65 +218,65 @@
 "set": "felt:769",
 "scene": "felt",
 "shot": 769,
-"at": 53.25000000000001,
+"at": 53.650000000000006,
 "pos": 130,
 "ink": "ink",
-"first": 1273,
-"frames": 69
+"first": 1283,
+"frames": 68
 },
 {
 "line": "That bird has found water! they said.",
 "set": "felt:770",
 "scene": "felt",
 "shot": 770,
-"at": 55.690000000000005,
+"at": 56.09,
 "pos": 130,
 "ink": "ink",
-"first": 1332,
+"first": 1341,
 "frames": 81
 },
 {
-"line": "They asked her: may we live here, with you?",
+"line": "The travellers",
 "set": "felt:771",
 "scene": "felt",
 "shot": 771,
-"at": 58.650000000000006,
+"at": 59.050000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 1403,
-"frames": 80
+"first": 1412,
+"frames": 104
 },
 {
-"line": "Yes, she said.",
+"line": "Yes, said",
 "set": "felt:772",
 "scene": "felt",
 "shot": 772,
-"at": 61.59,
+"at": 62.970000000000006,
 "pos": 130,
 "ink": "cream",
-"first": 1473,
-"frames": 115
+"first": 1506,
+"frames": 114
 },
 {
 "line": "That water is still there today.",
 "set": "felt:773",
 "scene": "felt",
 "shot": 773,
-"at": 65.94,
+"at": 67.31,
 "pos": 130,
 "ink": "cream",
-"first": 1578,
-"frames": 58
+"first": 1610,
+"frames": 59
 },
 {
 "line": "So when you drink tonight, listen. Glug.",
 "set": "felt:774",
 "scene": "felt",
 "shot": 774,
-"at": 67.96,
+"at": 69.33,
 "pos": 130,
 "ink": "ink",
-"first": 1626,
+"first": 1659,
 "frames": 80
 },
 {
@@ -284,10 +284,10 @@
 "set": "felt:775",
 "scene": "felt",
 "shot": 775,
-"at": 70.86,
+"at": 72.23,
 "pos": 130,
 "ink": "ink",
-"first": 1696,
+"first": 1729,
 "frames": 68
 },
 {
@@ -295,10 +295,10 @@
 "set": "felt:776",
 "scene": "felt",
 "shot": 776,
-"at": 73.3,
+"at": 74.67,
 "pos": 130,
 "ink": "ink",
-"first": 1754,
+"first": 1787,
 "frames": 70
 },
 {
@@ -306,10 +306,10 @@
 "set": "felt:777",
 "scene": "felt",
 "shot": 777,
-"at": 75.8,
+"at": 77.17,
 "pos": 130,
 "ink": "ink",
-"first": 1814,
+"first": 1847,
 "frames": 72
 }
 ],
@@ -319,195 +319,195 @@
 "text": "Nobody lived in this valley. Nobody.",
 "sub": "لم يكن في هذا الوادي أحد. لا أحد.",
 "at": 0.0,
-"secs": 2.68
+"secs": 2.44
 },
 {
 "kind": "line",
-"text": "Only a mama, and her baby, Ishmael.",
-"sub": "إلا أمّ ورضيعها إسماعيل عليه السلام.",
-"at": 2.68,
-"secs": 3.34
+"text": "Only a mama named Hagar, and her baby, Ishmael.",
+"sub": "إلا أمّ اسمها هاجر، وابنها الرضيع إسماعيل.",
+"at": 2.44,
+"secs": 3.8
 },
 {
 "kind": "line",
 "text": "And their water was all gone. Waaah!",
 "sub": "وقد نفد ماؤهما. واااع!",
-"at": 6.34,
-"secs": 2.9
+"at": 6.56,
+"secs": 2.82
 },
 {
 "kind": "line",
-"text": "But she had said: God will not forget us.",
-"sub": "لكنها كانت قد قالت: لن يُضيّعنا الله.",
-"at": 9.24,
-"secs": 3.55
+"text": "But Hagar had said: God will not forget us.",
+"sub": "لكنّ هاجر كانت قد قالت: إذًا لا يضيّعنا الله.",
+"at": 9.38,
+"secs": 3.33
 },
 {
 "kind": "line",
-"text": "She climbed a hill to look.",
-"sub": "صعدت جبلًا صغيرًا لتنظر.",
-"at": 13.11,
-"secs": 1.88
-},
-{
-"kind": "line",
-"text": "Is anybody there? Nobody.",
-"sub": "هل من أحد؟ لا أحد.",
-"at": 14.99,
-"secs": 2.69
-},
-{
-"kind": "line",
-"text": "She ran down, and across, and up the other hill.",
-"sub": "ثم نزلت، وركضت، وصعدت الجبل الآخر.",
-"at": 18.0,
-"secs": 3.6
+"text": "Hagar climbed a hill to look.",
+"sub": "صعدت هاجر تلًّا لتنظر.",
+"at": 13.03,
+"secs": 1.94
 },
 {
 "kind": "line",
 "text": "Is anybody there? Nobody.",
 "sub": "هل من أحد؟ لا أحد.",
-"at": 21.6,
-"secs": 2.44
+"at": 14.97,
+"secs": 2.4
+},
+{
+"kind": "line",
+"text": "Hagar ran down, and across, and up the other hill.",
+"sub": "نزلت هاجر وركضت وصعدت التلّ الآخر.",
+"at": 17.69,
+"secs": 3.76
+},
+{
+"kind": "line",
+"text": "Is anybody there? Nobody.",
+"sub": "هل من أحد؟ لا أحد.",
+"at": 21.45,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "That was one. And back again!",
 "sub": "هذه مرّة. ثم عادت!",
-"at": 24.36,
+"at": 24.03,
 "secs": 2.18
 },
 {
 "kind": "line",
 "text": "Two! Three! Four! Five! Six!",
 "sub": "اثنتان! ثلاث! أربع! خمس! ستّ!",
-"at": 26.54,
+"at": 26.21,
 "secs": 3.44
 },
 {
 "kind": "line",
 "text": "Are your legs tired? Seven!",
 "sub": "هل تعبت قدماك؟ سبع!",
-"at": 29.98,
+"at": 29.65,
 "secs": 2.45
 },
 {
 "kind": "line",
-"text": "Then she said: shhh! To herself!",
-"sub": "ثم قالت: صَهٍ! تقولها لنفسها!",
-"at": 32.75,
-"secs": 2.9
+"text": "Then Hagar said: shhh! To herself!",
+"sub": "ثم قالت هاجر لنفسها: صه!",
+"at": 32.42,
+"secs": 3.04
 },
 {
 "kind": "line",
-"text": "She had heard something.",
-"sub": "لقد سمعت صوتًا.",
-"at": 35.65,
-"secs": 1.98
+"text": "Hagar had heard something.",
+"sub": "لقد سمعت هاجر شيئًا.",
+"at": 35.46,
+"secs": 1.84
 },
 {
 "kind": "line",
 "text": "God had sent an angel.",
 "sub": "لقد أرسل الله ملَكًا.",
-"at": 37.95,
+"at": 37.62,
 "secs": 1.24
 },
 {
 "kind": "line",
 "text": "And out of the dry ground came water!",
 "sub": "فإذا بالماء يخرج من الأرض اليابسة!",
-"at": 39.19,
+"at": 38.86,
 "secs": 2.4
 },
 {
 "kind": "line",
 "text": "Blub, blub, blub!",
 "sub": "بُق، بُق، بُق!",
-"at": 41.59,
+"at": 41.26,
 "secs": 2.44
 },
 {
 "kind": "line",
-"text": "Quick, quick! She made a wall around it.",
-"sub": "بسرعة، بسرعة! جعلت حوله حوضًا.",
-"at": 44.35,
-"secs": 2.78
+"text": "Quick, quick! Hagar made a wall around the water.",
+"sub": "أسرعت هاجر وجعلت حول الماء حوضًا،",
+"at": 44.02,
+"secs": 3.22
 },
 {
 "kind": "line",
-"text": "She drank, and she fed her baby.",
-"sub": "ثم شربت، وأرضعت ولدها.",
-"at": 47.13,
-"secs": 2.56
+"text": "She drank, and she fed baby Ishmael.",
+"sub": "وشربت، وأرضعت إسماعيل.",
+"at": 47.24,
+"secs": 2.85
 },
 {
 "kind": "line",
 "text": "A bird came, and flew round and round.",
 "sub": "وجاء طائر يحوم ويحوم.",
-"at": 50.01,
+"at": 50.41,
 "secs": 3.24
 },
 {
 "kind": "line",
 "text": "Far away, some travellers saw it.",
 "sub": "فرآه مسافرون من بعيد.",
-"at": 53.25,
+"at": 53.65,
 "secs": 2.44
 },
 {
 "kind": "line",
 "text": "That bird has found water! they said.",
 "sub": "قالوا: إن هذا الطائر ليدور على ماء!",
-"at": 55.69,
+"at": 56.09,
 "secs": 2.64
 },
 {
 "kind": "line",
-"text": "They asked her: may we live here, with you?",
-"sub": "سألوها: أتأذنين لنا أن ننزل عندك؟",
-"at": 58.65,
-"secs": 2.94
+"text": "The travellers asked Hagar: may we live here, with you?",
+"sub": "سأل المسافرون هاجر: أتأذنين لنا أن ننزل عندك؟",
+"at": 59.05,
+"secs": 3.92
 },
 {
 "kind": "line",
-"text": "Yes, she said.",
-"sub": "قالت: نعم.",
-"at": 61.59,
-"secs": 1.74
+"text": "Yes, said Hagar.",
+"sub": "قالت هاجر: نعم.",
+"at": 62.97,
+"secs": 1.76
 },
 {
 "kind": "line",
 "text": "And nobody was alone any more.",
 "sub": "فلم يعد في الوادي أحد وحيدًا.",
-"at": 63.33,
-"secs": 2.29
+"at": 64.73,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "That water is still there today.",
 "sub": "وما زال الناس يشربون من زمزم إلى اليوم.",
-"at": 65.94,
+"at": 67.31,
 "secs": 2.02
 },
 {
 "kind": "line",
 "text": "So when you drink tonight, listen. Glug.",
 "sub": "فحين تشرب الليلة، استمع. بُق.",
-"at": 67.96,
+"at": 69.33,
 "secs": 2.9
 },
 {
 "kind": "line",
 "text": "And say: thank You, God, for water,",
 "sub": "وقل: شكرًا يا ربّ على الماء،",
-"at": 70.86,
+"at": 72.23,
 "secs": 2.44
 },
 {
 "kind": "line",
 "text": "and for mamas who keep running.",
 "sub": "وعلى الأمّهات اللواتي لا يتوقّفن عن الركض.",
-"at": 73.3,
+"at": 74.67,
 "secs": 2.5
 }
 ]

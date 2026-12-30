@@ -1,7 +1,8 @@
 """What every set of a long film needs: its pictures with their lengths (from <film>.shots.json), and a way to bring another set in under a name of its own."""
 import importlib.util, json, math, os, sys
 H = os.path.dirname(os.path.abspath(__file__)); N3 = os.path.dirname(H); sys.path[:0] = [p for p in (os.path.join(N3, 'alive'), N3) if p not in sys.path]
-def shots(film, scene, kind='shots'): return [dict(name=k, dur=round(v * 24) / 24) for k, v in json.load(open(f'{H}/{film}.{kind}.json'))[scene].items()]  # kind 'drawn': the lengths a scene was begun with, for the rest of its pieces
+def shots(film, scene, kind='shots'):
+    p = f'{H}/{film}.views.json'; W = json.load(open(p)) if os.path.exists(p) else {}; return [dict(name=k, dur=round(v * 24) / 24, **({'view': W[f'{scene}:{k}']} if f'{scene}:{k}' in W else {})) for k, v in json.load(open(f'{H}/{film}.{kind}.json'))[scene].items()]  # kind 'drawn': the lengths a scene was begun with, for the rest of its pieces
 def load(name, path):
     if name in sys.modules: return sys.modules[name]
     s = importlib.util.spec_from_file_location(name, os.path.join(N3, path)); m = importlib.util.module_from_spec(s); sys.modules[name] = m; s.loader.exec_module(m); return m
@@ -12,8 +13,15 @@ class Alias:
 def alias(ctx, names): return {**ctx, 'timeline': Alias(ctx['timeline'], names)}
 def soft(u): u = min(1., max(0., u)); return u * u * (3 - 2 * u)
 def mix(a, b, k): return tuple(p + (q - p) * k for p, q in zip(a, b))
+VIEWS = {}  # (film, scene) -> its second cameras: films/<film>.views.json {"scene:picture~b": {"a": [..], "b": [..], "to": [..], "to2": [..], "lens": 50, "fs": 2.8, "sharp": metres}}; the places are measured from the point the first camera looks at in the end
+def view(a, b, to, to2):
+    T = getattr(sys.modules.get('__main__'), 'timeline', None); s, t = getattr(T, 'now', None) or ({}, 0.); v = s.get('view')
+    if not v: return None
+    o = to2 or to; P = lambda p: tuple(x + y for x, y in zip(o, p)); z = P(v.get('to', (0, 0, 0))); return soft(t / s['dur']) if v.get('soft') else min(1., t / s['dur']), P(v['a']), P(v.get('b', v['a'])), z, P(v['to2']) if 'to2' in v else None, v.get('lens', 50), v.get('fs', 2.8), v.get('sharp'), None
 def aim(K, cam, u, a, b, to, to2=None, lens=35, fs=0, sharp=None, sharp2=None):
     """camera from a to b while it looks from to to to2; sharp: distance or a point"""
+    v = view(a, b, to, to2)
+    if v: u, a, b, to, to2, lens, fs, sharp, sharp2 = v
     loc = mix(a, b, u); at = mix(to, to2 or to, u); K.look(cam, loc, at); c = cam.data; c.lens = lens; s = sharp if sharp is not None else math.dist(loc, at); s = math.dist(loc, s) if isinstance(s, tuple) else s
     if sharp2 is not None: s2 = math.dist(loc, sharp2) if isinstance(sharp2, tuple) else sharp2; s = s + (s2 - s) * soft((u - .3) / .4)
     c.dof.use_dof = bool(fs)

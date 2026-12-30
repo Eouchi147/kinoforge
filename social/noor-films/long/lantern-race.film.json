@@ -1,7 +1,7 @@
 {
 "film": "lantern-race",
 "fps": 24,
-"frames": 1680,
+"frames": 1818,
 "fade": 10,
 "shots": [
 {
@@ -13,61 +13,61 @@
 "pos": 130,
 "ink": "ink",
 "first": 0,
-"frames": 62
+"frames": 74
 },
 {
-"line": "It was a long, long journey.",
+"line": "The Prophet",
 "set": "felt:571",
 "scene": "felt",
 "shot": 571,
-"at": 2.36,
+"at": 2.86,
 "pos": 130,
 "ink": "ink",
-"first": 52,
-"frames": 141
+"first": 64,
+"frames": 175
 },
 {
 "line": "Then the Prophet, peace be upon him, said to everyone:",
 "set": "felt:572",
 "scene": "felt",
 "shot": 572,
-"at": 7.83,
+"at": 9.76,
 "pos": 130,
 "ink": "ink",
-"first": 183,
+"first": 229,
 "frames": 231
 },
 {
-"line": "And when they were far away,",
+"line": "And when",
 "set": "felt:573",
 "scene": "felt",
 "shot": 573,
-"at": 17.040000000000003,
+"at": 18.970000000000002,
 "pos": 130,
 "ink": "ink",
-"first": 404,
-"frames": 53
+"first": 450,
+"frames": 55
 },
 {
-"line": "he said to his wife: come, let us race!",
+"line": "the Prophet",
 "set": "felt:574",
 "scene": "felt",
 "shot": 574,
-"at": 18.820000000000004,
+"at": 20.830000000000002,
 "pos": 130,
 "ink": "ink",
-"first": 447,
-"frames": 105
+"first": 495,
+"frames": 122
 },
 {
 "line": "A race? Now? On foot?",
 "set": "felt:575",
 "scene": "felt",
 "shot": 575,
-"at": 22.790000000000003,
+"at": 25.51,
 "pos": 130,
 "ink": "ink",
-"first": 542,
+"first": 607,
 "frames": 84
 },
 {
@@ -75,32 +75,32 @@
 "set": "felt:576",
 "scene": "felt",
 "shot": 576,
-"at": 25.870000000000005,
+"at": 28.590000000000003,
 "pos": 130,
 "ink": "ink",
-"first": 616,
-"frames": 90
+"first": 681,
+"frames": 114
 },
 {
-"line": "And who won? She did!",
+"line": "And who",
 "set": "felt:577",
 "scene": "felt",
 "shot": 577,
-"at": 29.210000000000008,
+"at": 32.910000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 696,
-"frames": 86
+"first": 785,
+"frames": 82
 },
 {
-"line": "And he said nothing about it.",
+"line": "And the",
 "set": "felt:578",
 "scene": "felt",
 "shot": 578,
-"at": 32.36000000000001,
+"at": 35.910000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 772,
+"first": 857,
 "frames": 55
 },
 {
@@ -108,76 +108,87 @@
 "set": "felt:579",
 "scene": "felt",
 "shot": 579,
-"at": 34.260000000000005,
+"at": 37.81,
 "pos": 130,
 "ink": "ink",
-"first": 817,
-"frames": 118
+"first": 902,
+"frames": 120
 },
 {
 "line": "Then, another journey. Plod. Plod. Plod.",
 "set": "felt:580",
 "scene": "felt",
 "shot": 580,
-"at": 38.75000000000001,
+"at": 42.39,
 "pos": 130,
 "ink": "ink",
-"first": 925,
-"frames": 108
+"first": 1012,
+"frames": 125
 },
 {
-"line": "And he said to everyone: go on ahead!",
+"line": "And the",
 "set": "felt:581",
 "scene": "felt",
 "shot": 581,
-"at": 42.85000000000001,
+"at": 47.15,
 "pos": 130,
 "ink": "ink",
-"first": 1023,
-"frames": 149
+"first": 1127,
+"frames": 78
+},
+{
+"line": "Oh! Now",
+"set": "felt:587",
+"scene": "felt",
+"shot": 587,
+"at": 50.01,
+"pos": 130,
+"ink": "ink",
+"first": 1195,
+"frames": 96
 },
 {
 "line": "One, two, three!",
 "set": "felt:582",
 "scene": "felt",
 "shot": 582,
-"at": 48.63000000000001,
+"at": 53.589999999999996,
 "pos": 130,
 "ink": "ink",
-"first": 1162,
+"first": 1281,
 "frames": 110
 },
 {
-"line": "And this time, he won.",
+"line": "And this",
 "set": "felt:583",
 "scene": "felt",
 "shot": 583,
-"at": 52.790000000000006,
+"at": 57.75,
 "pos": 130,
 "ink": "ink",
-"first": 1262,
-"frames": 85
+"first": 1381,
+"frames": 76
 },
 {
-"line": "He laughed, and he said:",
+"line": "The Prophet",
 "set": "felt:584",
 "scene": "felt",
 "shot": 584,
-"at": 55.900000000000006,
+"at": 60.49,
 "pos": 130,
 "ink": "ink",
-"first": 1337,
-"frames": 122
+"first": 1447,
+"frames": 150
 },
 {
 "line": "Which grown up will you race to bed tonight?",
 "set": "felt:585",
 "scene": "felt",
 "shot": 585,
-"at": 60.580000000000005,
+"at": 66.32,
 "pos": 130,
 "ink": "ink",
-"first": 1449,
+"first": 1587,
 "frames": 70
 },
 {
@@ -185,10 +196,10 @@
 "set": "felt:586",
 "scene": "felt",
 "shot": 586,
-"at": 63.080000000000005,
+"at": 68.82,
 "pos": 130,
 "ink": "ink",
-"first": 1509,
+"first": 1647,
 "frames": 171
 }
 ],
@@ -198,181 +209,181 @@
 "text": "Plod. Plod. Plod.",
 "sub": "خطوة. خطوة. خطوة.",
 "at": 0.0,
-"secs": 2.36
+"secs": 2.86
 },
 {
 "kind": "line",
-"text": "It was a long, long journey.",
-"sub": "كان السفر طويلًا، طويلًا.",
-"at": 2.36,
-"secs": 2.46
+"text": "The Prophet and his friends were on a long, long journey.",
+"sub": "كان النبي ﷺ وأصحابه في سفر طويل طويل،",
+"at": 2.86,
+"secs": 3.82
 },
 {
 "kind": "line",
 "text": "And the camels had no idea what was coming.",
 "sub": "ولم تكن الجمال تدري ما ينتظرها.",
-"at": 4.82,
-"secs": 2.69
+"at": 6.68,
+"secs": 2.76
 },
 {
 "kind": "line",
 "text": "Then the Prophet, peace be upon him, said to everyone:",
 "sub": "ثم قال النبي ﷺ للناس:",
-"at": 7.83,
+"at": 9.76,
 "secs": 3.56
 },
 {
 "kind": "line",
 "text": "go on ahead!",
 "sub": "تقدّموا!",
-"at": 11.39,
+"at": 13.32,
 "secs": 1.22
 },
 {
 "kind": "line",
 "text": "So the camels went on. Plod. Plod. Plod.",
 "sub": "فتقدّمت الجمال. خطوة. خطوة. خطوة.",
-"at": 12.61,
+"at": 14.54,
 "secs": 4.11
 },
 {
 "kind": "line",
-"text": "And when they were far away,",
-"sub": "ولما ابتعدوا،",
-"at": 17.04,
-"secs": 1.78
+"text": "And when the others were far away,",
+"sub": "فلمّا ابتعد الآخرون",
+"at": 18.97,
+"secs": 1.86
 },
 {
 "kind": "line",
-"text": "he said to his wife: come, let us race!",
-"sub": "قال لزوجه: تعالي حتى أسابقك!",
-"at": 18.82,
-"secs": 3.65
+"text": "the Prophet said to his wife Aishah: come, let us race!",
+"sub": "قال النبي ﷺ لزوجته عائشة: تعالي أسابقك!",
+"at": 20.83,
+"secs": 4.36
 },
 {
 "kind": "line",
 "text": "A race? Now? On foot?",
 "sub": "سباق؟ الآن؟ على الأقدام؟",
-"at": 22.79,
+"at": 25.51,
 "secs": 2.76
 },
 {
 "kind": "line",
 "text": "One, two, three!",
 "sub": "واحد، اثنان، ثلاثة!",
-"at": 25.87,
-"secs": 1.76
+"at": 28.59,
+"secs": 2.16
 },
 {
 "kind": "line",
 "text": "Pat, pat, pat, pat, pat!",
 "sub": "طَب، طَب، طَب، طَب، طَب!",
-"at": 27.63,
-"secs": 1.58
+"at": 30.75,
+"secs": 2.16
 },
 {
 "kind": "line",
-"text": "And who won? She did!",
-"sub": "ومن فاز؟ هي فازت!",
-"at": 29.21,
-"secs": 2.83
+"text": "And who won? Aishah did!",
+"sub": "ومن فاز؟ عائشة!",
+"at": 32.91,
+"secs": 2.68
 },
 {
 "kind": "line",
-"text": "And he said nothing about it.",
-"sub": "ولم يقل عن ذلك شيئًا.",
-"at": 32.36,
+"text": "And the Prophet said nothing about it.",
+"sub": "ولم يقل النبي ﷺ شيئًا.",
+"at": 35.91,
 "secs": 1.9
 },
 {
 "kind": "line",
 "text": "A long time went by.",
 "sub": "ومرّ زمن طويل.",
-"at": 34.26,
-"secs": 1.82
+"at": 37.81,
+"secs": 2.14
 },
 {
 "kind": "line",
-"text": "She forgot all about that race.",
-"sub": "ونسيت هي ذلك السباق.",
-"at": 36.08,
-"secs": 2.35
+"text": "Aishah forgot all about that race.",
+"sub": "ونسيت عائشة ذلك السباق.",
+"at": 39.95,
+"secs": 2.12
 },
 {
 "kind": "line",
 "text": "Then, another journey. Plod. Plod. Plod.",
 "sub": "ثم سفر آخر. خطوة. خطوة. خطوة.",
-"at": 38.75,
-"secs": 4.1
+"at": 42.39,
+"secs": 4.76
 },
 {
 "kind": "line",
-"text": "And he said to everyone: go on ahead!",
-"sub": "فقال للناس: تقدّموا!",
-"at": 42.85,
-"secs": 2.46
+"text": "And the Prophet said to everyone: go on ahead!",
+"sub": "وقال النبي ﷺ للجميع: تقدّموا!",
+"at": 47.15,
+"secs": 2.86
 },
 {
 "kind": "line",
 "text": "Oh! Now the camels knew what was coming.",
 "sub": "أوه! الآن عرفت الجمال ما سيحدث.",
-"at": 45.31,
-"secs": 3.0
+"at": 50.01,
+"secs": 3.26
 },
 {
 "kind": "line",
 "text": "One, two, three!",
 "sub": "واحد، اثنان، ثلاثة!",
-"at": 48.63,
-"secs": 1.76
+"at": 53.59,
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "Pat, pat, pat, pat, pat!",
 "sub": "طَب، طَب، طَب، طَب، طَب!",
-"at": 50.39,
-"secs": 2.4
+"at": 55.91,
+"secs": 1.84
 },
 {
 "kind": "line",
-"text": "And this time, he won.",
-"sub": "وفي هذه المرة، فاز هو.",
-"at": 52.79,
-"secs": 2.79
+"text": "And this time, the Prophet won.",
+"sub": "وفي هذه المرّة سبقها النبي ﷺ.",
+"at": 57.75,
+"secs": 2.42
 },
 {
 "kind": "line",
-"text": "He laughed, and he said:",
-"sub": "فجعل يضحك ويقول:",
-"at": 55.9,
-"secs": 1.9
+"text": "The Prophet laughed, and he said to Aishah:",
+"sub": "ضحك النبي ﷺ وقال لعائشة:",
+"at": 60.49,
+"secs": 2.5
 },
 {
 "kind": "line",
-"text": "this one is for that one!",
+"text": "this race is for that race!",
 "sub": "هذه بتلك!",
-"at": 57.8,
-"secs": 2.46
+"at": 62.99,
+"secs": 3.01
 },
 {
 "kind": "line",
 "text": "Which grown up will you race to bed tonight?",
 "sub": "مَن مِن الكبار ستسابق إلى السرير الليلة؟",
-"at": 60.58,
+"at": 66.32,
 "secs": 2.5
 },
 {
 "kind": "line",
 "text": "And if you lose, do not worry.",
 "sub": "وإن خسرت، فلا تحزن.",
-"at": 63.08,
+"at": 68.82,
 "secs": 2.22
 },
 {
 "kind": "line",
 "text": "Remember it for next time.",
 "sub": "تذكّرها للمرة القادمة.",
-"at": 65.3,
+"at": 71.04,
 "secs": 1.9
 }
 ]

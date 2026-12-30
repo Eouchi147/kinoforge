@@ -1,7 +1,7 @@
 {
 "film": "made-pox",
 "fps": 24,
-"frames": 1722,
+"frames": 1799,
 "fade": 10,
 "shots": [
 {
@@ -42,46 +42,46 @@
 "at": 8.791,
 "pos": 1290,
 "first": 206,
-"frames": 148
+"frames": 158
 },
 {
-"line": "He copied what others",
+"line": "Al-Razi copied",
 "set": "made:574",
 "scene": "made",
 "shot": 574,
-"at": 14.553,
+"at": 14.95,
 "pos": 1290,
-"first": 344,
-"frames": 52
+"first": 354,
+"frames": 64
 },
 {
 "line": "Greeks, Indians, Christians, Jews,",
 "set": "made:575",
 "scene": "made",
 "shot": 575,
-"at": 16.29,
+"at": 17.211,
 "pos": 1290,
-"first": 386,
-"frames": 115
+"first": 408,
+"frames": 112
 },
 {
-"line": "Then he wrote one",
+"line": "Then al-Razi",
 "set": "made:576",
 "scene": "made",
 "shot": 576,
-"at": 20.686,
+"at": 21.439,
 "pos": 1290,
-"first": 491,
-"frames": 130
+"first": 510,
+"frames": 145
 },
 {
 "line": "And after it, what",
 "set": "made:577",
 "scene": "made",
 "shot": 577,
-"at": 25.652,
+"at": 27.064999999999998,
 "pos": 1290,
-"first": 611,
+"first": 645,
 "frames": 101
 },
 {
@@ -89,119 +89,119 @@
 "set": "made:578",
 "scene": "made",
 "shot": 578,
-"at": 29.451,
+"at": 30.863999999999997,
 "pos": 1290,
-"first": 702,
-"frames": 72
+"first": 736,
+"frames": 69
 },
 {
 "line": "With measles, it does",
 "set": "made:579",
 "scene": "made",
 "shot": 579,
-"at": 32.031,
+"at": 33.339,
 "pos": 1290,
-"first": 764,
-"frames": 58
+"first": 795,
+"frames": 51
 },
 {
 "line": "And when you are",
 "set": "made:580",
 "scene": "made",
 "shot": 580,
-"at": 34.041,
+"at": 35.056,
 "pos": 1290,
-"first": 812,
-"frames": 65
+"first": 836,
+"frames": 78
 },
 {
 "line": "do not judge. Wait",
 "set": "made:581",
 "scene": "made",
 "shot": 581,
-"at": 36.342999999999996,
+"at": 37.861,
 "pos": 1290,
-"first": 867,
-"frames": 97
+"first": 904,
+"frames": 95
 },
 {
-"line": "One of his patients",
+"line": "One of",
 "set": "made:582",
 "scene": "made",
 "shot": 582,
-"at": 39.937999999999995,
+"at": 41.434999999999995,
 "pos": 1290,
-"first": 954,
-"frames": 63
+"first": 989,
+"frames": 90
 },
 {
-"line": "He wrote what her",
+"line": "Al-Razi wrote",
 "set": "made:583",
 "scene": "made",
 "shot": 583,
-"at": 42.16199999999999,
+"at": 44.748,
 "pos": 1290,
-"first": 1007,
-"frames": 51
+"first": 1069,
+"frames": 53
 },
 {
 "line": "He wrote that it",
 "set": "made:584",
 "scene": "made",
 "shot": 584,
-"at": 43.87899999999999,
+"at": 46.527,
 "pos": 1290,
-"first": 1048,
+"first": 1112,
 "frames": 62
 },
 {
-"line": "Then he wrote: she",
+"line": "Then al-Razi",
 "set": "made:585",
 "scene": "made",
 "shot": 585,
-"at": 46.03499999999999,
+"at": 48.704,
 "pos": 1290,
-"first": 1100,
-"frames": 60
+"first": 1164,
+"frames": 64
 },
 {
 "line": "It is still there,",
 "set": "made:586",
 "scene": "made",
 "shot": 586,
-"at": 48.127999999999986,
+"at": 50.964,
 "pos": 1290,
-"first": 1150,
-"frames": 79
+"first": 1218,
+"frames": 81
 },
 {
-"line": "He also wrote a",
+"line": "Al-Razi also",
 "set": "made:587",
 "scene": "made",
 "shot": 587,
-"at": 51.01099999999999,
+"at": 53.9,
 "pos": 1290,
-"first": 1219,
-"frames": 83
+"first": 1289,
+"frames": 89
 },
 {
 "line": "It is the oldest",
 "set": "made:588",
 "scene": "made",
 "shot": 588,
-"at": 54.03099999999999,
+"at": 57.192,
 "pos": 1290,
-"first": 1292,
-"frames": 122
+"first": 1368,
+"frames": 123
 },
 {
 "line": "In 1980, the world",
 "set": "made:589",
 "scene": "made",
 "shot": 589,
-"at": 58.72399999999999,
+"at": 61.927,
 "pos": 1290,
-"first": 1404,
+"first": 1481,
 "frames": 115
 },
 {
@@ -209,9 +209,9 @@
 "set": "made:590",
 "scene": "made",
 "shot": 590,
-"at": 63.08299999999999,
+"at": 66.286,
 "pos": 1290,
-"first": 1509,
+"first": 1586,
 "frames": 86
 },
 {
@@ -219,9 +219,9 @@
 "set": "made:591",
 "scene": "made",
 "shot": 591,
-"at": 66.26499999999999,
+"at": 69.468,
 "pos": 1290,
-"first": 1585,
+"first": 1662,
 "frames": 137
 }
 ],
@@ -249,37 +249,37 @@
 },
 {
 "kind": "line",
-"text": "More than eleven hundred years ago, in Persia, one doctor kept enormous notebooks.",
-"sub": "قبل أكثر من ألف ومئة عام، في بلاد فارس، كان طبيب يملأ دفاتر ضخمة.",
+"text": "More than eleven hundred years ago, in Persia, a doctor named al-Razi kept enormous notebooks.",
+"sub": "قبل أكثر من ألف ومئة سنة، في بلاد فارس، كان طبيب اسمه الرازي يكتب دفاتر ضخمة.",
 "at": 8.791,
-"secs": 5.762
+"secs": 6.159
 },
 {
 "kind": "line",
-"text": "He copied what others had written:",
-"sub": "ينقل فيها ما كتبه غيره:",
-"at": 14.553,
-"secs": 1.737
+"text": "Al-Razi copied what others had written:",
+"sub": "نقل الرازي ما كتبه غيره:",
+"at": 14.95,
+"secs": 2.261
 },
 {
 "kind": "line",
 "text": "Greeks, Indians, Christians, Jews, Muslims.",
 "sub": "من يونان وهند ونصارى ويهود ومسلمين.",
-"at": 16.29,
-"secs": 4.396
+"at": 17.211,
+"secs": 4.228
 },
 {
 "kind": "line",
-"text": "Then he wrote one tiny word. Mine.",
-"sub": "ثم يكتب كلمة صغيرة: لي.",
-"at": 20.686,
-"secs": 3.536
+"text": "Then al-Razi wrote one tiny word. Mine.",
+"sub": "ثم كتب الرازي كلمة صغيرة: لي.",
+"at": 21.439,
+"secs": 4.196
 },
 {
 "kind": "line",
 "text": "Mine.",
 "sub": "لِي",
-"at": 24.222,
+"at": 25.635,
 "secs": 1.43,
 "say": 1
 },
@@ -287,105 +287,105 @@
 "kind": "line",
 "text": "And after it, what he had seen himself.",
 "sub": "وبعدها ما رآه هو بنفسه.",
-"at": 25.652,
+"at": 27.065,
 "secs": 3.479
 },
 {
 "kind": "line",
 "text": "With smallpox, the back hurts.",
 "sub": "لا شيء أخصّ بالجدري من وجع الظهر مع الحمّى.",
-"at": 29.451,
-"secs": 2.58
+"at": 30.864,
+"secs": 2.475
 },
 {
 "kind": "line",
 "text": "With measles, it does not.",
 "sub": "والحصبة لا يكون معها وجع الظهر.",
-"at": 32.031,
-"secs": 2.01
+"at": 33.339,
+"secs": 1.717
 },
 {
 "kind": "line",
-"text": "And when you are not sure, he wrote,",
-"sub": "وكتب: ومتى اشتبه عليك",
-"at": 34.041,
-"secs": 2.302
+"text": "And when you are not sure, wrote al-Razi,",
+"sub": "وإن لم تكن متأكّدًا، كتب الرازي،",
+"at": 35.056,
+"secs": 2.805
 },
 {
 "kind": "line",
 "text": "do not judge. Wait a day, or two.",
 "sub": "فلا تحكم إلا بعد يوم أو يومين.",
-"at": 36.343,
-"secs": 3.275
+"at": 37.861,
+"secs": 3.254
 },
 {
 "kind": "line",
-"text": "One of his patients was somebody's daughter.",
-"sub": "وكانت من مرضاه ابنة رجل يُدعى الفتح.",
-"at": 39.938,
-"secs": 2.224
+"text": "One of al-Razi's patients was somebody's daughter.",
+"sub": "كانت إحدى مرضى الرازي ابنة لأحدهم.",
+"at": 41.435,
+"secs": 3.313
 },
 {
 "kind": "line",
-"text": "He wrote what her spots looked like.",
-"sub": "فكتب كيف كانت بثورها،",
-"at": 42.162,
-"secs": 1.717
+"text": "Al-Razi wrote what her spots looked like.",
+"sub": "كتب الرازي كيف كانت بثورها.",
+"at": 44.748,
+"secs": 1.779
 },
 {
 "kind": "line",
 "text": "He wrote that it was hard for her to breathe.",
 "sub": "وكتب أن نَفَسها كان ضيّقًا.",
-"at": 43.879,
-"secs": 2.156
+"at": 46.527,
+"secs": 2.177
 },
 {
 "kind": "line",
-"text": "Then he wrote: she died.",
-"sub": "ثم كتب: فماتت.",
-"at": 46.035,
-"secs": 2.093
+"text": "Then al-Razi wrote: she died.",
+"sub": "ثم كتب الرازي: فماتت.",
+"at": 48.704,
+"secs": 2.26
 },
 {
 "kind": "line",
 "text": "It is still there, on the page.",
 "sub": "وما زالت الكلمة هناك، في الصفحة.",
-"at": 48.128,
-"secs": 2.563
+"at": 50.964,
+"secs": 2.616
 },
 {
 "kind": "line",
-"text": "He also wrote a small book on these two illnesses.",
-"sub": "وكتب أيضًا كتابًا صغيرًا عن هذين المرضين.",
-"at": 51.011,
-"secs": 3.02
+"text": "Al-Razi also wrote a small book on these two illnesses.",
+"sub": "وكتب الرازي أيضًا كتابًا صغيرًا عن هذين المرضين.",
+"at": 53.9,
+"secs": 3.292
 },
 {
 "kind": "line",
 "text": "It is the oldest one we have, and Europe printed it for centuries.",
 "sub": "وهو أقدم ما بقي لنا فيهما، وظلّت أوروبا تطبعه قرونًا.",
-"at": 54.031,
-"secs": 4.373
+"at": 57.192,
+"secs": 4.415
 },
 {
 "kind": "line",
 "text": "In 1980, the world announced it. Smallpox is gone.",
 "sub": "وفي عام 1980 أعلن العالم: انتهى الجدري.",
-"at": 58.724,
+"at": 61.927,
 "secs": 4.359
 },
 {
 "kind": "line",
 "text": "It is the only human illness we have ever finished.",
 "sub": "وهو المرض البشري الوحيد الذي قضينا عليه.",
-"at": 63.083,
+"at": 66.286,
 "secs": 3.182
 },
 {
 "kind": "line",
 "text": "Since then, it has not taken anybody's daughter.",
 "sub": "ومنذ ذلك اليوم لم يأخذ ابنة أحد.",
-"at": 66.265,
+"at": 69.468,
 "secs": 3.296
 }
 ]

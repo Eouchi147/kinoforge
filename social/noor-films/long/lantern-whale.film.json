@@ -1,7 +1,7 @@
 {
 "film": "lantern-whale",
 "fps": 24,
-"frames": 2097,
+"frames": 2131,
 "fade": 10,
 "shots": [
 {
@@ -38,7 +38,7 @@
 "frames": 88
 },
 {
-"line": "He had been angry with his people.",
+"line": "Jonah had",
 "set": "felt:783",
 "scene": "felt",
 "shot": 783,
@@ -46,50 +46,50 @@
 "pos": 130,
 "ink": "cream",
 "first": 177,
-"frames": 59
+"frames": 64
 },
 {
-"line": "So he walked away. He did not wait for God to say: go.",
+"line": "So Jonah",
 "set": "felt:784",
 "scene": "felt",
 "shot": 784,
-"at": 9.63,
+"at": 9.850000000000001,
 "pos": 130,
 "ink": "cream",
-"first": 226,
-"frames": 125
+"first": 231,
+"frames": 129
 },
 {
 "line": "The night was dark.",
 "set": "felt:785",
 "scene": "felt",
 "shot": 785,
-"at": 14.41,
+"at": 14.810000000000002,
 "pos": 130,
 "ink": "cream",
-"first": 341,
-"frames": 42
+"first": 350,
+"frames": 43
 },
 {
 "line": "The sea was darker.",
 "set": "felt:786",
 "scene": "felt",
 "shot": 786,
-"at": 15.77,
+"at": 16.17,
 "pos": 130,
 "ink": "cream",
-"first": 373,
-"frames": 44
+"first": 383,
+"frames": 43
 },
 {
 "line": "And inside the fish?",
 "set": "felt:787",
 "scene": "felt",
 "shot": 787,
-"at": 17.15,
+"at": 17.55,
 "pos": 130,
 "ink": "cream",
-"first": 407,
+"first": 416,
 "frames": 41
 },
 {
@@ -97,76 +97,76 @@
 "set": "felt:788",
 "scene": "felt",
 "shot": 788,
-"at": 18.45,
+"at": 18.85,
 "pos": 130,
 "ink": "cream",
-"first": 438,
-"frames": 80
+"first": 447,
+"frames": 81
 },
 {
 "line": "No lamp. No window.",
 "set": "felt:789",
 "scene": "felt",
 "shot": 789,
-"at": 21.39,
+"at": 21.790000000000003,
 "pos": 130,
 "ink": "cream",
-"first": 508,
-"frames": 67
+"first": 518,
+"frames": 58
 },
 {
-"line": "Who could hear him in there?",
+"line": "Who could",
 "set": "felt:790",
 "scene": "felt",
 "shot": 790,
-"at": 23.73,
+"at": 23.810000000000002,
 "pos": 130,
 "ink": "cream",
-"first": 565,
-"frames": 62
+"first": 566,
+"frames": 69
 },
 {
-"line": "He called out to God:",
+"line": "Jonah called",
 "set": "felt:791",
 "scene": "felt",
 "shot": 791,
-"at": 25.900000000000002,
+"at": 26.240000000000002,
 "pos": 130,
 "ink": "cream",
-"first": 617,
-"frames": 48
+"first": 625,
+"frames": 54
 },
 {
 "line": "there is no god but You.",
 "set": "felt:792",
 "scene": "felt",
 "shot": 792,
-"at": 27.520000000000003,
+"at": 28.080000000000002,
 "pos": 130,
 "ink": "cream",
-"first": 655,
-"frames": 134
+"first": 669,
+"frames": 116
 },
 {
-"line": "And God heard him.",
+"line": "And God",
 "set": "felt:793",
 "scene": "felt",
 "shot": 793,
-"at": 32.67,
+"at": 32.50000000000001,
 "pos": 130,
 "ink": "cream",
-"first": 779,
-"frames": 64
+"first": 775,
+"frames": 67
 },
 {
 "line": "@verse",
 "set": "felt:794",
 "scene": "felt",
 "shot": 794,
-"at": 34.92,
+"at": 34.88000000000001,
 "pos": 130,
 "ink": "cream",
-"first": 833,
+"first": 832,
 "frames": 464
 },
 {
@@ -174,10 +174,10 @@
 "set": "felt:795",
 "scene": "felt",
 "shot": 795,
-"at": 53.84,
+"at": 53.80000000000001,
 "pos": 130,
 "ink": "cream",
-"first": 1287,
+"first": 1286,
 "frames": 112
 },
 {
@@ -185,65 +185,65 @@
 "set": "felt:796",
 "scene": "felt",
 "shot": 796,
-"at": 58.1,
+"at": 58.06000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1389,
+"first": 1388,
 "frames": 56
 },
 {
-"line": "He was alive. But he felt very sick.",
+"line": "Jonah was",
 "set": "felt:797",
 "scene": "felt",
 "shot": 797,
-"at": 60.010000000000005,
+"at": 59.97000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1435,
-"frames": 84
+"first": 1434,
+"frames": 92
 },
 {
-"line": "So God grew a pumpkin plant over him,",
+"line": "So God",
 "set": "felt:798",
 "scene": "felt",
 "shot": 798,
-"at": 63.09,
+"at": 63.390000000000015,
 "pos": 130,
 "ink": "ink",
-"first": 1509,
-"frames": 55
+"first": 1516,
+"frames": 66
 },
 {
 "line": "with big green leaves, like a blanket.",
 "set": "felt:799",
 "scene": "felt",
 "shot": 799,
-"at": 64.97,
+"at": 65.71000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1554,
-"frames": 96
+"first": 1572,
+"frames": 97
 },
 {
-"line": "And the people he was so angry with?",
+"line": "And the",
 "set": "felt:800",
 "scene": "felt",
 "shot": 800,
-"at": 68.52999999999999,
+"at": 69.35,
 "pos": 130,
 "ink": "cream",
-"first": 1640,
-"frames": 62
+"first": 1659,
+"frames": 75
 },
 {
 "line": "A hundred thousand people, or even more!",
 "set": "felt:801",
 "scene": "felt",
 "shot": 801,
-"at": 70.71,
+"at": 72.03,
 "pos": 130,
 "ink": "cream",
-"first": 1692,
+"first": 1724,
 "frames": 78
 },
 {
@@ -251,21 +251,21 @@
 "set": "felt:802",
 "scene": "felt",
 "shot": 802,
-"at": 73.55,
+"at": 74.87,
 "pos": 130,
 "ink": "cream",
-"first": 1760,
-"frames": 59
+"first": 1792,
+"frames": 61
 },
 {
 "line": "Tonight, hide under your blanket.",
 "set": "felt:803",
 "scene": "felt",
 "shot": 803,
-"at": 75.58999999999999,
+"at": 77.00999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1809,
+"first": 1843,
 "frames": 68
 },
 {
@@ -273,10 +273,10 @@
 "set": "felt:804",
 "scene": "felt",
 "shot": 804,
-"at": 78.00999999999999,
+"at": 79.42999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1867,
+"first": 1901,
 "frames": 40
 },
 {
@@ -284,10 +284,10 @@
 "set": "felt:805",
 "scene": "felt",
 "shot": 805,
-"at": 79.24999999999999,
+"at": 80.66999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1897,
+"first": 1931,
 "frames": 89
 },
 {
@@ -295,10 +295,10 @@
 "set": "felt:806",
 "scene": "felt",
 "shot": 806,
-"at": 82.52999999999999,
+"at": 83.94999999999999,
 "pos": 130,
 "ink": "cream",
-"first": 1976,
+"first": 2010,
 "frames": 121
 }
 ],
@@ -326,93 +326,93 @@
 },
 {
 "kind": "line",
-"text": "He had been angry with his people.",
-"sub": "كان قد غضب من قومه.",
+"text": "Jonah had been angry with his people.",
+"sub": "كان يونس قد غضب من قومه،",
 "at": 7.59,
-"secs": 2.04
+"secs": 2.26
 },
 {
 "kind": "line",
-"text": "So he walked away. He did not wait for God to say: go.",
-"sub": "فتركهم ومضى، ولم ينتظر أن يأذن الله له.",
-"at": 9.63,
-"secs": 4.46
+"text": "So Jonah walked away. He did not wait for God to say: go.",
+"sub": "فخرج يونس ولم ينتظر أن يأذن الله له.",
+"at": 9.85,
+"secs": 4.64
 },
 {
 "kind": "line",
 "text": "The night was dark.",
 "sub": "كان الليل مظلمًا.",
-"at": 14.41,
+"at": 14.81,
 "secs": 1.36
 },
 {
 "kind": "line",
 "text": "The sea was darker.",
 "sub": "وكان البحر أشدّ ظلامًا.",
-"at": 15.77,
+"at": 16.17,
 "secs": 1.38
 },
 {
 "kind": "line",
 "text": "And inside the fish?",
 "sub": "وفي بطن الحوت؟",
-"at": 17.15,
+"at": 17.55,
 "secs": 1.3
 },
 {
 "kind": "line",
 "text": "Dark, dark, dark.",
 "sub": "ظلام، ظلام، ظلام.",
-"at": 18.45,
+"at": 18.85,
 "secs": 2.62
 },
 {
 "kind": "line",
 "text": "No lamp. No window.",
 "sub": "لا مصباح، ولا نافذة.",
-"at": 21.39,
-"secs": 2.34
+"at": 21.79,
+"secs": 2.02
 },
 {
 "kind": "line",
-"text": "Who could hear him in there?",
-"sub": "من يسمعه هناك؟",
-"at": 23.73,
-"secs": 1.85
+"text": "Who could hear Jonah in there?",
+"sub": "من يسمع يونس هناك؟",
+"at": 23.81,
+"secs": 2.11
 },
 {
 "kind": "line",
-"text": "He called out to God:",
-"sub": "فنادى ربّه:",
-"at": 25.9,
-"secs": 1.62
+"text": "Jonah called out to God:",
+"sub": "نادى يونس ربّه:",
+"at": 26.24,
+"secs": 1.84
 },
 {
 "kind": "line",
 "text": "there is no god but You.",
 "sub": "لا إله إلا أنت سبحانك،",
-"at": 27.52,
-"secs": 1.9
+"at": 28.08,
+"secs": 1.44
 },
 {
 "kind": "line",
 "text": "You never do wrong. I did.",
 "sub": "إني كنت من الظالمين.",
-"at": 29.42,
-"secs": 2.93
+"at": 29.52,
+"secs": 2.66
 },
 {
 "kind": "line",
-"text": "And God heard him.",
-"sub": "وسمعه الله.",
-"at": 32.67,
-"secs": 1.93
+"text": "And God heard Jonah.",
+"sub": "فسمع الله نداء يونس.",
+"at": 32.5,
+"secs": 2.06
 },
 {
 "kind": "verse",
 "text": "@verse 21:88",
 "sub": "21:88",
-"at": 34.92,
+"at": 34.88,
 "secs": 18.6,
 "starts": [
 1.4,
@@ -423,84 +423,84 @@
 "kind": "line",
 "text": "And the big fish swam up, and up, and up.",
 "sub": "فصعد الحوت، وصعد، وصعد.",
-"at": 53.84,
+"at": 53.8,
 "secs": 4.26
 },
 {
 "kind": "line",
 "text": "Ptoo! Out onto the beach.",
 "sub": "بُف! وألقاه على الشاطئ.",
-"at": 58.1,
+"at": 58.06,
 "secs": 1.59
 },
 {
 "kind": "line",
-"text": "He was alive. But he felt very sick.",
-"sub": "كان حيًّا، لكنه كان سقيمًا.",
-"at": 60.01,
-"secs": 3.08
+"text": "Jonah was alive. But he felt very sick.",
+"sub": "كان يونس حيًّا، لكنّه مريض جدًّا.",
+"at": 59.97,
+"secs": 3.42
 },
 {
 "kind": "line",
-"text": "So God grew a pumpkin plant over him,",
-"sub": "فأنبت الله عليه شجرة من يقطين،",
-"at": 63.09,
-"secs": 1.88
+"text": "So God grew a pumpkin plant over Jonah,",
+"sub": "فأنبت الله على يونس شجرة من يقطين،",
+"at": 63.39,
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "with big green leaves, like a blanket.",
 "sub": "بأوراق خضراء كبيرة كأنها غطاء.",
-"at": 64.97,
-"secs": 3.24
+"at": 65.71,
+"secs": 3.32
 },
 {
 "kind": "line",
-"text": "And the people he was so angry with?",
-"sub": "وقومه الذين غضب منهم؟",
-"at": 68.53,
-"secs": 2.18
+"text": "And the people Jonah was so angry with?",
+"sub": "والقوم الذين غضب منهم يونس؟",
+"at": 69.35,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "A hundred thousand people, or even more!",
 "sub": "كانوا مئة ألف أو يزيدون!",
-"at": 70.71,
+"at": 72.03,
 "secs": 2.84
 },
 {
 "kind": "line",
 "text": "They believed after all.",
 "sub": "لقد آمنوا.",
-"at": 73.55,
-"secs": 1.72
+"at": 74.87,
+"secs": 1.82
 },
 {
 "kind": "line",
 "text": "Tonight, hide under your blanket.",
 "sub": "الليلة، اختبئ تحت غطائك.",
-"at": 75.59,
+"at": 77.01,
 "secs": 2.42
 },
 {
 "kind": "line",
 "text": "Is it dark in there?",
 "sub": "هل المكان مظلم؟",
-"at": 78.01,
+"at": 79.43,
 "secs": 1.24
 },
 {
 "kind": "line",
 "text": "Tell God something, very, very quietly.",
 "sub": "قل لله شيئًا بصوت خافت جدًّا.",
-"at": 79.25,
+"at": 80.67,
 "secs": 3.28
 },
 {
 "kind": "line",
 "text": "He can hear you in there too.",
 "sub": "إنه يسمعك هناك أيضًا.",
-"at": 82.53,
+"at": 83.95,
 "secs": 2.06
 }
 ]

@@ -1,7 +1,7 @@
 {
 "film": "lantern-nughayr",
 "fps": 24,
-"frames": 1300,
+"frames": 1509,
 "fade": 10,
 "shots": [
 {
@@ -13,116 +13,116 @@
 "pos": 130,
 "ink": "ink",
 "first": 0,
-"frames": 49
+"frames": 89
 },
 {
-"line": "And he had a tiny pet bird.",
+"line": "And Abu",
 "set": "felt:551",
 "scene": "felt",
 "shot": 551,
-"at": 1.84,
+"at": 3.48,
 "pos": 130,
 "ink": "ink",
-"first": 39,
-"frames": 117
+"first": 79,
+"frames": 151
 },
 {
 "line": "The Prophet, peace be upon him,",
 "set": "felt:552",
 "scene": "felt",
 "shot": 552,
-"at": 6.3100000000000005,
+"at": 9.36,
 "pos": 130,
 "ink": "ink",
-"first": 146,
-"frames": 212
+"first": 220,
+"frames": 224
 },
 {
-"line": "One day he came in,",
+"line": "One day",
 "set": "felt:553",
 "scene": "felt",
 "shot": 553,
-"at": 14.700000000000001,
+"at": 18.31,
 "pos": 130,
 "ink": "ink",
-"first": 348,
-"frames": 106
+"first": 434,
+"frames": 121
 },
 {
-"line": "What is wrong with him? he asked.",
+"line": "What is",
 "set": "felt:554",
 "scene": "felt",
 "shot": 554,
-"at": 18.72,
+"at": 22.909999999999997,
 "pos": 130,
 "ink": "ink",
-"first": 444,
-"frames": 111
+"first": 545,
+"frames": 152
 },
 {
 "line": "Some grown ups would say: it is only a bird.",
 "set": "felt:555",
 "scene": "felt",
 "shot": 555,
-"at": 22.909999999999997,
+"at": 28.83,
 "pos": 130,
 "ink": "ink",
-"first": 545,
+"first": 687,
 "frames": 155
 },
 {
-"line": "But he sat down with him.",
+"line": "But the",
 "set": "felt:556",
 "scene": "felt",
 "shot": 556,
-"at": 28.939999999999998,
+"at": 34.86,
 "pos": 130,
 "ink": "ink",
-"first": 690,
-"frames": 47
+"first": 832,
+"frames": 76
 },
 {
 "line": "And he made a little rhyme, just for him.",
 "set": "felt:557",
 "scene": "felt",
 "shot": 557,
-"at": 30.519999999999996,
+"at": 37.64,
 "pos": 130,
 "ink": "ink",
-"first": 727,
-"frames": 200
+"first": 898,
+"frames": 212
 },
 {
-"line": "And he listened.",
+"line": "And the",
 "set": "felt:558",
 "scene": "felt",
 "shot": 558,
-"at": 38.41,
+"at": 46.03,
 "pos": 130,
 "ink": "ink",
-"first": 917,
-"frames": 44
+"first": 1100,
+"frames": 54
 },
 {
-"line": "And the boy felt a little bit better.",
+"line": "And Abu",
 "set": "felt:559",
 "scene": "felt",
 "shot": 559,
-"at": 39.83,
+"at": 47.89,
 "pos": 130,
 "ink": "ink",
-"first": 951,
-"frames": 68
+"first": 1144,
+"frames": 84
 },
 {
 "line": "When your friend is sad about something small,",
 "set": "felt:560",
 "scene": "felt",
 "shot": 560,
-"at": 42.269999999999996,
+"at": 50.97,
 "pos": 130,
 "ink": "ink",
-"first": 1009,
+"first": 1218,
 "frames": 73
 },
 {
@@ -130,10 +130,10 @@
 "set": "felt:561",
 "scene": "felt",
 "shot": 561,
-"at": 44.88999999999999,
+"at": 53.589999999999996,
 "pos": 130,
 "ink": "ink",
-"first": 1072,
+"first": 1281,
 "frames": 74
 },
 {
@@ -141,173 +141,173 @@
 "set": "felt:562",
 "scene": "felt",
 "shot": 562,
-"at": 47.55,
+"at": 56.25,
 "pos": 130,
 "ink": "ink",
-"first": 1136,
+"first": 1345,
 "frames": 164
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "There was a little boy in Madinah.",
-"sub": "كان في المدينة صبيّ صغير.",
+"text": "There was a little boy in Madinah. His name was Abu Umayr.",
+"sub": "كان في المدينة ولد صغير اسمه أبو عمير.",
 "at": 0.0,
-"secs": 1.84
+"secs": 3.48
 },
 {
 "kind": "line",
-"text": "And he had a tiny pet bird.",
-"sub": "وكان عنده عصفور صغير.",
-"at": 1.84,
-"secs": 2.02
+"text": "And Abu Umayr had a tiny pet bird.",
+"sub": "وكان لأبي عمير عصفور صغير،",
+"at": 3.48,
+"secs": 2.68
 },
 {
 "kind": "line",
-"text": "He loved it so much.",
-"sub": "وكان يحبّه كثيرًا.",
-"at": 3.86,
-"secs": 2.13
+"text": "Abu Umayr loved it so much.",
+"sub": "وكان أبو عمير يحبّه كثيرًا.",
+"at": 6.16,
+"secs": 2.88
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him,",
 "sub": "وكان النبي ﷺ",
-"at": 6.31,
-"secs": 2.08
+"at": 9.36,
+"secs": 2.04
 },
 {
 "kind": "line",
-"text": "used to visit his family.",
-"sub": "يزور أهله.",
-"at": 8.39,
-"secs": 1.72
+"text": "used to visit the boy's family.",
+"sub": "يزور أسرة الولد.",
+"at": 11.4,
+"secs": 1.74
 },
 {
 "kind": "line",
-"text": "He was a very busy man.",
-"sub": "كان مشغولًا جدًّا.",
-"at": 10.11,
-"secs": 1.86
+"text": "The Prophet was a very busy man.",
+"sub": "كان النبي ﷺ مشغولًا جدًّا،",
+"at": 13.14,
+"secs": 2.14
 },
 {
 "kind": "line",
-"text": "But he always had time for the boy.",
-"sub": "لكنه كان يجد وقتًا للصبي.",
-"at": 11.97,
-"secs": 2.41
+"text": "But he always had time for Abu Umayr.",
+"sub": "لكنّه كان يجد دائمًا وقتًا لأبي عمير.",
+"at": 15.28,
+"secs": 2.71
 },
 {
 "kind": "line",
-"text": "One day he came in,",
-"sub": "وفي يوم، دخل،",
-"at": 14.7,
-"secs": 1.18
+"text": "One day the Prophet came in,",
+"sub": "دخل النبي ﷺ يومًا،",
+"at": 18.31,
+"secs": 1.92
 },
 {
 "kind": "line",
-"text": "and the boy was sitting very quietly.",
-"sub": "والصبي جالس حزينًا.",
-"at": 15.88,
-"secs": 2.84
+"text": "and Abu Umayr was sitting very quietly.",
+"sub": "فإذا أبو عمير جالس في صمت.",
+"at": 20.23,
+"secs": 2.68
 },
 {
 "kind": "line",
-"text": "What is wrong with him? he asked.",
-"sub": "قال: ما شأنه؟",
-"at": 18.72,
-"secs": 2.08
+"text": "What is wrong with him? asked the Prophet.",
+"sub": "سأل النبي ﷺ: ما شأنه؟",
+"at": 22.91,
+"secs": 2.42
 },
 {
 "kind": "line",
-"text": "His little bird died.",
-"sub": "قالوا: مات عصفوره.",
-"at": 20.8,
-"secs": 1.79
+"text": "His family said: his little bird died.",
+"sub": "قالت أسرته: مات عصفوره.",
+"at": 25.33,
+"secs": 3.18
 },
 {
 "kind": "line",
 "text": "Some grown ups would say: it is only a bird.",
 "sub": "بعض الكبار يقولون: إنه مجرّد عصفور.",
-"at": 22.91,
+"at": 28.83,
 "secs": 3.0
 },
 {
 "kind": "line",
 "text": "Some would say: stop crying.",
 "sub": "وبعضهم يقول: كفى بكاءً.",
-"at": 25.91,
+"at": 31.83,
 "secs": 2.71
 },
 {
 "kind": "line",
-"text": "But he sat down with him.",
-"sub": "لكنه جلس معه.",
-"at": 28.94,
-"secs": 1.58
+"text": "But the Prophet sat down with Abu Umayr.",
+"sub": "لكنّ النبي ﷺ جلس مع أبي عمير.",
+"at": 34.86,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "And he made a little rhyme, just for him.",
 "sub": "وقال له كلامًا لطيفًا مسجوعًا.",
-"at": 30.52,
-"secs": 2.38
+"at": 37.64,
+"secs": 2.44
 },
 {
 "kind": "line",
-"text": "He called him by a big man's name, and asked:",
-"sub": "ناداه بكنية الكبار، وسأله:",
-"at": 32.9,
-"secs": 3.0
+"text": "The Prophet called him by his big man's name, and asked:",
+"sub": "ناداه النبي ﷺ بكنية الكبار، وسأله:",
+"at": 40.08,
+"secs": 3.5
 },
 {
 "kind": "line",
 "text": "what happened to your little bird?",
 "sub": "يا أبا عمير، ما فعل النغير؟",
-"at": 35.9,
-"secs": 2.19
+"at": 43.58,
+"secs": 2.13
 },
 {
 "kind": "line",
-"text": "And he listened.",
-"sub": "واستمع إليه.",
-"at": 38.41,
-"secs": 1.42
+"text": "And the Prophet listened.",
+"sub": "وأصغى إليه النبي ﷺ،",
+"at": 46.03,
+"secs": 1.86
 },
 {
 "kind": "line",
-"text": "And the boy felt a little bit better.",
-"sub": "فشعر الصبي أنه أحسن قليلًا.",
-"at": 39.83,
-"secs": 2.12
+"text": "And Abu Umayr felt a little bit better.",
+"sub": "فشعر أبو عمير بأنه أحسن قليلًا.",
+"at": 47.89,
+"secs": 2.76
 },
 {
 "kind": "line",
 "text": "When your friend is sad about something small,",
 "sub": "حين يحزن صديقك على شيء صغير،",
-"at": 42.27,
+"at": 50.97,
 "secs": 2.62
 },
 {
 "kind": "line",
 "text": "remember, for him it is big.",
 "sub": "فتذكّر أنه عنده كبير.",
-"at": 44.89,
+"at": 53.59,
 "secs": 2.66
 },
 {
 "kind": "line",
 "text": "Sit down next to him, and ask:",
 "sub": "اجلس بجانبه، واسأله:",
-"at": 47.55,
+"at": 56.25,
 "secs": 2.26
 },
 {
 "kind": "line",
 "text": "what happened?",
 "sub": "ماذا حدث؟",
-"at": 49.81,
+"at": 58.51,
 "secs": 1.55
 }
 ]

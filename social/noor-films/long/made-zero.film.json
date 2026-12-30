@@ -1,7 +1,7 @@
 {
 "film": "made-zero",
 "fps": 24,
-"frames": 1526,
+"frames": 1570,
 "fade": 10,
 "shots": [
 {
@@ -62,66 +62,66 @@
 "at": 13.92,
 "pos": 1290,
 "first": 329,
-"frames": 141
+"frames": 170
 },
 {
 "line": "With nine signs,",
 "set": "made:126",
 "scene": "made",
 "shot": 126,
-"at": 19.389,
+"at": 20.603,
 "pos": 1290,
-"first": 460,
-"frames": 108
+"first": 489,
+"frames": 115
 },
 {
 "line": "And if a",
 "set": "made:127",
 "scene": "made",
 "shot": 127,
-"at": 23.47,
+"at": 24.977,
 "pos": 1290,
-"first": 558,
-"frames": 88
+"first": 594,
+"frames": 78
 },
 {
 "line": "Put the small",
 "set": "made:128",
 "scene": "made",
 "shot": 128,
-"at": 26.694,
+"at": 27.782,
 "pos": 1290,
-"first": 636,
-"frames": 95
+"first": 662,
+"frames": 88
 },
 {
 "line": "An Italian",
 "set": "made:129",
 "scene": "made",
 "shot": 129,
-"at": 30.247,
+"at": 31.021,
 "pos": 1290,
-"first": 721,
-"frames": 110
+"first": 740,
+"frames": 137
 },
 {
 "line": "Its Arabic name",
 "set": "made:130",
 "scene": "made",
 "shot": 130,
-"at": 34.397,
+"at": 36.322,
 "pos": 1290,
-"first": 821,
-"frames": 172
+"first": 867,
+"frames": 170
 },
 {
 "line": "Then, in 1299,",
 "set": "made:131",
 "scene": "made",
 "shot": 131,
-"at": 41.184000000000005,
+"at": 43.015,
 "pos": 1290,
-"first": 983,
+"first": 1027,
 "frames": 154
 },
 {
@@ -129,29 +129,29 @@
 "set": "made:132",
 "scene": "made",
 "shot": 132,
-"at": 47.155,
+"at": 48.986000000000004,
 "pos": 1290,
-"first": 1127,
-"frames": 74
+"first": 1171,
+"frames": 73
 },
 {
 "line": "Give a zero",
 "set": "made:133",
 "scene": "made",
 "shot": 133,
-"at": 49.813,
+"at": 51.644000000000005,
 "pos": 1290,
-"first": 1191,
-"frames": 128
+"first": 1234,
+"frames": 129
 },
 {
 "line": "You can see",
 "set": "made:135",
 "scene": "made",
 "shot": 135,
-"at": 54.758,
+"at": 56.589000000000006,
 "pos": 1290,
-"first": 1309,
+"first": 1353,
 "frames": 121
 },
 {
@@ -159,9 +159,9 @@
 "set": "made:136",
 "scene": "made",
 "shot": 136,
-"at": 59.389,
+"at": 61.220000000000006,
 "pos": 1290,
-"first": 1420,
+"first": 1464,
 "frames": 106
 }
 ],
@@ -203,114 +203,114 @@
 },
 {
 "kind": "line",
-"text": "Twelve hundred years ago, a scholar in Baghdad",
-"sub": "قبل ألف ومئتي عام، كتب عالم في بغداد",
+"text": "Twelve hundred years ago, a scholar in Baghdad named al-Khwarizmi",
+"sub": "قبل ألف ومئتي سنة، كتب عالم في بغداد اسمه الخوارزمي",
 "at": 13.92,
-"secs": 2.769
+"secs": 3.857
 },
 {
 "kind": "line",
 "text": "wrote a book about how the Indians count.",
 "sub": "كتابًا عن حساب أهل الهند.",
-"at": 16.689,
-"secs": 2.7
+"at": 17.777,
+"secs": 2.826
 },
 {
 "kind": "line",
-"text": "With nine signs, he explained, you can write any number.",
-"sub": "وبيّن أنك بتسعة أشكال تكتب أيّ عدد.",
-"at": 19.389,
-"secs": 4.081
+"text": "With nine signs, al-Khwarizmi explained, you can write any number.",
+"sub": "بتسع علامات، شرح الخوارزمي، تكتب أيّ عدد.",
+"at": 20.603,
+"secs": 4.374
 },
 {
 "kind": "line",
 "text": "And if a place is empty, do not leave it empty.",
 "sub": "وإذا خلا مكان فلا تتركه خاليًا.",
-"at": 23.47,
-"secs": 3.224
+"at": 24.977,
+"secs": 2.805
 },
 {
 "kind": "line",
 "text": "Put the small circle there, to keep the seat.",
 "sub": "ضع فيه دائرة صغيرة تحفظ المكان.",
-"at": 26.694,
-"secs": 3.233
+"at": 27.782,
+"secs": 2.919
 },
 {
 "kind": "line",
-"text": "An Italian boy learned it in what is now Algeria,",
-"sub": "تعلّمها فتى إيطالي فيما يُعرف اليوم بالجزائر،",
-"at": 30.247,
-"secs": 2.769
+"text": "An Italian boy named Fibonacci learned it in what is now Algeria,",
+"sub": "وتعلّمها صبيّ إيطاليّ اسمه فيبوناتشي في ما هو اليوم الجزائر،",
+"at": 31.021,
+"secs": 3.857
 },
 {
 "kind": "line",
 "text": "and took it home.",
 "sub": "وحملها إلى بلده.",
-"at": 33.016,
-"secs": 1.381
+"at": 34.878,
+"secs": 1.444
 },
 {
 "kind": "line",
 "text": "Its Arabic name came along.",
 "sub": "وسافر معها اسمها العربي: صِفر.",
-"at": 34.397,
+"at": 36.322,
 "secs": 1.779
 },
 {
 "kind": "line",
 "text": "From that one word, we got two: zero, and cipher.",
 "sub": "ومنه جاءت كلمتان: زيرو، وشيفرة.",
-"at": 36.176,
-"secs": 4.688
+"at": 38.101,
+"secs": 4.594
 },
 {
 "kind": "line",
 "text": "Then, in 1299, the money changers of Florence said:",
 "sub": "ثم في عام 1299 قال صرّافو فلورنسا:",
-"at": 41.184,
+"at": 43.015,
 "secs": 4.192
 },
 {
 "kind": "line",
 "text": "not in our account books.",
 "sub": "لا نريدها في دفاترنا.",
-"at": 45.376,
+"at": 47.207,
 "secs": 1.779
 },
 {
 "kind": "line",
 "text": "Why? People say it was too easy to cheat.",
 "sub": "لماذا؟ يقال لأن الغشّ بها سهل.",
-"at": 47.155,
+"at": 48.986,
 "secs": 2.658
 },
 {
 "kind": "line",
 "text": "Give a zero a small tail, and it is a six. Or a nine.",
 "sub": "أضف إلى الصفر ذيلًا صغيرًا، فيصير ستة أو تسعة بأرقامهم.",
-"at": 49.813,
+"at": 51.644,
 "secs": 4.625
 },
 {
 "kind": "line",
 "text": "You can see who won.",
 "sub": "وأنت تعرف من انتصر.",
-"at": 54.758,
+"at": 56.589,
 "secs": 1.513
 },
 {
 "kind": "line",
 "text": "Your phone does everything with only two signs.",
 "sub": "هاتفك يفعل كل شيء برمزين اثنين فقط.",
-"at": 56.271,
+"at": 58.102,
 "secs": 3.118
 },
 {
 "kind": "line",
 "text": "And one of them is nothing.",
 "sub": "وأحدهما: لا شيء.",
-"at": 59.389,
+"at": 61.22,
 "secs": 1.978
 }
 ]

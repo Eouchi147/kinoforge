@@ -1,181 +1,191 @@
 {
  "sand": {
-  "noon": 5.2083,
-  "rope": 3.75,
-  "stone": 2.5833,
-  "men": 9.5,
-  "stone2": 4.25,
-  "heat": 9.375,
-  "stone3": 3.375
+  "noon": 5.125,
+  "rope": 4.0833,
+  "stone": 3.2917,
+  "men": 4.25,
+  "men~b": 5.9167,
+  "stone2": 4.4167,
+  "heat": 9.0,
+  "stone3": 4.5417
  },
  "city": {
-  "gate": 4.9583
+  "gate": 5.9167
  },
  "market": {
-  "poor3": 8.7083,
+  "poor3": 7.25,
+  "poor3~b": 5.375,
   "chain2": 3.6667,
-  "poor4": 3.0417,
-  "known": 3.0833,
-  "listen": 3.9583
+  "poor4": 3.0833,
+  "known": 4.0,
+  "listen": 4.4167
  },
  "lane": {
-  "evening": 3.2083,
-  "locked": 3.875,
-  "donkeys": 3.25,
-  "noon": 6.0833,
-  "door": 6.125,
-  "guard": 5.375
+  "evening": 3.75,
+  "locked": 4.7917,
+  "donkeys": 2.9167,
+  "noon": 7.25,
+  "door": 8.0833,
+  "guard": 5.6667
  },
  "map": {
-  "sea": 5.75,
-  "jerusalem": 6.0833,
-  "south": 4.5833
+  "sea": 6.7083,
+  "jerusalem": 6.875,
+  "south": 5.7083
  },
  "hall": {
-  "outside": 2.5417,
+  "outside": 3.5,
   "leather": 6.375,
-  "court": 5.9583,
-  "guards": 4.9583,
-  "pillars": 6.75,
-  "lamps": 9.75,
-  "still": 33.6667,
-  "floor": 4.625,
-  "lamp": 5.1667,
-  "gifts": 3.0,
-  "morning": 5.3333
+  "court": 6.6667,
+  "guards": 5.1667,
+  "pillars": 8.2083,
+  "lamps": 6.1667,
+  "lamps~b": 5.3333,
+  "still": 33.5833,
+  "floor": 4.4167,
+  "lamp": 4.8333,
+  "gifts": 4.3333,
+  "morning": 5.4167
  },
  "shore": {
-  "night": 2.9583,
-  "boat": 3.375,
-  "coins": 2.5833,
-  "hunters": 3.625,
-  "sail": 2.9167,
-  "sail2": 4.2917
+  "night": 4.2083,
+  "boat": 3.0833,
+  "coins": 2.7083,
+  "hunters": 4.1667,
+  "sail": 3.4167,
+  "sail2": 4.1667
  },
  "idols": {
-  "smoke2": 4.5833
+  "smoke2": 4.5417
  },
  "table": {
-  "scales": 2.1667,
-  "gold": 2.375,
-  "meal": 2.7917,
-  "gold2": 5.3333,
-  "bags": 5.25,
-  "coins": 6.8333,
-  "belt": 3.7083
+  "scales": 2.625,
+  "gold": 2.3333,
+  "meal": 3.125,
+  "gold2": 5.8333,
+  "bags": 6.375,
+  "coins": 7.0417,
+  "belt": 4.6667
  },
  "night": {
-  "doors": 1.625,
-  "sleep": 6.9583,
-  "back": 12.5833
+  "doors": 1.5833,
+  "sleep": 7.4167,
+  "back": 5.5417,
+  "back~b": 8.0833
  },
  "card": {
-  "paper": 11.125,
-  "five": 11.5,
-  "pledge": 11.125,
-  "peace": 9.4167,
-  "years": 6.7083
+  "paper": 12.25,
+  "five": 11.75,
+  "pledge": 14.2083,
+  "peace": 10.0417,
+  "years": 6.625
  },
  "gorge": {
-  "wide": 3.75,
+  "wide": 4.3333,
   "guards": 1.9167,
   "leaves": 1.4167,
-  "out": 5.25
+  "out": 7.0
  },
  "home": {
-  "uncle": 4.9583,
+  "uncle": 5.9167,
   "side": 7.0833,
-  "lampout": 4.6667,
-  "friend": 6.0417,
-  "cover": 4.7917
+  "lampout": 5.7083,
+  "friend": 7.0833,
+  "cover": 5.2917
  },
  "taif": {
-  "far": 6.4583,
-  "path": 3.125,
-  "door1": 3.7917,
-  "door2": 4.2083,
-  "door3": 3.5,
-  "rows": 6.8333,
-  "stones": 1.75,
-  "wall": 3.4583,
-  "shade": 4.5,
-  "grapes": 10.2083,
-  "vines": 4.7083,
-  "plate": 7.2917,
-  "town": 5.1667,
-  "dawn": 5.3333,
-  "play": 4.5417,
-  "pray": 3.2917
+  "far": 6.4167,
+  "path": 4.7917,
+  "door1": 4.4583,
+  "door2": 3.9167,
+  "door3": 3.4583,
+  "rows": 7.0833,
+  "stones": 1.875,
+  "wall": 3.9167,
+  "shade": 5.4167,
+  "grapes": 6.2083,
+  "grapes~b": 6.1667,
+  "vines": 5.125,
+  "plate": 5.0417,
+  "plate~b": 5.4167,
+  "town": 5.7083,
+  "dawn": 5.125,
+  "play": 4.5,
+  "pray": 4.3333
  },
  "peaks": {
-  "light": 7.4583,
-  "two": 6.7083,
-  "quiet": 2.75
+  "light": 3.9583,
+  "light~b": 6.5833,
+  "two": 6.75,
+  "quiet": 3.2083
  },
  "sky": {
-  "stars": 27.3333,
-  "up": 1.5833,
-  "cloud1": 4.875,
-  "cloud3": 9.0833
+  "stars": 27.25,
+  "up": 2.9583,
+  "cloud1": 5.1667,
+  "cloud3": 5.4583,
+  "cloud3~b": 5.0
  },
  "jerusalem": {
-  "night": 2.0833
+  "night": 2.4167
  },
  "court": {
-  "mats": 5.0417
+  "mats": 5.25
  },
  "now": {
-  "pray": 4.9167
+  "pray": 5.2917
  },
  "palms": {
-  "town": 2.2917,
-  "road": 5.75,
-  "roofs": 3.0833,
-  "high": 6.4583,
-  "doors": 5.4167,
-  "birds": 5.375
+  "town": 2.5833,
+  "road": 5.2917,
+  "roofs": 2.9167,
+  "high": 6.125,
+  "doors": 6.5,
+  "birds": 5.8333
  },
  "council": {
-  "door": 7.75,
+  "door": 8.125,
   "men": 5.0
  },
  "mountain": {
-  "night2": 4.5
+  "night2": 6.2917
  },
  "cave": {
-  "three": 3.625
+  "three": 5.2083
  },
  "hills": {
-  "milk": 2.5417
+  "milk": 2.6667
  },
  "hunt": {
-  "count": 3.375,
+  "count": 5.5,
   "ridge": 2.625
  },
  "mouth": {
-  "steps": 4.7917,
-  "feet": 15.5417,
-  "dark": 3.5417,
-  "quiet": 30.6667
+  "steps": 4.4583,
+  "feet": 7.1667,
+  "feet~b": 5.7083,
+  "feet~c": 6.25,
+  "dark": 4.875,
+  "quiet": 30.5417
  },
  "rider": {
-  "door": 10.375,
-  "run": 6.3333,
-  "down": 4.5,
-  "sand": 3.7917,
-  "still": 3.1667,
-  "guard": 4.7917
+  "door": 12.1667,
+  "run": 6.9167,
+  "down": 5.1667,
+  "sand": 6.7917,
+  "still": 3.25,
+  "guard": 5.4583
  },
  "mosque": {
-  "bricks": 3.5,
-  "trunks": 1.9583,
-  "bread": 4.5833,
-  "roof": 6.7917,
-  "morning": 5.8333
+  "bricks": 4.3333,
+  "trunks": 2.2083,
+  "bread": 5.75,
+  "roof": 6.2917,
+  "morning": 6.4167
  },
  "road": {
-  "walk": 4.0417,
-  "sunrise": 3.4167,
-  "open": 28.5833
+  "walk": 4.1667,
+  "sunrise": 4.0417,
+  "open": 28.5
  }
 }

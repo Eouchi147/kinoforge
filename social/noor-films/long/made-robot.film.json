@@ -1,7 +1,7 @@
 {
 "film": "made-robot",
 "fps": 24,
-"frames": 1479,
+"frames": 1558,
 "fade": 10,
 "shots": [
 {
@@ -22,66 +22,66 @@
 "at": 3.883,
 "pos": 1290,
 "first": 88,
-"frames": 76
+"frames": 78
 },
 {
 "line": "this boat floated",
 "set": "made:92",
 "scene": "made",
 "shot": 92,
-"at": 6.631,
+"at": 6.714,
 "pos": 1290,
-"first": 154,
-"frames": 72
+"first": 156,
+"frames": 76
 },
 {
 "line": "A flute, a",
 "set": "made:93",
 "scene": "made",
 "shot": 93,
-"at": 9.226,
+"at": 9.477,
 "pos": 1290,
-"first": 216,
-"frames": 116
+"first": 222,
+"frames": 120
 },
 {
 "line": "Half an hour",
 "set": "made:94",
 "scene": "made",
 "shot": 94,
-"at": 13.643,
+"at": 14.061,
 "pos": 1290,
-"first": 322,
-"frames": 54
+"first": 332,
+"frames": 47
 },
 {
 "line": "and nobody had",
 "set": "made:95",
 "scene": "made",
 "shot": 95,
-"at": 15.464,
+"at": 15.589,
 "pos": 1290,
-"first": 366,
-"frames": 62
+"first": 369,
+"frames": 145
 },
 {
 "line": "Lift the deck.",
 "set": "made:96",
 "scene": "made",
 "shot": 96,
-"at": 17.625,
+"at": 21.194000000000003,
 "pos": 1290,
-"first": 418,
-"frames": 43
+"first": 504,
+"frames": 42
 },
 {
 "line": "Water runs into",
 "set": "made:97",
 "scene": "made",
 "shot": 97,
-"at": 18.991,
+"at": 22.560000000000002,
 "pos": 1290,
-"first": 451,
+"first": 536,
 "frames": 76
 },
 {
@@ -89,9 +89,9 @@
 "set": "made:98",
 "scene": "made",
 "shot": 98,
-"at": 21.733,
+"at": 25.302000000000003,
 "pos": 1290,
-"first": 517,
+"first": 602,
 "frames": 104
 },
 {
@@ -99,9 +99,9 @@
 "set": "made:99",
 "scene": "made",
 "shot": 99,
-"at": 25.652,
+"at": 29.221000000000004,
 "pos": 1290,
-"first": 611,
+"first": 696,
 "frames": 61
 },
 {
@@ -109,19 +109,19 @@
 "set": "made:100",
 "scene": "made",
 "shot": 100,
-"at": 27.772000000000002,
+"at": 31.341000000000005,
 "pos": 1290,
-"first": 662,
-"frames": 94
+"first": 747,
+"frames": 95
 },
 {
 "line": "And the flute?",
 "set": "made:101",
 "scene": "made",
 "shot": 101,
-"at": 31.288000000000004,
+"at": 34.857000000000006,
 "pos": 1290,
-"first": 746,
+"first": 832,
 "frames": 108
 },
 {
@@ -129,19 +129,19 @@
 "set": "made:102",
 "scene": "made",
 "shot": 102,
-"at": 35.37500000000001,
+"at": 38.94400000000001,
 "pos": 1290,
-"first": 844,
-"frames": 79
+"first": 930,
+"frames": 80
 },
 {
 "line": "Same machine.",
 "set": "made:103",
 "scene": "made",
 "shot": 103,
-"at": 38.248000000000005,
+"at": 41.88000000000001,
 "pos": 1290,
-"first": 913,
+"first": 1000,
 "frames": 55
 },
 {
@@ -149,49 +149,49 @@
 "set": "made:104",
 "scene": "made",
 "shot": 104,
-"at": 40.132000000000005,
+"at": 43.74300000000001,
 "pos": 1290,
-"first": 958,
-"frames": 92
+"first": 1045,
+"frames": 87
 },
 {
 "line": "It worked.",
 "set": "made:105",
 "scene": "made",
 "shot": 105,
-"at": 43.544000000000004,
+"at": 46.94500000000001,
 "pos": 1290,
-"first": 1040,
-"frames": 34
+"first": 1122,
+"frames": 29
 },
 {
-"line": "Did the old",
+"line": "Did al-Jazari",
 "set": "made:106",
 "scene": "made",
 "shot": 106,
-"at": 44.528000000000006,
+"at": 47.76200000000001,
 "pos": 1290,
-"first": 1064,
-"frames": 87
+"first": 1141,
+"frames": 73
 },
 {
-"line": "His book thanks",
+"line": "Al-Jazari's book",
 "set": "made:107",
 "scene": "made",
 "shot": 107,
-"at": 47.751000000000005,
+"at": 50.37800000000001,
 "pos": 1290,
-"first": 1141,
-"frames": 124
+"first": 1204,
+"frames": 140
 },
 {
 "line": "But change the",
 "set": "made:108",
 "scene": "made",
 "shot": 108,
-"at": 52.49700000000001,
+"at": 55.80400000000001,
 "pos": 1290,
-"first": 1255,
+"first": 1334,
 "frames": 90
 },
 {
@@ -199,9 +199,9 @@
 "set": "made:109",
 "scene": "made",
 "shot": 109,
-"at": 55.83100000000001,
+"at": 59.13800000000001,
 "pos": 1290,
-"first": 1335,
+"first": 1414,
 "frames": 40
 },
 {
@@ -209,9 +209,9 @@
 "set": "made:110",
 "scene": "made",
 "shot": 110,
-"at": 57.08700000000001,
+"at": 60.39400000000001,
 "pos": 1290,
-"first": 1365,
+"first": 1444,
 "frames": 114
 }
 ],
@@ -228,139 +228,139 @@
 "text": "Eight hundred years ago, in what is now Turkey,",
 "sub": "قبل ثمانمئة عام، في تركيا اليوم،",
 "at": 3.883,
-"secs": 2.748
+"secs": 2.831
 },
 {
 "kind": "line",
 "text": "this boat floated on a pool at a king's party.",
 "sub": "كان هذا القارب يطفو على بركة في مجلس ملك.",
-"at": 6.631,
-"secs": 2.595
+"at": 6.714,
+"secs": 2.763
 },
 {
 "kind": "line",
 "text": "A flute, a harp, two tambourines. Then silence.",
 "sub": "مزمار، وقيثارة، ودفّان، ثم صمت.",
-"at": 9.226,
-"secs": 4.417
+"at": 9.477,
+"secs": 4.584
 },
 {
 "kind": "line",
 "text": "Half an hour later they started again,",
 "sub": "وبعد نصف ساعة عادوا يعزفون،",
-"at": 13.643,
-"secs": 1.821
+"at": 14.061,
+"secs": 1.528
 },
 {
 "kind": "line",
-"text": "and nobody had touched them.",
-"sub": "ولم يلمسهم أحد.",
-"at": 15.464,
-"secs": 1.841
+"text": "and nobody had touched them. An engineer named al-Jazari had built them.",
+"sub": "ولم يلمسهم أحد. صنعهم مهندس اسمه الجزري.",
+"at": 15.589,
+"secs": 5.285
 },
 {
 "kind": "line",
 "text": "Lift the deck.",
 "sub": "ارفع سطح القارب.",
-"at": 17.625,
+"at": 21.194,
 "secs": 1.366
 },
 {
 "kind": "line",
 "text": "Water runs into a bucket, until it tips over.",
 "sub": "ماء يسيل في دلو، حتى يمتلئ فينقلب.",
-"at": 18.991,
+"at": 22.56,
 "secs": 2.742
 },
 {
 "kind": "line",
 "text": "It hits a wheel, and the wheel turns a long bar.",
 "sub": "فيضرب عجلة، فتدير العجلة عمودًا طويلًا.",
-"at": 21.733,
+"at": 25.302,
 "secs": 3.599
 },
 {
 "kind": "line",
 "text": "On that bar there are little pegs.",
 "sub": "وعلى العمود أوتاد صغيرة.",
-"at": 25.652,
+"at": 29.221,
 "secs": 2.12
 },
 {
 "kind": "line",
 "text": "Every peg pushes a rod. Every rod moves a hand.",
 "sub": "كل وتد يدفع قضيبًا، وكل قضيب يحرّك يدًا.",
-"at": 27.772,
+"at": 31.341,
 "secs": 3.516
 },
 {
 "kind": "line",
 "text": "And the flute? Water, chasing air through a whistle.",
 "sub": "والمزمار؟ ماء يطرد الهواء في صفّارة.",
-"at": 31.288,
+"at": 34.857,
 "secs": 3.767
 },
 {
 "kind": "line",
 "text": "Now pull out one peg, and put it somewhere else.",
 "sub": "والآن انزع وتدًا، وضعه في مكان آخر.",
-"at": 35.375,
-"secs": 2.873
+"at": 38.944,
+"secs": 2.936
 },
 {
 "kind": "line",
 "text": "Same machine. Different rhythm.",
 "sub": "الآلة نفسها، والإيقاع مختلف.",
-"at": 38.248,
-"secs": 1.884
+"at": 41.88,
+"secs": 1.863
 },
 {
 "kind": "line",
 "text": "A professor in England built one of the drummers, and tried it.",
 "sub": "صنع أستاذ في إنجلترا نسخة من أحد ضاربي الدفّ، وجرّب.",
-"at": 40.132,
-"secs": 3.412
+"at": 43.743,
+"secs": 3.202
 },
 {
 "kind": "line",
 "text": "It worked.",
 "sub": "فنجح.",
-"at": 43.544,
-"secs": 0.984
+"at": 46.945,
+"secs": 0.817
 },
 {
 "kind": "line",
-"text": "Did the old engineer know? We will never be sure.",
-"sub": "فهل كان المهندس القديم يعرف؟ لن نعلم يقينًا.",
-"at": 44.528,
-"secs": 3.223
+"text": "Did al-Jazari know? We will never be sure.",
+"sub": "هل كان الجزري يعلم؟ لن نعرف أبدًا.",
+"at": 47.762,
+"secs": 2.616
 },
 {
 "kind": "line",
-"text": "His book thanks the wise men before him, and says nothing about it.",
-"sub": "كتابه يشكر الحكماء من قبله، ولا يقول عن هذا شيئًا.",
-"at": 47.751,
-"secs": 4.426
+"text": "Al-Jazari's book thanks the wise men before him, and says nothing about it.",
+"sub": "كتاب الجزري يشكر الحكماء قبله، ولا يذكر ذلك.",
+"at": 50.378,
+"secs": 5.106
 },
 {
 "kind": "line",
 "text": "But change the instructions, and the machine changes.",
 "sub": "لكن غيّر التعليمات، تتغيّر الآلة.",
-"at": 52.497,
+"at": 55.804,
 "secs": 3.334
 },
 {
 "kind": "line",
 "text": "Press play on your phone.",
 "sub": "شغّل أيّ مقطع في هاتفك.",
-"at": 55.831,
+"at": 59.138,
 "secs": 1.256
 },
 {
 "kind": "line",
 "text": "Nobody in there is breathing either.",
 "sub": "وهناك أيضًا لا أحد يتنفّس.",
-"at": 57.087,
+"at": 60.394,
 "secs": 2.322
 }
 ]

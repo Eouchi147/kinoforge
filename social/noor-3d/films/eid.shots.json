@@ -1,70 +1,70 @@
 {
  "home": {
-  "dawn": 1.8333,
-  "clock": 1.9583,
-  "bowls": 3.0417,
-  "plate": 3.0,
-  "glass": 4.6667,
-  "queue": 2.2083,
-  "shoe": 2.1667,
-  "iron": 2.75,
-  "dates": 3.0,
-  "dates2": 6.2917
+  "dawn": 1.9583,
+  "clock": 2.375,
+  "bowls": 3.125,
+  "plate": 2.875,
+  "glass": 5.0833,
+  "queue": 1.9583,
+  "shoe": 1.875,
+  "iron": 2.5833,
+  "dates": 3.0417,
+  "dates2": 6.4583
  },
  "court": {
-  "night": 1.625
+  "night": 1.8333
  },
  "gift": {
-  "bags": 3.8333,
-  "door": 2.875
+  "bags": 3.5833,
+  "door": 3.0
  },
  "street": {
-  "dawn": 2.5417,
-  "all": 2.375,
-  "gran": 1.875,
-  "pram": 2.375,
-  "above": 4.0,
-  "noise": 1.8333,
-  "happy": 1.2917
+  "dawn": 2.4167,
+  "all": 2.5,
+  "gran": 2.2083,
+  "pram": 2.125,
+  "above": 4.2083,
+  "noise": 1.7083,
+  "happy": 1.5417
  },
  "field": {
-  "rows": 2.4167,
-  "ground": 2.2917,
-  "two": 1.5,
-  "home": 2.8333
+  "rows": 2.625,
+  "ground": 2.5833,
+  "two": 1.4583,
+  "home": 3.0
  },
  "work": {
-  "truck": 2.125,
-  "corridor": 2.2917
+  "truck": 1.875,
+  "corridor": 1.8333
  },
  "shore": {
-  "verse": 19.7917
+  "verse": 19.25
  },
  "town": {
-  "lane": 3.0,
-  "road1": 2.25,
-  "road2": 1.7917
+  "lane": 3.7083,
+  "road1": 3.2917,
+  "road2": 1.6667
  },
  "room": {
-  "drum": 3.5
+  "drum": 4.7083
  },
  "city": {
   "day": 3.5,
-  "end": 10.0417
+  "end": 9.7083
  },
  "table": {
-  "shoes": 1.5417,
-  "cake": 1.75,
-  "call": 2.0417,
+  "shoes": 1.375,
+  "cake": 1.5417,
+  "call": 2.1667,
   "chair": 2.9167,
-  "window": 4.8333,
-  "pack": 2.7917
+  "window": 5.2083,
+  "pack": 2.8333
  },
  "keep": {
-  "mat": 3.25,
+  "mat": 3.2917,
   "page": 3.375,
-  "rug": 1.8333,
-  "coin": 2.125,
-  "plant": 2.4167
+  "rug": 1.875,
+  "coin": 2.2083,
+  "plant": 2.7083
  }
 }

@@ -1,7 +1,7 @@
 {
 "film": "world-sarajevo",
 "fps": 24,
-"frames": 991,
+"frames": 1003,
 "fade": 10,
 "shots": [
 {
@@ -65,23 +65,23 @@
 "frames": 159
 },
 {
-"line": "His grandfather had",
+"line": "That man's",
 "set": "small:306",
 "scene": "small",
 "shot": 306,
-"at": 26.029999999999998,
+"at": 26.049999999999997,
 "pos": 1290,
 "first": 620,
-"frames": 78
+"frames": 90
 },
 {
 "line": "Why twelve at",
 "set": "small:307",
 "scene": "small",
 "shot": 307,
-"at": 28.88,
+"at": 29.379999999999995,
 "pos": 1290,
-"first": 688,
+"first": 700,
 "frames": 140
 },
 {
@@ -89,9 +89,9 @@
 "set": "small:308",
 "scene": "small",
 "shot": 308,
-"at": 34.28,
+"at": 34.779999999999994,
 "pos": 1290,
-"first": 818,
+"first": 830,
 "frames": 173
 }
 ],
@@ -150,48 +150,48 @@
 "text": "For fifty years, one man climbed its seventy six steps,",
 "sub": "على مدى خمسين عامًا، صعد رجل واحد درجاته الستّ والسبعين،",
 "at": 19.85,
-"secs": 3.52
+"secs": 3.48
 },
 {
 "kind": "line",
 "text": "twice a week, to set it by hand.",
 "sub": "مرّتين في الأسبوع، ليضبطها بيده.",
-"at": 23.37,
-"secs": 2.66
+"at": 23.33,
+"secs": 2.72
 },
 {
 "kind": "line",
-"text": "His grandfather had done it before him.",
-"sub": "وكان جدّه يفعل ذلك من قبله.",
-"at": 26.03,
-"secs": 2.53
+"text": "That man's grandfather had done it before him.",
+"sub": "وكان جدّ ذلك الرجل يفعله قبله.",
+"at": 26.05,
+"secs": 3.01
 },
 {
 "kind": "line",
 "text": "Why twelve at sunset?",
 "sub": "ولماذا الثانية عشرة عند الغروب؟",
-"at": 28.88,
+"at": 29.38,
 "secs": 1.54
 },
 {
 "kind": "line",
 "text": "Because in the old count, a new day starts then.",
 "sub": "لأن اليوم الجديد، في الحساب القديم، يبدأ عندها.",
-"at": 30.42,
+"at": 30.92,
 "secs": 3.54
 },
 {
 "kind": "line",
 "text": "We say the day is over when it gets dark.",
 "sub": "نحن نقول: انتهى اليوم حين يحلّ الظلام.",
-"at": 34.28,
+"at": 34.78,
 "secs": 2.44
 },
 {
 "kind": "line",
 "text": "This clock says: now it begins.",
 "sub": "وهذه الساعة تقول: الآن بدأ.",
-"at": 36.72,
+"at": 37.22,
 "secs": 3.06
 }
 ]

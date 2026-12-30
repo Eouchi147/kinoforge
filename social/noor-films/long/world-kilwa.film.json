@@ -1,208 +1,208 @@
 {
 "film": "world-kilwa",
 "fps": 24,
-"frames": 1118,
+"frames": 1320,
 "fade": 10,
 "shots": [
 {
-"line": "A poor man",
+"line": "On the",
 "set": "small:260",
 "scene": "small",
 "shot": 260,
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 109
+"frames": 209
 },
 {
-"line": "Yes, said the",
+"line": "The king",
 "set": "small:261",
 "scene": "small",
 "shot": 261,
-"at": 4.32,
+"at": 8.52,
 "pos": 1290,
-"first": 99,
-"frames": 126
+"first": 199,
+"frames": 162
 },
 {
 "line": "It was Friday,",
 "set": "small:262",
 "scene": "small",
 "shot": 262,
-"at": 9.16,
+"at": 14.83,
 "pos": 1290,
-"first": 215,
+"first": 351,
 "frames": 138
 },
 {
-"line": "The man tied",
+"line": "The poor",
 "set": "small:263",
 "scene": "small",
 "shot": 263,
-"at": 14.48,
+"at": 20.15,
 "pos": 1290,
-"first": 343,
-"frames": 105
+"first": 479,
+"frames": 116
 },
 {
-"line": "A traveller saw",
+"line": "A traveller,",
 "set": "small:264",
 "scene": "small",
 "shot": 264,
-"at": 18.45,
+"at": 24.59,
 "pos": 1290,
-"first": 438,
-"frames": 179
+"first": 585,
+"frames": 204
 },
 {
 "line": "Gold went out",
 "set": "small:265",
 "scene": "small",
 "shot": 265,
-"at": 25.49,
+"at": 32.65,
 "pos": 1290,
-"first": 607,
-"frames": 110
+"first": 779,
+"frames": 114
 },
 {
 "line": "Then the king",
 "set": "small:266",
 "scene": "small",
 "shot": 266,
-"at": 29.65,
+"at": 36.99,
 "pos": 1290,
-"first": 707,
-"frames": 143
+"first": 883,
+"frames": 151
 },
 {
 "line": "the one who",
 "set": "small:267",
 "scene": "small",
 "shot": 267,
-"at": 35.19,
+"at": 42.87,
 "pos": 1290,
-"first": 840,
-"frames": 113
+"first": 1024,
+"frames": 114
 },
 {
 "line": "Today there are",
 "set": "small:268",
 "scene": "small",
 "shot": 268,
-"at": 39.519999999999996,
+"at": 47.22,
 "pos": 1290,
-"first": 943,
-"frames": 87
+"first": 1128,
+"frames": 89
 },
 {
 "line": "We still talk",
 "set": "small:269",
 "scene": "small",
 "shot": 269,
-"at": 42.72,
+"at": 50.5,
 "pos": 1290,
-"first": 1020,
-"frames": 98
+"first": 1207,
+"frames": 113
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "A poor man stopped a king in the street:",
-"sub": "استوقف فقير ملكًا في الطريق، وقال:",
+"text": "On the island of Kilwa, in East Africa, a poor man stopped the king in the street.",
+"sub": "في جزيرة كلوة بشرق إفريقيا، أوقف رجل فقير الملك في الطريق.",
 "at": 0.0,
-"secs": 2.44
+"secs": 5.3
 },
 {
 "kind": "line",
-"text": "give me the clothes you are wearing.",
-"sub": "أعطني هذه الثياب التي عليك.",
-"at": 2.44,
-"secs": 1.88
+"text": "The poor man said: give me the clothes you are wearing.",
+"sub": "قال الفقير: أعطني الثياب التي عليك.",
+"at": 5.3,
+"secs": 3.22
 },
 {
 "kind": "line",
-"text": "Yes, said the king. Now? asked the man. Now.",
-"sub": "قال الملك: نعم. قال الفقير: الآن؟ قال: نعم، الآن.",
-"at": 4.32,
-"secs": 4.52
+"text": "The king said: yes. The poor man asked: now? The king said: now.",
+"sub": "قال الملك: نعم. قال الفقير: الساعة؟ قال الملك: الساعة.",
+"at": 8.52,
+"secs": 5.99
 },
 {
 "kind": "line",
 "text": "It was Friday, just after the prayer.",
 "sub": "كان ذلك يوم جمعة، بعد الصلاة.",
-"at": 9.16,
-"secs": 2.4
+"at": 14.83,
+"secs": 2.48
 },
 {
 "kind": "line",
 "text": "The king went back into the mosque, and changed.",
 "sub": "فرجع الملك إلى المسجد، ولبس غيرها.",
-"at": 11.56,
-"secs": 2.92
+"at": 17.31,
+"secs": 2.84
 },
 {
 "kind": "line",
-"text": "The man tied the clothes in a cloth and put them on his head.",
-"sub": "وربط الفقير الثياب في منديل، ووضعها على رأسه، ومضى.",
-"at": 14.48,
-"secs": 3.65
+"text": "The poor man tied the clothes in a cloth and put them on his head.",
+"sub": "فربط الفقير الثياب في منديل وحملها على رأسه.",
+"at": 20.15,
+"secs": 4.12
 },
 {
 "kind": "line",
-"text": "A traveller saw it with his own eyes, in 1331.",
-"sub": "رأى ذلك رحّالة بعينه، عام 1331.",
-"at": 18.45,
-"secs": 3.88
+"text": "A traveller, Ibn Battuta, was there in 1331, and he wrote it down.",
+"sub": "كان الرحّالة ابن بطوطة هناك عام 1331، فكتب ذلك.",
+"at": 24.59,
+"secs": 5.04
 },
 {
 "kind": "line",
-"text": "The island is called Kilwa, in East Africa.",
-"sub": "اسم الجزيرة كِلوة، في شرق أفريقيا.",
-"at": 22.33,
-"secs": 3.16
+"text": "Kilwa was a rich island in the Indian Ocean.",
+"sub": "كانت كلوة جزيرة غنيّة في المحيط الهندي.",
+"at": 29.63,
+"secs": 3.02
 },
 {
 "kind": "line",
 "text": "Gold went out from here, and porcelain came in from China.",
 "sub": "منها كان يخرج الذهب، وإليها يأتي خزف الصين.",
-"at": 25.49,
-"secs": 3.84
+"at": 32.65,
+"secs": 4.02
 },
 {
 "kind": "line",
-"text": "Then the king died, and his brother took his place.",
-"sub": "ثم مات الملك، وجاء بعده أخوه.",
-"at": 29.65,
-"secs": 3.06
+"text": "Then the king died, and his brother became king.",
+"sub": "ثم مات الملك، وصار أخوه ملكًا.",
+"at": 36.99,
+"secs": 2.94
 },
 {
 "kind": "line",
-"text": "When people asked him for something, he said:",
-"sub": "فكان إذا أتاه سائل قال له:",
-"at": 32.71,
-"secs": 2.48
+"text": "When people asked the new king for something, he said:",
+"sub": "وإذا سأل الناس الملك الجديد شيئًا قال:",
+"at": 39.93,
+"secs": 2.94
 },
 {
 "kind": "line",
 "text": "the one who gave is dead. He left nothing to give.",
 "sub": "مات الذي كان يعطي، ولم يترك من بعده ما يُعطى.",
-"at": 35.19,
-"secs": 4.01
+"at": 42.87,
+"secs": 4.03
 },
 {
 "kind": "line",
 "text": "Today there are only ruins. The gold is gone.",
 "sub": "واليوم، لم يبقَ إلا الأطلال، وذهب الذهب.",
-"at": 39.52,
-"secs": 3.2
+"at": 47.22,
+"secs": 3.28
 },
 {
 "kind": "line",
-"text": "We still talk about the clothes.",
-"sub": "وما زلنا نتحدّث عن الثياب.",
-"at": 42.72,
-"secs": 2.35
+"text": "We still talk about the good king's clothes.",
+"sub": "وما زلنا نتحدّث عن ثياب الملك الكريم.",
+"at": 50.5,
+"secs": 3.0
 }
 ]
 }

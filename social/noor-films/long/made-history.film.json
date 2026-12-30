@@ -1,7 +1,7 @@
 {
 "film": "made-history",
 "fps": 24,
-"frames": 1564,
+"frames": 1683,
 "fade": 10,
 "shots": [
 {
@@ -42,86 +42,86 @@
 "at": 9.503,
 "pos": 1290,
 "first": 223,
-"frames": 62
+"frames": 59
 },
 {
-"line": "Then one man read",
+"line": "Then Ibn",
 "set": "made:454",
 "scene": "made",
 "shot": 454,
-"at": 11.685,
+"at": 11.56,
 "pos": 1290,
-"first": 275,
-"frames": 99
+"first": 272,
+"frames": 110
 },
 {
 "line": "In a closed box,",
 "set": "made:455",
 "scene": "made",
 "shot": 455,
-"at": 15.39,
+"at": 15.704,
 "pos": 1290,
-"first": 364,
-"frames": 104
+"first": 372,
+"frames": 103
 },
 {
 "line": "So it never happened.",
 "set": "made:456",
 "scene": "made",
 "shot": 456,
-"at": 19.284,
+"at": 19.577,
 "pos": 1290,
-"first": 458,
-"frames": 56
+"first": 465,
+"frames": 65
 },
 {
 "line": "The great plague had",
 "set": "made:457",
 "scene": "made",
 "shot": 457,
-"at": 21.224999999999998,
+"at": 21.863000000000003,
 "pos": 1290,
-"first": 504,
-"frames": 87
+"first": 520,
+"frames": 111
 },
 {
-"line": "He had worked for",
+"line": "Ibn Khaldun",
 "set": "made:458",
 "scene": "made",
 "shot": 458,
-"at": 24.433,
+"at": 26.097,
 "pos": 1290,
-"first": 581,
-"frames": 81
+"first": 621,
+"frames": 104
 },
 {
 "line": "Now he sat in",
 "set": "made:459",
 "scene": "made",
 "shot": 459,
-"at": 27.384,
+"at": 30.011000000000003,
 "pos": 1290,
-"first": 652,
-"frames": 94
+"first": 715,
+"frames": 89
 },
 {
 "line": "and wrote a book",
 "set": "made:460",
 "scene": "made",
 "shot": 460,
-"at": 30.88,
+"at": 33.297000000000004,
 "pos": 1290,
-"first": 736,
-"frames": 70
+"first": 794,
+"frames": 67
 },
 {
 "line": "One of its questions:",
 "set": "made:461",
 "scene": "made",
 "shot": 461,
-"at": 33.391999999999996,
+"at": 35.68300000000001,
 "pos": 1290,
-"first": 796,
+"first": 851,
 "frames": 113
 },
 {
@@ -129,99 +129,99 @@
 "set": "made:462",
 "scene": "made",
 "shot": 462,
-"at": 37.656,
+"at": 39.958000000000006,
 "pos": 1290,
-"first": 899,
-"frames": 78
+"first": 954,
+"frames": 105
 },
 {
 "line": "The first one builds.",
 "set": "made:463",
 "scene": "made",
 "shot": 463,
-"at": 40.507999999999996,
+"at": 43.92000000000001,
 "pos": 1290,
-"first": 967,
-"frames": 71
+"first": 1049,
+"frames": 75
 },
 {
 "line": "The second learned it",
 "set": "made:464",
 "scene": "made",
 "shot": 464,
-"at": 43.041,
+"at": 46.62000000000001,
 "pos": 1290,
-"first": 1028,
-"frames": 55
+"first": 1114,
+"frames": 77
 },
 {
 "line": "The third only copies.",
 "set": "made:465",
 "scene": "made",
 "shot": 465,
-"at": 44.903999999999996,
+"at": 49.42500000000001,
 "pos": 1290,
-"first": 1073,
-"frames": 42
+"first": 1181,
+"frames": 50
 },
 {
 "line": "The fourth thinks it",
 "set": "made:466",
 "scene": "made",
 "shot": 466,
-"at": 46.242999999999995,
+"at": 51.07800000000001,
 "pos": 1290,
-"first": 1105,
-"frames": 87
+"first": 1221,
+"frames": 74
 },
 {
-"line": "He looks down on",
+"line": "The fourth looks",
 "set": "made:467",
 "scene": "made",
 "shot": 467,
-"at": 49.471999999999994,
+"at": 53.73100000000001,
 "pos": 1290,
-"first": 1182,
-"frames": 69
+"first": 1285,
+"frames": 76
 },
 {
 "line": "So they turn to",
 "set": "made:468",
 "scene": "made",
 "shot": 468,
-"at": 51.90599999999999,
+"at": 56.52000000000001,
 "pos": 1290,
-"first": 1241,
-"frames": 111
+"first": 1351,
+"frames": 107
 },
 {
 "line": "And not only with",
 "set": "made:469",
 "scene": "made",
 "shot": 469,
-"at": 56.12799999999999,
+"at": 60.555000000000014,
 "pos": 1290,
-"first": 1342,
-"frames": 76
+"first": 1448,
+"frames": 84
 },
 {
 "line": "It happens in ordinary",
 "set": "made:470",
 "scene": "made",
 "shot": 470,
-"at": 58.87599999999999,
+"at": 63.61700000000001,
 "pos": 1290,
-"first": 1408,
-"frames": 62
+"first": 1522,
+"frames": 67
 },
 {
 "line": "Which one of the",
 "set": "made:471",
 "scene": "made",
 "shot": 471,
-"at": 61.03199999999999,
+"at": 65.98200000000001,
 "pos": 1290,
-"first": 1460,
+"first": 1579,
 "frames": 104
 }
 ],
@@ -252,133 +252,133 @@
 "text": "It was in a famous history book.",
 "sub": "كانت القصة في كتاب تاريخ مشهور.",
 "at": 9.503,
-"secs": 2.182
+"secs": 2.057
 },
 {
 "kind": "line",
-"text": "Then one man read it, and asked: how did he breathe?",
-"sub": "ثم قرأها رجل وسأل: وكيف كان يتنفّس؟",
-"at": 11.685,
-"secs": 3.705
+"text": "Then Ibn Khaldun read it, and asked: how did the king breathe?",
+"sub": "ثم قرأها ابن خلدون فسأل: كيف تنفّس الملك؟",
+"at": 11.56,
+"secs": 4.144
 },
 {
 "kind": "line",
 "text": "In a closed box, the air turns hot, and you die.",
 "sub": "في الصندوق المغلق يسخن الهواء، فتهلك.",
-"at": 15.39,
-"secs": 3.894
+"at": 15.704,
+"secs": 3.873
 },
 {
 "kind": "line",
 "text": "So it never happened.",
 "sub": "إذن لم يحدث هذا قطّ.",
-"at": 19.284,
-"secs": 1.621
+"at": 19.577,
+"secs": 1.966
 },
 {
 "kind": "line",
-"text": "The great plague had taken his father and his mother.",
-"sub": "كان الطاعون الجارف قد أخذ أباه وأمّه.",
-"at": 21.225,
-"secs": 3.208
+"text": "The great plague had taken the father and mother of Ibn Khaldun.",
+"sub": "كان الطاعون قد أخذ أبا ابن خلدون وأمّه،",
+"at": 21.863,
+"secs": 4.234
 },
 {
 "kind": "line",
-"text": "He had worked for kings, and seen them fall.",
-"sub": "وخدم الملوك، ورآهم يسقطون.",
-"at": 24.433,
-"secs": 2.951
+"text": "Ibn Khaldun had worked for kings, and seen them fall.",
+"sub": "وعمل ابن خلدون عند ملوك ورآهم يسقطون.",
+"at": 26.097,
+"secs": 3.914
 },
 {
 "kind": "line",
 "text": "Now he sat in a lonely castle, in what is now Algeria,",
 "sub": "ثم أقام في قلعة بعيدة، في الجزائر اليوم،",
-"at": 27.384,
-"secs": 3.496
+"at": 30.011,
+"secs": 3.286
 },
 {
 "kind": "line",
 "text": "and wrote a book in five months.",
 "sub": "وكتب كتابًا في خمسة أشهر.",
-"at": 30.88,
-"secs": 2.512
+"at": 33.297,
+"secs": 2.386
 },
 {
 "kind": "line",
 "text": "One of its questions: why do great families fall?",
 "sub": "ومن أسئلته: لماذا تسقط البيوت العظيمة؟",
-"at": 33.392,
-"secs": 3.944
+"at": 35.683,
+"secs": 3.955
 },
 {
 "kind": "line",
-"text": "Most of the time, he said, it takes four people.",
-"sub": "قال: في الغالب يكفي أربعة.",
-"at": 37.656,
-"secs": 2.852
+"text": "Most of the time, said Ibn Khaldun, it takes four people.",
+"sub": "قال ابن خلدون: في الغالب أربعة آباء.",
+"at": 39.958,
+"secs": 3.962
 },
 {
 "kind": "line",
 "text": "The first one builds. He knows what it cost.",
 "sub": "الأول يبني، ويعرف ما عاناه في البناء.",
-"at": 40.508,
-"secs": 2.533
+"at": 43.92,
+"secs": 2.7
 },
 {
 "kind": "line",
-"text": "The second learned it from his father.",
-"sub": "والثاني سمعه من أبيه.",
-"at": 43.041,
-"secs": 1.863
+"text": "The second learned it from the first, his father.",
+"sub": "والثاني تعلّم من أبيه الأوّل.",
+"at": 46.62,
+"secs": 2.805
 },
 {
 "kind": "line",
 "text": "The third only copies.",
 "sub": "والثالث يقلّد فقط.",
-"at": 44.904,
-"secs": 1.339
+"at": 49.425,
+"secs": 1.653
 },
 {
 "kind": "line",
 "text": "The fourth thinks it was always there.",
 "sub": "والرابع يتوهّم أن المجد كان له منذ البداية.",
-"at": 46.243,
-"secs": 2.909
+"at": 51.078,
+"secs": 2.333
 },
 {
 "kind": "line",
-"text": "He looks down on the people who hold him up.",
-"sub": "فيحتقر من يحملونه.",
-"at": 49.472,
-"secs": 2.434
+"text": "The fourth looks down on the people who hold him up.",
+"sub": "فيحتقر الرابع الناس الذين يحملونه،",
+"at": 53.731,
+"secs": 2.789
 },
 {
 "kind": "line",
 "text": "So they turn to somebody else. And the wall comes down.",
 "sub": "فيميلون إلى غيره، وينهدم البناء.",
-"at": 51.906,
-"secs": 3.902
+"at": 56.52,
+"secs": 3.715
 },
 {
 "kind": "line",
-"text": "And not only with kings, he wrote.",
-"sub": "وليس هذا في الملوك وحدهم، كما كتب،",
-"at": 56.128,
-"secs": 2.748
+"text": "And not only with kings, wrote Ibn Khaldun.",
+"sub": "وليس هذا في الملوك وحدهم، كتب ابن خلدون.",
+"at": 60.555,
+"secs": 3.062
 },
 {
 "kind": "line",
 "text": "It happens in ordinary houses too.",
 "sub": "بل في سائر البيوت أيضًا.",
-"at": 58.876,
-"secs": 2.156
+"at": 63.617,
+"secs": 2.365
 },
 {
 "kind": "line",
 "text": "Which one of the four are you?",
 "sub": "فأيّ الأربعة أنت؟",
-"at": 61.032,
-"secs": 1.924
+"at": 65.982,
+"secs": 1.935
 }
 ]
 }

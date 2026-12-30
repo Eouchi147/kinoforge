@@ -1,7 +1,7 @@
 {
 "film": "lantern-truth",
 "fps": 24,
-"frames": 1421,
+"frames": 1465,
 "fade": 10,
 "shots": [
 {
@@ -49,36 +49,36 @@
 "frames": 58
 },
 {
-"line": "The boy said: the fish.",
+"line": "A boy",
 "set": "felt:334",
 "scene": "felt",
 "shot": 334,
-"at": 11.32,
+"at": 11.34,
 "pos": 130,
 "ink": "ink",
 "first": 267,
-"frames": 69
+"frames": 65
 },
 {
 "line": "Blub, said the fish.",
 "set": "felt:335",
 "scene": "felt",
 "shot": 335,
-"at": 13.8,
+"at": 13.62,
 "pos": 130,
 "ink": "ink",
-"first": 326,
-"frames": 52
+"first": 322,
+"frames": 58
 },
 {
 "line": "But the fish lives in water, said Grandma.",
 "set": "felt:336",
 "scene": "felt",
 "shot": 336,
-"at": 15.56,
+"at": 15.639999999999999,
 "pos": 130,
 "ink": "ink",
-"first": 368,
+"first": 370,
 "frames": 76
 },
 {
@@ -86,10 +86,10 @@
 "set": "felt:337",
 "scene": "felt",
 "shot": 337,
-"at": 18.3,
+"at": 18.38,
 "pos": 130,
 "ink": "ink",
-"first": 434,
+"first": 436,
 "frames": 74
 },
 {
@@ -97,10 +97,10 @@
 "set": "felt:338",
 "scene": "felt",
 "shot": 338,
-"at": 20.96,
+"at": 21.04,
 "pos": 130,
 "ink": "ink",
-"first": 498,
+"first": 500,
 "frames": 61
 },
 {
@@ -108,10 +108,10 @@
 "set": "felt:339",
 "scene": "felt",
 "shot": 339,
-"at": 23.1,
+"at": 23.18,
 "pos": 130,
 "ink": "ink",
-"first": 549,
+"first": 551,
 "frames": 58
 },
 {
@@ -119,10 +119,10 @@
 "set": "felt:340",
 "scene": "felt",
 "shot": 340,
-"at": 25.1,
+"at": 25.18,
 "pos": 130,
 "ink": "ink",
-"first": 597,
+"first": 599,
 "frames": 60
 },
 {
@@ -130,10 +130,10 @@
 "set": "felt:341",
 "scene": "felt",
 "shot": 341,
-"at": 27.16,
+"at": 27.24,
 "pos": 130,
 "ink": "ink",
-"first": 647,
+"first": 649,
 "frames": 64
 },
 {
@@ -141,54 +141,54 @@
 "set": "felt:342",
 "scene": "felt",
 "shot": 342,
-"at": 29.42,
+"at": 29.5,
 "pos": 130,
 "ink": "ink",
-"first": 701,
+"first": 703,
 "frames": 129
 },
 {
-"line": "So he said, very quietly: it was me.",
+"line": "So the",
 "set": "felt:343",
 "scene": "felt",
 "shot": 343,
-"at": 34.36,
+"at": 34.44,
 "pos": 130,
 "ink": "ink",
-"first": 820,
-"frames": 129
+"first": 822,
+"frames": 142
 },
 {
 "line": "I know, said Grandma. It is on your chin.",
 "set": "felt:344",
 "scene": "felt",
 "shot": 344,
-"at": 39.32,
+"at": 39.97,
 "pos": 130,
 "ink": "ink",
-"first": 939,
+"first": 954,
 "frames": 102
 },
 {
-"line": "And the Prophet, peace be upon him, told us",
+"line": "And Grandma",
 "set": "felt:345",
 "scene": "felt",
 "shot": 345,
-"at": 43.160000000000004,
+"at": 43.81,
 "pos": 130,
 "ink": "ink",
-"first": 1031,
-"frames": 195
+"first": 1046,
+"frames": 224
 },
 {
 "line": "One more thing. Say sorry to the fish.",
 "set": "felt:346",
 "scene": "felt",
 "shot": 346,
-"at": 50.86,
+"at": 52.71000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1216,
+"first": 1260,
 "frames": 205
 }
 ],
@@ -226,139 +226,139 @@
 "text": "Who ate it? asked Grandma.",
 "sub": "سألت الجدّة: من أكلها؟",
 "at": 9.32,
-"secs": 2.0
+"secs": 2.02
 },
 {
 "kind": "line",
-"text": "The boy said: the fish.",
-"sub": "قال الولد: السمكة.",
-"at": 11.32,
-"secs": 2.48
+"text": "A boy said: the fish.",
+"sub": "قال ولد: السمكة!",
+"at": 11.34,
+"secs": 2.28
 },
 {
 "kind": "line",
 "text": "Blub, said the fish.",
 "sub": "قالت السمكة: بُق.",
-"at": 13.8,
-"secs": 1.44
+"at": 13.62,
+"secs": 1.7
 },
 {
 "kind": "line",
 "text": "But the fish lives in water, said Grandma.",
 "sub": "قالت الجدّة: لكن السمكة تعيش في الماء.",
-"at": 15.56,
+"at": 15.64,
 "secs": 2.74
 },
 {
 "kind": "line",
 "text": "She jumped out, said the boy.",
 "sub": "قال الولد: لقد قفزت!",
-"at": 18.3,
+"at": 18.38,
 "secs": 2.34
 },
 {
 "kind": "line",
 "text": "But the table is so high.",
 "sub": "لكن الطاولة عالية جدًّا.",
-"at": 20.96,
+"at": 21.04,
 "secs": 2.14
 },
 {
 "kind": "line",
 "text": "She has a ladder!",
 "sub": "عندها سلّم!",
-"at": 23.1,
+"at": 23.18,
 "secs": 1.68
 },
 {
 "kind": "line",
 "text": "And where is that ladder now?",
 "sub": "وأين ذلك السلّم الآن؟",
-"at": 25.1,
+"at": 25.18,
 "secs": 2.06
 },
 {
 "kind": "line",
 "text": "She ate that too!",
 "sub": "أكلته هو أيضًا!",
-"at": 27.16,
+"at": 27.24,
 "secs": 1.94
 },
 {
 "kind": "line",
 "text": "Oh dear.",
 "sub": "يا للهول.",
-"at": 29.42,
+"at": 29.5,
 "secs": 1.08
 },
 {
 "kind": "line",
 "text": "It gets very tight, next to a big fat lie.",
 "sub": "ما أضيق المكان بجانب كذبة كبيرة.",
-"at": 30.5,
+"at": 30.58,
 "secs": 3.54
 },
 {
 "kind": "line",
-"text": "So he said, very quietly: it was me.",
-"sub": "فقال بصوت خافت جدًّا: أنا أكلتها.",
-"at": 34.36,
-"secs": 3.38
+"text": "So the boy said, very quietly: it was me.",
+"sub": "فقال الولد بصوت خافت: أنا أكلتها.",
+"at": 34.44,
+"secs": 3.92
 },
 {
 "kind": "line",
 "text": "Whoosh!",
 "sub": "هوووش!",
-"at": 37.74,
-"secs": 1.26
+"at": 38.36,
+"secs": 1.29
 },
 {
 "kind": "line",
 "text": "I know, said Grandma. It is on your chin.",
 "sub": "قالت الجدّة: أعرف. إنها على ذقنك.",
-"at": 39.32,
+"at": 39.97,
 "secs": 3.52
 },
 {
 "kind": "line",
-"text": "And the Prophet, peace be upon him, told us",
-"sub": "وأخبرنا النبي ﷺ",
-"at": 43.16,
-"secs": 2.72
+"text": "And Grandma said: the Prophet, peace be upon him, told us",
+"sub": "وقالت الجدّة: أخبرنا النبي ﷺ",
+"at": 43.81,
+"secs": 4.0
 },
 {
 "kind": "line",
 "text": "that truth takes you to goodness,",
 "sub": "أن الصدق يهدي إلى البرّ،",
-"at": 45.88,
-"secs": 2.04
+"at": 47.81,
+"secs": 2.02
 },
 {
 "kind": "line",
 "text": "and goodness takes you to Paradise.",
 "sub": "وأن البرّ يهدي إلى الجنّة.",
-"at": 47.92,
-"secs": 2.62
+"at": 49.83,
+"secs": 2.56
 },
 {
 "kind": "line",
 "text": "One more thing. Say sorry to the fish.",
 "sub": "بقي شيء واحد. اعتذر إلى السمكة.",
-"at": 50.86,
+"at": 52.71,
 "secs": 2.66
 },
 {
 "kind": "line",
 "text": "Sorry, fish.",
 "sub": "آسف يا سمكة.",
-"at": 53.52,
+"at": 55.37,
 "secs": 1.52
 },
 {
 "kind": "line",
 "text": "Blub.",
 "sub": "بُق.",
-"at": 55.04,
+"at": 56.89,
 "secs": 1.35
 }
 ]

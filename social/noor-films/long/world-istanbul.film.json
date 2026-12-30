@@ -1,7 +1,7 @@
 {
 "film": "world-istanbul",
 "fps": 24,
-"frames": 1080,
+"frames": 1091,
 "fade": 10,
 "shots": [
 {
@@ -85,24 +85,24 @@
 "frames": 187
 },
 {
-"line": "They built a",
+"line": "The builders",
 "set": "small:208",
 "scene": "small",
 "shot": 208,
 "at": 36.36000000000001,
 "pos": 1290,
 "first": 868,
-"frames": 42
+"frames": 52
 },
 {
 "line": "and left room",
 "set": "small:209",
 "scene": "small",
 "shot": 209,
-"at": 37.70000000000001,
+"at": 38.14000000000001,
 "pos": 1290,
-"first": 900,
-"frames": 180
+"first": 910,
+"frames": 181
 }
 ],
 "words": [
@@ -192,24 +192,24 @@
 },
 {
 "kind": "line",
-"text": "They built a house to pray in,",
-"sub": "بنوا بيتًا للصلاة،",
+"text": "The builders built a house to pray in,",
+"sub": "بنى البنّاؤون بيتًا للصلاة،",
 "at": 36.36,
-"secs": 1.34
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "and left room on the wall for the smallest neighbour.",
 "sub": "وتركوا في جداره مكانًا لأصغر جار.",
-"at": 37.7,
-"secs": 3.3
+"at": 38.14,
+"secs": 3.34
 },
 {
 "kind": "line",
 "text": "Some of the rooms are still taken.",
 "sub": "وما زال بعض الغرف مسكونًا.",
-"at": 41.0,
-"secs": 2.48
+"at": 41.48,
+"secs": 2.47
 }
 ]
 }

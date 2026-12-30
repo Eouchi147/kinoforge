@@ -140,7 +140,7 @@ def frame(bpy, ctx, st, i, t):
         a = min(tt, 3.6); y = 8.8 - 5.0 * (1 - math.exp(-a * .75)) ; x = .55 + .9 * (1 - math.exp(-a * .5)); st['ball'].location = (x, y, gz(x, y) + .115 + .10 * abs(math.sin(a * 5.2)) * math.exp(-a * 1.1)); st['ball'].rotation_euler = ((y - 8.8) / .115, 0, .3); loc = aim((.75, 2.35, .52), (.95, 2.65, .50), (1.9, 6.0, .50), lens=32, fs=2.8, sharp=2.7)
     if n == 'wall': loc = aim((GX - 3.6, -5.6, 1.35), (GX - 2.4, -4.9, 1.32), (GX + .9, 0, 1.45), lens=28, fs=4., sharp=5.)
     if n == 'shade': loc = aim((GX - 1.1, 3.0, .62), (GX - .4, 2.8, .56), (GX - 1.25, .30, .55), (GX - .9, .30, .55), lens=30, fs=3.2, sharp=2.4)
-    if n == 'grapes': k = S_((tt - 3.0) / 3.6); a = stage.mix((GX + .20, 1.05, 1.72), (GX + .10, 1.08, .92), k); loc = aim(a, tuple(p + d for p, d in zip(a, (.10, .06, 0))), stage.mix((GX + .72, 2.30, 1.70), (GX + .62, 1.94, .20), k), lens=36, fs=2.6)
+    if n == 'grapes': k = S_((tt - 1.5) / 3.1); a = stage.mix((GX + .20, 1.05, 1.72), (GX + .10, 1.08, .92), k); loc = aim(a, tuple(p + d for p, d in zip(a, (.10, .06, 0))), stage.mix((GX + .72, 2.30, 1.70), (GX + .62, 1.94, .20), k), lens=36, fs=2.6)
     if n == 'plate': loc = aim((GX + 1.30, 1.30, .56), (GX + 1.12, 1.42, .48), (GX + .60, 1.93, .20), lens=42, fs=2.4)
     if n == 'vines': loc = aim((GX - 5., 7.6, 1.7), (GX - 4., 8.0, 2.1), (GX + 3, 26, 1.1), lens=30, fs=4., sharp=5.)
     if USE[n] == 'far': [f(tt + 2, loc) for f, _ in st['smoke']]; [d(tt) for d in (st['doves'], st['doves2'])]; hr([o[0] for o in st['doves'].o], n not in ('town', 'far')); hr([o[0] for o in st['doves2'].o], n not in ('pray', 'dawn'))

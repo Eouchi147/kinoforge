@@ -1,11 +1,11 @@
 {
 "film": "lantern-share",
 "fps": 24,
-"frames": 1515,
+"frames": 1606,
 "fade": 10,
 "shots": [
 {
-"line": "Hello. I am a date.",
+"line": "Hello. I",
 "set": "felt:430",
 "scene": "felt",
 "shot": 430,
@@ -13,28 +13,28 @@
 "pos": 130,
 "ink": "ink",
 "first": 0,
-"frames": 155
+"frames": 210
 },
 {
-"line": "There were three of us that day.",
+"line": "There were",
 "set": "felt:431",
 "scene": "felt",
 "shot": 431,
-"at": 6.2700000000000005,
+"at": 8.55,
 "pos": 130,
 "ink": "ink",
-"first": 145,
-"frames": 73
+"first": 200,
+"frames": 106
 },
 {
 "line": "A mama came to the door, carrying her two girls.",
 "set": "felt:432",
 "scene": "felt",
 "shot": 432,
-"at": 8.88,
+"at": 12.55,
 "pos": 130,
 "ink": "ink",
-"first": 208,
+"first": 296,
 "frames": 86
 },
 {
@@ -42,10 +42,10 @@
 "set": "felt:433",
 "scene": "felt",
 "shot": 433,
-"at": 12.040000000000001,
+"at": 15.71,
 "pos": 130,
 "ink": "ink",
-"first": 284,
+"first": 372,
 "frames": 73
 },
 {
@@ -53,10 +53,10 @@
 "set": "felt:434",
 "scene": "felt",
 "shot": 434,
-"at": 14.680000000000001,
+"at": 18.35,
 "pos": 130,
 "ink": "ink",
-"first": 347,
+"first": 435,
 "frames": 91
 },
 {
@@ -64,10 +64,10 @@
 "set": "felt:435",
 "scene": "felt",
 "shot": 435,
-"at": 18.05,
+"at": 21.720000000000002,
 "pos": 130,
 "ink": "ink",
-"first": 428,
+"first": 516,
 "frames": 62
 },
 {
@@ -75,10 +75,10 @@
 "set": "felt:436",
 "scene": "felt",
 "shot": 436,
-"at": 20.21,
+"at": 23.880000000000003,
 "pos": 130,
 "ink": "ink",
-"first": 480,
+"first": 568,
 "frames": 65
 },
 {
@@ -86,10 +86,10 @@
 "set": "felt:437",
 "scene": "felt",
 "shot": 437,
-"at": 22.490000000000002,
+"at": 26.160000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 535,
+"first": 623,
 "frames": 75
 },
 {
@@ -97,10 +97,10 @@
 "set": "felt:438",
 "scene": "felt",
 "shot": 438,
-"at": 25.200000000000003,
+"at": 28.870000000000005,
 "pos": 130,
 "ink": "ink",
-"first": 600,
+"first": 688,
 "frames": 86
 },
 {
@@ -108,10 +108,10 @@
 "set": "felt:439",
 "scene": "felt",
 "shot": 439,
-"at": 28.360000000000003,
+"at": 32.03,
 "pos": 130,
 "ink": "ink",
-"first": 676,
+"first": 764,
 "frames": 122
 },
 {
@@ -119,239 +119,239 @@
 "set": "felt:440",
 "scene": "felt",
 "shot": 440,
-"at": 33.03,
+"at": 36.7,
 "pos": 130,
 "ink": "ink",
-"first": 788,
+"first": 876,
 "frames": 58
 },
 {
-"line": "And, plop, she pulled me in two.",
+"line": "And, plop,",
 "set": "felt:441",
 "scene": "felt",
 "shot": 441,
-"at": 35.04,
+"at": 38.71,
 "pos": 130,
 "ink": "ink",
-"first": 836,
-"frames": 81
+"first": 924,
+"frames": 82
 },
 {
 "line": "Half for you. Half for you.",
 "set": "felt:442",
 "scene": "felt",
 "shot": 442,
-"at": 37.98,
+"at": 41.69,
 "pos": 130,
 "ink": "ink",
-"first": 907,
-"frames": 56
+"first": 996,
+"frames": 55
 },
 {
 "line": "And for Mama? Nothing.",
 "set": "felt:443",
 "scene": "felt",
 "shot": 443,
-"at": 39.9,
+"at": 43.589999999999996,
 "pos": 130,
 "ink": "ink",
-"first": 953,
-"frames": 70
+"first": 1041,
+"frames": 64
 },
 {
-"line": "When the Prophet, peace be upon him, heard about her,",
+"line": "When the",
 "set": "felt:444",
 "scene": "felt",
 "shot": 444,
-"at": 42.41,
+"at": 45.83,
 "pos": 130,
 "ink": "ink",
-"first": 1013,
-"frames": 195
+"first": 1095,
+"frames": 204
 },
 {
 "line": "Paradise! Because of me?",
 "set": "felt:445",
 "scene": "felt",
 "shot": 445,
-"at": 50.11,
+"at": 53.92,
 "pos": 130,
 "ink": "ink",
-"first": 1198,
-"frames": 128
+"first": 1289,
+"frames": 129
 },
 {
 "line": "Now you. Break your last bite in two.",
 "set": "felt:446",
 "scene": "felt",
 "shot": 446,
-"at": 55.05,
+"at": 58.86,
 "pos": 130,
 "ink": "ink",
-"first": 1316,
-"frames": 199
+"first": 1408,
+"frames": 198
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Hello. I am a date.",
+"text": "Hello. I am a date, the fruit of a palm tree.",
 "sub": "مرحبًا. أنا تمرة.",
 "at": 0.0,
-"secs": 1.26
+"secs": 2.82
 },
 {
 "kind": "line",
 "text": "Small, and brown, and very, very sweet.",
 "sub": "صغيرة، وبنّية، وحلوة جدًّا جدًّا.",
-"at": 1.26,
-"secs": 4.69
+"at": 2.82,
+"secs": 5.41
 },
 {
 "kind": "line",
-"text": "There were three of us that day.",
-"sub": "كنّا ثلاث تمرات في ذلك اليوم.",
-"at": 6.27,
-"secs": 2.29
+"text": "There were three of us that day, in a house in Madinah.",
+"sub": "كنّا ثلاث تمرات ذلك اليوم، في بيت في المدينة.",
+"at": 8.55,
+"secs": 3.68
 },
 {
 "kind": "line",
 "text": "A mama came to the door, carrying her two girls.",
 "sub": "جاءت إلى الباب أمّ تحمل ابنتيها.",
-"at": 8.88,
+"at": 12.55,
 "secs": 3.16
 },
 {
 "kind": "line",
 "text": "They were poor. Was there anything to eat?",
 "sub": "وكنّ فقيرات. هل من شيء يؤكل؟",
-"at": 12.04,
+"at": 15.71,
 "secs": 2.64
 },
 {
 "kind": "line",
 "text": "The lady of the house gave them all three of us.",
 "sub": "فأعطتهنّ سيدة البيت التمرات الثلاث.",
-"at": 14.68,
+"at": 18.35,
 "secs": 3.05
 },
 {
 "kind": "line",
 "text": "One for the first girl. Yum!",
 "sub": "واحدة للبنت الأولى. لذيذة!",
-"at": 18.05,
+"at": 21.72,
 "secs": 2.16
 },
 {
 "kind": "line",
 "text": "One for the second girl. Yum!",
 "sub": "وواحدة للبنت الثانية. لذيذة!",
-"at": 20.21,
+"at": 23.88,
 "secs": 2.28
 },
 {
 "kind": "line",
 "text": "And me? I was for Mama.",
 "sub": "وأنا؟ أنا كنت لأمّهما.",
-"at": 22.49,
+"at": 26.16,
 "secs": 2.39
 },
 {
 "kind": "line",
 "text": "Up I went. Up, and up.",
 "sub": "صعدتُ. وصعدتُ، وصعدتُ.",
-"at": 25.2,
+"at": 28.87,
 "secs": 2.0
 },
 {
 "kind": "line",
 "text": "Almost in her mouth!",
 "sub": "حتى كدتُ أصل إلى فمها!",
-"at": 27.2,
+"at": 30.87,
 "secs": 1.16
 },
 {
 "kind": "line",
 "text": "And then I heard it.",
 "sub": "ثم سمعت الصوت.",
-"at": 28.36,
+"at": 32.03,
 "secs": 1.28
 },
 {
 "kind": "line",
 "text": "Mama? Can we have that one too?",
 "sub": "أمّي؟ هل نأخذ هذه أيضًا؟",
-"at": 29.64,
+"at": 33.31,
 "secs": 3.07
 },
 {
 "kind": "line",
 "text": "Down I went again.",
 "sub": "فنزلتُ من جديد.",
-"at": 33.03,
+"at": 36.7,
 "secs": 1.69
 },
 {
 "kind": "line",
-"text": "And, plop, she pulled me in two.",
-"sub": "وشقّتني نصفين.",
-"at": 35.04,
-"secs": 2.94
+"text": "And, plop, that mama pulled me in two.",
+"sub": "فشقّتني الأمّ نصفين.",
+"at": 38.71,
+"secs": 2.98
 },
 {
 "kind": "line",
 "text": "Half for you. Half for you.",
 "sub": "نصف لك. ونصف لك.",
-"at": 37.98,
-"secs": 1.92
+"at": 41.69,
+"secs": 1.9
 },
 {
 "kind": "line",
 "text": "And for Mama? Nothing.",
 "sub": "ولأمّهما؟ لا شيء.",
-"at": 39.9,
-"secs": 2.19
+"at": 43.59,
+"secs": 1.92
 },
 {
 "kind": "line",
-"text": "When the Prophet, peace be upon him, heard about her,",
-"sub": "فلما سمع النبي ﷺ خبرها،",
-"at": 42.41,
-"secs": 3.02
+"text": "When the Prophet, peace be upon him, heard about that mama,",
+"sub": "ولمّا سمع النبي ﷺ بما فعلت تلك الأمّ",
+"at": 45.83,
+"secs": 3.52
 },
 {
 "kind": "line",
 "text": "he said: for this, God has promised her Paradise.",
 "sub": "قال: إن الله قد أوجب لها بها الجنّة.",
-"at": 45.43,
-"secs": 4.36
+"at": 49.35,
+"secs": 4.25
 },
 {
 "kind": "line",
 "text": "Paradise! Because of me?",
 "sub": "الجنّة! من أجلي أنا؟",
-"at": 50.11,
+"at": 53.92,
 "secs": 2.26
 },
 {
 "kind": "line",
 "text": "I am only one little date!",
 "sub": "لستُ إلا تمرة صغيرة!",
-"at": 52.37,
+"at": 56.18,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "Now you. Break your last bite in two.",
 "sub": "والآن أنت. اقسم لقمتك الأخيرة نصفين.",
-"at": 55.05,
+"at": 58.86,
 "secs": 2.54
 },
 {
 "kind": "line",
 "text": "And give Mama the big half.",
 "sub": "وأعطِ أمّك النصف الأكبر.",
-"at": 57.59,
+"at": 61.4,
 "secs": 2.72
 }
 ]

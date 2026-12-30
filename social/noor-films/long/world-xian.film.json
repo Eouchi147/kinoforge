@@ -1,47 +1,47 @@
 {
 "film": "world-xian",
 "fps": 24,
-"frames": 934,
+"frames": 942,
 "fade": 10,
 "shots": [
 {
-"line": "Look at it.",
+"line": "Look at",
 "set": "small:340",
 "scene": "small",
 "shot": 340,
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 92
+"frames": 104
 },
 {
 "line": "And it is",
 "set": "small:341",
 "scene": "small",
 "shot": 341,
-"at": 3.62,
+"at": 4.12,
 "pos": 1290,
-"first": 82,
-"frames": 67
+"first": 94,
+"frames": 64
 },
 {
 "line": "This is Xi'an,",
 "set": "small:342",
 "scene": "small",
 "shot": 342,
-"at": 6.0,
+"at": 6.36,
 "pos": 1290,
-"first": 139,
-"frames": 58
+"first": 148,
+"frames": 57
 },
 {
 "line": "Muslims came here",
 "set": "small:343",
 "scene": "small",
 "shot": 343,
-"at": 7.98,
+"at": 8.34,
 "pos": 1290,
-"first": 187,
+"first": 195,
 "frames": 125
 },
 {
@@ -49,9 +49,9 @@
 "set": "small:344",
 "scene": "small",
 "shot": 344,
-"at": 12.780000000000001,
+"at": 13.14,
 "pos": 1290,
-"first": 302,
+"first": 310,
 "frames": 134
 },
 {
@@ -59,19 +59,19 @@
 "set": "small:345",
 "scene": "small",
 "shot": 345,
-"at": 17.94,
+"at": 18.3,
 "pos": 1290,
-"first": 426,
-"frames": 52
+"first": 434,
+"frames": 53
 },
 {
 "line": "the tower for",
 "set": "small:346",
 "scene": "small",
 "shot": 346,
-"at": 19.720000000000002,
+"at": 20.080000000000002,
 "pos": 1290,
-"first": 468,
+"first": 477,
 "frames": 86
 },
 {
@@ -79,19 +79,19 @@
 "set": "small:347",
 "scene": "small",
 "shot": 347,
-"at": 22.880000000000003,
+"at": 23.240000000000002,
 "pos": 1290,
-"first": 544,
-"frames": 139
+"first": 553,
+"frames": 138
 },
 {
 "line": "Here, everything leads",
 "set": "small:348",
 "scene": "small",
 "shot": 348,
-"at": 28.240000000000002,
+"at": 28.6,
 "pos": 1290,
-"first": 673,
+"first": 681,
 "frames": 90
 },
 {
@@ -99,19 +99,19 @@
 "set": "small:349",
 "scene": "small",
 "shot": 349,
-"at": 31.57,
+"at": 31.93,
 "pos": 1290,
-"first": 753,
-"frames": 53
+"first": 761,
+"frames": 54
 },
 {
 "line": "A mosque does",
 "set": "small:350",
 "scene": "small",
 "shot": 350,
-"at": 33.39,
+"at": 33.75,
 "pos": 1290,
-"first": 796,
+"first": 805,
 "frames": 58
 },
 {
@@ -119,116 +119,116 @@
 "set": "small:351",
 "scene": "small",
 "shot": 351,
-"at": 35.37,
+"at": 35.73,
 "pos": 1290,
-"first": 844,
-"frames": 90
+"first": 853,
+"frames": 89
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Look at it. No dome. No tall white tower.",
-"sub": "انظر: لا قبّة، ولا مئذنة بيضاء عالية.",
+"text": "Look at this building. No dome. No tall white tower.",
+"sub": "انظر إلى هذا المبنى. لا قبّة ولا مئذنة بيضاء عالية.",
 "at": 0.0,
-"secs": 3.62
+"secs": 4.12
 },
 {
 "kind": "line",
 "text": "And it is a mosque.",
 "sub": "وهو مسجد.",
-"at": 3.62,
-"secs": 2.06
+"at": 4.12,
+"secs": 1.92
 },
 {
 "kind": "line",
 "text": "This is Xi'an, in China.",
 "sub": "هذه مدينة شيآن، في الصين.",
-"at": 6.0,
+"at": 6.36,
 "secs": 1.98
 },
 {
 "kind": "line",
 "text": "Muslims came here to trade,",
 "sub": "جاء المسلمون إليها تجّارًا",
-"at": 7.98,
+"at": 8.34,
 "secs": 1.42
 },
 {
 "kind": "line",
 "text": "more than thirteen hundred years ago.",
 "sub": "قبل أكثر من ثلاثة عشر قرنًا.",
-"at": 9.4,
+"at": 9.76,
 "secs": 3.06
 },
 {
 "kind": "line",
 "text": "They built the way their neighbours built.",
 "sub": "وبنوا كما يبني جيرانهم:",
-"at": 12.78,
+"at": 13.14,
 "secs": 1.9
 },
 {
 "kind": "line",
 "text": "Curved roofs, wooden gates, gardens.",
 "sub": "سقوف منحنية، وأبواب خشبية، وحدائق.",
-"at": 14.68,
+"at": 15.04,
 "secs": 3.26
 },
 {
 "kind": "line",
 "text": "This little tower has a name:",
 "sub": "ولهذا البرج الصغير اسم:",
-"at": 17.94,
+"at": 18.3,
 "secs": 1.78
 },
 {
 "kind": "line",
 "text": "the tower for looking into your heart.",
 "sub": "برج النظر في القلب.",
-"at": 19.72,
+"at": 20.08,
 "secs": 2.84
 },
 {
 "kind": "line",
 "text": "But one thing is not like the neighbours.",
 "sub": "لكنّ شيئًا واحدًا يختلف عن الجيران.",
-"at": 22.88,
+"at": 23.24,
 "secs": 2.36
 },
 {
 "kind": "line",
 "text": "Most great halls in old China look south.",
 "sub": "أكثر القاعات الكبرى في الصين القديمة تتّجه إلى الجنوب.",
-"at": 25.24,
+"at": 25.6,
 "secs": 3.0
 },
 {
 "kind": "line",
 "text": "Here, everything leads to the west.",
 "sub": "وهنا، كل شيء يقود إلى الغرب.",
-"at": 28.24,
+"at": 28.6,
 "secs": 3.01
 },
 {
 "kind": "line",
 "text": "Towards Makkah.",
 "sub": "نحو مكة.",
-"at": 31.57,
+"at": 31.93,
 "secs": 1.5
 },
 {
 "kind": "line",
 "text": "A mosque does not need a dome.",
 "sub": "المسجد لا يحتاج إلى قبّة.",
-"at": 33.39,
+"at": 33.75,
 "secs": 1.98
 },
 {
 "kind": "line",
 "text": "It needs a direction.",
 "sub": "يحتاج إلى قِبلة.",
-"at": 35.37,
+"at": 35.73,
 "secs": 2.03
 }
 ]

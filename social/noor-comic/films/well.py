@@ -34,7 +34,7 @@ def rest(s):
     s.sand(ripple=2.2, at=(.4, 0), dunes=1.5, seed=9); w = s.well(down=2); w.location = (-1.15, 1.35, 0); s.pebbles(60, (-1.6, 2.4), (-.9, 3), 9, .05, [(0, 0, .6), (.7, -.3, .3), (-1.15, 1.35, 1)]); s.sun(222, 30)
     s.dog(lambda t: dict(head=(.42, 0, .45), look=.05, turn=.35 + .1 * math.sin(t * .9), jaw=.12, tail=-.15, wag=.5 * math.sin(t * 5), breath=.6 * math.sin(t * 3), drop=.265, lie=1, feet=[(.42, .075, 0), (.44, -.075, 0), (-.02, .16, 0), (-.04, -.16, 0)]), at=(0, -.1, 0), turn=.2)
     return lambda t: s.K.look(s.cam, (.02 + .02 * t, -1.30 + .03 * t, .74), (.20, .2, .38), lens=27)
-SHOTS = {'road': (W, H, 3.8, road), 'mouth': (W, H, 3.6, mouth), 'deep': (W, H, 4.2, deep), 'lick': (W, H, 4.4, lick), 'pant': (W, H, 3.8, pant), 'leave': (W, 660, 8, leave), 'again': (W, 780, 8, again), 'rim': (W, H, 6, rim), 'drink': (W, H, 4.2, drink), 'rest': (W, H, 5.4, rest)}
+SHOTS = {'road': (W, H, 3.8, road), 'mouth': (W, H, 3.6, mouth), 'deep': (W, H, 4.2, deep), 'lick': (W, H, 4.4, lick), 'pant': (W, H, 3.8, pant), 'leave': (W, 660, 8, leave), 'again': (W, 780, 8, again), 'rim': (W, H, 7.6, rim), 'drink': (W, H, 4.2, drink), 'rest': (W, H, 5.4, rest)}
 HZ = {'road': .37, 'mouth': .03, 'lick': .36, 'pant': .36, 'leave': .30, 'rim': .1, 'drink': .36, 'rest': .37}
 SAMPLES = 4
 
@@ -43,7 +43,7 @@ def _page():
     global CELLS, PATH, AT, TURN, BACK, HOME, SMALL, REST, STILL, END, TOTAL
     import page as P; from PIL import Image; import numpy as np, cv2
     R = lambda a, b, c, d: ((40, 40 + a), (1040, 40 + b), (1040, 1880 - c), (40, 1880 - d)); PAPER, INK, SEA, ease, out = P.PAPER, P.INK, P.SEA, P.ease, P.out
-    PATH = [0, 1, 2, 5, 4, 3, 6, 7, 8]; AT = [0, 3.3, 6.1, 9.4, 13.0, 16.0, 23.6, 29.4, 32.8]; TURN = .74; BACK, HOME, SMALL, REST = 37.6, 1.7, .19, 640; GO = {c: a - TURN / 2 for c, a in zip(PATH, AT)}; GO[0] = 0; ASK, PICK = 19.3, 22.3
+    PATH = [0, 1, 2, 5, 4, 3, 6, 7, 8]; AT = [0, 3.3, 6.1, 9.4, 13.0, 16.0, 23.6, 31.0, 34.4]; TURN = .74; BACK, HOME, SMALL, REST = 39.2, 1.7, .19, 640; GO = {c: a - TURN / 2 for c, a in zip(PATH, AT)}; GO[0] = 0; ASK, PICK = 19.3, 22.3
     STILL = {c: (AT + [BACK])[i + 1] + 1.2 for i, c in enumerate(PATH)}
     def one(c, name, shape, rows, ar, col, y=228, size=106, wait=.34, sea=0, dark=0):
         def f(F, C, t):
@@ -54,16 +54,16 @@ def _page():
         C.panel(F.art('leave', k), (40, 520), ((40, 524), (1040, 520), (1040, 1090), (40, 1160)), faint=p); C.panel(F.art('again', k), (40, 1106), ((40, 1190), (1040, 1120), (1040, 1880), (40, 1874)), sea=p, bloom=(505, 400, 900 * p + 1))
         C.label(t, 'WALK ON', 'تكمل طريقك', (76, 556), AT[5] + 1.35); C.label(t, 'CLIMB DOWN AGAIN', 'تنزل مرة أخرى', (76, 1222), AT[5] + 2.1, p); return C.clock(t, ASK, (890, 1126))
     def rim(F, C, t):
-        k = max(t - GO[6], 0); C.panel(F.art('rim', k), (40, 40), R(0, 6, 0, 8), 1); a = AT[6] + .3; C.text(t, 'ONE MAN|CLIMBED DOWN AGAIN.', a, INK, 104, y=250, off=a + 2.25); C.text(t, 'نزل رجل مرة أخرى', a + .5, INK, 66, y=460, name='Lalezar.ttf', ar=True, off=a + 2.25)
-        b = a + 2.55; C.text(t, 'HE FILLED HIS SHOE,|AND CARRIED IT UP|IN HIS TEETH.', b, INK, 88, y=258, gap=.12); return C.text(t, 'ملأ خفه ماءً ثم أمسكه بفمه', b + .8, INK, 62, y=536, name='Lalezar.ttf', ar=True)
+        k = max(t - GO[6], 0); C.panel(F.art('rim', k), (40, 40), R(0, 6, 0, 8), 1); a = AT[6] + .9; C.text(t, 'A MAN|CLIMBED DOWN AGAIN.', a, INK, 104, y=250, off=a + 2.5); C.text(t, 'نزل رجل مرة أخرى', a + .5, INK, 66, y=460, name='Lalezar.ttf', ar=True, off=a + 2.5)
+        b = a + 2.75; C.text(t, 'THE MAN FILLED HIS SHOE,|AND CARRIED IT UP|IN HIS TEETH.', b, INK, 84, y=258, gap=.12); return C.text(t, 'ملأ خفه ماءً ثم أمسكه بفمه', b + .8, INK, 62, y=536, name='Lalezar.ttf', ar=True)
     CELLS = {0: one(0, 'road', R(0, 8, 0, 10), 'YOU ARE WALKING.|YOU ARE SO THIRSTY.', 'تمشي وقد اشتد بك العطش', PAPER, wait=.15), 1: one(1, 'mouth', R(8, 0, 12, 0), 'THEN YOU FIND|A WELL.', 'ثم تجد بئرًا', INK), 2: one(2, 'deep', R(0, 0, 0, 12), 'YOU CLIMB DOWN.|YOU DRINK.', 'تنزل فيها فتشرب', PAPER, dark=545),
         5: one(5, 'lick', R(12, 0, 8, 0), 'YOU COME OUT.|A DOG IS LICKING MUD.', 'تخرج فترى كلبًا يلعق الطين', PAPER, size=104), 4: one(4, 'pant', R(0, 12, 0, 8), 'IT IS AS THIRSTY|AS YOU WERE.', 'عطشان كما كنت عطشان', PAPER), 3: choice, 6: rim, 7: one(7, 'drink', R(8, 0, 6, 0), 'AND THE DOG DRANK.', 'فسقى الكلب', PAPER, y=270, sea=1),
-        8: one(8, 'rest', R(0, 6, 0, 0), 'ALLAH THANKED HIM|AND FORGAVE HIM.', 'فشكر الله له، فغفر له', PAPER)}
+        8: one(8, 'rest', R(0, 6, 0, 0), 'ALLAH THANKED THAT MAN|AND FORGAVE HIM.', 'فشكر الله لذلك الرجل فغفر له', PAPER, size=92)}
     L = np.array(Image.open(P.H / 'logo.png').convert('RGBA').resize((380, 179), Image.LANCZOS), np.float32) / 255; g = ((L[..., 0] > .667) & (L[..., 2] < .47))[..., None]; L[..., :3] = L[..., :3] * g + PAPER / 255 * (1 - g)
     def END(F, C, t):
         a = BACK + HOME - .2; C.text(t, 'THERE IS A REWARD|FOR HELPING ANY LIVING THING.', a, PAPER, 70, y=1296, lead=1.18, gap=.07); C.text(t, 'في كل كبد رطبة أجر', a + .5, P.GOLD, 66, y=1472, name='Lalezar.ttf', ar=True); k = ease(a + .8, a + 1.4, t)
         if k > 0:
             m = P.word('Sahih al-Bukhari 2363', 'ComicNeue.ttf', 34); C.lay(m[0], PAPER, 540 - m[1] / 2 - m[2], 1532 - m[3], k); m = P.word('noorcodex.com', 'ComicNeue.ttf', 52); C.lay(m[0], P.GOLD, 540 - m[1] / 2 - m[2], 1796 - m[3], k); q = np.s_[1562:1562 + 179, 350:730]; A = L[..., 3:] * k; C.C[q] = C.C[q] * (1 - A) + L[..., :3] * 255 * A
         return C
-    TOTAL = 43.0
+    TOTAL = 44.6
 if 'bpy' not in sys.modules: _page()

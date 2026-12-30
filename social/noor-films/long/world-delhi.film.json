@@ -1,7 +1,7 @@
 {
 "film": "world-delhi",
 "fps": 24,
-"frames": 1251,
+"frames": 1339,
 "fade": 10,
 "shots": [
 {
@@ -12,255 +12,255 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 81
+"frames": 93
 },
 {
 "line": "Delhi, in India,",
 "set": "small:141",
 "scene": "small",
 "shot": 141,
-"at": 3.1799999999999997,
+"at": 3.67,
 "pos": 1290,
-"first": 71,
-"frames": 102
+"first": 83,
+"frames": 100
 },
 {
-"line": "He had lost",
+"line": "Humayun had",
 "set": "small:142",
 "scene": "small",
 "shot": 142,
-"at": 6.9799999999999995,
+"at": 7.41,
 "pos": 1290,
-"first": 163,
-"frames": 194
+"first": 173,
+"frames": 203
 },
 {
-"line": "This evening he",
+"line": "This evening",
 "set": "small:143",
 "scene": "small",
 "shot": 143,
-"at": 14.66,
+"at": 15.469999999999999,
 "pos": 1290,
-"first": 347,
-"frames": 169
+"first": 366,
+"frames": 176
 },
 {
-"line": "Then he comes",
+"line": "Then Humayun",
 "set": "small:144",
 "scene": "small",
 "shot": 144,
-"at": 21.310000000000002,
+"at": 22.36,
 "pos": 1290,
-"first": 506,
-"frames": 73
+"first": 532,
+"frames": 84
 },
 {
 "line": "he hears the",
 "set": "small:145",
 "scene": "small",
 "shot": 145,
-"at": 23.930000000000003,
+"at": 25.46,
 "pos": 1290,
-"first": 569,
-"frames": 53
+"first": 606,
+"frames": 54
 },
 {
 "line": "He stops, and",
 "set": "small:146",
 "scene": "small",
 "shot": 146,
-"at": 25.710000000000004,
+"at": 27.28,
 "pos": 1290,
-"first": 612,
-"frames": 83
+"first": 650,
+"frames": 84
 },
 {
 "line": "The stone is",
 "set": "small:147",
 "scene": "small",
 "shot": 147,
-"at": 28.730000000000004,
+"at": 30.380000000000003,
 "pos": 1290,
-"first": 685,
-"frames": 70
+"first": 724,
+"frames": 74
 },
 {
 "line": "A few days",
 "set": "small:148",
 "scene": "small",
 "shot": 148,
-"at": 31.270000000000003,
+"at": 33.06,
 "pos": 1290,
-"first": 745,
-"frames": 77
+"first": 788,
+"frames": 88
 },
 {
-"line": "They built this",
+"line": "His family",
 "set": "small:149",
 "scene": "small",
 "shot": 149,
-"at": 34.050000000000004,
+"at": 36.300000000000004,
 "pos": 1290,
-"first": 812,
-"frames": 44
+"first": 866,
+"frames": 69
 },
 {
 "line": "The Taj Mahal",
 "set": "small:150",
 "scene": "small",
 "shot": 150,
-"at": 35.45,
+"at": 38.74,
 "pos": 1290,
-"first": 846,
-"frames": 88
+"first": 925,
+"frames": 89
 },
 {
 "line": "The Prophet, peace",
 "set": "small:151",
 "scene": "small",
 "shot": 151,
-"at": 38.720000000000006,
+"at": 42.06,
 "pos": 1290,
-"first": 924,
+"first": 1004,
 "frames": 151
 },
 {
-"line": "He fought fifteen",
+"line": "Humayun fought",
 "set": "small:152",
 "scene": "small",
 "shot": 152,
-"at": 44.59,
+"at": 47.93,
 "pos": 1290,
-"first": 1065,
-"frames": 186
+"first": 1145,
+"frames": 194
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "These stairs killed an emperor.",
-"sub": "هذا الدرج قتل إمبراطورًا.",
+"text": "These stairs killed an emperor named Humayun.",
+"sub": "هذه الدرجات قتلت إمبراطورًا اسمه همايون.",
 "at": 0.0,
-"secs": 2.86
+"secs": 3.35
 },
 {
 "kind": "line",
 "text": "Delhi, in India, in the winter of 1556.",
 "sub": "دلهي، في الهند، في شتاء عام 1556.",
-"at": 3.18,
-"secs": 3.8
+"at": 3.67,
+"secs": 3.74
 },
 {
 "kind": "line",
-"text": "He had lost his whole empire once.",
-"sub": "كان قد خسر إمبراطوريته كلها ذات يوم.",
-"at": 6.98,
-"secs": 2.5
+"text": "Humayun had lost his whole empire once.",
+"sub": "كان همايون قد فقد ملكه كلّه مرّة،",
+"at": 7.41,
+"secs": 2.94
 },
 {
 "kind": "line",
 "text": "It took him fifteen years to win it back.",
 "sub": "واحتاج إلى خمسة عشر عامًا ليستعيدها.",
-"at": 9.48,
+"at": 10.35,
 "secs": 2.78
 },
 {
 "kind": "line",
 "text": "That was six months ago.",
 "sub": "وكان ذلك قبل ستة أشهر.",
-"at": 12.26,
-"secs": 2.08
+"at": 13.13,
+"secs": 2.02
 },
 {
 "kind": "line",
-"text": "This evening he is on the roof of his library.",
-"sub": "وفي هذا المساء، هو على سطح مكتبته.",
-"at": 14.66,
-"secs": 2.76
+"text": "This evening Humayun is on the roof of his library.",
+"sub": "هذا المساء همايون على سطح مكتبته.",
+"at": 15.47,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "He is waiting for a planet to rise: Venus.",
 "sub": "ينتظر طلوع كوكب الزهرة.",
-"at": 17.42,
-"secs": 3.57
+"at": 18.57,
+"secs": 3.47
 },
 {
 "kind": "line",
-"text": "Then he comes down. On the second step,",
-"sub": "ثم ينزل، وعلى الدرجة الثانية",
-"at": 21.31,
-"secs": 2.62
+"text": "Then Humayun comes down. On the second step,",
+"sub": "ثم ينزل همايون. وعند الدرجة الثانية",
+"at": 22.36,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "he hears the call to prayer.",
 "sub": "يسمع الأذان.",
-"at": 23.93,
-"secs": 1.78
+"at": 25.46,
+"secs": 1.82
 },
 {
 "kind": "line",
 "text": "He stops, and sits down, out of respect.",
 "sub": "فيتوقّف، ويجلس إجلالًا له.",
-"at": 25.71,
-"secs": 3.02
+"at": 27.28,
+"secs": 3.1
 },
 {
 "kind": "line",
 "text": "The stone is slippery. He falls.",
 "sub": "والحجر أملس، فيسقط.",
-"at": 28.73,
-"secs": 2.54
+"at": 30.38,
+"secs": 2.68
 },
 {
 "kind": "line",
-"text": "A few days later he is dead.",
-"sub": "وبعد أيام قليلة، فارق الحياة.",
-"at": 31.27,
-"secs": 2.46
+"text": "A few days later Humayun is dead.",
+"sub": "وبعد أيام يموت همايون.",
+"at": 33.06,
+"secs": 2.92
 },
 {
 "kind": "line",
-"text": "They built this for him.",
-"sub": "وبنوا له هذا.",
-"at": 34.05,
-"secs": 1.4
+"text": "His family built this tomb for Humayun.",
+"sub": "بنت أسرته هذا الضريح لهمايون.",
+"at": 36.3,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "The Taj Mahal took its idea from here.",
 "sub": "ومن هنا جاءت فكرة تاج محل.",
-"at": 35.45,
-"secs": 2.95
+"at": 38.74,
+"secs": 3.0
 },
 {
 "kind": "line",
 "text": "The Prophet, peace be upon him, said:",
 "sub": "قال النبي ﷺ:",
-"at": 38.72,
+"at": 42.06,
 "secs": 2.44
 },
 {
 "kind": "line",
 "text": "everyone will be raised the way they died.",
 "sub": "يُبعث كل عبد على ما مات عليه.",
-"at": 41.16,
+"at": 44.5,
 "secs": 3.11
 },
 {
 "kind": "line",
-"text": "He fought fifteen years to sit on a throne.",
-"sub": "حارب خمسة عشر عامًا ليجلس على عرش.",
-"at": 44.59,
-"secs": 2.92
+"text": "Humayun fought fifteen years to sit on a throne.",
+"sub": "قاتل همايون خمس عشرة سنة ليجلس على عرش،",
+"at": 47.93,
+"secs": 3.2
 },
 {
 "kind": "line",
 "text": "The last seat he chose was a stair.",
 "sub": "وآخر مجلس اختاره كان درجة سلّم.",
-"at": 47.51,
-"secs": 3.1
+"at": 51.13,
+"secs": 3.18
 }
 ]
 }

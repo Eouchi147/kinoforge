@@ -1,7 +1,7 @@
 {
 "film": "world-arafat",
 "fps": 24,
-"frames": 1136,
+"frames": 1158,
 "fade": 10,
 "shots": [
 {
@@ -62,26 +62,26 @@
 "at": 25.16,
 "pos": 1290,
 "first": 599,
-"frames": 169
+"frames": 170
 },
 {
-"line": "He draws near,",
+"line": "God draws",
 "set": "small:86",
 "scene": "small",
 "shot": 86,
-"at": 31.8,
+"at": 31.840000000000003,
 "pos": 1290,
-"first": 758,
-"frames": 168
+"first": 759,
+"frames": 189
 },
 {
 "line": "Then the sun",
 "set": "small:87",
 "scene": "small",
 "shot": 87,
-"at": 38.37,
+"at": 39.28,
 "pos": 1290,
-"first": 916,
+"first": 938,
 "frames": 74
 },
 {
@@ -89,9 +89,9 @@
 "set": "small:88",
 "scene": "small",
 "shot": 88,
-"at": 41.03,
+"at": 41.94,
 "pos": 1290,
-"first": 980,
+"first": 1002,
 "frames": 156
 }
 ],
@@ -164,48 +164,48 @@
 "text": "And the Prophet, peace be upon him, said:",
 "sub": "وقال النبي ﷺ:",
 "at": 25.16,
-"secs": 2.52
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "on no other day does God free so many people from the Fire.",
 "sub": "ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة.",
-"at": 27.68,
-"secs": 4.12
+"at": 27.6,
+"secs": 4.24
 },
 {
 "kind": "line",
-"text": "He draws near, and is proud of them before the angels.",
+"text": "God draws near, and is proud of these people before the angels.",
 "sub": "وإنه ليدنو ثم يباهي بهم الملائكة،",
-"at": 31.8,
-"secs": 3.14
+"at": 31.84,
+"secs": 3.9
 },
 {
 "kind": "line",
-"text": "And He asks: what do these people want?",
+"text": "And God asks: what do these people want?",
 "sub": "فيقول: ما أراد هؤلاء؟",
-"at": 34.94,
-"secs": 3.11
+"at": 35.74,
+"secs": 3.22
 },
 {
 "kind": "line",
 "text": "Then the sun goes down, and they all leave.",
 "sub": "ثم تغرب الشمس، فيرحلون جميعًا.",
-"at": 38.37,
+"at": 39.28,
 "secs": 2.66
 },
 {
 "kind": "line",
 "text": "By morning, the city is gone.",
 "sub": "وفي الصباح، تكون المدينة قد اختفت.",
-"at": 41.03,
+"at": 41.94,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "And you? What do you want?",
 "sub": "وأنت، ماذا تريد؟",
-"at": 43.49,
+"at": 44.4,
 "secs": 2.34
 }
 ]

@@ -1,194 +1,194 @@
 {
 "film": "world-makkah",
 "fps": 24,
-"frames": 1029,
+"frames": 1201,
 "fade": 10,
 "shots": [
 {
-"line": "A bird is",
+"line": "Long, long",
 "set": "small:20",
 "scene": "small",
 "shot": 20,
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 89
+"frames": 148
 },
 {
 "line": "Travellers stop, and",
 "set": "small:21",
 "scene": "small",
 "shot": 21,
-"at": 3.4899999999999998,
+"at": 5.95,
 "pos": 1290,
-"first": 79,
+"first": 138,
 "frames": 215
 },
 {
-"line": "They send someone",
+"line": "The travellers",
 "set": "small:22",
 "scene": "small",
 "shot": 22,
-"at": 12.049999999999999,
+"at": 14.51,
 "pos": 1290,
-"first": 284,
-"frames": 139
+"first": 343,
+"frames": 186
 },
 {
-"line": "Abraham had left",
+"line": "Prophet Abraham",
 "set": "small:23",
 "scene": "small",
 "shot": 23,
-"at": 17.4,
+"at": 21.82,
 "pos": 1290,
-"first": 413,
-"frames": 192
+"first": 519,
+"frames": 241
 },
 {
-"line": "The travellers ask:",
+"line": "The travellers",
 "set": "small:24",
 "scene": "small",
 "shot": 24,
-"at": 24.99,
+"at": 31.45,
 "pos": 1290,
-"first": 595,
-"frames": 165
+"first": 750,
+"frames": 179
 },
 {
 "line": "And Makkah began.",
 "set": "small:25",
 "scene": "small",
 "shot": 25,
-"at": 31.45,
+"at": 38.49,
 "pos": 1290,
-"first": 750,
-"frames": 63
+"first": 919,
+"frames": 66
 },
 {
 "line": "Today, all over",
 "set": "small:26",
 "scene": "small",
 "shot": 26,
-"at": 33.68,
+"at": 40.84,
 "pos": 1290,
-"first": 803,
-"frames": 138
+"first": 975,
+"frames": 137
 },
 {
 "line": "Hearts are still",
 "set": "small:27",
 "scene": "small",
 "shot": 27,
-"at": 38.980000000000004,
+"at": 46.14000000000001,
 "pos": 1290,
-"first": 931,
-"frames": 98
+"first": 1102,
+"frames": 99
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "A bird is circling over an empty valley.",
-"sub": "طائر يحوم فوق وادٍ خالٍ.",
+"text": "Long, long ago, in Arabia, a bird is circling over an empty valley.",
+"sub": "في جزيرة العرب قديمًا جدًّا، طائر يحوم فوق وادٍ خالٍ.",
 "at": 0.0,
-"secs": 3.17
+"secs": 5.63
 },
 {
 "kind": "line",
 "text": "Travellers stop, and look up.",
 "sub": "توقّف مسافرون ونظروا إليه.",
-"at": 3.49,
+"at": 5.95,
 "secs": 2.18
 },
 {
 "kind": "line",
 "text": "That bird has found water, they say.",
 "sub": "قالوا: إن هذا الطائر ليدور على ماء.",
-"at": 5.67,
+"at": 8.13,
 "secs": 2.46
 },
 {
 "kind": "line",
 "text": "But we know this valley. There is no water here.",
 "sub": "لكننا نعرف هذا الوادي، وما فيه ماء.",
-"at": 8.13,
+"at": 10.59,
 "secs": 3.6
 },
 {
 "kind": "line",
-"text": "They send someone to look.",
-"sub": "فأرسلوا من ينظر.",
-"at": 12.05,
-"secs": 1.4
+"text": "The travellers send someone to look.",
+"sub": "فيرسل المسافرون من ينظر.",
+"at": 14.51,
+"secs": 2.1
 },
 {
 "kind": "line",
-"text": "Beside a new spring there is a woman with her baby.",
-"sub": "وعند الماء امرأة معها طفلها.",
-"at": 13.45,
-"secs": 3.63
+"text": "Beside a new spring there is a woman, Hagar, with her baby, Ishmael.",
+"sub": "عند عين جديدة امرأة اسمها هاجر، ومعها ابنها إسماعيل.",
+"at": 16.61,
+"secs": 4.89
 },
 {
 "kind": "line",
-"text": "Abraham had left them there, because God told him to.",
+"text": "Prophet Abraham had left Hagar and Ishmael there, because God told him to.",
 "sub": "تركهما إبراهيم عليه السلام هناك بأمر الله.",
-"at": 17.4,
-"secs": 3.18
+"at": 21.82,
+"secs": 4.56
 },
 {
 "kind": "line",
-"text": "And he had prayed:",
-"sub": "ودعا ربّه:",
-"at": 20.58,
-"secs": 1.14
+"text": "And Abraham had prayed:",
+"sub": "وكان إبراهيم قد دعا:",
+"at": 26.38,
+"secs": 1.78
 },
 {
 "kind": "line",
 "text": "let people's hearts lean towards them.",
 "sub": "فاجعل أفئدة من الناس تهوي إليهم.",
-"at": 21.72,
-"secs": 2.95
+"at": 28.16,
+"secs": 2.97
 },
 {
 "kind": "line",
-"text": "The travellers ask: may we stay here with you?",
-"sub": "قالوا: أتأذنين لنا أن ننزل عندك؟",
-"at": 24.99,
-"secs": 2.94
+"text": "The travellers ask Hagar: may we stay here with you?",
+"sub": "يسأل المسافرون هاجر: أتأذنين لنا أن ننزل عندك؟",
+"at": 31.45,
+"secs": 3.3
 },
 {
 "kind": "line",
-"text": "Yes, she says. But the water is not yours.",
-"sub": "قالت: نعم، ولكن لا حقّ لكم في الماء.",
-"at": 27.93,
-"secs": 3.52
+"text": "Hagar says: yes. But the water is not yours.",
+"sub": "تقول هاجر: نعم، ولكن لا حقّ لكم في الماء.",
+"at": 34.75,
+"secs": 3.74
 },
 {
 "kind": "line",
 "text": "And Makkah began.",
 "sub": "وهكذا بدأت مكة.",
-"at": 31.45,
-"secs": 1.91
+"at": 38.49,
+"secs": 2.03
 },
 {
 "kind": "line",
 "text": "Today, all over the earth,",
 "sub": "واليوم، في كل مكان من الأرض،",
-"at": 33.68,
+"at": 40.84,
 "secs": 1.7
 },
 {
 "kind": "line",
 "text": "people turn their faces to that valley, five times a day.",
 "sub": "يتّجه الناس بوجوههم إلى ذلك الوادي خمس مرات في اليوم.",
-"at": 35.38,
+"at": 42.54,
 "secs": 3.6
 },
 {
 "kind": "line",
 "text": "Hearts are still leaning.",
 "sub": "وما زالت الأفئدة تهوي إليه.",
-"at": 38.98,
+"at": 46.14,
 "secs": 2.39
 }
 ]

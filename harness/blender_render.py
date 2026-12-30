@@ -14,7 +14,7 @@ import argparse, importlib.util, os, sys, time, subprocess, json
 
 ap = argparse.ArgumentParser()
 ap.add_argument('scene'); ap.add_argument('--out'); ap.add_argument('--w', type=int, default=1280); ap.add_argument('--h', type=int, default=720)
-ap.add_argument('--fps', type=int, default=24); ap.add_argument('--samples', type=int, default=None); ap.add_argument('--start', type=int, default=0); ap.add_argument('--end', type=int, default=-1)
+ap.add_argument('--fps', type=int, default=24); ap.add_argument('--at', help='only these frames, for a look: 40,200,311'); ap.add_argument('--samples', type=int, default=None); ap.add_argument('--start', type=int, default=0); ap.add_argument('--end', type=int, default=-1)
 ap.add_argument('--engine', default=None); ap.add_argument('--mp4', action='store_true'); ap.add_argument('--audio'); ap.add_argument('--contact', action='store_true'); ap.add_argument('--threads', type=int, default=0)
 ap.add_argument('--device', default='CPU', help='CPU, or METAL / CUDA / OPTIX / HIP / ONEAPI for a GPU (inside the Blender app: blender -b --python harness/blender_render.py -- <args>)')
 a = ap.parse_args(sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else sys.argv[1:])
@@ -34,7 +34,9 @@ class Timeline:
         s = self.shots[-1]
         for x in self.shots:
             if t < x['start'] + x['dur']: s = x; break
-        local = t - s['start']; return {'i': s['i'], 'shot': s, 't': local, 'u': max(0.0, min(1.0, local / s['dur'])), 'name': s.get('name', '')}
+        local = t - s['start']; self.now = (s, local); k = s.get('name', ''); fam = [x for x in self.shots if x.get('name', '').split('~')[0] == k.split('~')[0]] if '~' in ''.join(x.get('name', '') for x in self.shots) else []
+        if len(fam) > 1: local += sum(x['dur'] for x in fam[:fam.index(s)]); return {'i': s['i'], 'shot': s, 't': local, 'u': max(0.0, min(1.0, local / sum(x['dur'] for x in fam))), 'name': k.split('~')[0]}  # 'x', 'x~b': one action, filmed on from another place (films/stage.py VIEWS)
+        return {'i': s['i'], 'shot': s, 't': local, 'u': max(0.0, min(1.0, local / s['dur'])), 'name': k}
 
 shots = getattr(mod, 'SHOTS', None); timeline = Timeline(shots) if shots else None
 duration = getattr(mod, 'DURATION', timeline.total if timeline else 6.0)
@@ -74,7 +76,7 @@ t0 = time.time(); state = mod.build(bpy, ctx); print(f'built in {time.time()-t0:
 total = int(round(duration * a.fps)); end = total if a.end < 0 else min(a.end, total)
 print(f'rendering [{a.start}, {end}) of {total} frames @{a.fps} fps, {a.w}x{a.h}, {settings["engine"]} {settings["samples"]} spp', flush=True)
 t1 = time.time()
-for i in range(a.start, end):
+for i in ([int(x) for x in a.at.split(',')] if a.at else range(a.start, end)):
     t = i / a.fps; sc.frame_set(i); mod.frame(bpy, ctx, state, i, t)
     sc.render.filepath = os.path.join(frames_dir, f'{i:05d}.png'); bpy.ops.render.render(write_still=True)
     done = i - a.start + 1; el = time.time() - t1

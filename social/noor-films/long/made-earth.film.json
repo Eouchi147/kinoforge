@@ -1,87 +1,87 @@
 {
 "film": "made-earth",
 "fps": 24,
-"frames": 1616,
+"frames": 1713,
 "fade": 10,
 "shots": [
 {
-"line": "One man measured",
+"line": "A man",
 "set": "made:420",
 "scene": "made",
 "shot": 420,
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 57
+"frames": 90
 },
 {
 "line": "He did it from",
 "set": "made:421",
 "scene": "made",
 "shot": 421,
-"at": 2.182,
+"at": 3.522,
 "pos": 1290,
-"first": 47,
-"frames": 74
+"first": 80,
+"frames": 71
 },
 {
 "line": "The Greeks had",
 "set": "made:422",
 "scene": "made",
 "shot": 422,
-"at": 4.825,
+"at": 6.07,
 "pos": 1290,
-"first": 111,
-"frames": 85
+"first": 141,
+"frames": 89
 },
 {
 "line": "Then, in Iraq,",
 "set": "made:423",
 "scene": "made",
 "shot": 423,
-"at": 7.970000000000001,
+"at": 9.383000000000001,
 "pos": 1290,
-"first": 186,
-"frames": 109
+"first": 220,
+"frames": 113
 },
 {
 "line": "measuring the road,",
 "set": "made:424",
 "scene": "made",
 "shot": 424,
-"at": 12.073,
+"at": 13.674000000000001,
 "pos": 1290,
-"first": 285,
-"frames": 68
+"first": 323,
+"frames": 70
 },
 {
-"line": "He wrote: here is",
+"line": "Al-Biruni wrote:",
 "set": "made:425",
 "scene": "made",
 "shot": 425,
-"at": 14.48,
+"at": 16.165000000000003,
 "pos": 1290,
-"first": 343,
-"frames": 64
+"first": 383,
+"frames": 75
 },
 {
 "line": "No need to cross",
 "set": "made:426",
 "scene": "made",
 "shot": 426,
-"at": 16.741,
+"at": 18.865000000000002,
 "pos": 1290,
-"first": 397,
-"frames": 63
+"first": 448,
+"frames": 65
 },
 {
 "line": "Climb a mountain",
 "set": "made:427",
 "scene": "made",
 "shot": 427,
-"at": 18.964,
+"at": 21.151000000000003,
 "pos": 1290,
-"first": 450,
+"first": 503,
 "frames": 64
 },
 {
@@ -89,313 +89,313 @@
 "set": "made:428",
 "scene": "made",
 "shot": 428,
-"at": 21.209,
+"at": 23.396000000000004,
 "pos": 1290,
-"first": 504,
-"frames": 82
+"first": 557,
+"frames": 81
 },
 {
 "line": "It is a little",
 "set": "made:429",
 "scene": "made",
 "shot": 429,
-"at": 24.201999999999998,
+"at": 26.389000000000003,
 "pos": 1290,
-"first": 576,
-"frames": 79
+"first": 628,
+"frames": 80
 },
 {
 "line": "Because the earth",
 "set": "made:430",
 "scene": "made",
 "shot": 430,
-"at": 27.095999999999997,
+"at": 29.283,
 "pos": 1290,
-"first": 645,
-"frames": 108
+"first": 698,
+"frames": 107
 },
 {
-"line": "He measured that",
+"line": "Al-Biruni measured",
 "set": "made:431",
 "scene": "made",
 "shot": 431,
-"at": 31.166999999999998,
+"at": 33.354,
 "pos": 1290,
-"first": 743,
-"frames": 69
+"first": 795,
+"frames": 84
 },
 {
 "line": "It was tiny.",
 "set": "made:432",
 "scene": "made",
 "shot": 432,
-"at": 33.622,
+"at": 36.437,
 "pos": 1290,
-"first": 802,
+"first": 869,
 "frames": 90
 },
 {
-"line": "Then he measured",
+"line": "Then al-Biruni",
 "set": "made:433",
 "scene": "made",
 "shot": 433,
-"at": 36.95,
+"at": 39.765,
 "pos": 1290,
-"first": 882,
-"frames": 57
+"first": 949,
+"frames": 72
 },
 {
 "line": "Two numbers.",
 "set": "made:434",
 "scene": "made",
 "shot": 434,
-"at": 38.917,
+"at": 42.318,
 "pos": 1290,
-"first": 929,
-"frames": 91
+"first": 1011,
+"frames": 87
 },
 {
 "line": "People often say",
 "set": "made:435",
 "scene": "made",
 "shot": 435,
-"at": 42.271,
+"at": 45.525999999999996,
 "pos": 1290,
-"first": 1010,
-"frames": 78
+"first": 1088,
+"frames": 97
 },
 {
 "line": "We cannot be so",
 "set": "made:436",
 "scene": "made",
 "shot": 436,
-"at": 45.123,
+"at": 49.174,
 "pos": 1290,
-"first": 1078,
-"frames": 87
+"first": 1175,
+"frames": 88
 },
 {
 "line": "But the idea was",
 "set": "made:437",
 "scene": "made",
 "shot": 437,
-"at": 48.346999999999994,
+"at": 52.397,
 "pos": 1290,
-"first": 1155,
-"frames": 101
+"first": 1253,
+"frames": 90
 },
 {
-"line": "And he had not",
+"line": "And al-Biruni",
 "set": "made:438",
 "scene": "made",
 "shot": 438,
-"at": 52.11899999999999,
+"at": 55.741,
 "pos": 1290,
-"first": 1246,
-"frames": 61
+"first": 1333,
+"frames": 68
 },
 {
 "line": "It was a fort,",
 "set": "made:439",
 "scene": "made",
 "shot": 439,
-"at": 54.23899999999999,
+"at": 58.175,
 "pos": 1290,
-"first": 1297,
-"frames": 105
+"first": 1391,
+"frames": 126
 },
 {
-"line": "He wrote: I happened",
+"line": "Al-Biruni wrote:",
 "set": "made:440",
 "scene": "made",
 "shot": 440,
-"at": 58.19499999999999,
+"at": 63.01,
 "pos": 1290,
-"first": 1392,
-"frames": 79
+"first": 1507,
+"frames": 68
 },
 {
 "line": "I looked out",
 "set": "made:441",
 "scene": "made",
 "shot": 441,
-"at": 61.08299999999999,
+"at": 65.396,
 "pos": 1290,
-"first": 1461,
-"frames": 66
+"first": 1565,
+"frames": 62
 },
 {
 "line": "let me try it",
 "set": "made:442",
 "scene": "made",
 "shot": 442,
-"at": 63.40699999999999,
+"at": 67.57300000000001,
 "pos": 1290,
-"first": 1517,
-"frames": 99
+"first": 1617,
+"frames": 96
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "One man measured the whole earth.",
-"sub": "رجل واحد قاس الأرض كلها.",
+"text": "A man named al-Biruni measured the whole earth.",
+"sub": "رجل اسمه البيروني قاس الأرض كلّها.",
 "at": 0.0,
-"secs": 2.182
+"secs": 3.522
 },
 {
 "kind": "line",
 "text": "He did it from the top of a hill.",
 "sub": "وفعل ذلك من فوق جبل.",
-"at": 2.182,
-"secs": 2.323
+"at": 3.522,
+"secs": 2.228
 },
 {
 "kind": "line",
 "text": "The Greeks had done it long before, with shadows.",
 "sub": "سبقه اليونان بزمن طويل، فقاسوها بالظلال.",
-"at": 4.825,
-"secs": 3.145
+"at": 6.07,
+"secs": 3.313
 },
 {
 "kind": "line",
 "text": "Then, in Iraq, two teams of scientists walked through a desert,",
 "sub": "ثم سار فريقان من العلماء في صحراء العراق،",
-"at": 7.97,
-"secs": 4.103
+"at": 9.383,
+"secs": 4.291
 },
 {
 "kind": "line",
 "text": "measuring the road, there and back.",
 "sub": "يقيسان الطريق ذهابًا وإيابًا.",
-"at": 12.073,
-"secs": 2.407
+"at": 13.674,
+"secs": 2.491
 },
 {
 "kind": "line",
-"text": "He wrote: here is another way.",
-"sub": "فكتب: وهاهنا طريق آخر،",
-"at": 14.48,
-"secs": 2.261
+"text": "Al-Biruni wrote: here is another way.",
+"sub": "فكتب البيروني: هذه طريقة أخرى،",
+"at": 16.165,
+"secs": 2.7
 },
 {
 "kind": "line",
 "text": "No need to cross a desert.",
 "sub": "غير مُحوِج إلى المسير في البراري.",
-"at": 16.741,
-"secs": 1.903
+"at": 18.865,
+"secs": 1.966
 },
 {
 "kind": "line",
 "text": "Climb a mountain beside flat land.",
 "sub": "اصعد جبلًا يشرف على أرض مستوية.",
-"at": 18.964,
+"at": 21.151,
 "secs": 2.245
 },
 {
 "kind": "line",
 "text": "Now find the line where the earth meets the sky.",
 "sub": "ثم ابحث عن الخط الذي تلتقي فيه الأرض بالسماء.",
-"at": 21.209,
+"at": 23.396,
 "secs": 2.993
 },
 {
 "kind": "line",
 "text": "It is a little lower than you expect.",
 "sub": "إنه أخفض قليلًا مما تتوقّع.",
-"at": 24.202,
+"at": 26.389,
 "secs": 2.574
 },
 {
 "kind": "line",
 "text": "Because the earth is round, and it bends away from you.",
 "sub": "لأن الأرض كرة، وهي تنحني بعيدًا عنك.",
-"at": 27.096,
+"at": 29.283,
 "secs": 3.751
 },
 {
 "kind": "line",
-"text": "He measured that drop with his brass ring.",
-"sub": "فقاس هذا الانخفاض بحلقته النحاسية.",
-"at": 31.167,
-"secs": 2.455
+"text": "Al-Biruni measured that drop with his brass ring.",
+"sub": "قاس البيروني ذلك الانخفاض بحلقته النحاسيّة.",
+"at": 33.354,
+"secs": 3.083
 },
 {
 "kind": "line",
 "text": "It was tiny. About as wide as the full moon.",
 "sub": "كان صغيرًا، بعرض البدر تقريبًا.",
-"at": 33.622,
+"at": 36.437,
 "secs": 3.328
 },
 {
 "kind": "line",
-"text": "Then he measured the height of the hill.",
-"sub": "ثم قاس ارتفاع الجبل.",
-"at": 36.95,
-"secs": 1.967
+"text": "Then al-Biruni measured the height of the hill.",
+"sub": "ثم قاس البيروني ارتفاع التلّ.",
+"at": 39.765,
+"secs": 2.553
 },
 {
 "kind": "line",
 "text": "Two numbers. The rest was mathematics.",
 "sub": "رقمان فقط، والباقي حساب.",
-"at": 38.917,
-"secs": 3.034
+"at": 42.318,
+"secs": 2.888
 },
 {
 "kind": "line",
-"text": "People often say his answer was almost perfect.",
-"sub": "كثيرًا ما يقال إن جوابه كان شبه مطابق.",
-"at": 42.271,
-"secs": 2.852
+"text": "People often say al-Biruni's answer was almost perfect.",
+"sub": "كثيرًا ما يقال إن جواب البيروني كان شبه كامل.",
+"at": 45.526,
+"secs": 3.648
 },
 {
 "kind": "line",
 "text": "We cannot be so sure. The air bends light a little.",
 "sub": "لا نستطيع الجزم، فالهواء يحني الضوء قليلًا.",
-"at": 45.123,
-"secs": 3.224
+"at": 49.174,
+"secs": 3.223
 },
 {
 "kind": "line",
 "text": "But the idea was beautiful, and it was right.",
 "sub": "لكن الفكرة كانت جميلة، وكانت صحيحة.",
-"at": 48.347,
-"secs": 3.452
+"at": 52.397,
+"secs": 3.024
 },
 {
 "kind": "line",
-"text": "And he had not gone there for this.",
-"sub": "ولم يذهب إلى هناك من أجل هذا.",
-"at": 52.119,
-"secs": 2.12
+"text": "And al-Biruni had not gone there for this.",
+"sub": "ولم يذهب البيروني إلى هناك من أجل هذا.",
+"at": 55.741,
+"secs": 2.434
 },
 {
 "kind": "line",
 "text": "It was a fort, in what is now Pakistan, a thousand years ago.",
 "sub": "كانت قلعة، في باكستان اليوم، قبل ألف عام.",
-"at": 54.239,
-"secs": 3.956
+"at": 58.175,
+"secs": 4.835
 },
 {
 "kind": "line",
-"text": "He wrote: I happened to be staying there.",
-"sub": "كتب: ولمّا اتّفق لي المقام بها،",
-"at": 58.195,
-"secs": 2.888
+"text": "Al-Biruni wrote: I happened to be staying there.",
+"sub": "كتب البيروني: اتّفق لي المقام هناك،",
+"at": 63.01,
+"secs": 2.386
 },
 {
 "kind": "line",
 "text": "I looked out from the mountain, and thought:",
 "sub": "وأشرفتُ من الجبل المطلّ عليها،",
-"at": 61.083,
-"secs": 2.324
+"at": 65.396,
+"secs": 2.177
 },
 {
 "kind": "line",
 "text": "let me try it here.",
 "sub": "بدا لي أن أمتحن هذا الطريق.",
-"at": 63.407,
-"secs": 1.736
+"at": 67.573,
+"secs": 1.621
 }
 ]
 }

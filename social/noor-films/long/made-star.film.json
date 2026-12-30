@@ -1,7 +1,7 @@
 {
 "film": "made-star",
 "fps": 24,
-"frames": 1478,
+"frames": 1537,
 "fade": 10,
 "shots": [
 {
@@ -122,56 +122,56 @@
 "at": 30.301,
 "pos": 1290,
 "first": 722,
-"frames": 71
+"frames": 81
 },
 {
 "line": "A Greek scholar",
 "set": "made:312",
 "scene": "made",
 "shot": 312,
-"at": 32.818,
+"at": 33.236999999999995,
 "pos": 1290,
-"first": 783,
-"frames": 82
+"first": 793,
+"frames": 114
 },
 {
 "line": "In Baghdad it",
 "set": "made:313",
 "scene": "made",
 "shot": 313,
-"at": 35.832,
+"at": 37.56999999999999,
 "pos": 1290,
-"first": 855,
-"frames": 93
+"first": 897,
+"frames": 96
 },
 {
-"line": "by a man who",
+"line": "by al-Sufi,",
 "set": "made:314",
 "scene": "made",
 "shot": 314,
-"at": 39.307,
+"at": 41.148999999999994,
 "pos": 1290,
-"first": 938,
-"frames": 88
+"first": 983,
+"frames": 104
 },
 {
 "line": "as you see it",
 "set": "made:315",
 "scene": "made",
 "shot": 315,
-"at": 42.551,
+"at": 45.062999999999995,
 "pos": 1290,
-"first": 1016,
-"frames": 91
+"first": 1077,
+"frames": 89
 },
 {
 "line": "Then Europe",
 "set": "made:316",
 "scene": "made",
 "shot": 316,
-"at": 45.901,
+"at": 48.37,
 "pos": 1290,
-"first": 1097,
+"first": 1156,
 "frames": 102
 },
 {
@@ -179,9 +179,9 @@
 "set": "made:317",
 "scene": "made",
 "shot": 317,
-"at": 49.736000000000004,
+"at": 52.195,
 "pos": 1290,
-"first": 1189,
+"first": 1248,
 "frames": 78
 },
 {
@@ -189,20 +189,20 @@
 "set": "made:318",
 "scene": "made",
 "shot": 318,
-"at": 52.56700000000001,
+"at": 55.026,
 "pos": 1290,
-"first": 1257,
-"frames": 91
+"first": 1316,
+"frames": 92
 },
 {
 "line": "And one hand,",
 "set": "made:319",
 "scene": "made",
 "shot": 319,
-"at": 55.979000000000006,
+"at": 58.438,
 "pos": 1290,
-"first": 1338,
-"frames": 140
+"first": 1398,
+"frames": 139
 }
 ],
 "words": [
@@ -296,62 +296,62 @@
 "text": "But why was the sky in Arabic at all?",
 "sub": "ولكن لماذا كانت السماء بالعربية أصلًا؟",
 "at": 30.301,
-"secs": 2.517
+"secs": 2.936
 },
 {
 "kind": "line",
-"text": "A Greek scholar had made a list of a thousand stars.",
-"sub": "كان عالم يوناني قد وضع قائمة بألف نجم.",
-"at": 32.818,
-"secs": 3.014
+"text": "A Greek scholar named Ptolemy had made a list of a thousand stars.",
+"sub": "كان عالم يونانيّ اسمه بطليموس قد كتب قائمة بألف نجم.",
+"at": 33.237,
+"secs": 4.333
 },
 {
 "kind": "line",
 "text": "In Baghdad it was put into Arabic. In Persia it was checked,",
 "sub": "تُرجمت في بغداد إلى العربية، وراجعها في بلاد فارس",
-"at": 35.832,
-"secs": 3.475
+"at": 37.57,
+"secs": 3.579
 },
 {
 "kind": "line",
-"text": "by a man who drew every group of stars twice:",
-"sub": "رجل رسم كل كوكبة مرّتين:",
-"at": 39.307,
-"secs": 3.244
+"text": "by al-Sufi, a man who drew every group of stars twice:",
+"sub": "عالم اسمه الصوفي، رسم كلّ كوكبة مرّتين:",
+"at": 41.149,
+"secs": 3.914
 },
 {
 "kind": "line",
 "text": "as you see it from the ground, and as it looks on a globe.",
 "sub": "كما تراها من الأرض، وكما تبدو على الكرة.",
-"at": 42.551,
-"secs": 3.35
+"at": 45.063,
+"secs": 3.307
 },
 {
 "kind": "line",
 "text": "Then Europe read the Arabic books, and kept the names.",
 "sub": "ثم قرأت أوروبا الكتب العربية، وأبقت الأسماء.",
-"at": 45.901,
-"secs": 3.515
+"at": 48.37,
+"secs": 3.505
 },
 {
 "kind": "line",
 "text": "About two hundred stars still have Arabic names.",
 "sub": "وما زال لنحو مئتي نجم أسماء عربية.",
-"at": 49.736,
+"at": 52.195,
 "secs": 2.831
 },
 {
 "kind": "line",
 "text": "The follower. The tail. The flier.",
 "sub": "الدبران، والذنب، والطائر.",
-"at": 52.567,
+"at": 55.026,
 "secs": 3.412
 },
 {
 "kind": "line",
 "text": "And one hand, still waiting for its dot.",
 "sub": "ويدٌ ما زالت تنتظر نقطتها.",
-"at": 55.979,
+"at": 58.438,
 "secs": 3.421
 }
 ]

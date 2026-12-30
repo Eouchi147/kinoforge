@@ -1,27 +1,27 @@
 {
 "film": "world-jerusalem",
 "fps": 24,
-"frames": 1128,
+"frames": 1209,
 "fade": 10,
 "shots": [
 {
-"line": "This kitchen opened",
+"line": "This kitchen",
 "set": "small:240",
 "scene": "small",
 "shot": 240,
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 126
+"frames": 146
 },
 {
 "line": "From the first",
 "set": "small:241",
 "scene": "small",
 "shot": 241,
-"at": 5.03,
+"at": 5.87,
 "pos": 1290,
-"first": 116,
+"first": 136,
 "frames": 69
 },
 {
@@ -29,9 +29,9 @@
 "set": "small:242",
 "scene": "small",
 "shot": 242,
-"at": 7.51,
+"at": 8.35,
 "pos": 1290,
-"first": 175,
+"first": 195,
 "frames": 81
 },
 {
@@ -39,9 +39,9 @@
 "set": "small:243",
 "scene": "small",
 "shot": 243,
-"at": 10.45,
+"at": 11.29,
 "pos": 1290,
-"first": 246,
+"first": 266,
 "frames": 82
 },
 {
@@ -49,181 +49,181 @@
 "set": "small:244",
 "scene": "small",
 "shot": 244,
-"at": 13.459999999999999,
+"at": 14.299999999999999,
 "pos": 1290,
-"first": 318,
-"frames": 121
+"first": 338,
+"frames": 122
 },
 {
 "line": "Some days they",
 "set": "small:245",
 "scene": "small",
 "shot": 245,
-"at": 18.099999999999998,
+"at": 18.939999999999998,
 "pos": 1290,
-"first": 429,
-"frames": 86
+"first": 450,
+"frames": 85
 },
 {
 "line": "The money came",
 "set": "small:246",
 "scene": "small",
 "shot": 246,
-"at": 21.24,
+"at": 22.08,
 "pos": 1290,
-"first": 505,
-"frames": 171
+"first": 525,
+"frames": 192
 },
 {
-"line": "But she was",
+"line": "But Hurrem",
 "set": "small:247",
 "scene": "small",
 "shot": 247,
-"at": 27.94,
+"at": 29.669999999999998,
 "pos": 1290,
-"first": 666,
-"frames": 155
+"first": 707,
+"frames": 172
 },
 {
 "line": "The Qur'an praises",
 "set": "small:248",
 "scene": "small",
 "shot": 248,
-"at": 33.99,
+"at": 36.43,
 "pos": 1290,
-"first": 811,
-"frames": 192
+"first": 869,
+"frames": 201
 },
 {
 "line": "And this week,",
 "set": "small:249",
 "scene": "small",
 "shot": 249,
-"at": 41.58,
+"at": 44.39,
 "pos": 1290,
-"first": 993,
-"frames": 135
+"first": 1060,
+"frames": 149
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "This kitchen opened in 1552.",
-"sub": "فُتح هذا المطبخ عام 1552.",
+"text": "This kitchen in Jerusalem opened in 1552.",
+"sub": "افتُتح هذا المطبخ في القدس عام 1552،",
 "at": 0.0,
-"secs": 2.76
+"secs": 3.42
 },
 {
 "kind": "line",
 "text": "It is still cooking.",
 "sub": "وما زال يطبخ.",
-"at": 2.76,
-"secs": 1.95
+"at": 3.42,
+"secs": 2.13
 },
 {
 "kind": "line",
 "text": "From the first day, it was soup for the poor:",
 "sub": "ومنذ اليوم الأول كان فيه حساء للفقراء،",
-"at": 5.03,
+"at": 5.87,
 "secs": 2.48
 },
 {
 "kind": "line",
 "text": "with rice in the morning, with wheat in the evening,",
 "sub": "بالأرزّ صباحًا، وبالبرغل مساءً،",
-"at": 7.51,
+"at": 8.35,
 "secs": 2.94
 },
 {
 "kind": "line",
 "text": "onions, butter and chickpeas.",
 "sub": "ومعهما البصل والسمن والحمّص.",
-"at": 10.45,
+"at": 11.29,
 "secs": 2.69
 },
 {
 "kind": "line",
 "text": "The recipe is written into the founding papers.",
 "sub": "والوصفة مكتوبة في وثيقة الوقف نفسها،",
-"at": 13.46,
+"at": 14.3,
 "secs": 2.76
 },
 {
 "kind": "line",
 "text": "So are forty nine jobs.",
 "sub": "ومعها تسع وأربعون وظيفة.",
-"at": 16.22,
+"at": 17.06,
 "secs": 1.88
 },
 {
 "kind": "line",
 "text": "Some days they fed a thousand people.",
 "sub": "وفي بعض الأيام أطعموا ألف إنسان.",
-"at": 18.1,
+"at": 18.94,
 "secs": 2.82
 },
 {
 "kind": "line",
-"text": "The money came from a queen in Istanbul, the sultan's wife.",
-"sub": "وكان المال من ملكة في إسطنبول، زوجة السلطان.",
-"at": 21.24,
-"secs": 3.76
+"text": "The money came from the sultan's wife in Istanbul. Her name was Hurrem.",
+"sub": "جاء المال من زوجة السلطان في إسطنبول، واسمها خُرَّم.",
+"at": 22.08,
+"secs": 4.8
 },
 {
 "kind": "line",
-"text": "She never once stood in this kitchen.",
-"sub": "ولم تقف في هذا المطبخ يومًا.",
-"at": 25.0,
-"secs": 2.62
+"text": "Hurrem never once stood in this kitchen.",
+"sub": "لم تقف خُرَّم في هذا المطبخ مرّة واحدة.",
+"at": 26.88,
+"secs": 2.47
 },
 {
 "kind": "line",
-"text": "But she was not born a queen.",
-"sub": "لكنها لم تولد ملكة.",
-"at": 27.94,
-"secs": 2.04
+"text": "But Hurrem was not born a queen.",
+"sub": "لكنّ خُرَّم لم تولد ملكة.",
+"at": 29.67,
+"secs": 2.32
 },
 {
 "kind": "line",
-"text": "As a girl she was taken from her home, and sold.",
-"sub": "فقد خُطفت من بيتها وهي فتاة، وبيعت.",
-"at": 29.98,
-"secs": 3.69
+"text": "As a girl, Hurrem was taken from her home, and sold.",
+"sub": "أُخذت خُرَّم من بيتها وهي فتاة، وبيعت.",
+"at": 31.99,
+"secs": 4.12
 },
 {
 "kind": "line",
 "text": "The Qur'an praises people who give away their food",
 "sub": "والقرآن يمدح الذين يطعمون الطعام على حبّه",
-"at": 33.99,
+"at": 36.43,
 "secs": 2.3
 },
 {
 "kind": "line",
 "text": "to the poor, to the orphan, and to the captive.",
 "sub": "مسكينًا ويتيمًا وأسيرًا.",
-"at": 36.29,
-"secs": 3.12
+"at": 38.73,
+"secs": 3.6
 },
 {
 "kind": "line",
-"text": "She had been a captive.",
-"sub": "وقد كانت هي أسيرة.",
-"at": 39.41,
-"secs": 1.85
+"text": "Hurrem had been a captive.",
+"sub": "وقد كانت خُرَّم أسيرة.",
+"at": 42.33,
+"secs": 1.74
 },
 {
 "kind": "line",
 "text": "And this week, somebody in Jerusalem",
 "sub": "وفي هذا الأسبوع، سيقف أحدهم في القدس",
-"at": 41.58,
-"secs": 1.86
+"at": 44.39,
+"secs": 1.96
 },
 {
 "kind": "line",
-"text": "will stir her soup.",
-"sub": "يحرّك حساءها.",
-"at": 43.44,
-"secs": 2.07
+"text": "will stir Hurrem's soup.",
+"sub": "حساء خُرَّم.",
+"at": 46.35,
+"secs": 2.52
 }
 ]
 }

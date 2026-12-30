@@ -11,7 +11,9 @@ A.CROWD.update({
 A.LIGHT.update({'poor3': dict(sun=(-.35, .82), high=.62, warm=(1., .74, .48), exp=1.0), 'chain2': dict(A.LIGHT['chain'], sun=(-.45, .72), exp=.60), 'poor4': dict(sun=(.30, .82), high=.55, warm=(1., .72, .46), exp=.80), 'listen': dict(sun=(-.60, .55), high=.42, power=8.5, warm=(1., .66, .38), exp=1.0), 'known': dict(sun=(.40, .88), high=.34, power=9., warm=(1., .70, .44), exp=.85)})
 _cam = A.cam
 def cam(name, t, d):
+    if name == 'poor3': d = sum(s['dur'] for s in SHOTS if s['name'].startswith('poor3'))
     u = t / d; e = S_(u); f = S_((u - .42) / .38)
+    if name == 'poor3' and (v := stage.view((0, 0, 0), (0, 0, 0), (-.05, 19.6, 1.05), None)): k = v[0]; loc = mix(v[1], v[2], k); return loc, v[3], v[5], v[6], v[7] or math.dist(loc, v[3])  # its second and third camera
     if name == 'poor3': return mix((-.40, 15.20, .50), (-.28, 15.42, .56), u), mix((-.62, 16.6, .20), (-.05, 19.6, 1.05), f), 32, 2.8, mix((1.25,), (3.6,), f)[0]
     if name == 'chain2': return mix((-.30, 6.85, .46), (-.52, 6.70, .50), e), mix((-.96, 8.0, .50), (-.90, 8.0, .56), e), 38, 2.4, 1.40
     if name == 'poor4': return mix((-.20, 15.1, .55), (-.32, 15.35, .52), u), mix((-.95, 17.0, .66), (-1.0, 17.0, .64), u), 38, 2.4, 2.05

@@ -1,7 +1,7 @@
 {
 "film": "made-crank",
 "fps": 24,
-"frames": 1706,
+"frames": 1830,
 "fade": 10,
 "shots": [
 {
@@ -42,26 +42,26 @@
 "at": 8.436,
 "pos": 1290,
 "first": 197,
-"frames": 74
+"frames": 78
 },
 {
 "line": "In the workshop",
 "set": "made:14",
 "scene": "made",
 "shot": 14,
-"at": 11.079,
+"at": 11.246,
 "pos": 1290,
-"first": 261,
-"frames": 105
+"first": 265,
+"frames": 134
 },
 {
 "line": "The river is",
 "set": "made:15",
 "scene": "made",
 "shot": 15,
-"at": 15.040000000000001,
+"at": 16.422,
 "pos": 1290,
-"first": 356,
+"first": 389,
 "frames": 50
 },
 {
@@ -69,29 +69,29 @@
 "set": "made:16",
 "scene": "made",
 "shot": 16,
-"at": 16.699,
+"at": 18.081,
 "pos": 1290,
-"first": 396,
-"frames": 42
+"first": 429,
+"frames": 43
 },
 {
 "line": "And animals walk",
 "set": "made:17",
 "scene": "made",
 "shot": 17,
-"at": 18.060000000000002,
+"at": 19.442,
 "pos": 1290,
-"first": 428,
-"frames": 107
+"first": 462,
+"frames": 106
 },
 {
 "line": "The wheel goes",
 "set": "made:5",
 "scene": "made",
 "shot": 5,
-"at": 22.073000000000004,
+"at": 23.455000000000002,
 "pos": 1290,
-"first": 525,
+"first": 558,
 "frames": 45
 },
 {
@@ -99,9 +99,9 @@
 "set": "made:18",
 "scene": "made",
 "shot": 18,
-"at": 23.544000000000004,
+"at": 24.926000000000002,
 "pos": 1290,
-"first": 560,
+"first": 593,
 "frames": 77
 },
 {
@@ -109,109 +109,109 @@
 "set": "made:4",
 "scene": "made",
 "shot": 4,
-"at": 26.328000000000003,
+"at": 27.71,
 "pos": 1290,
-"first": 627,
+"first": 660,
 "frames": 87
 },
 {
-"line": "He put a pin",
+"line": "Al-Jazari put",
 "set": "made:6",
 "scene": "made",
 "shot": 6,
-"at": 29.525000000000002,
+"at": 30.907,
 "pos": 1290,
-"first": 704,
-"frames": 65
+"first": 737,
+"frames": 89
 },
 {
 "line": "And a rod",
 "set": "made:19",
 "scene": "made",
 "shot": 19,
-"at": 31.833000000000002,
+"at": 34.22,
 "pos": 1290,
-"first": 759,
-"frames": 66
+"first": 816,
+"frames": 50
 },
 {
 "line": "Now watch.",
 "set": "made:20",
 "scene": "made",
 "shot": 20,
-"at": 34.177,
+"at": 35.894,
 "pos": 1290,
-"first": 815,
-"frames": 78
+"first": 856,
+"frames": 93
 },
 {
 "line": "In and out.",
 "set": "made:7",
 "scene": "made",
 "shot": 7,
-"at": 37.003,
+"at": 39.327,
 "pos": 1290,
-"first": 883,
-"frames": 83
+"first": 939,
+"frames": 98
 },
 {
 "line": "People had turned",
 "set": "made:3",
 "scene": "made",
 "shot": 3,
-"at": 40.054,
+"at": 42.995,
 "pos": 1290,
-"first": 956,
-"frames": 58
+"first": 1027,
+"frames": 76
 },
 {
 "line": "But in his",
 "set": "made:8",
 "scene": "made",
 "shot": 8,
-"at": 42.048,
+"at": 45.742999999999995,
 "pos": 1290,
-"first": 1004,
+"first": 1093,
 "frames": 98
 },
 {
-"line": "And he drew",
+"line": "And al-Jazari",
 "set": "made:10",
 "scene": "made",
 "shot": 10,
-"at": 45.727000000000004,
+"at": 49.42099999999999,
 "pos": 1290,
-"first": 1092,
-"frames": 50
+"first": 1181,
+"frames": 70
 },
 {
 "line": "Every part.",
 "set": "made:21",
 "scene": "made",
 "shot": 21,
-"at": 47.386,
+"at": 51.916999999999994,
 "pos": 1290,
-"first": 1132,
-"frames": 118
+"first": 1241,
+"frames": 127
 },
 {
-"line": "He built a clock",
+"line": "Al-Jazari built",
 "set": "made:11",
 "scene": "made",
 "shot": 11,
-"at": 51.881,
+"at": 56.77899999999999,
 "pos": 1290,
-"first": 1240,
-"frames": 126
+"first": 1358,
+"frames": 132
 },
 {
 "line": "Now turn the",
 "set": "made:22",
 "scene": "made",
 "shot": 22,
-"at": 56.706,
+"at": 61.86599999999999,
 "pos": 1290,
-"first": 1356,
+"first": 1480,
 "frames": 126
 },
 {
@@ -219,9 +219,9 @@
 "set": "made:1",
 "scene": "made",
 "shot": 1,
-"at": 61.547000000000004,
+"at": 66.707,
 "pos": 1290,
-"first": 1472,
+"first": 1596,
 "frames": 91
 },
 {
@@ -229,9 +229,9 @@
 "set": "made:9",
 "scene": "made",
 "shot": 9,
-"at": 64.922,
+"at": 70.082,
 "pos": 1290,
-"first": 1553,
+"first": 1677,
 "frames": 153
 }
 ],
@@ -262,167 +262,167 @@
 "text": "A palace, eight hundred years ago.",
 "sub": "قصر، قبل ثمانمئة عام.",
 "at": 8.436,
-"secs": 2.643
+"secs": 2.81
 },
 {
 "kind": "line",
-"text": "In the workshop, an engineer is thinking about water.",
-"sub": "وفي الورشة، مهندس يفكّر في الماء.",
-"at": 11.079,
-"secs": 3.641
+"text": "In the workshop, an engineer named al-Jazari is thinking about water.",
+"sub": "وفي الورشة مهندس اسمه الجزري يفكّر في الماء.",
+"at": 11.246,
+"secs": 4.856
 },
 {
 "kind": "line",
 "text": "The river is down there.",
 "sub": "النهر في الأسفل.",
-"at": 15.04,
+"at": 16.422,
 "secs": 1.659
 },
 {
 "kind": "line",
 "text": "The people are up here.",
 "sub": "والناس في الأعلى.",
-"at": 16.699,
+"at": 18.081,
 "secs": 1.361
 },
 {
 "kind": "line",
 "text": "And animals walk in circles all day, to lift it.",
 "sub": "والدوابّ تدور طوال اليوم لترفعه.",
-"at": 18.06,
+"at": 19.442,
 "secs": 3.693
 },
 {
 "kind": "line",
 "text": "The wheel goes round.",
 "sub": "العجلة تدور.",
-"at": 22.073,
+"at": 23.455,
 "secs": 1.471
 },
 {
 "kind": "line",
 "text": "But a pump has to go in and out.",
 "sub": "لكن المضخّة تحتاج أن تتقدّم وتتأخّر.",
-"at": 23.544,
+"at": 24.926,
 "secs": 2.784
 },
 {
 "kind": "line",
 "text": "How do you turn a circle into a straight line?",
 "sub": "فكيف تحوّل الدائرة إلى خطّ مستقيم؟",
-"at": 26.328,
+"at": 27.71,
 "secs": 2.877
 },
 {
 "kind": "line",
-"text": "He put a pin on the wheel, away from the middle.",
-"sub": "وضع مسمارًا على العجلة، بعيدًا عن مركزها.",
-"at": 29.525,
-"secs": 2.308
+"text": "Al-Jazari put a pin on the wheel, away from the middle.",
+"sub": "وضع الجزري مسمارًا على العجلة، بعيدًا عن مركزها،",
+"at": 30.907,
+"secs": 3.313
 },
 {
 "kind": "line",
 "text": "And a rod on the pin.",
 "sub": "وذراعًا على المسمار.",
-"at": 31.833,
-"secs": 2.344
+"at": 34.22,
+"secs": 1.674
 },
 {
 "kind": "line",
 "text": "Now watch.",
 "sub": "والآن انظر.",
-"at": 34.177,
-"secs": 0.879
+"at": 35.894,
+"secs": 0.838
 },
 {
 "kind": "line",
 "text": "Round becomes in and out.",
 "sub": "الدوران صار تقدّمًا وتأخّرًا.",
-"at": 35.056,
-"secs": 1.947
+"at": 36.732,
+"secs": 2.595
 },
 {
 "kind": "line",
 "text": "In and out. And the water climbs.",
 "sub": "تقدّم، وتأخّر، والماء يصعد.",
-"at": 37.003,
-"secs": 2.731
+"at": 39.327,
+"secs": 3.348
 },
 {
 "kind": "line",
-"text": "People had turned handles before him.",
-"sub": "عرف الناس المقابض الدوّارة قبله.",
-"at": 40.054,
-"secs": 1.994
+"text": "People had turned handles before al-Jazari.",
+"sub": "كان الناس يديرون المقابض قبل الجزري،",
+"at": 42.995,
+"secs": 2.748
 },
 {
 "kind": "line",
 "text": "But in his machine, it does the work alone.",
 "sub": "لكنها في آلته تعمل وحدها.",
-"at": 42.048,
-"secs": 3.359
+"at": 45.743,
+"secs": 3.358
 },
 {
 "kind": "line",
-"text": "And he drew everything.",
-"sub": "ورسم كل شيء.",
-"at": 45.727,
-"secs": 1.659
+"text": "And al-Jazari drew everything.",
+"sub": "ورسم الجزري كلّ شيء:",
+"at": 49.421,
+"secs": 2.496
 },
 {
 "kind": "line",
 "text": "Every part. Every size.",
 "sub": "كل قطعة، وكل قياس.",
-"at": 47.386,
-"secs": 2.093
+"at": 51.917,
+"secs": 2.303
 },
 {
 "kind": "line",
 "text": "So that a stranger could build it.",
 "sub": "حتى يستطيع غريب أن يصنعها.",
-"at": 49.479,
-"secs": 2.082
+"at": 54.22,
+"secs": 2.239
 },
 {
 "kind": "line",
-"text": "He built a clock on the back of an elephant, too.",
-"sub": "وصنع أيضًا ساعة على ظهر فيل.",
-"at": 51.881,
-"secs": 2.915
+"text": "Al-Jazari built a clock on the back of an elephant, too.",
+"sub": "وبنى الجزري أيضًا ساعة على ظهر فيل.",
+"at": 56.779,
+"secs": 3.271
 },
 {
 "kind": "line",
 "text": "Because why not?",
 "sub": "ولمَ لا؟",
-"at": 54.796,
-"secs": 1.59
+"at": 60.05,
+"secs": 1.496
 },
 {
 "kind": "line",
 "text": "Now turn the machine around.",
 "sub": "والآن اعكس الآلة.",
-"at": 56.706,
+"at": 61.866,
 "secs": 1.743
 },
 {
 "kind": "line",
 "text": "Push in and out, and make the wheel turn.",
 "sub": "ادفع إلى الأمام والخلف، فتدور العجلة.",
-"at": 58.449,
+"at": 63.609,
 "secs": 3.098
 },
 {
 "kind": "line",
 "text": "That is how most cars still move today.",
 "sub": "وهكذا تتحرّك أكثر السيارات إلى اليوم.",
-"at": 61.547,
+"at": 66.707,
 "secs": 3.055
 },
 {
 "kind": "line",
 "text": "A river. A thirsty town. One pin.",
 "sub": "نهر، وبلدة عطشى، ومسمار واحد.",
-"at": 64.922,
+"at": 70.082,
 "secs": 3.971
 }
 ]

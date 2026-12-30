@@ -22,7 +22,7 @@ head('One day,', 'sheep|a sheep.', size=(130, 220)); pbuh(890, 640, "prophet's",
 # 7. all of it is left
 scene(); heaven('#2B3348', '#55618A'); stars(22, 480, 760, 3); ground('#5F4A34', 1430, 300); H_ = [(190, 1290, .95), (500, 1330, 1.05), (840, 1300, 1.), (330, 1060, .7), (680, 1050, .75)]
 for i, (x, y, k) in enumerate(H_): P(hut(k), x, y, d=-.02 + .01 * (i < 3)); P(hut(k, lit_=True), x, y, f'all+{.25 * i:.2f}', how='', d=-.02 + .01 * (i < 3))
-head('He said:', 'all|All of it', 'left|is left.', size=(110, 190, 190), cols=('WHITE', 'GOLD', 'CLAY')); head('Except', 'shoulder|the shoulder.', size=(150, 160), cols=('WHITE', 'CLAY'))
+pbuh(930, 800, 'prophet', .6); head('The Prophet said:', 'all|All of it', 'left|is left.', size=(110, 190, 190), cols=('WHITE', 'GOLD', 'CLAY')); head('Except', 'shoulder|the shoulder.', size=(150, 160), cols=('WHITE', 'CLAY'))
 # 8. gone, and waiting
 scene('TEAL'); P(plate(210), 290, 1080, d=.02); P(hut(1.25, lit_=True), 760, 1060, 'give', d=.04, lift=2.6); head('What you eat', 'gone|is gone.', size=(130, 200)); head('give|What you give', 'waiting|is waiting for you.', size=(130, 120), cols=('GOLD', 'CLAY')); cross(290, 1080, 130, 'gone+.2')
 # 9. count again

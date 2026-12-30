@@ -1,11 +1,11 @@
 {
 "film": "lantern-camel",
 "fps": 24,
-"frames": 1333,
+"frames": 1401,
 "fade": 10,
 "shots": [
 {
-"line": "There was a camel who was very, very tired.",
+"line": "In Madinah,",
 "set": "felt:615",
 "scene": "felt",
 "shot": 615,
@@ -13,28 +13,28 @@
 "pos": 130,
 "ink": "ink",
 "first": 0,
-"frames": 92
+"frames": 114
 },
 {
 "line": "He carried heavy things all day.",
 "set": "felt:616",
 "scene": "felt",
 "shot": 616,
-"at": 3.62,
+"at": 4.54,
 "pos": 130,
 "ink": "ink",
-"first": 82,
-"frames": 66
+"first": 104,
+"frames": 59
 },
 {
 "line": "And at night, his tummy was empty.",
 "set": "felt:617",
 "scene": "felt",
 "shot": 617,
-"at": 5.96,
+"at": 6.6,
 "pos": 130,
 "ink": "cream",
-"first": 138,
+"first": 153,
 "frames": 79
 },
 {
@@ -42,21 +42,21 @@
 "set": "felt:618",
 "scene": "felt",
 "shot": 618,
-"at": 8.85,
+"at": 9.44,
 "pos": 130,
 "ink": "ink",
-"first": 207,
-"frames": 52
+"first": 222,
+"frames": 51
 },
 {
 "line": "He was a camel.",
 "set": "felt:619",
 "scene": "felt",
 "shot": 619,
-"at": 10.59,
+"at": 11.18,
 "pos": 130,
 "ink": "ink",
-"first": 249,
+"first": 263,
 "frames": 53
 },
 {
@@ -64,10 +64,10 @@
 "set": "felt:620",
 "scene": "felt",
 "shot": 620,
-"at": 12.38,
+"at": 12.97,
 "pos": 130,
 "ink": "ink",
-"first": 292,
+"first": 306,
 "frames": 83
 },
 {
@@ -75,120 +75,120 @@
 "set": "felt:621",
 "scene": "felt",
 "shot": 621,
-"at": 15.4,
+"at": 15.99,
 "pos": 130,
 "ink": "ink",
-"first": 365,
-"frames": 50
+"first": 379,
+"frames": 51
 },
 {
 "line": "The camel saw him, and big tears came out of his eyes.",
 "set": "felt:622",
 "scene": "felt",
 "shot": 622,
-"at": 17.1,
+"at": 17.69,
 "pos": 130,
 "ink": "ink",
-"first": 405,
-"frames": 117
+"first": 420,
+"frames": 116
 },
 {
 "line": "The Prophet walked over to him.",
 "set": "felt:623",
 "scene": "felt",
 "shot": 623,
-"at": 21.540000000000003,
+"at": 22.130000000000003,
 "pos": 130,
 "ink": "ink",
-"first": 512,
-"frames": 43
+"first": 526,
+"frames": 52
 },
 {
-"line": "And he stroked him, right behind the ears.",
+"line": "And the",
 "set": "felt:624",
 "scene": "felt",
 "shot": 624,
-"at": 22.92,
+"at": 23.890000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 545,
-"frames": 84
+"first": 568,
+"frames": 106
 },
 {
 "line": "Shhh.",
 "set": "felt:625",
 "scene": "felt",
 "shot": 625,
-"at": 25.98,
+"at": 27.890000000000004,
 "pos": 130,
 "ink": "ink",
-"first": 619,
-"frames": 79
+"first": 664,
+"frames": 63
 },
 {
-"line": "Whose camel is this? he asked.",
+"line": "Whose camel",
 "set": "felt:626",
 "scene": "felt",
 "shot": 626,
-"at": 28.860000000000003,
+"at": 30.090000000000003,
 "pos": 130,
 "ink": "ink",
-"first": 688,
-"frames": 65
+"first": 717,
+"frames": 76
 },
 {
 "line": "A young man said: he is mine.",
 "set": "felt:627",
 "scene": "felt",
 "shot": 627,
-"at": 31.180000000000003,
+"at": 32.830000000000005,
 "pos": 130,
 "ink": "ink",
-"first": 743,
-"frames": 87
+"first": 783,
+"frames": 93
 },
 {
-"line": "And the Prophet told him:",
+"line": "And the",
 "set": "felt:628",
 "scene": "felt",
 "shot": 628,
-"at": 34.39,
+"at": 36.31000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 820,
-"frames": 95
+"first": 866,
+"frames": 106
 },
 {
-"line": "He told me that you keep him hungry,",
+"line": "The camel",
 "set": "felt:629",
 "scene": "felt",
 "shot": 629,
-"at": 37.910000000000004,
+"at": 40.31000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 905,
-"frames": 48
+"first": 962,
+"frames": 56
 },
 {
 "line": "and you make him too tired.",
 "set": "felt:630",
 "scene": "felt",
 "shot": 630,
-"at": 39.49,
+"at": 42.19000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 943,
-"frames": 74
+"first": 1008,
+"frames": 76
 },
 {
 "line": "So the camel had told somebody after all.",
 "set": "felt:631",
 "scene": "felt",
 "shot": 631,
-"at": 42.15,
+"at": 44.95000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1007,
+"first": 1074,
 "frames": 87
 },
 {
@@ -196,10 +196,10 @@
 "set": "felt:632",
 "scene": "felt",
 "shot": 632,
-"at": 45.38,
+"at": 48.180000000000014,
 "pos": 130,
 "ink": "ink",
-"first": 1084,
+"first": 1151,
 "frames": 59
 },
 {
@@ -207,10 +207,10 @@
 "set": "felt:633",
 "scene": "felt",
 "shot": 633,
-"at": 47.42,
+"at": 50.22000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1133,
+"first": 1200,
 "frames": 58
 },
 {
@@ -218,10 +218,10 @@
 "set": "felt:634",
 "scene": "felt",
 "shot": 634,
-"at": 49.4,
+"at": 52.20000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1181,
+"first": 1248,
 "frames": 42
 },
 {
@@ -229,173 +229,173 @@
 "set": "felt:635",
 "scene": "felt",
 "shot": 635,
-"at": 50.76,
+"at": 53.56000000000001,
 "pos": 130,
 "ink": "ink",
-"first": 1213,
-"frames": 120
+"first": 1280,
+"frames": 121
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "There was a camel who was very, very tired.",
-"sub": "كان هناك جمل متعب جدًّا جدًّا.",
+"text": "In Madinah, there was a camel who was very, very tired.",
+"sub": "في المدينة كان جمل متعب جدًّا جدًّا.",
 "at": 0.0,
-"secs": 3.62
+"secs": 4.54
 },
 {
 "kind": "line",
 "text": "He carried heavy things all day.",
 "sub": "يحمل أشياء ثقيلة طوال اليوم.",
-"at": 3.62,
-"secs": 2.34
+"at": 4.54,
+"secs": 2.06
 },
 {
 "kind": "line",
 "text": "And at night, his tummy was empty.",
 "sub": "وفي الليل، يبقى بطنه فارغًا.",
-"at": 5.96,
-"secs": 2.57
+"at": 6.6,
+"secs": 2.52
 },
 {
 "kind": "line",
 "text": "He could not tell anyone.",
 "sub": "لم يستطع أن يخبر أحدًا.",
-"at": 8.85,
+"at": 9.44,
 "secs": 1.74
 },
 {
 "kind": "line",
 "text": "He was a camel.",
 "sub": "فهو جمل.",
-"at": 10.59,
+"at": 11.18,
 "secs": 1.47
 },
 {
 "kind": "line",
 "text": "One day, the Prophet, peace be upon him,",
 "sub": "وفي يوم، دخل النبي ﷺ",
-"at": 12.38,
+"at": 12.97,
 "secs": 3.02
 },
 {
 "kind": "line",
 "text": "walked into the garden.",
 "sub": "إلى البستان.",
-"at": 15.4,
+"at": 15.99,
 "secs": 1.7
 },
 {
 "kind": "line",
 "text": "The camel saw him, and big tears came out of his eyes.",
 "sub": "فلما رآه الجمل، ذرفت عيناه.",
-"at": 17.1,
+"at": 17.69,
 "secs": 4.12
 },
 {
 "kind": "line",
 "text": "The Prophet walked over to him.",
 "sub": "فأتاه النبي ﷺ.",
-"at": 21.54,
-"secs": 1.38
+"at": 22.13,
+"secs": 1.76
 },
 {
 "kind": "line",
-"text": "And he stroked him, right behind the ears.",
-"sub": "ومسح خلف أذنيه.",
-"at": 22.92,
-"secs": 3.06
+"text": "And the Prophet stroked the camel, right behind the ears.",
+"sub": "ومسح النبي ﷺ على الجمل خلف أذنيه.",
+"at": 23.89,
+"secs": 4.0
 },
 {
 "kind": "line",
 "text": "Shhh.",
 "sub": "ششش.",
-"at": 25.98,
-"secs": 0.373
+"at": 27.89,
+"secs": 0.252
 },
 {
 "kind": "line",
 "text": "And the camel was calm.",
 "sub": "فسكن الجمل.",
-"at": 26.353,
-"secs": 2.187
+"at": 28.142,
+"secs": 1.628
 },
 {
 "kind": "line",
-"text": "Whose camel is this? he asked.",
-"sub": "سأل: من ربّ هذا الجمل؟",
-"at": 28.86,
-"secs": 2.32
+"text": "Whose camel is this? asked the Prophet.",
+"sub": "سأل النبي ﷺ: لمن هذا الجمل؟",
+"at": 30.09,
+"secs": 2.74
 },
 {
 "kind": "line",
 "text": "A young man said: he is mine.",
 "sub": "فقال فتى: هو لي.",
-"at": 31.18,
-"secs": 2.89
+"at": 32.83,
+"secs": 3.16
 },
 {
 "kind": "line",
-"text": "And the Prophet told him:",
-"sub": "فقال له النبي ﷺ:",
-"at": 34.39,
-"secs": 1.68
+"text": "And the Prophet told the young man:",
+"sub": "فقال النبي ﷺ للشابّ:",
+"at": 36.31,
+"secs": 2.04
 },
 {
 "kind": "line",
 "text": "God gave you this animal.",
 "sub": "ألا تتّقي الله في هذه البهيمة التي ملّكك الله إياها؟",
-"at": 36.07,
-"secs": 1.84
+"at": 38.35,
+"secs": 1.96
 },
 {
 "kind": "line",
-"text": "He told me that you keep him hungry,",
-"sub": "فإنه شكا إليّ أنك تجيعه،",
-"at": 37.91,
-"secs": 1.58
+"text": "The camel told me that you keep him hungry,",
+"sub": "شكا إليّ أنك تُجيعه",
+"at": 40.31,
+"secs": 1.88
 },
 {
 "kind": "line",
 "text": "and you make him too tired.",
 "sub": "وتتعبه.",
-"at": 39.49,
-"secs": 2.34
+"at": 42.19,
+"secs": 2.44
 },
 {
 "kind": "line",
 "text": "So the camel had told somebody after all.",
 "sub": "إذن، لقد أخبر الجمل أحدًا في النهاية.",
-"at": 42.15,
+"at": 44.95,
 "secs": 2.91
 },
 {
 "kind": "line",
 "text": "Do you have a cat? A fish?",
 "sub": "هل عندك قطة؟ أو سمكة؟",
-"at": 45.38,
+"at": 48.18,
 "secs": 2.04
 },
 {
 "kind": "line",
 "text": "Or is there a bird outside your window?",
 "sub": "أو عصفور عند نافذتك؟",
-"at": 47.42,
+"at": 50.22,
 "secs": 1.98
 },
 {
 "kind": "line",
 "text": "They can't ask you for food.",
 "sub": "هي لا تستطيع أن تطلب منك طعامًا.",
-"at": 49.4,
+"at": 52.2,
 "secs": 1.36
 },
 {
 "kind": "line",
 "text": "So don't wait for them to ask.",
 "sub": "فلا تنتظر أن تطلب.",
-"at": 50.76,
+"at": 53.56,
 "secs": 2.0
 }
 ]

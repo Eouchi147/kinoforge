@@ -148,6 +148,7 @@ def head(*lines, y=235, cols=None, size=None, keep=False, w=900, side=None, d=.1
             if not hits and os.environ.get('MISSING'): sys.stderr.write(f"MISSING {f.name} {f.k} '{s}' stands on no word\n"); hits = [0]
             if not hits: raise SystemExit(f"{f.name} scene {f.k}: '{s}' lands on no word of: " + ' '.join(w_ for _, w_ in tk))
             t = hits[0]
+        if os.environ.get('MISSING') and (no := [c for c in map(cl, s.split()) if c and c not in {w_ for _, w_ in tk}]): sys.stderr.write(f"UNSAID {f.name} {f.k} '{s}': {' '.join(no)}\n")  # words on the strip the voice of this scene does not say
         t0 = t; p = words(s, z, pal[i % len(pal)], w); hh, ww = p.shape[0] - 52, p.shape[1] - 52
         if i: yy += last / 2 + hh / 2 + 9
         last = hh; left = (i + f.on) % 2 == 0 if side is None else side; x = 540 + (-1 if left else 1) * max(0, (w - ww) / 2 - 10) * (.9 if len(lines) > 1 else .55); out.append(add(p, x, yy, (-3.2, 2.2, -2)[i] * (1 if left else -1) * (1 if ww < 700 else .6), d=d + .025 * i, t=round(t - .04, 3), lift=2 + .4 * i, z=5000 + len(f.L)))

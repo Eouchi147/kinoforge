@@ -48,7 +48,7 @@ verse 92 : rain:verse
 93 94 95 : rain:trees | rain:grass
 97 98 99 : rain:sky
 100 101 : rain:wind
-102 103 104 : rain:cloth
+102 103 104 : rain:cloth | rain:cloth~b
 105 106 107 : rain:dawn
 chapter: The seventeenth | السابع عشر
 109 110 : valley:sun | valley:dune

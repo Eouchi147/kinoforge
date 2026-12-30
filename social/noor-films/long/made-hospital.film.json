@@ -1,7 +1,7 @@
 {
 "film": "made-hospital",
 "fps": 24,
-"frames": 1649,
+"frames": 1738,
 "fade": 10,
 "shots": [
 {
@@ -42,46 +42,46 @@
 "at": 7.1899999999999995,
 "pos": 1290,
 "first": 168,
-"frames": 85
+"frames": 112
 },
 {
 "line": "A hospital in Damascus",
 "set": "made:484",
 "scene": "made",
 "shot": 484,
-"at": 10.314,
+"at": 11.466,
 "pos": 1290,
-"first": 243,
-"frames": 90
+"first": 270,
+"frames": 116
 },
 {
-"line": "He promised God: if",
+"line": "Qalawun promised",
 "set": "made:485",
 "scene": "made",
 "shot": 485,
-"at": 13.684000000000001,
+"at": 15.860999999999999,
 "pos": 1290,
-"first": 323,
-"frames": 107
+"first": 376,
+"frames": 103
 },
 {
-"line": "Then he became the",
+"line": "Then Qalawun",
 "set": "made:486",
 "scene": "made",
 "shot": 486,
-"at": 17.703000000000003,
+"at": 19.753999999999998,
 "pos": 1290,
-"first": 420,
-"frames": 64
+"first": 469,
+"frames": 80
 },
 {
 "line": "We can still read",
 "set": "made:487",
 "scene": "made",
 "shot": 487,
-"at": 19.948000000000004,
+"at": 22.668999999999997,
 "pos": 1290,
-"first": 474,
+"first": 539,
 "frames": 65
 },
 {
@@ -89,29 +89,29 @@
 "set": "made:488",
 "scene": "made",
 "shot": 488,
-"at": 22.235000000000003,
+"at": 24.955999999999996,
 "pos": 1290,
-"first": 529,
-"frames": 62
+"first": 594,
+"frames": 63
 },
 {
 "line": "Your own bowl, with",
 "set": "made:489",
 "scene": "made",
 "shot": 489,
-"at": 24.433000000000003,
+"at": 27.153999999999996,
 "pos": 1290,
-"first": 581,
-"frames": 89
+"first": 647,
+"frames": 88
 },
 {
 "line": "If you are poor",
 "set": "made:490",
 "scene": "made",
 "shot": 490,
-"at": 27.698000000000004,
+"at": 30.418999999999997,
 "pos": 1290,
-"first": 660,
+"first": 725,
 "frames": 104
 },
 {
@@ -119,9 +119,9 @@
 "set": "made:491",
 "scene": "made",
 "shot": 491,
-"at": 31.612000000000005,
+"at": 34.333,
 "pos": 1290,
-"first": 754,
+"first": 819,
 "frames": 83
 },
 {
@@ -129,9 +129,9 @@
 "set": "made:492",
 "scene": "made",
 "shot": 492,
-"at": 34.647000000000006,
+"at": 37.367999999999995,
 "pos": 1290,
-"first": 827,
+"first": 892,
 "frames": 71
 },
 {
@@ -139,49 +139,49 @@
 "set": "made:493",
 "scene": "made",
 "shot": 493,
-"at": 37.206,
+"at": 39.92699999999999,
 "pos": 1290,
-"first": 888,
-"frames": 68
+"first": 953,
+"frames": 79
 },
 {
 "line": "of the drink the",
 "set": "made:494",
 "scene": "made",
 "shot": 494,
-"at": 39.64,
+"at": 42.79999999999999,
 "pos": 1290,
-"first": 946,
-"frames": 52
+"first": 1022,
+"frames": 49
 },
 {
-"line": "He drank it, and",
+"line": "Qalawun drank",
 "set": "made:495",
 "scene": "made",
 "shot": 495,
-"at": 41.377,
+"at": 44.43299999999999,
 "pos": 1290,
-"first": 988,
-"frames": 81
+"first": 1061,
+"frames": 92
 },
 {
 "line": "and everyone below me.",
 "set": "made:496",
 "scene": "made",
 "shot": 496,
-"at": 44.328,
+"at": 47.84499999999999,
 "pos": 1290,
-"first": 1059,
-"frames": 120
+"first": 1143,
+"frames": 124
 },
 {
 "line": "But not for everyone.",
 "set": "made:497",
 "scene": "made",
 "shot": 497,
-"at": 48.896,
+"at": 52.56999999999999,
 "pos": 1290,
-"first": 1169,
+"first": 1257,
 "frames": 44
 },
 {
@@ -189,9 +189,9 @@
 "set": "made:498",
 "scene": "made",
 "shot": 498,
-"at": 50.346000000000004,
+"at": 54.019999999999996,
 "pos": 1290,
-"first": 1203,
+"first": 1291,
 "frames": 84
 },
 {
@@ -199,9 +199,9 @@
 "set": "made:499",
 "scene": "made",
 "shot": 499,
-"at": 53.402,
+"at": 57.07599999999999,
 "pos": 1290,
-"first": 1277,
+"first": 1365,
 "frames": 115
 },
 {
@@ -209,9 +209,9 @@
 "set": "made:500",
 "scene": "made",
 "shot": 500,
-"at": 57.782000000000004,
+"at": 61.455999999999996,
 "pos": 1290,
-"first": 1382,
+"first": 1470,
 "frames": 80
 },
 {
@@ -219,9 +219,9 @@
 "set": "made:501",
 "scene": "made",
 "shot": 501,
-"at": 60.697,
+"at": 64.371,
 "pos": 1290,
-"first": 1452,
+"first": 1540,
 "frames": 73
 },
 {
@@ -229,10 +229,10 @@
 "set": "made:502",
 "scene": "made",
 "shot": 502,
-"at": 63.313,
+"at": 66.987,
 "pos": 1290,
-"first": 1515,
-"frames": 134
+"first": 1603,
+"frames": 135
 }
 ],
 "words": [
@@ -259,142 +259,142 @@
 },
 {
 "kind": "line",
-"text": "They say it began with a commander in terrible pain.",
-"sub": "يُروى أن القصة بدأت بأمير اشتدّ به الألم.",
+"text": "They say it began with Qalawun, a commander in terrible pain.",
+"sub": "يقال إن القصّة بدأت بقلاوون، قائد أصابه ألم شديد.",
 "at": 7.19,
-"secs": 3.124
+"secs": 4.276
 },
 {
 "kind": "line",
-"text": "A hospital in Damascus sent him medicine, and he got well.",
-"sub": "فجاءه الدواء من مستشفى في دمشق، فشُفي.",
-"at": 10.314,
-"secs": 3.37
+"text": "A hospital in Damascus sent Qalawun medicine, and he got well.",
+"sub": "فأرسل إليه مستشفى في دمشق دواءً، فشُفي قلاوون.",
+"at": 11.466,
+"secs": 4.395
 },
 {
 "kind": "line",
-"text": "He promised God: if I ever rule, I will build one.",
-"sub": "فنذر لله: إن صرت سلطانًا بنيت مثله.",
-"at": 13.684,
-"secs": 4.019
+"text": "Qalawun promised God: if I ever rule, I will build one.",
+"sub": "فعاهد قلاوون الله: إن ملكتُ بنيتُ مستشفى.",
+"at": 15.861,
+"secs": 3.893
 },
 {
 "kind": "line",
-"text": "Then he became the sultan.",
-"sub": "ثم صار سلطانًا.",
-"at": 17.703,
-"secs": 1.925
+"text": "Then Qalawun became the sultan.",
+"sub": "ثم صار قلاوون سلطانًا.",
+"at": 19.754,
+"secs": 2.595
 },
 {
 "kind": "line",
 "text": "We can still read the rules of his hospital.",
 "sub": "وما زلنا نقرأ شروط مستشفاه إلى اليوم.",
-"at": 19.948,
+"at": 22.669,
 "secs": 2.287
 },
 {
 "kind": "line",
 "text": "Palm fans for the hot days.",
 "sub": "مراوح من الخوص لأيام الحرّ.",
-"at": 22.235,
+"at": 24.956,
 "secs": 2.198
 },
 {
 "kind": "line",
 "text": "Your own bowl, with a cover. Nobody shares it.",
 "sub": "وإناء لك وحدك، مغطّى، لا يشاركك فيه مريض آخر.",
-"at": 24.433,
+"at": 27.154,
 "secs": 3.265
 },
 {
 "kind": "line",
 "text": "If you are poor and sick at home, medicine can come to you.",
 "sub": "وإن كنت فقيرًا مريضًا في بيتك، جاءك الدواء.",
-"at": 27.698,
+"at": 30.419,
 "secs": 3.914
 },
 {
 "kind": "line",
 "text": "When you are well, you leave with clothes to wear.",
 "sub": "وإذا شُفيت، خرجت بكسوة.",
-"at": 31.612,
+"at": 34.333,
 "secs": 3.035
 },
 {
 "kind": "line",
 "text": "And nothing is asked in return.",
 "sub": "ولا يُطلب منك أيّ عوض.",
-"at": 34.647,
+"at": 37.368,
 "secs": 2.239
 },
 {
 "kind": "line",
-"text": "When it was ready, the sultan asked for a cup",
-"sub": "ولمّا اكتمل البناء، طلب السلطان قدحًا",
-"at": 37.206,
-"secs": 2.434
+"text": "When it was ready, Sultan Qalawun asked for a cup",
+"sub": "ولمّا اكتمل طلب السلطان قلاوون قدحًا",
+"at": 39.927,
+"secs": 2.873
 },
 {
 "kind": "line",
 "text": "of the drink the patients got.",
 "sub": "من شراب المرضى.",
-"at": 39.64,
-"secs": 1.737
+"at": 42.8,
+"secs": 1.633
 },
 {
 "kind": "line",
-"text": "He drank it, and said: this is for people like me,",
-"sub": "فشربه وقال: قد وقفتُ هذا على مثلي",
-"at": 41.377,
-"secs": 2.951
+"text": "Qalawun drank it, and said: this is for people like me,",
+"sub": "فشربه قلاوون وقال: وقفتُ هذا على مثلي",
+"at": 44.433,
+"secs": 3.412
 },
 {
 "kind": "line",
 "text": "and everyone below me. For the king, and for the slave.",
 "sub": "فمن دوني، على الملك والمملوك.",
-"at": 44.328,
-"secs": 4.248
+"at": 47.845,
+"secs": 4.405
 },
 {
 "kind": "line",
 "text": "But not for everyone.",
 "sub": "لكنه لم يكن للجميع.",
-"at": 48.896,
+"at": 52.57,
 "secs": 1.45
 },
 {
 "kind": "line",
 "text": "The same paper shuts the door on Jews and Christians.",
 "sub": "فالوثيقة نفسها تغلق الباب في وجه اليهود والنصارى.",
-"at": 50.346,
+"at": 54.02,
 "secs": 3.056
 },
 {
 "kind": "line",
 "text": "In Baghdad, long before, a hospital had let them in.",
 "sub": "وفي بغداد، قبل ذلك بزمن طويل، كان مستشفى يعالجهم.",
-"at": 53.402,
+"at": 57.076,
 "secs": 4.06
 },
 {
 "kind": "line",
 "text": "Seven hundred years later, on the same spot,",
 "sub": "وبعد سبعمئة عام، في المكان نفسه،",
-"at": 57.782,
+"at": 61.456,
 "secs": 2.915
 },
 {
 "kind": "line",
 "text": "doctors still take care of people's eyes.",
 "sub": "ما زال الأطباء يعالجون عيون الناس.",
-"at": 60.697,
+"at": 64.371,
 "secs": 2.616
 },
 {
 "kind": "line",
 "text": "The sultans are gone. The door is still open.",
 "sub": "ذهب السلاطين، وبقي الباب مفتوحًا.",
-"at": 63.313,
+"at": 66.987,
 "secs": 3.213
 }
 ]

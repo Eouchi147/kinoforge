@@ -1,7 +1,7 @@
 {
 "film": "made-soap",
 "fps": 24,
-"frames": 1574,
+"frames": 1649,
 "fade": 10,
 "shots": [
 {
@@ -152,87 +152,87 @@
 "at": 40.252,
 "pos": 1290,
 "first": 961,
-"frames": 77
+"frames": 78
 },
 {
 "line": "Nobody knows",
 "set": "made:225",
 "scene": "made",
 "shot": 225,
-"at": 43.041000000000004,
+"at": 43.104,
 "pos": 1290,
-"first": 1028,
-"frames": 59
+"first": 1029,
+"frames": 57
 },
 {
 "line": "But seven hundred",
 "set": "made:226",
 "scene": "made",
 "shot": 226,
-"at": 45.093,
+"at": 45.051,
 "pos": 1290,
-"first": 1077,
-"frames": 99
+"first": 1076,
+"frames": 118
 },
 {
-"line": "And he stopped",
+"line": "And Ibn",
 "set": "made:227",
 "scene": "made",
 "shot": 227,
-"at": 48.777,
+"at": 49.551,
 "pos": 1290,
-"first": 1166,
-"frames": 53
+"first": 1184,
+"frames": 78
 },
 {
-"line": "One kind just",
+"line": "Ibn Battuta",
 "set": "made:228",
 "scene": "made",
 "shot": 228,
-"at": 50.577,
+"at": 52.356,
 "pos": 1290,
-"first": 1209,
-"frames": 74
+"first": 1252,
+"frames": 101
 },
 {
 "line": "red and yellow",
 "set": "made:229",
 "scene": "made",
 "shot": 229,
-"at": 53.256,
+"at": 56.165,
 "pos": 1290,
-"first": 1273,
-"frames": 77
+"first": 1343,
+"frames": 83
 },
 {
 "line": "You will wash",
 "set": "made:230",
 "scene": "made",
 "shot": 230,
-"at": 56.055,
+"at": 59.195,
 "pos": 1290,
-"first": 1340,
-"frames": 81
+"first": 1416,
+"frames": 80
 },
 {
 "line": "This took almost",
 "set": "made:231",
 "scene": "made",
 "shot": 231,
-"at": 58.991,
+"at": 62.131,
 "pos": 1290,
-"first": 1411,
-"frames": 48
+"first": 1486,
+"frames": 49
 },
 {
 "line": "Smell them.",
 "set": "made:232",
 "scene": "made",
 "shot": 232,
-"at": 60.603,
+"at": 63.743,
 "pos": 1290,
-"first": 1449,
-"frames": 125
+"first": 1525,
+"frames": 124
 }
 ],
 "words": [
@@ -339,62 +339,62 @@
 "text": "This is how they make it in Aleppo, in Syria.",
 "sub": "هكذا يصنعونه في حلب، في سوريا.",
 "at": 40.252,
-"secs": 2.789
+"secs": 2.852
 },
 {
 "kind": "line",
 "text": "Nobody knows who made the first piece.",
 "sub": "ولا أحد يعرف من صنع القطعة الأولى.",
-"at": 43.041,
-"secs": 2.052
+"at": 43.104,
+"secs": 1.947
 },
 {
 "kind": "line",
-"text": "But seven hundred years ago, a great traveller came near there.",
-"sub": "لكن قبل سبعمئة عام، مرّ رحّالة كبير قريبًا منها.",
-"at": 45.093,
-"secs": 3.684
+"text": "But seven hundred years ago, the great traveller Ibn Battuta came near there.",
+"sub": "لكن قبل سبعمئة سنة مرّ الرحّالة ابن بطوطة قريبًا من هناك،",
+"at": 45.051,
+"secs": 4.5
 },
 {
 "kind": "line",
-"text": "And he stopped to write about the soap.",
-"sub": "ولم ينسَ أن يكتب عن الصابون.",
-"at": 48.777,
-"secs": 1.8
+"text": "And Ibn Battuta stopped to write about the soap.",
+"sub": "فتوقّف ابن بطوطة ليكتب عن الصابون.",
+"at": 49.551,
+"secs": 2.805
 },
 {
 "kind": "line",
-"text": "One kind just for the hands, he said,",
-"sub": "قال: منه نوع لغسل الأيدي،",
-"at": 50.577,
-"secs": 2.679
+"text": "Ibn Battuta said: one kind is just for the hands,",
+"sub": "قال ابن بطوطة إن نوعًا منه لغسل الأيدي،",
+"at": 52.356,
+"secs": 3.809
 },
 {
 "kind": "line",
 "text": "red and yellow, with perfume in it.",
 "sub": "مطيَّب، يصبغونه بالحمرة والصفرة.",
-"at": 53.256,
-"secs": 2.479
+"at": 56.165,
+"secs": 2.71
 },
 {
 "kind": "line",
 "text": "You will wash your hands in twenty seconds.",
 "sub": "ستغسل يديك في عشرين ثانية.",
-"at": 56.055,
+"at": 59.195,
 "secs": 2.936
 },
 {
 "kind": "line",
 "text": "This took almost a year.",
 "sub": "وهذا احتاج إلى سنة تقريبًا.",
-"at": 58.991,
+"at": 62.131,
 "secs": 1.612
 },
 {
 "kind": "line",
 "text": "Smell them. There is a tree in there.",
 "sub": "شُمّهما، ففيهما شجرة.",
-"at": 60.603,
+"at": 63.743,
 "secs": 2.783
 }
 ]

@@ -1,235 +1,235 @@
 {
 "film": "world-timbuktu",
 "fps": 24,
-"frames": 1210,
+"frames": 1443,
 "fade": 10,
 "shots": [
 {
-"line": "In this city,",
+"line": "In the",
 "set": "small:320",
 "scene": "small",
 "shot": 320,
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 179
+"frames": 202
 },
 {
-"line": "One man here",
+"line": "A scholar",
 "set": "small:321",
 "scene": "small",
 "shot": 321,
-"at": 7.25,
+"at": 8.22,
 "pos": 1290,
-"first": 169,
-"frames": 174
+"first": 192,
+"frames": 219
 },
 {
 "line": "Then an army",
 "set": "small:322",
 "scene": "small",
 "shot": 322,
-"at": 14.08,
+"at": 16.91,
 "pos": 1290,
-"first": 333,
-"frames": 73
+"first": 401,
+"frames": 95
 },
 {
-"line": "They took his",
+"line": "The soldiers",
 "set": "small:323",
 "scene": "small",
 "shot": 323,
-"at": 16.72,
+"at": 20.45,
 "pos": 1290,
-"first": 396,
-"frames": 89
+"first": 486,
+"frames": 112
 },
 {
 "line": "On the road",
 "set": "small:324",
 "scene": "small",
 "shot": 324,
-"at": 20.0,
+"at": 24.689999999999998,
 "pos": 1290,
-"first": 475,
-"frames": 109
+"first": 588,
+"frames": 120
 },
 {
-"line": "They kept him",
+"line": "The ruler",
 "set": "small:325",
 "scene": "small",
 "shot": 325,
-"at": 24.13,
+"at": 29.279999999999998,
 "pos": 1290,
-"first": 574,
-"frames": 83
+"first": 698,
+"frames": 114
 },
 {
 "line": "People there came",
 "set": "small:326",
 "scene": "small",
 "shot": 326,
-"at": 27.169999999999998,
+"at": 33.64,
 "pos": 1290,
-"first": 647,
+"first": 802,
 "frames": 75
 },
 {
-"line": "When he left,",
+"line": "When Ahmad",
 "set": "small:327",
 "scene": "small",
 "shot": 327,
-"at": 29.889999999999997,
+"at": 36.35,
 "pos": 1290,
-"first": 712,
-"frames": 120
+"first": 867,
+"frames": 134
 },
 {
-"line": "He pulled his",
+"line": "Ahmad Baba",
 "set": "small:328",
 "scene": "small",
 "shot": 328,
-"at": 34.47,
+"at": 41.49,
 "pos": 1290,
-"first": 822,
-"frames": 126
+"first": 991,
+"frames": 129
 },
 {
-"line": "He went home,",
+"line": "Ahmad Baba went",
 "set": "small:329",
 "scene": "small",
 "shot": 329,
-"at": 39.28,
+"at": 46.45,
 "pos": 1290,
-"first": 938,
-"frames": 62
+"first": 1110,
+"frames": 74
 },
 {
 "line": "In English, that",
 "set": "small:330",
 "scene": "small",
 "shot": 330,
-"at": 41.46,
+"at": 49.13,
 "pos": 1290,
-"first": 990,
-"frames": 107
+"first": 1174,
+"frames": 109
 },
 {
-"line": "All those years,",
+"line": "All those",
 "set": "small:331",
 "scene": "small",
 "shot": 331,
-"at": 45.5,
+"at": 53.25,
 "pos": 1290,
-"first": 1087,
-"frames": 123
+"first": 1273,
+"frames": 170
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "In this city, nothing made more money than books.",
-"sub": "في هذه المدينة، لم تكن تجارة أربح من الكتب.",
+"text": "In the city of Timbuktu, nothing made more money than books.",
+"sub": "في مدينة تمبكتو لم يكن شيء أربح من الكتب.",
 "at": 0.0,
-"secs": 3.38
+"secs": 4.22
 },
 {
 "kind": "line",
 "text": "A traveller wrote that down, five hundred years ago.",
 "sub": "هكذا كتب رحّالة قبل خمسة قرون.",
-"at": 3.38,
-"secs": 3.55
+"at": 4.22,
+"secs": 3.68
 },
 {
 "kind": "line",
-"text": "One man here owned sixteen hundred of them.",
-"sub": "كان عند رجل من أهلها ألف وستمئة كتاب.",
-"at": 7.25,
-"secs": 3.04
+"text": "A scholar there, Ahmad Baba, owned sixteen hundred of them.",
+"sub": "كان عالم هناك اسمه أحمد بابا يملك ألفًا وستّمئة كتاب.",
+"at": 8.22,
+"secs": 4.44
 },
 {
 "kind": "line",
-"text": "In my family, he said, nobody has fewer.",
-"sub": "وكان يقول: أنا أقلّ عشيرتي كتبًا.",
-"at": 10.29,
-"secs": 3.47
+"text": "Ahmad Baba said: in my family, nobody has fewer.",
+"sub": "قال أحمد بابا: أنا أقلّ عشيرتي كتبًا.",
+"at": 12.66,
+"secs": 3.93
 },
 {
 "kind": "line",
-"text": "Then an army came from across the desert.",
-"sub": "ثم جاء جيش من وراء الصحراء.",
-"at": 14.08,
-"secs": 2.64
+"text": "Then an army came from Morocco, across the desert.",
+"sub": "ثم جاء جيش من المغرب عبر الصحراء.",
+"at": 16.91,
+"secs": 3.54
 },
 {
 "kind": "line",
-"text": "They took his books, and led him away in chains.",
-"sub": "فأخذوا كتبه، وساقوه مقيّدًا بالحديد.",
-"at": 16.72,
-"secs": 3.28
+"text": "The soldiers took Ahmad Baba's books, and led him away in chains.",
+"sub": "أخذ الجنود كتب أحمد بابا وساقوه في القيود.",
+"at": 20.45,
+"secs": 4.24
 },
 {
 "kind": "line",
-"text": "On the road he fell off his camel, and broke his leg.",
-"sub": "وفي الطريق سقط عن ظهر الجمل، فانكسرت ساقه.",
-"at": 20.0,
-"secs": 3.81
+"text": "On the road Ahmad Baba fell off his camel, and broke his leg.",
+"sub": "وفي الطريق سقط أحمد بابا عن جمله وانكسرت ساقه.",
+"at": 24.69,
+"secs": 4.27
 },
 {
 "kind": "line",
-"text": "They kept him far from home for fourteen years.",
-"sub": "وبقي بعيدًا عن بلده أربعة عشر عامًا.",
-"at": 24.13,
-"secs": 3.04
+"text": "The ruler of Morocco kept him far from home for fourteen years.",
+"sub": "أبقاه حاكم المغرب بعيدًا عن وطنه أربع عشرة سنة.",
+"at": 29.28,
+"secs": 4.36
 },
 {
 "kind": "line",
 "text": "People there came to learn from him.",
 "sub": "وكان الناس يُقبلون عليه ليتعلّموا منه.",
-"at": 27.17,
-"secs": 2.4
+"at": 33.64,
+"secs": 2.39
 },
 {
 "kind": "line",
-"text": "When he left, a friend took his hand",
-"sub": "ولمّا رحل، أخذ أحدهم بيده",
-"at": 29.89,
-"secs": 1.96
+"text": "When Ahmad Baba left, a friend took his hand",
+"sub": "ولمّا خرج أحمد بابا أخذ صديق بيده",
+"at": 36.35,
+"secs": 2.32
 },
 {
 "kind": "line",
 "text": "and prayed that God would bring him back.",
 "sub": "ودعا أن يردّه الله إليهم.",
-"at": 31.85,
-"secs": 2.62
+"at": 38.67,
+"secs": 2.82
 },
 {
 "kind": "line",
-"text": "He pulled his hand away. May God never bring me back here!",
-"sub": "فانتزع يده بسرعة وقال: لا رجعني الله إلى هذه البلاد.",
-"at": 34.47,
-"secs": 4.49
+"text": "Ahmad Baba pulled his hand away: may God never bring me back here!",
+"sub": "فنزع أحمد بابا يده وقال: لا ردّني الله إلى هنا!",
+"at": 41.49,
+"secs": 4.64
 },
 {
 "kind": "line",
-"text": "He went home, to Timbuktu.",
-"sub": "وعاد إلى بلده: تمبكتو.",
-"at": 39.28,
-"secs": 2.18
+"text": "Ahmad Baba went home, to Timbuktu.",
+"sub": "رجع أحمد بابا إلى وطنه تمبكتو.",
+"at": 46.45,
+"secs": 2.68
 },
 {
 "kind": "line",
 "text": "In English, that name means a place too far away to reach.",
 "sub": "في الإنجليزية، صار اسمها يعني مكانًا أبعد من أن يُبلَغ.",
-"at": 41.46,
-"secs": 4.04
+"at": 49.13,
+"secs": 4.12
 },
 {
 "kind": "line",
-"text": "All those years, when he heard it, he cried.",
-"sub": "أما هو، فكان يبكي كلما ذُكرت.",
-"at": 45.5,
-"secs": 3.4
+"text": "All those years away, Ahmad Baba cried whenever he heard the name Timbuktu.",
+"sub": "وفي سنوات بُعده كان أحمد بابا يبكي كلّما ذُكرت تمبكتو.",
+"at": 53.25,
+"secs": 5.38
 }
 ]
 }

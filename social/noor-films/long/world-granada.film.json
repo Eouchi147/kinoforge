@@ -1,7 +1,7 @@
 {
 "film": "world-granada",
 "fps": 24,
-"frames": 1073,
+"frames": 1171,
 "fade": 10,
 "shots": [
 {
@@ -15,94 +15,94 @@
 "frames": 132
 },
 {
-"line": "The Alhambra, in",
+"line": "This is",
 "set": "small:181",
 "scene": "small",
 "shot": 181,
 "at": 5.290000000000001,
 "pos": 1290,
 "first": 122,
-"frames": 74
+"frames": 81
 },
 {
 "line": "Over the doors.",
 "set": "small:182",
 "scene": "small",
 "shot": 182,
-"at": 7.950000000000001,
+"at": 8.270000000000001,
 "pos": 1290,
-"first": 186,
-"frames": 64
+"first": 193,
+"frames": 77
 },
 {
 "line": "Hundreds and hundreds",
 "set": "small:183",
 "scene": "small",
 "shot": 183,
-"at": 10.190000000000001,
+"at": 11.05,
 "pos": 1290,
-"first": 240,
-"frames": 221
+"first": 260,
+"frames": 226
 },
 {
 "line": "It was the",
 "set": "small:184",
 "scene": "small",
 "shot": 184,
-"at": 19.01,
+"at": 20.03,
 "pos": 1290,
-"first": 451,
-"frames": 71
+"first": 476,
+"frames": 70
 },
 {
 "line": "They were small",
 "set": "small:185",
 "scene": "small",
 "shot": 185,
-"at": 21.53,
+"at": 22.53,
 "pos": 1290,
-"first": 512,
+"first": 536,
 "frames": 75
 },
 {
-"line": "They paid him",
+"line": "They paid",
 "set": "small:186",
 "scene": "small",
 "shot": 186,
-"at": 24.270000000000003,
+"at": 25.270000000000003,
 "pos": 1290,
-"first": 577,
-"frames": 76
+"first": 601,
+"frames": 110
 },
 {
 "line": "In 1492, the",
 "set": "small:187",
 "scene": "small",
 "shot": 187,
-"at": 27.020000000000003,
+"at": 29.42,
 "pos": 1290,
-"first": 643,
-"frames": 101
+"first": 701,
+"frames": 141
 },
 {
 "line": "The new rulers",
 "set": "small:188",
 "scene": "small",
 "shot": 188,
-"at": 30.78,
+"at": 34.86,
 "pos": 1290,
-"first": 734,
-"frames": 96
+"first": 832,
+"frames": 97
 },
 {
 "line": "And every night,",
 "set": "small:189",
 "scene": "small",
 "shot": 189,
-"at": 34.38,
+"at": 38.48,
 "pos": 1290,
-"first": 820,
-"frames": 253
+"first": 919,
+"frames": 252
 }
 ],
 "words": [
@@ -122,37 +122,37 @@
 },
 {
 "kind": "line",
-"text": "The Alhambra, in Granada, in Spain.",
-"sub": "قصر الحمراء، في غرناطة، بالأندلس.",
+"text": "This is the Alhambra, in Granada, in Spain.",
+"sub": "هذا قصر الحمراء في غرناطة بإسبانيا.",
 "at": 5.29,
-"secs": 2.66
+"secs": 2.98
 },
 {
 "kind": "line",
 "text": "Over the doors. Around the windows.",
 "sub": "فوق الأبواب، وحول النوافذ،",
-"at": 7.95,
-"secs": 2.24
+"at": 8.27,
+"secs": 2.78
 },
 {
 "kind": "line",
 "text": "Hundreds and hundreds of times, one sentence:",
 "sub": "مئات المرّات، جملة واحدة:",
-"at": 10.19,
-"secs": 3.32
+"at": 11.05,
+"secs": 3.52
 },
 {
 "kind": "line",
 "text": "there is no victor but God.",
 "sub": "ولا غالب إلا الله.",
-"at": 13.51,
-"secs": 2.71
+"at": 14.57,
+"secs": 2.67
 },
 {
 "kind": "line",
 "text": "there is no victor but God",
 "sub": "وَلَا غَالِبَ إِلَّا اللَّهْ",
-"at": 16.22,
+"at": 17.24,
 "secs": 2.47,
 "say": 1
 },
@@ -160,63 +160,63 @@
 "kind": "line",
 "text": "It was the motto of the kings who lived here.",
 "sub": "كانت شعار الملوك الذين سكنوه.",
-"at": 19.01,
-"secs": 2.52
+"at": 20.03,
+"secs": 2.5
 },
 {
 "kind": "line",
 "text": "They were small kings, with a strong neighbour.",
 "sub": "كانوا ملوكًا صغارًا، ولهم جار قويّ.",
-"at": 21.53,
+"at": 22.53,
 "secs": 2.74
 },
 {
 "kind": "line",
-"text": "They paid him to leave them alone.",
-"sub": "وكانوا يدفعون له المال ليتركهم وشأنهم.",
-"at": 24.27,
-"secs": 2.43
+"text": "They paid that neighbour, a Christian king, to leave them alone.",
+"sub": "وكانوا يدفعون لذلك الجار، وهو ملك مسيحي، ليتركهم.",
+"at": 25.27,
+"secs": 3.83
 },
 {
 "kind": "line",
-"text": "In 1492, the last of them gave away the keys.",
-"sub": "وفي عام 1492، سلّم آخرهم المفاتيح.",
-"at": 27.02,
-"secs": 3.76
+"text": "In 1492, the last of these kings, Boabdil, gave away the keys.",
+"sub": "في عام 1492 سلّم آخرهم، أبو عبد الله، المفاتيح.",
+"at": 29.42,
+"secs": 5.44
 },
 {
 "kind": "line",
 "text": "The new rulers liked the palace, and moved in.",
 "sub": "وأعجب القصرُ الحكّامَ الجدد، فسكنوه.",
-"at": 30.78,
-"secs": 3.28
+"at": 34.86,
+"secs": 3.3
 },
 {
 "kind": "line",
 "text": "And every night, over their heads,",
 "sub": "وفي كل ليلة، فوق رؤوسهم،",
-"at": 34.38,
+"at": 38.48,
 "secs": 2.04
 },
 {
 "kind": "line",
 "text": "the walls said it again:",
 "sub": "كانت الجدران تقولها من جديد:",
-"at": 36.42,
+"at": 40.52,
 "secs": 1.62
 },
 {
 "kind": "line",
 "text": "there is no victor but God.",
 "sub": "ولا غالب إلا الله.",
-"at": 38.04,
+"at": 42.14,
 "secs": 2.62
 },
 {
 "kind": "line",
 "text": "there is no victor but God",
 "sub": "وَلَا غَالِبَ إِلَّا اللَّهْ",
-"at": 40.66,
+"at": 44.76,
 "secs": 2.55,
 "say": 1
 }

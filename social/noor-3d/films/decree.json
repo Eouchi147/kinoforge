@@ -1,6 +1,6 @@
 {
 "film": "decree",
-"frames": 14389,
+"frames": 15734,
 "pictures": [
 {
 "shot": "life:row",
@@ -45,674 +45,674 @@
 {
 "shot": "peaks:verse",
 "first": 630,
-"frames": 951
+"frames": 1105
 },
 {
 "shot": "street:full",
-"first": 1581,
+"first": 1735,
 "frames": 45
 },
 {
 "shot": "street:window",
-"first": 1626,
+"first": 1780,
 "frames": 119
 },
 {
 "shot": "homes:roofs",
 "chapter": 0,
-"first": 1745,
+"first": 1899,
 "frames": 102
 },
 {
 "shot": "field:waves",
-"first": 1847,
-"frames": 86
+"first": 2001,
+"frames": 92
 },
 {
 "shot": "peaks:mouth",
-"first": 1933,
-"frames": 119
+"first": 2093,
+"frames": 156
 },
 {
 "shot": "homes:above",
-"first": 2052,
+"first": 2249,
 "frames": 67
 },
 {
 "shot": "now:cot",
-"first": 2119,
-"frames": 58
+"first": 2316,
+"frames": 57
 },
 {
 "shot": "field:ears",
-"first": 2177,
-"frames": 37
+"first": 2373,
+"frames": 38
 },
 {
 "shot": "shore:still",
-"first": 2214,
-"frames": 121
+"first": 2411,
+"frames": 120
 },
 {
 "shot": "field:dawn",
-"first": 2335,
-"frames": 33
+"first": 2531,
+"frames": 34
 },
 {
 "shot": "peaks:path",
-"first": 2368,
-"frames": 63
+"first": 2565,
+"frames": 62
 },
 {
 "shot": "page:open",
-"first": 2431,
-"frames": 67
+"first": 2627,
+"frames": 68
 },
 {
 "shot": "peaks:far",
-"first": 2498,
-"frames": 66
+"first": 2695,
+"frames": 74
 },
 {
 "shot": "now:read",
-"first": 2564,
-"frames": 57
+"first": 2769,
+"frames": 59
 },
 {
 "shot": "rain:sand",
 "chapter": 1,
-"first": 2621,
-"frames": 106
+"first": 2828,
+"frames": 118
 },
 {
 "shot": "rain:drops",
-"first": 2727,
+"first": 2946,
 "frames": 70
 },
 {
 "shot": "rain:sheep",
-"first": 2797,
-"frames": 56
+"first": 3016,
+"frames": 55
 },
 {
 "shot": "rain:tent",
-"first": 2853,
-"frames": 60
+"first": 3071,
+"frames": 64
 },
 {
 "shot": "rain:after",
-"first": 2913,
-"frames": 115
+"first": 3135,
+"frames": 126
 },
 {
 "shot": "court:men",
-"first": 3028,
-"frames": 81
+"first": 3261,
+"frames": 90
 },
 {
 "shot": "court:silk",
-"first": 3109,
-"frames": 58
+"first": 3351,
+"frames": 67
 },
 {
 "shot": "court:lane",
-"first": 3167,
-"frames": 120
+"first": 3418,
+"frames": 138
 },
 {
 "shot": "court:cloth",
-"first": 3287,
-"frames": 61
+"first": 3556,
+"frames": 65
 },
 {
 "shot": "court:shade",
-"first": 3348,
-"frames": 89
+"first": 3621,
+"frames": 101
 },
 {
 "shot": "court:blur",
-"first": 3437,
-"frames": 47
+"first": 3722,
+"frames": 68
 },
 {
 "shot": "court:birds",
-"first": 3484,
-"frames": 61
+"first": 3790,
+"frames": 62
 },
 {
 "shot": "court:verse",
-"first": 3545,
-"frames": 587
+"first": 3852,
+"frames": 615
 },
 {
 "shot": "things:leather",
-"first": 4132,
-"frames": 70
+"first": 4467,
+"frames": 80
 },
 {
 "shot": "court:street",
-"first": 4202,
-"frames": 46
+"first": 4547,
+"frames": 60
 },
 {
 "shot": "school:boards",
-"first": 4248,
-"frames": 54
+"first": 4607,
+"frames": 47
 },
 {
 "shot": "page:frown",
-"first": 4302,
-"frames": 114
+"first": 4654,
+"frames": 123
 },
 {
 "shot": "things:pens",
-"first": 4416,
-"frames": 105
+"first": 4777,
+"frames": 107
 },
 {
 "shot": "things:stones",
-"first": 4521,
-"frames": 69
+"first": 4884,
+"frames": 79
 },
 {
 "shot": "things:ribs",
-"first": 4590,
-"frames": 48
+"first": 4963,
+"frames": 42
 },
 {
 "shot": "things:alone",
-"first": 4638,
-"frames": 104
+"first": 5005,
+"frames": 111
 },
 {
 "shot": "palms:well",
-"first": 4742,
-"frames": 44
+"first": 5116,
+"frames": 52
 },
 {
 "shot": "palms:night",
-"first": 4786,
-"frames": 52
+"first": 5168,
+"frames": 58
 },
 {
 "shot": "mosque:evening",
 "chapter": 2,
-"first": 4838,
-"frames": 128
+"first": 5226,
+"frames": 168
 },
 {
 "shot": "mosque:sparrows",
-"first": 4966,
+"first": 5394,
 "frames": 96
 },
 {
 "shot": "mosque:leaves",
-"first": 5062,
-"frames": 131
+"first": 5490,
+"frames": 153
 },
 {
 "shot": "mosque:light",
-"first": 5193,
-"frames": 151
+"first": 5643,
+"frames": 157
 },
 {
 "shot": "now:tissue",
-"first": 5344,
-"frames": 110
+"first": 5800,
+"frames": 125
 },
 {
 "shot": "mosque:stars",
-"first": 5454,
-"frames": 79
-},
-{
-"shot": "things:row",
-"first": 5533,
-"frames": 105
-},
-{
-"shot": "card:twice",
-"first": 5638,
-"frames": 185
-},
-{
-"shot": "palms:ear",
-"first": 5823,
-"frames": 69
-},
-{
-"shot": "palms:cried",
-"first": 5892,
-"frames": 76
-},
-{
-"shot": "palms:silent",
-"first": 5968,
-"frames": 62
-},
-{
-"shot": "palms:empty",
-"first": 6030,
-"frames": 40
-},
-{
-"shot": "mosque:morning",
-"first": 6070,
+"first": 5925,
 "frames": 91
 },
 {
+"shot": "things:row",
+"first": 6016,
+"frames": 102
+},
+{
+"shot": "card:twice",
+"first": 6118,
+"frames": 198
+},
+{
+"shot": "palms:ear",
+"first": 6316,
+"frames": 85
+},
+{
+"shot": "palms:cried",
+"first": 6401,
+"frames": 78
+},
+{
+"shot": "palms:silent",
+"first": 6479,
+"frames": 92
+},
+{
+"shot": "palms:empty",
+"first": 6571,
+"frames": 57
+},
+{
+"shot": "mosque:morning",
+"first": 6628,
+"frames": 100
+},
+{
 "shot": "mosque:columns",
-"first": 6161,
-"frames": 71
+"first": 6728,
+"frames": 72
 },
 {
 "shot": "mosque:sky",
-"first": 6232,
-"frames": 96
+"first": 6800,
+"frames": 100
 },
 {
 "shot": "things:room",
-"first": 6328,
-"frames": 93
+"first": 6900,
+"frames": 94
 },
 {
 "shot": "battle:after",
 "chapter": 3,
-"first": 6421,
-"frames": 115
+"first": 6994,
+"frames": 138
 },
 {
 "shot": "battle:smoke",
-"first": 6536,
-"frames": 79
+"first": 7132,
+"frames": 75
 },
 {
 "shot": "field:wind",
-"first": 6615,
-"frames": 98
+"first": 7207,
+"frames": 117
 },
 {
 "shot": "things:pens2",
-"first": 6713,
-"frames": 83
+"first": 7324,
+"frames": 160
 },
 {
 "shot": "things:satchel",
-"first": 6796,
-"frames": 88
+"first": 7484,
+"frames": 123
 },
 {
 "shot": "peaks:mountain",
-"first": 6884,
-"frames": 114
+"first": 7607,
+"frames": 116
 },
 {
 "shot": "palms:door1",
-"first": 6998,
-"frames": 40
+"first": 7723,
+"frames": 49
 },
 {
 "shot": "palms:door2",
-"first": 7038,
-"frames": 28
+"first": 7772,
+"frames": 54
 },
 {
 "shot": "palms:door3",
-"first": 7066,
-"frames": 41
+"first": 7826,
+"frames": 42
 },
 {
 "shot": "things:ribs2",
-"first": 7107,
-"frames": 100
+"first": 7868,
+"frames": 101
 },
 {
 "shot": "things:search",
-"first": 7207,
-"frames": 144
+"first": 7969,
+"frames": 154
 },
 {
 "shot": "things:look",
-"first": 7351,
-"frames": 29
+"first": 8123,
+"frames": 33
 },
 {
 "shot": "palms:last",
-"first": 7380,
-"frames": 50
+"first": 8156,
+"frames": 85
 },
 {
 "shot": "palms:verse",
-"first": 7430,
-"frames": 577
+"first": 8241,
+"frames": 566
 },
 {
 "shot": "things:chest",
-"first": 8007,
-"frames": 62
+"first": 8807,
+"frames": 82
 },
 {
 "shot": "things:key",
-"first": 8069,
-"frames": 119
+"first": 8889,
+"frames": 166
 },
 {
 "shot": "map:lands",
-"first": 8188,
-"frames": 141
+"first": 9055,
+"frames": 143
 },
 {
 "shot": "map:copies",
-"first": 8329,
-"frames": 126
+"first": 9198,
+"frames": 193
 },
 {
 "shot": "library:hall",
-"first": 8455,
-"frames": 81
+"first": 9391,
+"frames": 80
 },
 {
 "shot": "library:leaves",
-"first": 8536,
+"first": 9471,
 "frames": 66
 },
 {
 "shot": "library:lab",
-"first": 8602,
+"first": 9537,
 "frames": 71
 },
 {
 "shot": "rain:herd",
-"first": 8673,
+"first": 9608,
 "frames": 74
 },
 {
 "shot": "library:skin",
-"first": 8747,
-"frames": 37
+"first": 9682,
+"frames": 38
 },
 {
 "shot": "library:phone",
-"first": 8784,
-"frames": 113
+"first": 9720,
+"frames": 112
 },
 {
 "shot": "library:fire",
 "chapter": 4,
-"first": 8897,
+"first": 9832,
 "frames": 90
 },
 {
 "shot": "library:wet",
-"first": 8987,
-"frames": 87
+"first": 9922,
+"frames": 88
 },
 {
 "shot": "school:lesson",
-"first": 9074,
-"frames": 71
+"first": 10010,
+"frames": 67
 },
 {
 "shot": "school:rock",
-"first": 9145,
-"frames": 85
+"first": 10077,
+"frames": 78
 },
 {
 "shot": "school:new",
-"first": 9230,
-"frames": 90
+"first": 10155,
+"frames": 87
 },
 {
 "shot": "school:street",
-"first": 9320,
+"first": 10242,
 "frames": 110
 },
 {
 "shot": "school:futa",
-"first": 9430,
-"frames": 94
+"first": 10352,
+"frames": 101
 },
 {
 "shot": "school:lessons",
-"first": 9524,
-"frames": 59
+"first": 10453,
+"frames": 105
 },
 {
 "shot": "omar:chain",
-"first": 9583,
-"frames": 74
+"first": 10558,
+"frames": 80
 },
 {
 "shot": "map:ocean",
-"first": 9657,
-"frames": 83
+"first": 10638,
+"frames": 75
 },
 {
 "shot": "omar:books",
-"first": 9740,
-"frames": 53
+"first": 10713,
+"frames": 77
 },
 {
 "shot": "omar:cotton",
-"first": 9793,
+"first": 10790,
 "frames": 65
 },
 {
 "shot": "omar:wall",
-"first": 9858,
-"frames": 83
+"first": 10855,
+"frames": 79
 },
 {
 "shot": "omar:table",
-"first": 9941,
-"frames": 74
+"first": 10934,
+"frames": 75
 },
 {
 "shot": "omar:pen",
-"first": 10015,
-"frames": 73
+"first": 11009,
+"frames": 94
 },
 {
 "shot": "omar:paper",
-"first": 10088,
-"frames": 62
+"first": 11103,
+"frames": 93
 },
 {
 "shot": "omar:page",
-"first": 10150,
-"frames": 317
+"first": 11196,
+"frames": 304
 },
 {
 "shot": "omar:page2",
-"first": 10467,
-"frames": 67
+"first": 11500,
+"frames": 89
 },
 {
 "shot": "library:pages",
-"first": 10534,
-"frames": 49
+"first": 11589,
+"frames": 47
 },
 {
 "shot": "library:shelves",
-"first": 10583,
-"frames": 57
+"first": 11636,
+"frames": 67
 },
 {
 "shot": "homes:verse",
-"first": 10640,
-"frames": 297
+"first": 11703,
+"frames": 301
 },
 {
 "shot": "mosque:lamp",
 "chapter": 5,
-"first": 10937,
-"frames": 149
+"first": 12004,
+"frames": 197
 },
 {
 "shot": "mosque:birds",
-"first": 11086,
-"frames": 57
-},
-{
-"shot": "mosque:out",
-"first": 11143,
-"frames": 102
-},
-{
-"shot": "now:frame",
-"first": 11245,
-"frames": 73
-},
-{
-"shot": "card:nights",
-"first": 11318,
-"frames": 141
-},
-{
-"shot": "mosque:clouds",
-"first": 11459,
-"frames": 99
-},
-{
-"shot": "mosque:rain",
-"first": 11558,
-"frames": 53
-},
-{
-"shot": "mosque:mud",
-"first": 11611,
-"frames": 90
-},
-{
-"shot": "street:lanterns",
-"first": 11701,
-"frames": 124
-},
-{
-"shot": "now:message",
-"first": 11825,
-"frames": 97
-},
-{
-"shot": "card:ten",
-"first": 11922,
-"frames": 150
-},
-{
-"shot": "palms:wake",
-"first": 12072,
-"frames": 76
-},
-{
-"shot": "palms:family",
-"first": 12148,
-"frames": 81
-},
-{
-"shot": "palms:asked",
-"first": 12229,
-"frames": 76
-},
-{
-"shot": "home:ask",
-"first": 12305,
+"first": 12201,
 "frames": 61
 },
 {
+"shot": "mosque:out",
+"first": 12262,
+"frames": 111
+},
+{
+"shot": "now:frame",
+"first": 12373,
+"frames": 81
+},
+{
+"shot": "card:nights",
+"first": 12454,
+"frames": 160
+},
+{
+"shot": "mosque:clouds",
+"first": 12614,
+"frames": 113
+},
+{
+"shot": "mosque:rain",
+"first": 12727,
+"frames": 82
+},
+{
+"shot": "mosque:mud",
+"first": 12809,
+"frames": 81
+},
+{
+"shot": "street:lanterns",
+"first": 12890,
+"frames": 154
+},
+{
+"shot": "now:message",
+"first": 13044,
+"frames": 92
+},
+{
+"shot": "card:ten",
+"first": 13136,
+"frames": 194
+},
+{
+"shot": "palms:wake",
+"first": 13330,
+"frames": 91
+},
+{
+"shot": "palms:family",
+"first": 13421,
+"frames": 106
+},
+{
+"shot": "palms:asked",
+"first": 13527,
+"frames": 78
+},
+{
+"shot": "home:ask",
+"first": 13605,
+"frames": 63
+},
+{
 "shot": "now:list",
-"first": 12366,
-"frames": 86
+"first": 13668,
+"frames": 82
 },
 {
 "shot": "now:wishes",
-"first": 12452,
-"frames": 68
+"first": 13750,
+"frames": 70
 },
 {
 "shot": "homes:stars",
-"first": 12520,
-"frames": 102
+"first": 13820,
+"frames": 120
 },
 {
 "shot": "homes:calm",
-"first": 12622,
-"frames": 83
+"first": 13940,
+"frames": 82
 },
 {
 "shot": "card:dua",
-"first": 12705,
-"frames": 246
+"first": 14022,
+"frames": 247
 },
 {
 "shot": "now:dishes",
 "chapter": 6,
-"first": 12951,
-"frames": 137
+"first": 14269,
+"frames": 136
 },
 {
 "shot": "now:calendar",
-"first": 13088,
-"frames": 61
+"first": 14405,
+"frames": 62
 },
 {
 "shot": "now:late",
-"first": 13149,
-"frames": 89
+"first": 14467,
+"frames": 88
 },
 {
 "shot": "street:late",
-"first": 13238,
-"frames": 137
+"first": 14555,
+"frames": 138
 },
 {
 "shot": "now:sink",
-"first": 13375,
-"frames": 61
+"first": 14693,
+"frames": 60
 },
 {
 "shot": "now:mat",
-"first": 13436,
-"frames": 58
+"first": 14753,
+"frames": 59
 },
 {
 "shot": "now:page",
-"first": 13494,
-"frames": 93
+"first": 14812,
+"frames": 92
 },
 {
 "shot": "now:coins",
-"first": 13587,
+"first": 14904,
 "frames": 92
 },
 {
 "shot": "now:cradle",
-"first": 13679,
+"first": 14996,
 "frames": 99
 },
 {
 "shot": "now:wheel",
-"first": 13778,
-"frames": 57
+"first": 15095,
+"frames": 58
 },
 {
 "shot": "now:call",
-"first": 13835,
-"frames": 150
+"first": 15153,
+"frames": 149
 },
 {
 "shot": "homes:one",
-"first": 13985,
+"first": 15302,
 "frames": 109
 },
 {
 "shot": "field:last",
-"first": 14094,
+"first": 15411,
 "frames": 52
 },
 {
 "shot": "homes:dawn",
-"first": 14146,
-"frames": 243
+"first": 15463,
+"frames": 271
 }
 ],
 "voice": [
@@ -780,1057 +780,1057 @@
 "take": "film-decree-004__fd",
 "a": 0.27,
 "b": 2.05,
-"at": 65.88
+"at": 72.29
 },
 {
 "take": "film-decree-004__fd",
 "a": 2.47,
 "b": 3.45,
-"at": 68.08
+"at": 74.49
 },
 {
 "take": "film-decree-005__fd",
 "a": 0.05,
 "b": 1.43,
-"at": 75.36
+"at": 81.77
 },
 {
 "take": "film-decree-006__fd",
-"a": 0.3,
-"b": 1.85,
-"at": 77.16
+"a": 0.31,
+"b": 1.83,
+"at": 83.57
 },
 {
 "take": "film-decree-006__fd",
-"a": 1.88,
-"b": 3.63,
-"at": 78.74
+"a": 1.83,
+"b": 3.71,
+"at": 85.09
 },
 {
 "take": "film-decree-006__fd",
-"a": 3.84,
-"b": 6.6,
-"at": 80.7
+"a": 4.14,
+"b": 6.96,
+"at": 87.4
 },
 {
 "take": "film-decree-006__fd",
-"a": 6.88,
-"b": 8.44,
-"at": 83.74
+"a": 7.15,
+"b": 10.23,
+"at": 90.41
 },
 {
 "take": "film-decree-007__fd",
 "a": 0.3,
 "b": 2.8,
-"at": 85.72
+"at": 93.91
 },
 {
 "take": "film-decree-007__fd",
 "a": 3.06,
 "b": 5.19,
-"at": 88.48
+"at": 96.67
 },
 {
 "take": "film-decree-007__fd",
 "a": 5.47,
 "b": 6.63,
-"at": 90.89
+"at": 99.08
 },
 {
 "take": "film-decree-008__fd",
 "a": 0.29,
 "b": 2.49,
-"at": 92.47
+"at": 100.66
 },
 {
 "take": "film-decree-008__fd",
 "a": 2.73,
 "b": 5.07,
-"at": 94.91
+"at": 103.1
 },
 {
 "take": "film-decree-008__fd",
 "a": 5.14,
 "b": 6.28,
-"at": 97.32
+"at": 105.51
 },
 {
 "take": "film-decree-009__fd",
 "a": 0.31,
 "b": 1.07,
-"at": 98.88
+"at": 107.07
 },
 {
 "take": "film-decree-009__fd",
 "a": 1.19,
 "b": 4.38,
-"at": 99.76
+"at": 107.95
 },
 {
 "take": "film-decree-009__fd",
 "a": 4.66,
 "b": 5.31,
-"at": 103.23
+"at": 111.42
 },
 {
 "take": "film-decree-010__fd",
-"a": 4.75,
-"b": 7.37,
-"at": 104.3
-},
-{
-"take": "film-decree-010__fd",
-"a": 7.68,
-"b": 9.49,
-"at": 107.23
-},
-{
-"take": "film-decree-011__fd",
-"a": 0.3,
-"b": 1.99,
-"at": 111.84
-},
-{
-"take": "film-decree-011__fd",
-"a": 2.29,
-"b": 4.91,
-"at": 113.83
-},
-{
-"take": "film-decree-011__fd",
-"a": 5.23,
-"b": 7.32,
-"at": 116.77
-},
-{
-"take": "film-decree-011__fd",
-"a": 7.59,
-"b": 9.62,
-"at": 119.13
-},
-{
-"take": "film-decree-012__fd",
-"a": 0.21,
-"b": 1.93,
-"at": 121.58
-},
-{
-"take": "film-decree-012__fd",
-"a": 2.35,
-"b": 4.58,
-"at": 123.72
-},
-{
-"take": "film-decree-013__fd",
-"a": 0.22,
-"b": 3.31,
-"at": 126.37
-},
-{
-"take": "film-decree-013__fd",
-"a": 3.58,
-"b": 5.75,
-"at": 129.73
-},
-{
-"take": "film-decree-013__fd",
-"a": 5.93,
-"b": 8.3,
-"at": 132.08
-},
-{
-"take": "film-decree-013__fd",
-"a": 8.64,
-"b": 10.71,
-"at": 134.79
-},
-{
-"take": "film-decree-013__fd",
-"a": 11.01,
-"b": 13.14,
-"at": 137.16
-},
-{
-"take": "film-decree-014__fd",
-"a": 0.3,
-"b": 3.71,
-"at": 139.71
-},
-{
-"take": "film-decree-014__fd",
-"a": 3.97,
-"b": 5.68,
-"at": 143.38
-},
-{
-"take": "film-decree-014__fd",
-"a": 5.98,
-"b": 8.28,
-"at": 145.39
-},
-{
-"take": "film-decree-015__fd",
-"a": 0.31,
-"b": 1.88,
-"at": 172.17
-},
-{
-"take": "film-decree-015__fd",
-"a": 1.9,
-"b": 3.18,
-"at": 173.76
-},
-{
-"take": "film-decree-015__fd",
-"a": 3.32,
-"b": 5.19,
-"at": 175.18
-},
-{
-"take": "film-decree-015__fd",
-"a": 5.59,
-"b": 7.16,
-"at": 177.45
-},
-{
-"take": "film-decree-016__fd",
-"a": 0.21,
-"b": 2.17,
-"at": 179.44
-},
-{
-"take": "film-decree-016__fd",
-"a": 2.37,
-"b": 4.58,
-"at": 181.6
-},
-{
-"take": "film-decree-017__fd",
-"a": 0.28,
-"b": 2.91,
-"at": 184.23
-},
-{
-"take": "film-decree-017__fd",
-"a": 3.05,
-"b": 4.39,
-"at": 187.0
-},
-{
-"take": "film-decree-017__fd",
-"a": 4.46,
-"b": 7.21,
-"at": 188.41
-},
-{
-"take": "film-decree-017__fd",
-"a": 7.29,
-"b": 9.07,
-"at": 191.24
-},
-{
-"take": "film-decree-018__fd",
-"a": 0.3,
-"b": 2.5,
-"at": 193.44
-},
-{
-"take": "film-decree-018__fd",
-"a": 2.75,
-"b": 4.38,
-"at": 195.89
-},
-{
-"take": "film-decree-018__fd",
-"a": 4.66,
-"b": 6.26,
-"at": 197.8
-},
-{
-"take": "film-decree-018__fd",
-"a": 6.36,
-"b": 8.28,
-"at": 199.5
-},
-{
-"take": "film-decree-019__fd",
-"a": 0.21,
-"b": 2.85,
-"at": 204.22
-},
-{
-"take": "film-decree-019__fd",
-"a": 3.03,
-"b": 4.17,
-"at": 207.04
-},
-{
-"take": "film-decree-019__fd",
-"a": 4.5,
-"b": 6.87,
-"at": 208.51
-},
-{
-"take": "film-decree-019__fd",
-"a": 6.95,
-"b": 10.05,
-"at": 210.96
-},
-{
-"take": "film-decree-020__fd",
-"a": 0.27,
-"b": 2.12,
-"at": 214.48
-},
-{
-"take": "film-decree-020__fd",
-"a": 2.27,
-"b": 4.73,
-"at": 216.48
-},
-{
-"take": "film-decree-020__fd",
-"a": 4.98,
-"b": 8.24,
-"at": 219.19
-},
-{
-"take": "film-decree-021__fd",
-"a": 0.26,
-"b": 3.06,
-"at": 222.87
-},
-{
-"take": "film-decree-021__fd",
-"a": 3.2,
-"b": 4.41,
-"at": 225.81
-},
-{
-"take": "film-decree-022__fd",
-"a": 0.26,
-"b": 3.37,
-"at": 227.44
-},
-{
-"take": "film-decree-022__fd",
-"a": 3.38,
-"b": 5.23,
-"at": 230.56
-},
-{
-"take": "film-decree-022__fd",
-"a": 5.5,
-"b": 7.68,
-"at": 232.68
-},
-{
-"take": "film-decree-022__fd",
-"a": 7.92,
-"b": 10.28,
-"at": 235.1
-},
-{
-"take": "film-decree-023__fd",
-"a": 0.26,
-"b": 3.05,
-"at": 237.88
-},
-{
-"take": "film-decree-023__fd",
-"a": 3.62,
-"b": 4.98,
-"at": 241.24
-},
-{
-"take": "film-decree-023__fd",
-"a": 5.05,
-"b": 7.6,
-"at": 242.67
-},
-{
-"take": "film-decree-023__fd",
-"a": 8.09,
+"a": 6.37,
 "b": 9.42,
-"at": 245.71
+"at": 112.49
+},
+{
+"take": "film-decree-010__fd",
+"a": 9.53,
+"b": 11.55,
+"at": 115.65
+},
+{
+"take": "film-decree-011__fd",
+"a": 0.26,
+"b": 2.45,
+"at": 120.47
+},
+{
+"take": "film-decree-011__fd",
+"a": 2.47,
+"b": 5.4,
+"at": 122.68
+},
+{
+"take": "film-decree-011__fd",
+"a": 5.55,
+"b": 7.86,
+"at": 125.76
+},
+{
+"take": "film-decree-011__fd",
+"a": 7.98,
+"b": 10.21,
+"at": 128.19
+},
+{
+"take": "film-decree-012__fd",
+"a": 0.24,
+"b": 2.25,
+"at": 130.84
+},
+{
+"take": "film-decree-012__fd",
+"a": 2.69,
+"b": 5.05,
+"at": 133.29
+},
+{
+"take": "film-decree-013__fd",
+"a": 0.23,
+"b": 3.7,
+"at": 136.07
+},
+{
+"take": "film-decree-013__fd",
+"a": 3.74,
+"b": 6.35,
+"at": 139.58
+},
+{
+"take": "film-decree-013__fd",
+"a": 6.79,
+"b": 10.24,
+"at": 142.63
+},
+{
+"take": "film-decree-013__fd",
+"a": 10.25,
+"b": 12.19,
+"at": 146.09
+},
+{
+"take": "film-decree-013__fd",
+"a": 12.55,
+"b": 14.81,
+"at": 148.39
+},
+{
+"take": "film-decree-014__fd",
+"a": 0.31,
+"b": 4.22,
+"at": 151.07
+},
+{
+"take": "film-decree-014__fd",
+"a": 4.54,
+"b": 7.04,
+"at": 155.3
+},
+{
+"take": "film-decree-014__fd",
+"a": 7.37,
+"b": 9.76,
+"at": 158.13
+},
+{
+"take": "film-decree-015__fd",
+"a": 0.32,
+"b": 2.24,
+"at": 186.11
+},
+{
+"take": "film-decree-015__fd",
+"a": 2.28,
+"b": 3.47,
+"at": 188.07
+},
+{
+"take": "film-decree-015__fd",
+"a": 3.86,
+"b": 6.31,
+"at": 189.65
+},
+{
+"take": "film-decree-015__fd",
+"a": 6.49,
+"b": 7.9,
+"at": 192.28
+},
+{
+"take": "film-decree-016__fd",
+"a": 0.28,
+"b": 2.58,
+"at": 194.11
+},
+{
+"take": "film-decree-016__fd",
+"a": 2.74,
+"b": 4.99,
+"at": 196.57
+},
+{
+"take": "film-decree-017__fd",
+"a": 0.26,
+"b": 3.21,
+"at": 199.24
+},
+{
+"take": "film-decree-017__fd",
+"a": 3.35,
+"b": 4.5,
+"at": 202.33
+},
+{
+"take": "film-decree-017__fd",
+"a": 4.58,
+"b": 7.75,
+"at": 203.56
+},
+{
+"take": "film-decree-017__fd",
+"a": 7.81,
+"b": 9.36,
+"at": 206.79
+},
+{
+"take": "film-decree-018__fd",
+"a": 0.33,
+"b": 3.02,
+"at": 208.76
+},
+{
+"take": "film-decree-018__fd",
+"a": 3.19,
+"b": 4.75,
+"at": 211.62
+},
+{
+"take": "film-decree-018__fd",
+"a": 4.77,
+"b": 6.87,
+"at": 213.2
+},
+{
+"take": "film-decree-018__fd",
+"a": 6.94,
+"b": 9.17,
+"at": 215.37
+},
+{
+"take": "film-decree-019__fd",
+"a": 0.25,
+"b": 4.32,
+"at": 220.4
+},
+{
+"take": "film-decree-019__fd",
+"a": 4.8,
+"b": 6.14,
+"at": 224.95
+},
+{
+"take": "film-decree-019__fd",
+"a": 6.39,
+"b": 8.53,
+"at": 226.54
+},
+{
+"take": "film-decree-019__fd",
+"a": 8.81,
+"b": 12.04,
+"at": 228.96
+},
+{
+"take": "film-decree-020__fd",
+"a": 0.26,
+"b": 2.72,
+"at": 232.61
+},
+{
+"take": "film-decree-020__fd",
+"a": 2.85,
+"b": 5.34,
+"at": 235.2
+},
+{
+"take": "film-decree-020__fd",
+"a": 5.68,
+"b": 9.11,
+"at": 238.03
+},
+{
+"take": "film-decree-021__fd",
+"a": 0.1,
+"b": 3.57,
+"at": 241.88
+},
+{
+"take": "film-decree-021__fd",
+"a": 3.74,
+"b": 4.87,
+"at": 245.52
+},
+{
+"take": "film-decree-022__fd",
+"a": 0.24,
+"b": 3.84,
+"at": 247.07
+},
+{
+"take": "film-decree-022__fd",
+"a": 3.84,
+"b": 5.73,
+"at": 250.67
+},
+{
+"take": "film-decree-022__fd",
+"a": 5.98,
+"b": 8.01,
+"at": 252.81
+},
+{
+"take": "film-decree-022__fd",
+"a": 8.24,
+"b": 10.19,
+"at": 255.07
 },
 {
 "take": "film-decree-023__fd",
-"a": 9.95,
-"b": 10.83,
-"at": 247.57
-},
-{
-"take": "film-decree-024__fd",
-"a": 0.26,
-"b": 2.58,
-"at": 248.87
-},
-{
-"take": "film-decree-024__fd",
-"a": 2.88,
-"b": 4.25,
-"at": 251.49
-},
-{
-"take": "film-decree-024__fd",
-"a": 4.39,
-"b": 8.03,
-"at": 253.0
-},
-{
-"take": "film-decree-024__fd",
-"a": 8.22,
-"b": 10.99,
-"at": 256.83
-},
-{
-"take": "film-decree-024__fd",
-"a": 11.17,
-"b": 14.85,
-"at": 259.78
-},
-{
-"take": "film-decree-025__fd",
-"a": 0.31,
-"b": 1.49,
-"at": 263.88
-},
-{
-"take": "film-decree-025__fd",
-"a": 1.95,
-"b": 3.83,
-"at": 265.52
-},
-{
-"take": "film-decree-026__fd",
-"a": 0.22,
-"b": 2.29,
-"at": 270.2
-},
-{
-"take": "film-decree-026__fd",
-"a": 2.37,
-"b": 5.47,
-"at": 272.35
-},
-{
-"take": "film-decree-026__fd",
-"a": 5.87,
-"b": 7.55,
-"at": 275.85
-},
-{
-"take": "film-decree-026__fd",
-"a": 8.11,
-"b": 9.52,
-"at": 278.09
-},
-{
-"take": "film-decree-027__fd",
 "a": 0.3,
-"b": 2.08,
-"at": 279.92
+"b": 3.96,
+"at": 257.44
+},
+{
+"take": "film-decree-023__fd",
+"a": 4.26,
+"b": 5.98,
+"at": 261.4
+},
+{
+"take": "film-decree-023__fd",
+"a": 6.19,
+"b": 9.47,
+"at": 263.33
+},
+{
+"take": "film-decree-023__fd",
+"a": 9.77,
+"b": 11.33,
+"at": 266.91
+},
+{
+"take": "film-decree-023__fd",
+"a": 11.48,
+"b": 12.61,
+"at": 268.62
+},
+{
+"take": "film-decree-024__fd",
+"a": 0.28,
+"b": 3.84,
+"at": 270.17
+},
+{
+"take": "film-decree-024__fd",
+"a": 4.35,
+"b": 6.04,
+"at": 274.24
+},
+{
+"take": "film-decree-024__fd",
+"a": 6.48,
+"b": 10.44,
+"at": 276.37
+},
+{
+"take": "film-decree-024__fd",
+"a": 10.49,
+"b": 13.3,
+"at": 280.38
+},
+{
+"take": "film-decree-024__fd",
+"a": 13.67,
+"b": 17.42,
+"at": 283.56
+},
+{
+"take": "film-decree-025__fd",
+"a": 0.3,
+"b": 1.44,
+"at": 287.73
+},
+{
+"take": "film-decree-025__fd",
+"a": 1.6,
+"b": 3.82,
+"at": 289.03
+},
+{
+"take": "film-decree-026__fd",
+"a": 0.26,
+"b": 3.29,
+"at": 294.05
+},
+{
+"take": "film-decree-026__fd",
+"a": 3.45,
+"b": 6.46,
+"at": 297.24
+},
+{
+"take": "film-decree-026__fd",
+"a": 6.62,
+"b": 9.4,
+"at": 300.41
+},
+{
+"take": "film-decree-026__fd",
+"a": 9.62,
+"b": 11.15,
+"at": 303.41
 },
 {
 "take": "film-decree-027__fd",
-"a": 2.1,
-"b": 3.46,
-"at": 281.72
+"a": 0.23,
+"b": 4.89,
+"at": 305.36
 },
 {
 "take": "film-decree-027__fd",
-"a": 3.68,
-"b": 7.02,
-"at": 283.3
+"a": 5.06,
+"b": 6.63,
+"at": 310.19
+},
+{
+"take": "film-decree-027__fd",
+"a": 6.91,
+"b": 11.6,
+"at": 312.04
 },
 {
 "take": "film-decree-028__fd",
 "a": 0.32,
-"b": 2.3,
-"at": 287.06
+"b": 2.57,
+"at": 317.15
 },
 {
 "take": "film-decree-028__fd",
-"a": 2.3,
-"b": 4.65,
-"at": 289.04
+"a": 2.57,
+"b": 4.77,
+"at": 319.4
 },
 {
 "take": "film-decree-030__fd",
-"a": 0.27,
-"b": 1.62,
-"at": 291.81
+"a": 0.19,
+"b": 1.94,
+"at": 322.02
 },
 {
 "take": "film-decree-030__fd",
-"a": 1.88,
-"b": 4.44,
-"at": 293.42
+"a": 2.18,
+"b": 5.89,
+"at": 324.01
 },
 {
 "take": "film-decree-030__fd",
-"a": 4.78,
-"b": 8.54,
-"at": 296.32
+"a": 6.21,
+"b": 10.01,
+"at": 328.04
 },
 {
 "take": "film-decree-031__fd",
-"a": 0.24,
-"b": 2.83,
-"at": 300.5
+"a": 0.23,
+"b": 3.3,
+"at": 332.26
 },
 {
 "take": "film-decree-031__fd",
-"a": 2.86,
-"b": 5.98,
-"at": 303.12
+"a": 3.35,
+"b": 6.36,
+"at": 335.38
 },
 {
 "take": "film-decree-031__fd",
-"a": 6.16,
-"b": 7.03,
-"at": 306.42
+"a": 6.59,
+"b": 7.7,
+"at": 338.62
 },
 {
 "take": "film-decree-031__fd",
-"a": 7.47,
-"b": 9.34,
-"at": 307.73
+"a": 7.98,
+"b": 11.33,
+"at": 340.01
 },
 {
 "take": "film-decree-033__fd",
-"a": 0.28,
-"b": 2.82,
-"at": 333.62
+"a": 0.26,
+"b": 3.62,
+"at": 366.94
 },
 {
 "take": "film-decree-033__fd",
-"a": 2.98,
-"b": 5.15,
-"at": 336.32
+"a": 3.87,
+"b": 6.55,
+"at": 370.55
 },
 {
 "take": "film-decree-033__fd",
-"a": 5.33,
-"b": 7.63,
-"at": 338.67
+"a": 6.7,
+"b": 10.42,
+"at": 373.38
 },
 {
 "take": "film-decree-034__fd",
 "a": 0.21,
-"b": 3.29,
-"at": 341.39
+"b": 3.17,
+"at": 377.52
 },
 {
 "take": "film-decree-034__fd",
-"a": 3.29,
-"b": 5.8,
-"at": 344.47
+"a": 3.17,
+"b": 5.81,
+"at": 380.48
 },
 {
 "take": "film-decree-034__fd",
-"a": 5.94,
-"b": 8.74,
-"at": 347.12
+"a": 6.16,
+"b": 11.52,
+"at": 383.47
 },
 {
 "take": "film-decree-034__fd",
-"a": 8.74,
-"b": 10.92,
-"at": 349.92
+"a": 11.54,
+"b": 13.76,
+"at": 388.85
 },
 {
 "take": "film-decree-035__fd",
 "a": 0.3,
 "b": 3.51,
-"at": 352.52
+"at": 391.49
 },
 {
 "take": "film-decree-035__fd",
 "a": 3.63,
 "b": 6.14,
-"at": 355.85
+"at": 394.82
 },
 {
 "take": "film-decree-035__fd",
 "a": 6.28,
 "b": 9.07,
-"at": 358.5
+"at": 397.47
 },
 {
 "take": "film-decree-035__fd",
 "a": 9.36,
 "b": 12.21,
-"at": 361.58
+"at": 400.55
 },
 {
 "take": "film-decree-035__fd",
 "a": 12.24,
 "b": 13.77,
-"at": 364.46
+"at": 403.43
 },
 {
 "take": "film-decree-035__fd",
 "a": 13.85,
 "b": 16.19,
-"at": 366.07
+"at": 405.04
 },
 {
 "take": "film-decree-035__fd",
 "a": 16.2,
 "b": 18.33,
-"at": 368.42
+"at": 407.39
 },
 {
 "take": "film-decree-036__fd",
 "a": 0.3,
 "b": 2.22,
-"at": 373.35
+"at": 412.32
 },
 {
 "take": "film-decree-036__fd",
 "a": 2.36,
 "b": 4.84,
-"at": 375.41
+"at": 414.38
 },
 {
 "take": "film-decree-037__fd",
-"a": 0.26,
-"b": 2.92,
-"at": 378.31
+"a": 0.3,
+"b": 2.82,
+"at": 417.28
 },
 {
 "take": "film-decree-037__fd",
-"a": 3.32,
-"b": 6.38,
-"at": 381.37
+"a": 3.16,
+"b": 6.08,
+"at": 420.14
 },
 {
 "take": "film-decree-037__fd",
-"a": 6.76,
-"b": 10.2,
-"at": 384.81
+"a": 6.33,
+"b": 9.69,
+"at": 423.31
 },
 {
 "take": "film-decree-037__fd",
-"a": 10.38,
-"b": 12.95,
-"at": 388.43
+"a": 9.83,
+"b": 12.59,
+"at": 426.81
 },
 {
 "take": "film-decree-037__fd",
-"a": 13.09,
-"b": 14.64,
-"at": 391.14
+"a": 12.72,
+"b": 14.15,
+"at": 429.7
 },
 {
 "take": "film-decree-038__fd",
-"a": 0.22,
-"b": 1.39,
-"at": 393.11
+"a": 0.28,
+"b": 1.99,
+"at": 431.55
 },
 {
 "take": "film-decree-038__fd",
-"a": 1.98,
-"b": 3.85,
-"at": 394.87
+"a": 2.21,
+"b": 6.0,
+"at": 433.48
 },
 {
 "take": "film-decree-038__fd",
-"a": 3.94,
-"b": 6.32,
-"at": 396.83
+"a": 6.27,
+"b": 8.58,
+"at": 437.54
 },
 {
 "take": "film-decree-038__fd",
-"a": 6.63,
-"b": 9.42,
-"at": 399.52
+"a": 8.74,
+"b": 11.91,
+"at": 440.01
 },
 {
 "take": "film-decree-038__fd",
-"a": 9.5,
-"b": 12.73,
-"at": 402.39
+"a": 11.97,
+"b": 14.91,
+"at": 443.24
 },
 {
 "take": "film-decree-039__fd",
-"a": 0.31,
-"b": 2.31,
-"at": 406.04
+"a": 0.33,
+"b": 3.21,
+"at": 446.6
 },
 {
 "take": "film-decree-039__fd",
-"a": 2.31,
-"b": 4.94,
-"at": 408.04
+"a": 3.54,
+"b": 5.97,
+"at": 449.81
 },
 {
 "take": "film-decree-039__fd",
-"a": 5.23,
-"b": 8.48,
-"at": 410.96
+"a": 6.1,
+"b": 9.23,
+"at": 452.37
 },
 {
 "take": "film-decree-039__fd",
-"a": 8.75,
-"b": 11.35,
-"at": 414.48
+"a": 9.29,
+"b": 12.21,
+"at": 455.56
 },
 {
 "take": "film-decree-040__fd",
-"a": 0.34,
-"b": 1.15,
-"at": 417.5
+"a": 0.23,
+"b": 1.36,
+"at": 458.9
 },
 {
 "take": "film-decree-040__fd",
-"a": 1.52,
-"b": 3.17,
-"at": 418.68
+"a": 1.37,
+"b": 3.99,
+"at": 460.04
 },
 {
 "take": "film-decree-040__fd",
-"a": 3.52,
-"b": 5.77,
-"at": 420.68
+"a": 4.08,
+"b": 7.81,
+"at": 462.75
 },
 {
 "take": "film-decree-041__fd",
-"a": 3.53,
-"b": 6.1,
-"at": 436.13
+"a": 3.48,
+"b": 6.99,
+"at": 479.15
 },
 {
 "take": "film-decree-042__fd",
-"a": 0.17,
-"b": 1.95,
-"at": 439.12
+"a": 0.26,
+"b": 1.92,
+"at": 483.08
 },
 {
 "take": "film-decree-042__fd",
-"a": 2.2,
-"b": 4.39,
-"at": 441.15
+"a": 2.18,
+"b": 4.8,
+"at": 485.0
 },
 {
 "take": "film-decree-043__fd",
-"a": 0.04,
-"b": 1.51,
-"at": 458.35
+"a": 0.24,
+"b": 2.78,
+"at": 502.81
 },
 {
 "take": "film-decree-044__fd",
 "a": 0.32,
-"b": 1.92,
-"at": 460.24
+"b": 2.84,
+"at": 505.77
 },
 {
 "take": "film-decree-044__fd",
-"a": 2.13,
-"b": 4.32,
-"at": 462.05
+"a": 3.09,
+"b": 5.31,
+"at": 508.54
 },
 {
 "take": "film-decree-044__fd",
-"a": 4.47,
-"b": 6.44,
-"at": 464.39
+"a": 5.68,
+"b": 7.45,
+"at": 511.13
 },
 {
 "take": "film-decree-044__fd",
-"a": 6.65,
-"b": 8.6,
-"at": 466.57
+"a": 7.48,
+"b": 9.84,
+"at": 512.93
 },
 {
 "take": "film-decree-044__fd",
-"a": 8.72,
-"b": 11.45,
-"at": 468.64
+"a": 10.32,
+"b": 13.25,
+"at": 515.77
 },
 {
 "take": "film-decree-045__fd",
-"a": 0.29,
-"b": 2.87,
-"at": 471.79
+"a": 0.3,
+"b": 3.19,
+"at": 519.12
 },
 {
 "take": "film-decree-045__fd",
-"a": 3.03,
-"b": 5.76,
-"at": 474.53
+"a": 3.48,
+"b": 6.55,
+"at": 522.3
 },
 {
 "take": "film-decree-046__fd",
 "a": 0.25,
-"b": 1.73,
-"at": 477.68
+"b": 1.82,
+"at": 525.79
 },
 {
 "take": "film-decree-046__fd",
-"a": 1.73,
-"b": 4.12,
-"at": 479.16
+"a": 1.82,
+"b": 4.61,
+"at": 527.36
 },
 {
 "take": "film-decree-046__fd",
-"a": 4.29,
-"b": 7.65,
-"at": 481.72
+"a": 4.98,
+"b": 8.24,
+"at": 530.52
 },
 {
 "take": "film-decree-046__fd",
-"a": 7.74,
-"b": 9.89,
-"at": 485.17
+"a": 8.33,
+"b": 11.33,
+"at": 533.87
 },
 {
 "take": "film-decree-047__fd",
 "a": 0.26,
-"b": 2.96,
-"at": 487.74
+"b": 4.34,
+"at": 537.29
 },
 {
 "take": "film-decree-047__fd",
-"a": 4.65,
-"b": 6.41,
-"at": 490.86
+"a": 5.93,
+"b": 7.55,
+"at": 541.79
 },
 {
 "take": "film-decree-047__fd",
-"a": 6.71,
-"b": 10.33,
-"at": 492.92
+"a": 7.8,
+"b": 11.28,
+"at": 543.66
 },
 {
 "take": "film-decree-048__fd",
-"a": 0.24,
-"b": 0.93,
-"at": 496.96
+"a": 0.28,
+"b": 1.87,
+"at": 547.56
 },
 {
 "take": "film-decree-048__fd",
-"a": 1.2,
-"b": 3.63,
-"at": 497.92
+"a": 2.26,
+"b": 4.6,
+"at": 549.54
 },
 {
 "take": "film-decree-048__fd",
-"a": 3.69,
-"b": 6.09,
-"at": 500.41
+"a": 4.83,
+"b": 7.92,
+"at": 552.11
 },
 {
 "take": "film-decree-049__fd",
-"a": 0.26,
-"b": 3.13,
-"at": 503.23
+"a": 0.3,
+"b": 3.8,
+"at": 555.62
 },
 {
 "take": "film-decree-049__fd",
-"a": 3.2,
-"b": 4.7,
-"at": 506.17
+"a": 4.07,
+"b": 5.54,
+"at": 559.39
 },
 {
 "take": "film-decree-049__fd",
-"a": 4.79,
-"b": 6.38,
-"at": 507.76
+"a": 5.72,
+"b": 8.09,
+"at": 561.04
 },
 {
 "take": "film-decree-050__fd",
-"a": 0,
-"b": 2.68,
-"at": 509.77
+"a": 0.3,
+"b": 2.94,
+"at": 563.83
 },
 {
 "take": "film-decree-050__fd",
-"a": 3.14,
-"b": 5.29,
-"at": 512.91
+"a": 3.57,
+"b": 5.78,
+"at": 567.1
 },
 {
 "take": "film-decree-051__fd",
-"a": 0.18,
-"b": 2.19,
-"at": 515.48
+"a": 0.22,
+"b": 2.36,
+"at": 569.73
 },
 {
 "take": "film-decree-051__fd",
-"a": 2.57,
-"b": 6.17,
-"at": 517.87
+"a": 2.49,
+"b": 6.26,
+"at": 572.0
 },
 {
 "take": "film-decree-051__fd",
-"a": 6.57,
-"b": 7.75,
-"at": 521.87
+"a": 6.44,
+"b": 8.43,
+"at": 575.95
 },
 {
 "take": "film-decree-052__fd",
 "a": 0.26,
 "b": 2.69,
-"at": 523.47
+"at": 578.36
 },
 {
 "take": "film-decree-052__fd",
 "a": 2.8,
 "b": 4.07,
-"at": 526.01
+"at": 580.9
 },
 {
 "take": "film-decree-052__fd",
 "a": 4.16,
 "b": 5.03,
-"at": 527.37
+"at": 582.26
 },
 {
 "take": "film-decree-053__fd",
 "a": 0.28,
 "b": 0.95,
-"at": 528.66
+"at": 583.55
 },
 {
 "take": "film-decree-053__fd",
 "a": 1.05,
 "b": 3.91,
-"at": 536.63
+"at": 591.52
 },
 {
 "take": "film-decree-054__fd",
 "a": 0.27,
 "b": 2.14,
-"at": 542.29
+"at": 597.18
 },
 {
 "take": "film-decree-054__fd",
 "a": 2.48,
 "b": 5.86,
-"at": 544.5
+"at": 599.39
 },
 {
 "take": "film-decree-054__fd",
 "a": 5.87,
 "b": 7.87,
-"at": 547.89
+"at": 602.78
 },
 {
 "take": "film-decree-055__fd",
 "a": 0.26,
 "b": 1.44,
-"at": 550.31
+"at": 605.2
 },
 {
 "take": "film-decree-055__fd",
 "a": 1.71,
 "b": 3.56,
-"at": 551.76
+"at": 606.65
 },
 {
 "take": "film-decree-055__fd",
 "a": 3.66,
 "b": 7.05,
-"at": 553.71
+"at": 608.6
 },
 {
 "take": "film-decree-056__fd",
 "a": 0.32,
 "b": 1.94,
-"at": 557.52
+"at": 612.41
 },
 {
 "take": "film-decree-056__fd",
 "a": 2.07,
 "b": 5.03,
-"at": 559.27
+"at": 614.16
 },
 {
 "take": "film-decree-056__fd",
 "a": 5.14,
 "b": 8.86,
-"at": 562.34
+"at": 617.23
 },
 {
 "take": "film-decree-056__fd",
 "a": 9.09,
 "b": 11.31,
-"at": 566.29
+"at": 621.18
 },
 {
 "take": "film-decree-056__fd",
 "a": 11.59,
 "b": 12.53,
-"at": 568.79
+"at": 623.68
 },
 {
 "take": "film-decree-057__fd",
 "a": 0.28,
 "b": 2.72,
-"at": 570.15
+"at": 625.04
 },
 {
 "take": "film-decree-057__fd",
 "a": 2.81,
 "b": 4.12,
-"at": 572.68
+"at": 627.57
 },
 {
 "take": "film-decree-057__fd",
 "a": 4.42,
 "b": 6.39,
-"at": 574.29
+"at": 629.18
 },
 {
 "take": "film-decree-058__fd",
 "a": 0.3,
 "b": 1.38,
-"at": 576.68
+"at": 631.57
 },
 {
 "take": "film-decree-058__fd",
 "a": 1.83,
 "b": 3.59,
-"at": 578.21
+"at": 633.1
 },
 {
 "take": "film-decree-058__fd",
 "a": 3.74,
 "b": 6.11,
-"at": 580.12
+"at": 635.01
 },
 {
 "take": "film-decree-059__fd",
 "a": 0.24,
 "b": 2.95,
-"at": 582.91
+"at": 637.8
 },
 {
 "take": "film-decree-059__fd",
 "a": 3.07,
 "b": 4.56,
-"at": 585.74
+"at": 640.63
 },
 {
 "take": "film-decree-059__fd",
 "a": 4.59,
 "b": 6.54,
-"at": 587.26
+"at": 642.15
 },
 {
 "take": "film-decree-060__fd",
-"a": 0.22,
-"b": 1.25,
-"at": 589.63
+"a": 0.26,
+"b": 2.2,
+"at": 644.52
 },
 {
 "take": "film-decree-060__fd",
-"a": 1.38,
-"b": 3.62,
-"at": 590.79
+"a": 2.56,
+"b": 4.82,
+"at": 646.82
 }
 ],
 "words": [
@@ -1905,1233 +1905,1233 @@
 "i": 11
 },
 {
-"a": 65.82,
-"b": 67.76,
+"a": 72.23,
+"b": 74.17,
 "en": "This night comes every year.",
 "ar": "هذه الليلة تأتي كل عام.",
 "i": 13
 },
 {
-"a": 68.02,
-"b": 69.16,
+"a": 74.43,
+"b": 75.57,
 "en": "It could be tonight.",
 "ar": "وقد تكون الليلة.",
 "i": 14
 },
 {
-"a": 75.3,
-"b": 76.84,
+"a": 81.71,
+"b": 83.25,
 "en": "What happens in that night?",
 "ar": "ماذا يحدث في تلك الليلة؟",
 "i": 16
 },
 {
-"a": 77.1,
-"b": 78.81,
+"a": 83.51,
+"b": 85.19,
 "en": "The angels come down.",
 "ar": "تتنزّل الملائكة.",
 "i": 17
 },
 {
-"a": 78.68,
-"b": 80.59,
+"a": 85.03,
+"b": 87.07,
 "en": "Wave after wave of them.",
 "ar": "أفواجًا أفواجًا.",
 "i": 18
 },
 {
-"a": 80.64,
-"b": 83.56,
+"a": 87.34,
+"b": 90.32,
 "en": "And with them, the greatest of them, Gabriel.",
 "ar": "ومعهم الروح، جبريل.",
 "i": 19
 },
 {
-"a": 83.68,
-"b": 85.4,
-"en": "The one who came to the cave.",
-"ar": "الذي جاء إلى الغار.",
+"a": 90.35,
+"b": 93.59,
+"en": "Gabriel first came to the Prophet Muhammad in the cave.",
+"ar": "جبريل الذي جاء النبي محمدًا ﷺ في الغار أوّل مرة.",
 "i": 20
 },
 {
-"a": 85.66,
-"b": 88.32,
+"a": 93.85,
+"b": 96.51,
 "en": "And everything for the year ahead is made clear.",
 "ar": "وفيها يُفرق كل أمر حكيم.",
 "i": 21
 },
 {
-"a": 88.42,
-"b": 90.71,
+"a": 96.61,
+"b": 98.9,
 "en": "Who will be born. Who will die.",
 "ar": "من يولد، ومن يموت.",
 "i": 22
 },
 {
-"a": 90.83,
-"b": 92.15,
+"a": 99.02,
+"b": 100.34,
 "en": "What you will be given.",
 "ar": "وما يُكتب لك من رزق.",
 "i": 23
 },
 {
-"a": 92.41,
-"b": 94.77,
+"a": 100.6,
+"b": 102.96,
 "en": "And all that time, there is peace.",
 "ar": "وهي في كل ذلك سلام.",
 "i": 25
 },
 {
-"a": 94.85,
-"b": 97.35,
+"a": 103.04,
+"b": 105.54,
 "en": "Not a little. The whole night is peace,",
 "ar": "الليلة كلها سلام",
 "i": 26
 },
 {
-"a": 97.26,
-"b": 98.56,
+"a": 105.45,
+"b": 106.75,
 "en": "until the first light.",
 "ar": "حتى مطلع الفجر.",
 "i": 27
 },
 {
-"a": 98.82,
-"b": 99.74,
+"a": 107.01,
+"b": 107.93,
 "en": "But why this night?",
 "ar": "لكن لماذا هذه الليلة؟",
 "i": 28
 },
 {
-"a": 99.7,
-"b": 103.05,
+"a": 107.89,
+"b": 111.24,
 "en": "Because of what came down on it, the very first time.",
 "ar": "بسبب ما نزل فيها أول مرة.",
 "i": 29
 },
 {
-"a": 103.17,
-"b": 103.98,
+"a": 111.36,
+"b": 112.17,
 "en": "The Qur'an.",
 "ar": "القرآن.",
 "i": 30
 },
 {
-"a": 104.24,
-"b": 107.02,
+"a": 112.43,
+"b": 115.64,
 "en": "Tonight's story is about the words themselves.",
 "ar": "وقصة الليلة عن الكلمات نفسها.",
 "i": 33
 },
 {
-"a": 107.17,
-"b": 109.14,
+"a": 115.59,
+"b": 117.77,
 "en": "How did they get from that mountain to you?",
 "ar": "كيف وصلت من ذلك الجبل إليك؟",
 "i": 34
 },
 {
-"a": 111.78,
-"b": 113.63,
-"en": "It did not come down as one book.",
-"ar": "لم ينزل عليه كتابًا كاملًا مرة واحدة.",
+"a": 120.41,
+"b": 122.76,
+"en": "The Qur'an did not come down as one book.",
+"ar": "لم ينزل القرآن كتابًا واحدًا.",
 "i": 36
 },
 {
-"a": 113.77,
-"b": 116.55,
+"a": 122.62,
+"b": 125.71,
 "en": "It came like rain, over twenty three years.",
 "ar": "بل نزل كالمطر، في ثلاث وعشرين سنة.",
 "i": 37
 },
 {
-"a": 116.71,
-"b": 118.96,
+"a": 125.7,
+"b": 128.17,
 "en": "A line, when someone asked a question.",
 "ar": "آية حين يسأل سائل.",
 "i": 38
 },
 {
-"a": 119.07,
-"b": 121.26,
+"a": 128.13,
+"b": 130.52,
 "en": "A page, when someone was broken.",
 "ar": "وآيات حين ينكسر قلب.",
 "i": 39
 },
 {
-"a": 121.52,
-"b": 123.4,
-"en": "Sometimes it came to comfort him.",
-"ar": "أحيانًا نزل يواسيه.",
+"a": 130.78,
+"b": 132.95,
+"en": "Sometimes it came to comfort the Prophet.",
+"ar": "كان ينزل أحيانًا ليواسي النبي ﷺ.",
 "i": 40
 },
 {
-"a": 123.66,
-"b": 126.05,
-"en": "And sometimes it came to correct him.",
-"ar": "وأحيانًا نزل يعاتبه.",
+"a": 133.23,
+"b": 135.75,
+"en": "And sometimes it came to correct the Prophet.",
+"ar": "وأحيانًا ليعاتب النبي ﷺ.",
 "i": 41
 },
 {
-"a": 126.31,
-"b": 129.56,
-"en": "One day he was talking to the most powerful men in Makkah.",
-"ar": "كان ذات يوم يكلّم سادة مكة.",
+"a": 136.01,
+"b": 139.64,
+"en": "One day the Prophet was talking to the most powerful men in Makkah.",
+"ar": "كان النبي ﷺ يومًا يكلّم كبار سادة مكة.",
 "i": 42
 },
 {
-"a": 129.67,
-"b": 132.0,
+"a": 139.52,
+"b": 142.29,
 "en": "If they believed, everything would be easier.",
 "ar": "ولو آمنوا لتغيّر كل شيء.",
 "i": 43
 },
 {
-"a": 132.02,
-"b": 134.55,
-"en": "And a blind man came up, and said:",
-"ar": "فجاءه رجل أعمى يقول:",
+"a": 142.57,
+"b": 146.18,
+"en": "And a blind man named Abdullah came up, and said:",
+"ar": "فجاء رجل أعمى اسمه عبد الله، وقال:",
 "i": 44
 },
 {
-"a": 134.73,
-"b": 136.96,
+"a": 146.03,
+"b": 148.13,
 "en": "teach me something of what God taught you.",
 "ar": "علّمني مما علّمك الله.",
 "i": 45
 },
 {
-"a": 137.1,
-"b": 139.39,
-"en": "And he said it again, and again.",
-"ar": "وكرّر ذلك.",
+"a": 148.33,
+"b": 150.75,
+"en": "And Abdullah said it again, and again.",
+"ar": "وظلّ عبد الله يكرّرها.",
 "i": 46
 },
 {
-"a": 139.65,
-"b": 143.22,
-"en": "He was in the middle of a sentence. He frowned, and turned away.",
-"ar": "فعبس النبي ﷺ وأعرض عنه.",
+"a": 151.01,
+"b": 155.08,
+"en": "The Prophet was in the middle of a sentence. He frowned, and turned away.",
+"ar": "وكان النبي ﷺ في وسط كلامه، فعبس وأعرض.",
 "i": 47
 },
 {
-"a": 143.32,
-"b": 145.19,
-"en": "The blind man could not even see it.",
-"ar": "والأعمى لم يرَ ذلك.",
+"a": 155.24,
+"b": 157.9,
+"en": "Abdullah was blind. He could not even see it.",
+"ar": "وعبد الله أعمى، لم يرَ ذلك.",
 "i": 48
 },
 {
-"a": 145.33,
-"b": 147.79,
+"a": 158.07,
+"b": 160.62,
 "en": "But God saw. And this came down.",
 "ar": "لكن الله رآه، فنزلت:",
 "i": 49
 },
 {
-"a": 172.11,
-"b": 173.84,
-"en": "He could have hidden those words.",
-"ar": "لو كان كاتمًا شيئًا لكتم هذا.",
+"a": 186.05,
+"b": 188.13,
+"en": "The Prophet could have hidden those words.",
+"ar": "كان بوسع النبي ﷺ أن يخفي هذه الآيات.",
 "i": 51
 },
 {
-"a": 173.7,
-"b": 175.14,
+"a": 188.01,
+"b": 189.36,
 "en": "Nobody else had heard them.",
 "ar": "فلم يسمعه أحد غيره.",
 "i": 52
 },
 {
-"a": 175.12,
-"b": 177.15,
-"en": "But he read them out, to everyone.",
-"ar": "لكنه تلاها على الناس جميعًا.",
+"a": 189.59,
+"b": 192.2,
+"en": "But the Prophet read them out, to everyone.",
+"ar": "لكنّ النبي ﷺ قرأها على الناس جميعًا.",
 "i": 53
 },
 {
-"a": 177.39,
-"b": 179.12,
+"a": 192.22,
+"b": 193.79,
 "en": "And they are still read today.",
 "ar": "وما زالت تُتلى إلى اليوم.",
 "i": 54
 },
 {
-"a": 179.38,
-"b": 181.5,
-"en": "If you ever wonder whether he made it up,",
-"ar": "إن تساءلت يومًا: هل جاء به من عنده؟",
+"a": 194.05,
+"b": 196.51,
+"en": "If you ever wonder whether Muhammad made it up,",
+"ar": "وإن خطر لك أن محمدًا ﷺ ألّفه من عنده،",
 "i": 56
 },
 {
-"a": 181.54,
-"b": 183.91,
+"a": 196.51,
+"b": 198.92,
 "en": "ask yourself who writes that about himself.",
 "ar": "فاسأل نفسك: من يكتب هذا عن نفسه؟",
 "i": 57
 },
 {
-"a": 184.17,
-"b": 186.96,
-"en": "Whenever something came down, he called for a writer.",
-"ar": "وكلما نزل شيء دعا من يكتب.",
+"a": 199.18,
+"b": 202.29,
+"en": "Whenever a verse came down, the Prophet called for a writer.",
+"ar": "كلّما نزلت آية، دعا النبي ﷺ كاتبًا.",
 "i": 58
 },
 {
-"a": 186.94,
-"b": 188.44,
+"a": 202.27,
+"b": 203.58,
 "en": "There was very little paper.",
 "ar": "ولم يكن الورق متوفّرًا.",
 "i": 59
 },
 {
-"a": 188.35,
-"b": 191.26,
-"en": "So they wrote on flat stones, and leather,",
-"ar": "فكتبوا على الحجارة الرقيقة، والجلود،",
+"a": 203.5,
+"b": 206.83,
+"en": "So the writers wrote on flat stones, and leather,",
+"ar": "فكان الكتّاب يكتبون على الحجارة الرقيقة والجلود",
 "i": 60
 },
 {
-"a": 191.18,
-"b": 193.12,
+"a": 206.73,
+"b": 208.44,
 "en": "on the ribs of palm leaves.",
 "ar": "وعُسُب النخل.",
 "i": 61
 },
 {
-"a": 193.38,
-"b": 195.74,
-"en": "But mostly, they wrote it somewhere else.",
-"ar": "لكن أكثر ما كتبوه، كان في مكان آخر.",
+"a": 208.7,
+"b": 211.55,
+"en": "But mostly, the Muslims wrote it somewhere else.",
+"ar": "لكنّ المسلمين حفظوه أكثر في مكان آخر.",
 "i": 62
 },
 {
-"a": 195.83,
-"b": 197.62,
+"a": 211.56,
+"b": 213.28,
 "en": "Here. In the heart.",
 "ar": "هنا، في الصدور.",
 "i": 63
 },
 {
-"a": 197.74,
-"b": 199.5,
-"en": "They said it while they were working.",
-"ar": "يردّدونه وهم يعملون.",
+"a": 213.14,
+"b": 215.4,
+"en": "They said the verses while they were working.",
+"ar": "كانوا يرددون الآيات وهم يعملون.",
 "i": 64
 },
 {
-"a": 199.44,
-"b": 201.52,
-"en": "They said it to their children in the dark.",
-"ar": "ويقرؤونه لأولادهم في الليل.",
+"a": 215.31,
+"b": 217.7,
+"en": "They said the verses to their children in the dark.",
+"ar": "ويرددونها لأولادهم في الليل.",
 "i": 65
 },
 {
-"a": 204.16,
-"b": 206.96,
-"en": "One evening, he said to a friend: read to me.",
-"ar": "وذات يوم قال لأحد أصحابه: اقرأ عليّ.",
+"a": 220.34,
+"b": 224.57,
+"en": "One evening, the Prophet said to his friend Ibn Masud: read to me.",
+"ar": "قال النبي ﷺ ذات مساء لصاحبه ابن مسعود: اقرأ عليّ.",
 "i": 67
 },
 {
-"a": 206.98,
-"b": 208.28,
-"en": "The friend was surprised.",
-"ar": "فتعجّب الرجل.",
+"a": 224.89,
+"b": 226.39,
+"en": "Ibn Masud was surprised.",
+"ar": "فعجب ابن مسعود.",
 "i": 68
 },
 {
-"a": 208.45,
-"b": 210.98,
+"a": 226.48,
+"b": 228.78,
 "en": "Read to you? It came down to you!",
 "ar": "قال: أقرأ عليك، وعليك أُنزل؟",
 "i": 69
 },
 {
-"a": 210.9,
-"b": 214.16,
-"en": "And he said: I love to hear it from someone else.",
-"ar": "قال: إني أحبّ أن أسمعه من غيري.",
+"a": 228.9,
+"b": 232.29,
+"en": "And the Prophet said: I love to hear it from someone else.",
+"ar": "قال النبي ﷺ: فإني أحبّ أن أسمعه من غيري.",
 "i": 70
 },
 {
-"a": 214.42,
-"b": 216.43,
-"en": "So he read, for a long time.",
-"ar": "فقرأ عليه من سورة النساء.",
+"a": 232.55,
+"b": 235.17,
+"en": "So Ibn Masud read, for a long time.",
+"ar": "فقرأ ابن مسعود طويلًا.",
 "i": 71
 },
 {
-"a": 216.42,
-"b": 219.04,
-"en": "And then he heard: that is enough.",
-"ar": "ثم قال له: حسبك الآن.",
+"a": 235.14,
+"b": 237.79,
+"en": "And then the Prophet said: that is enough.",
+"ar": "ثم قال النبي ﷺ: حسبك الآن.",
 "i": 72
 },
 {
-"a": 219.13,
-"b": 222.55,
-"en": "He looked up. The Prophet's eyes were full of tears.",
-"ar": "قال: فالتفتّ إليه، فإذا عيناه تذرفان.",
+"a": 237.97,
+"b": 241.56,
+"en": "Ibn Masud looked up. The Prophet's eyes were full of tears.",
+"ar": "فالتفت إليه ابن مسعود، فإذا عينا النبي ﷺ تذرفان.",
 "i": 73
 },
 {
-"a": 222.81,
-"b": 225.77,
-"en": "If it makes you cry sometimes, and you don't know why,",
-"ar": "إن أبكاك القرآن يومًا ولم تدرِ لماذا،",
+"a": 241.82,
+"b": 245.45,
+"en": "If the Qur'an makes you cry sometimes, and you don't know why,",
+"ar": "فإن أبكاك القرآن أحيانًا ولم تعرف لماذا،",
 "i": 74
 },
 {
-"a": 225.75,
-"b": 227.12,
+"a": 245.46,
+"b": 246.75,
 "en": "you are in good company.",
 "ar": "فلست وحدك.",
 "i": 75
 },
 {
-"a": 227.38,
-"b": 230.65,
-"en": "Every Ramadan, Gabriel came to him, every night,",
-"ar": "وفي كل رمضان، كان جبريل يلقاه كل ليلة،",
+"a": 247.01,
+"b": 250.77,
+"en": "Every Ramadan, Gabriel came to the Prophet, every night,",
+"ar": "وكان جبريل يأتي النبي ﷺ في كلّ ليلة من رمضان،",
 "i": 76
 },
 {
-"a": 230.5,
-"b": 232.51,
+"a": 250.61,
+"b": 252.66,
 "en": "and they went through the Qur'an together.",
 "ar": "فيدارسه القرآن.",
 "i": 77
 },
 {
-"a": 232.62,
-"b": 234.96,
+"a": 252.75,
+"b": 254.94,
 "en": "Everything that had come down so far.",
 "ar": "كل ما نزل حتى ذلك الحين.",
 "i": 78
 },
 {
-"a": 235.04,
-"b": 237.56,
+"a": 255.01,
+"b": 257.12,
 "en": "Word by word. To be sure.",
 "ar": "كلمة كلمة.",
 "i": 79
 },
 {
-"a": 237.82,
-"b": 240.77,
-"en": "And then, one year, they did it twice.",
-"ar": "ثم جاء عام عارضه فيه مرتين.",
+"a": 257.38,
+"b": 261.2,
+"en": "And then, one year, the Prophet and Gabriel did it twice.",
+"ar": "ثم في سنة، تدارساه مرّتين.",
 "i": 80
 },
 {
-"a": 241.18,
-"b": 242.7,
-"en": "And he understood what that meant.",
-"ar": "ففهم ما معنى ذلك.",
+"a": 261.34,
+"b": 263.22,
+"en": "And the Prophet understood what that meant.",
+"ar": "ففهم النبي ﷺ معنى ذلك.",
 "i": 81
 },
 {
-"a": 242.61,
-"b": 245.32,
-"en": "He told only his daughter, in her ear.",
-"ar": "فأسرّ به إلى ابنته فاطمة.",
+"a": 263.27,
+"b": 266.71,
+"en": "The Prophet told only his daughter Fatimah, in her ear:",
+"ar": "وأسرّ به النبي ﷺ إلى ابنته فاطمة وحدها:",
 "i": 82
 },
 {
-"a": 245.65,
-"b": 247.14,
+"a": 266.85,
+"b": 268.57,
 "en": "I think my time has come.",
 "ar": "قال: ولا أراه إلا حضر أجلي.",
 "i": 83
 },
 {
-"a": 247.51,
-"b": 248.55,
-"en": "And she cried.",
-"ar": "فبكت.",
+"a": 268.56,
+"b": 269.85,
+"en": "And Fatimah cried.",
+"ar": "فبكت فاطمة.",
 "i": 84
 },
 {
-"a": 248.81,
-"b": 251.29,
-"en": "A few months later, the city went silent.",
-"ar": "وبعد شهور، سكتت المدينة.",
+"a": 270.11,
+"b": 273.83,
+"en": "A few months later, the Prophet died, and Madinah went silent.",
+"ar": "وبعد أشهر قليلة توفّي النبي ﷺ، وسكتت المدينة.",
 "i": 85
 },
 {
-"a": 251.43,
-"b": 252.96,
-"en": "Some of them could not believe it.",
-"ar": "لم يصدّق بعضهم الخبر.",
+"a": 274.18,
+"b": 276.03,
+"en": "Some of the Muslims could not believe it.",
+"ar": "لم يصدّق بعض المسلمين الخبر.",
 "i": 86
 },
 {
-"a": 252.94,
-"b": 256.74,
-"en": "Then his oldest friend stood up, in the mosque, and said:",
-"ar": "فقام أبو بكر في المسجد فقال:",
+"a": 276.31,
+"b": 280.43,
+"en": "Then his closest friend Abu Bakr stood up, in the mosque, and said:",
+"ar": "ثم قام أبو بكر، أقرب أصحابه، في المسجد وقال:",
 "i": 87
 },
 {
-"a": 256.77,
-"b": 259.7,
+"a": 280.32,
+"b": 283.29,
 "en": "if you worshipped Muhammad, Muhammad has died.",
 "ar": "من كان يعبد محمدًا فإن محمدًا قد مات.",
 "i": 88
 },
 {
-"a": 259.72,
-"b": 263.56,
+"a": 283.5,
+"b": 287.41,
 "en": "If you worship God, God is alive, and does not die.",
 "ar": "ومن كان يعبد الله فإن الله حيّ لا يموت.",
 "i": 89
 },
 {
-"a": 263.82,
-"b": 265.16,
-"en": "The messenger was gone.",
-"ar": "لقد مضى الرسول.",
+"a": 287.67,
+"b": 288.97,
+"en": "The Prophet was gone.",
+"ar": "رحل النبي ﷺ.",
 "i": 90
 },
 {
-"a": 265.46,
-"b": 267.5,
-"en": "But the message was still in the room.",
-"ar": "لكن الرسالة باقية.",
+"a": 288.97,
+"b": 291.35,
+"en": "But the Qur'an was still in the room.",
+"ar": "وبقي القرآن بينهم.",
 "i": 91
 },
 {
-"a": 270.14,
-"b": 272.37,
-"en": "A year later there is a terrible battle.",
-"ar": "وبعد نحو عام، وقعت معركة شديدة.",
+"a": 293.99,
+"b": 297.18,
+"en": "A year later there is a terrible battle, at Yamamah.",
+"ar": "وبعد سنة وقعت معركة شديدة في اليمامة.",
 "i": 93
 },
 {
-"a": 272.29,
-"b": 275.55,
+"a": 297.18,
+"b": 300.35,
 "en": "Many of the people who know the Qur'an by heart are killed.",
 "ar": "وقُتل كثير من حفظة القرآن.",
 "i": 94
 },
 {
-"a": 275.79,
-"b": 277.63,
-"en": "And someone is suddenly afraid.",
-"ar": "فخاف عمر.",
+"a": 300.35,
+"b": 303.29,
+"en": "And the Prophet's friend Umar is suddenly afraid.",
+"ar": "ففزع عمر، صاحب النبي ﷺ.",
 "i": 95
 },
 {
-"a": 278.03,
-"b": 279.6,
+"a": 303.35,
+"b": 305.04,
 "en": "What if this happens again?",
 "ar": "ماذا لو تكرّر ذلك؟",
 "i": 96
 },
 {
-"a": 279.86,
-"b": 281.8,
-"en": "They call for a young man.",
-"ar": "فأرسلوا إلى شابّ.",
+"a": 305.3,
+"b": 310.12,
+"en": "Umar and Abu Bakr, the leader of the Muslims, call for a young man named Zayd.",
+"ar": "فدعا أبو بكر خليفة المسلمين وعمر شابًّا اسمه زيد بن ثابت.",
 "i": 97
 },
 {
-"a": 281.66,
-"b": 283.18,
-"en": "He used to write for the Prophet.",
-"ar": "اسمه زيد، وكان يكتب الوحي للنبي ﷺ.",
+"a": 310.13,
+"b": 311.86,
+"en": "Zayd used to write for the Prophet.",
+"ar": "وكان زيد يكتب الوحي للنبي ﷺ.",
 "i": 98
 },
 {
-"a": 283.24,
-"b": 286.74,
-"en": "Find all of it, they say. Bring it together in one place.",
-"ar": "قالوا: تتبّع القرآن فاجمعه.",
+"a": 311.98,
+"b": 316.83,
+"en": "Abu Bakr says: find all of the Qur'an, and bring it together in one place.",
+"ar": "قال أبو بكر: تتبّع القرآن فاجمعه.",
 "i": 99
 },
 {
-"a": 287.0,
-"b": 289.14,
-"en": "And he said later: if they had asked me",
-"ar": "قال: فوالله لو كلّفوني",
+"a": 317.09,
+"b": 319.5,
+"en": "And Zayd said later: if they had asked me",
+"ar": "قال زيد: فوالله لو كلّفوني",
 "i": 100
 },
 {
-"a": 288.98,
-"b": 291.49,
+"a": 319.34,
+"b": 321.7,
 "en": "to move a mountain, it would have been lighter.",
 "ar": "نقل جبل من الجبال ما كان أثقل عليّ.",
 "i": 101
 },
 {
-"a": 291.75,
-"b": 293.26,
-"en": "He goes from door to door.",
-"ar": "تتبّعه من بيت إلى بيت.",
+"a": 321.96,
+"b": 323.87,
+"en": "Zayd goes from door to door.",
+"ar": "فأخذ زيد يتتبّعه من بيت إلى بيت.",
 "i": 105
 },
 {
-"a": 293.36,
-"b": 296.08,
-"en": "He wants it in writing, and he wants it from memory.",
-"ar": "يريده مكتوبًا، ويريده محفوظًا.",
+"a": 323.95,
+"b": 327.82,
+"en": "Zayd wants every verse in writing, and he wants it from memory.",
+"ar": "يريد زيد كلّ آية مكتوبة ومحفوظة.",
 "i": 106
 },
 {
-"a": 296.26,
-"b": 300.18,
+"a": 327.98,
+"b": 331.94,
 "en": "Palm ribs. White stones. The hearts of men.",
 "ar": "من العُسُب، واللخاف، وصدور الرجال.",
 "i": 107
 },
 {
-"a": 300.44,
-"b": 303.19,
-"en": "Near the end, there are two lines he knows,",
-"ar": "وقرب النهاية، بقيت آيتان يحفظهما،",
+"a": 332.2,
+"b": 335.43,
+"en": "Near the end, there are two verses that Zayd knows,",
+"ar": "وقرب النهاية بقيت آيتان يعرفهما زيد،",
 "i": 108
 },
 {
-"a": 303.06,
-"b": 306.34,
+"a": 335.32,
+"b": 338.49,
 "en": "and everybody knows, but he cannot find them written down.",
 "ar": "لكنه لم يجدهما مكتوبتين.",
 "i": 109
 },
 {
-"a": 306.36,
-"b": 307.39,
-"en": "He keeps looking.",
-"ar": "فظلّ يبحث.",
+"a": 338.56,
+"b": 339.83,
+"en": "Zayd keeps looking.",
+"ar": "وظلّ زيد يبحث.",
 "i": 110
 },
 {
-"a": 307.67,
-"b": 309.7,
-"en": "And he finds them, with one man.",
-"ar": "حتى وجدهما عند رجل واحد.",
+"a": 339.95,
+"b": 343.46,
+"en": "And Zayd finds them, with one man, named Khuzaymah.",
+"ar": "حتى وجدهما زيد عند رجل اسمه خزيمة.",
 "i": 111
 },
 {
-"a": 333.56,
-"b": 336.26,
-"en": "When it was finished, they gave the pages to be kept.",
-"ar": "ولما اكتمل، حُفظت الصحف.",
+"a": 366.88,
+"b": 370.4,
+"en": "When Zayd had finished, the pages had to be kept safe.",
+"ar": "ولمّا انتهى زيد، حُفظت الصحف.",
 "i": 115
 },
 {
-"a": 336.26,
-"b": 338.59,
-"en": "First with one leader, then the next.",
-"ar": "عند أبي بكر، ثم عند عمر.",
+"a": 370.49,
+"b": 373.33,
+"en": "First with Abu Bakr, and then with Umar.",
+"ar": "عند أبي بكر أوّلًا، ثم عند عمر.",
 "i": 116
 },
 {
-"a": 338.61,
-"b": 341.07,
-"en": "And then with a woman. She guarded it at home.",
-"ar": "ثم عند امرأة: حفصة، حفظتها في بيتها.",
+"a": 373.32,
+"b": 377.2,
+"en": "And then with Hafsah, the daughter of Umar. She guarded them at home.",
+"ar": "ثم عند حفصة بنت عمر، فصانتها في بيتها.",
 "i": 117
 },
 {
-"a": 341.33,
-"b": 344.57,
+"a": 377.46,
+"b": 380.58,
 "en": "Years later, the Muslims are spread over half the world,",
 "ar": "ثم انتشر المسلمون في البلاد،",
 "i": 118
 },
 {
-"a": 344.41,
-"b": 347.08,
+"a": 380.42,
+"b": 383.22,
 "en": "and new people are starting to argue about how to read it.",
 "ar": "وبدأ الناس يختلفون في القراءة.",
 "i": 119
 },
 {
-"a": 347.06,
-"b": 350.02,
-"en": "So they take her pages, and make perfect copies,",
-"ar": "فأخذوا صحف حفصة، ونسخوا منها المصاحف،",
+"a": 383.41,
+"b": 388.93,
+"en": "So the leader of the Muslims, Uthman, takes Hafsah's pages, and makes perfect copies,",
+"ar": "فأخذ عثمان، خليفة المسلمين، صحف حفصة، ونسخ منها نسخًا دقيقة،",
 "i": 120
 },
 {
-"a": 349.86,
-"b": 352.2,
-"en": "and send one to every great city.",
-"ar": "وأرسلوا إلى كل ناحية مصحفًا.",
+"a": 388.79,
+"b": 391.17,
+"en": "and sends one to every great city.",
+"ar": "وأرسل إلى كل مدينة كبيرة مصحفًا.",
 "i": 121
 },
 {
-"a": 352.46,
-"b": 355.83,
+"a": 391.43,
+"b": 394.8,
 "en": "In a library in England, there are two old leaves.",
 "ar": "وفي مكتبة في بريطانيا ورقتان قديمتان.",
 "i": 123
 },
 {
-"a": 355.79,
-"b": 358.46,
+"a": 394.76,
+"b": 397.43,
 "en": "For a long time, nobody knew what they were.",
 "ar": "ظلّتا زمنًا دون أن يُعرف قدرهما.",
 "i": 124
 },
 {
-"a": 358.44,
-"b": 361.39,
+"a": 397.41,
+"b": 400.36,
 "en": "Then scientists tested the skin they are written on.",
 "ar": "ثم فحص العلماء الجلد الذي كُتبتا عليه.",
 "i": 125
 },
 {
-"a": 361.52,
-"b": 364.53,
+"a": 400.49,
+"b": 403.5,
 "en": "It comes from an animal that lived in the time of the Prophet,",
 "ar": "فإذا هو يعود إلى زمن النبي ﷺ،",
 "i": 126
 },
 {
-"a": 364.4,
-"b": 366.09,
+"a": 403.37,
+"b": 405.06,
 "en": "or within a few years of it.",
 "ar": "أو بعده بسنوات قليلة.",
 "i": 127
 },
 {
-"a": 366.01,
-"b": 368.51,
+"a": 404.98,
+"b": 407.48,
 "en": "You can open the Qur'an on your phone tonight,",
 "ar": "افتح القرآن في هاتفك الليلة،",
 "i": 128
 },
 {
-"a": 368.36,
-"b": 370.65,
+"a": 407.33,
+"b": 409.62,
 "en": "put it next to them, and read along.",
 "ar": "وضعه بجانبهما، واقرأ.",
 "i": 129
 },
 {
-"a": 373.29,
-"b": 375.37,
+"a": 412.26,
+"b": 414.34,
 "en": "But books burn. Books get wet.",
 "ar": "لكن الكتب تحترق، والكتب تبتلّ.",
 "i": 131
 },
 {
-"a": 375.35,
-"b": 377.99,
+"a": 414.32,
+"b": 416.96,
 "en": "So there has always been a second copy.",
 "ar": "لذلك كانت هناك دائمًا نسخة ثانية.",
 "i": 132
 },
 {
-"a": 378.25,
-"b": 381.07,
+"a": 417.22,
+"b": 419.9,
 "en": "A teacher says a line. A child says it back.",
 "ar": "معلّم يقرأ آية، وطفل يعيدها.",
 "i": 133
 },
 {
-"a": 381.31,
-"b": 384.53,
+"a": 420.08,
+"b": 423.16,
 "en": "No, says the teacher. Longer. Again.",
 "ar": "يقول: لا، مُدّها. أعد.",
 "i": 134
 },
 {
-"a": 384.75,
-"b": 388.35,
+"a": 423.25,
+"b": 426.77,
 "en": "That child becomes a teacher. And a new child sits down.",
 "ar": "ثم يصبح الطفل معلّمًا، ويجلس طفل جديد.",
 "i": 135
 },
 {
-"a": 388.37,
-"b": 391.1,
-"en": "From that mosque of mud until this morning,",
-"ar": "من ذلك المسجد من اللبن إلى هذا الصباح،",
+"a": 426.75,
+"b": 429.67,
+"en": "From the Prophet's mosque of mud until this morning,",
+"ar": "من مسجد النبي ﷺ المبنيّ بالطين إلى هذا الصباح،",
 "i": 136
 },
 {
-"a": 391.08,
-"b": 392.79,
+"a": 429.64,
+"b": 431.23,
 "en": "that has never stopped.",
 "ar": "لم ينقطع ذلك أبدًا.",
 "i": 137
 },
 {
-"a": 393.05,
-"b": 394.38,
-"en": "Let me tell you about one of them.",
-"ar": "دعني أحدّثك عن واحد منهم.",
+"a": 431.49,
+"b": 433.36,
+"en": "Let me tell you about one of those students.",
+"ar": "دعني أحدّثك عن واحد من هؤلاء الطلّاب.",
 "i": 138
 },
 {
-"a": 394.81,
-"b": 396.84,
-"en": "He was a scholar in West Africa.",
-"ar": "اسمه عمر بن سعيد، وكان طالب علم في غرب أفريقيا.",
+"a": 433.42,
+"b": 437.37,
+"en": "His name was Omar ibn Said, a scholar in West Africa.",
+"ar": "اسمه عمر بن سعيد، وكان عالمًا في غرب أفريقيا.",
 "i": 139
 },
 {
-"a": 396.77,
-"b": 399.31,
-"en": "He had studied for twenty five years.",
-"ar": "درس خمسًا وعشرين سنة.",
+"a": 437.48,
+"b": 439.95,
+"en": "Omar had studied for twenty five years.",
+"ar": "طلب عمر العلم خمسًا وعشرين سنة.",
 "i": 140
 },
 {
-"a": 399.46,
-"b": 402.41,
-"en": "Then an army came, and he was put in chains,",
-"ar": "ثم جاء جيش، فأُسر وقُيّد،",
+"a": 439.95,
+"b": 443.28,
+"en": "Then an army came, and Omar was put in chains,",
+"ar": "ثم جاء جيش، فقُيّد عمر بالسلاسل،",
 "i": 141
 },
 {
-"a": 402.33,
-"b": 405.72,
+"a": 443.18,
+"b": 446.28,
 "en": "and sold, and taken over the ocean, to America.",
 "ar": "وبيع، وحُمل عبر المحيط إلى أمريكا.",
 "i": 142
 },
 {
-"a": 405.98,
-"b": 408.14,
-"en": "They took his name. They took his books.",
-"ar": "أخذوا اسمه، وأخذوا كتبه.",
+"a": 446.54,
+"b": 449.58,
+"en": "The slave owners took his freedom. They took his books.",
+"ar": "أخذ منه مالكوه حرّيته، وأخذوا كتبه.",
 "i": 143
 },
 {
-"a": 407.98,
-"b": 410.77,
-"en": "He was a slave for the rest of his life.",
-"ar": "وبقي عبدًا بقية عمره.",
+"a": 449.75,
+"b": 452.34,
+"en": "Omar was a slave for the rest of his life.",
+"ar": "وبقي عمر عبدًا بقيّة حياته.",
 "i": 144
 },
 {
-"a": 410.9,
-"b": 414.31,
+"a": 452.31,
+"b": 455.6,
 "en": "And then, one day, after more than twenty years,",
 "ar": "وذات يوم، بعد أكثر من عشرين سنة،",
 "i": 145
 },
 {
-"a": 414.42,
-"b": 417.18,
-"en": "someone asked him to write the story of his life.",
-"ar": "طُلب منه أن يكتب قصة حياته.",
+"a": 455.5,
+"b": 458.58,
+"en": "someone asked Omar to write the story of his life.",
+"ar": "طلب أحدهم من عمر أن يكتب قصة حياته.",
 "i": 146
 },
 {
-"a": 417.44,
-"b": 418.41,
-"en": "He took the pen.",
-"ar": "فأخذ القلم.",
+"a": 458.84,
+"b": 460.13,
+"en": "Omar took the pen.",
+"ar": "فأخذ عمر القلم.",
 "i": 147
 },
 {
-"a": 418.62,
-"b": 420.43,
-"en": "And he did not begin with his name.",
-"ar": "ولم يبدأ باسمه.",
+"a": 459.98,
+"b": 462.76,
+"en": "And Omar did not begin with his name.",
+"ar": "ولم يبدأ عمر باسمه.",
 "i": 148
 },
 {
-"a": 420.62,
-"b": 423.03,
-"en": "He began with this. From memory.",
-"ar": "بل بدأ بهذا، من حفظه.",
+"a": 462.69,
+"b": 466.58,
+"en": "Omar began with a chapter of the Qur'an. From memory.",
+"ar": "بل بدأ عمر بسورة من القرآن، من حفظه.",
 "i": 149
 },
 {
-"a": 436.07,
-"b": 438.8,
-"en": "Written by a man that other people thought they owned.",
-"ar": "كتبها رجل ظنّ الناس أنهم يملكونه.",
+"a": 479.09,
+"b": 482.76,
+"en": "Written by Omar, a man that other people thought they owned.",
+"ar": "كتبها عمر، رجل ظنّ آخرون أنهم يملكونه.",
 "i": 152
 },
 {
-"a": 439.06,
-"b": 441.0,
-"en": "You can see those pages today.",
-"ar": "ويمكنك أن ترى تلك الصفحات اليوم.",
+"a": 483.02,
+"b": 484.84,
+"en": "You can see Omar's pages today.",
+"ar": "ويمكنك اليوم أن ترى صفحات عمر.",
 "i": 153
 },
 {
-"a": 441.09,
-"b": 443.44,
-"en": "This is what God had promised.",
-"ar": "وهذا ما وعد الله به.",
+"a": 484.94,
+"b": 487.72,
+"en": "God had promised to protect the Qur'an.",
+"ar": "وقد وعد الله أن يحفظ القرآن.",
 "i": 154
 },
 {
-"a": 458.29,
-"b": 459.92,
-"en": "So, which night is it?",
-"ar": "فأيّ ليلة هي؟",
+"a": 502.75,
+"b": 505.45,
+"en": "So, which night is the Night of Decree?",
+"ar": "فأيّ ليلة هي ليلة القدر؟",
 "i": 157
 },
 {
-"a": 460.18,
-"b": 461.94,
-"en": "He came out one evening to tell them.",
-"ar": "خرج النبي ﷺ ليخبرهم بها.",
+"a": 505.71,
+"b": 508.39,
+"en": "The Prophet came out one evening to tell the Muslims.",
+"ar": "خرج النبي ﷺ ذات مساء ليخبر المسلمين بها.",
 "i": 158
 },
 {
-"a": 461.99,
-"b": 464.34,
+"a": 508.48,
+"b": 510.86,
 "en": "And in the mosque, two men were arguing.",
 "ar": "فوجد رجلين يتخاصمان.",
 "i": 159
 },
 {
-"a": 464.33,
-"b": 466.46,
+"a": 511.07,
+"b": 513.0,
 "en": "And the knowledge of it was taken away.",
 "ar": "فرُفع العلم بها.",
 "i": 160
 },
 {
-"a": 466.51,
-"b": 468.62,
+"a": 512.87,
+"b": 515.39,
 "en": "Because two people were shouting at each other.",
 "ar": "بسبب خصومة بين اثنين.",
 "i": 161
 },
 {
-"a": 468.58,
-"b": 471.47,
+"a": 515.71,
+"b": 518.8,
 "en": "Remember that, the next time you want to win a fight in Ramadan.",
 "ar": "تذكّر هذا حين تريد أن تنتصر في خصومة في رمضان.",
 "i": 162
 },
 {
-"a": 471.73,
-"b": 474.47,
-"en": "But he said: maybe that is better for you.",
-"ar": "لكنه قال: وعسى أن يكون خيرًا لكم.",
+"a": 519.06,
+"b": 522.11,
+"en": "But the Prophet said: maybe that is better for you.",
+"ar": "لكنّ النبي ﷺ قال: وعسى أن يكون خيرًا لكم.",
 "i": 163
 },
 {
-"a": 474.47,
-"b": 477.36,
+"a": 522.24,
+"b": 525.47,
 "en": "Look for it in the last ten nights. In the odd ones.",
 "ar": "فالتمسوها في العشر الأواخر، في الوتر.",
 "i": 164
 },
 {
-"a": 477.62,
-"b": 479.26,
-"en": "One year he saw in a dream",
-"ar": "وفي عام رأى في المنام",
+"a": 525.73,
+"b": 527.46,
+"en": "One year the Prophet saw in a dream",
+"ar": "ورأى النبي ﷺ في المنام ذات سنة",
 "i": 165
 },
 {
-"a": 479.1,
-"b": 481.65,
+"a": 527.3,
+"b": 530.25,
 "en": "that he would be praying in mud and water.",
 "ar": "أنه يسجد في ماء وطين.",
 "i": 166
 },
 {
-"a": 481.66,
-"b": 485.18,
+"a": 530.46,
+"b": 533.88,
 "en": "And on the twenty first, it rained. The roof leaked.",
 "ar": "فأمطرت ليلة إحدى وعشرين، وسال السقف.",
 "i": 167
 },
 {
-"a": 485.11,
-"b": 487.42,
-"en": "And they saw the mud on his forehead.",
-"ar": "ورأوا أثر الطين على جبهته.",
+"a": 533.81,
+"b": 536.97,
+"en": "And the Muslims saw the mud on the Prophet's forehead.",
+"ar": "ورأى المسلمون أثر الطين على جبهة النبي ﷺ.",
 "i": 168
 },
 {
-"a": 487.68,
-"b": 490.54,
-"en": "One of his students swore it is the twenty seventh.",
-"ar": "وحلف أحد الصحابة أنها ليلة سبع وعشرين.",
+"a": 537.23,
+"b": 541.47,
+"en": "Ubayy, one of the Prophet's students, swore it is the twenty seventh.",
+"ar": "وحلف أُبيّ، أحد تلاميذ النبي ﷺ، أنها ليلة سبع وعشرين.",
 "i": 169
 },
 {
-"a": 490.8,
-"b": 492.72,
+"a": 541.73,
+"b": 543.51,
 "en": "So nobody can tell you for sure.",
 "ar": "فلا أحد يستطيع أن يجزم.",
 "i": 171
 },
 {
-"a": 492.86,
-"b": 496.64,
+"a": 543.6,
+"b": 547.24,
 "en": "If someone sends you a message with the exact night, be careful.",
 "ar": "وإن أرسل إليك أحد يحدّدها يقينًا، فاحذر.",
 "i": 172
 },
 {
-"a": 496.9,
-"b": 497.75,
-"en": "Why hide it?",
-"ar": "فلماذا أُخفيت؟",
+"a": 547.5,
+"b": 549.25,
+"en": "Why did God hide the night?",
+"ar": "لماذا أخفى الله هذه الليلة؟",
 "i": 173
 },
 {
-"a": 497.86,
-"b": 500.45,
+"a": 549.48,
+"b": 551.98,
 "en": "If you knew, you would come for one night.",
 "ar": "لو عرفتها، لجئت ليلة واحدة.",
 "i": 174
 },
 {
-"a": 500.35,
-"b": 502.91,
-"en": "He wanted to see you ten times.",
-"ar": "أما الآن، فأنت تأتي عشر ليال.",
+"a": 552.05,
+"b": 555.3,
+"en": "Now you come, and look for it, ten times.",
+"ar": "أما الآن، فأنت تأتي وتبحث عنها عشر ليال.",
 "i": 175
 },
 {
-"a": 503.17,
-"b": 506.2,
-"en": "When those ten nights came, he did not sleep much.",
-"ar": "وكان إذا دخلت العشر أحيا الليل.",
+"a": 555.56,
+"b": 559.22,
+"en": "When those last ten nights came, the Prophet did not sleep much.",
+"ar": "وكان النبي ﷺ إذا دخلت العشر الأواخر لا ينام إلا قليلًا،",
 "i": 176
 },
 {
-"a": 506.11,
-"b": 507.77,
-"en": "He woke up his family.",
-"ar": "وأيقظ أهله.",
+"a": 559.33,
+"b": 560.96,
+"en": "The Prophet woke up his family.",
+"ar": "ويوقظ أهله.",
 "i": 177
 },
 {
-"a": 507.7,
-"b": 509.45,
-"en": "He did not keep it for himself.",
-"ar": "ولم يحتفظ بها لنفسه.",
+"a": 560.98,
+"b": 563.51,
+"en": "The Prophet did not keep those nights for himself.",
+"ar": "لم يجعل النبي ﷺ تلك الليالي لنفسه وحده.",
 "i": 178
 },
 {
-"a": 509.71,
-"b": 512.55,
-"en": "And his wife asked him the question that you would ask.",
-"ar": "وسألته عائشة السؤال الذي كنت ستسأله.",
+"a": 563.77,
+"b": 566.57,
+"en": "And his wife Aishah asked him the question that you would ask.",
+"ar": "فسألته زوجته عائشة السؤال الذي قد تسأله أنت:",
 "i": 179
 },
 {
-"a": 512.85,
-"b": 515.16,
-"en": "If I find it, what do I say?",
-"ar": "أرأيت إن علمت أيّ ليلة هي، ما أقول فيها؟",
+"a": 567.04,
+"b": 569.41,
+"en": "If I find that night, what do I say?",
+"ar": "أرأيت إن علمتُ أيّ ليلة ليلة القدر، ما أقول فيها؟",
 "i": 180
 },
 {
-"a": 515.42,
-"b": 517.59,
+"a": 569.67,
+"b": 571.97,
 "en": "One night, worth a whole life.",
 "ar": "ليلة تعدل عمرًا.",
 "i": 181
 },
 {
-"a": 517.81,
-"b": 521.57,
+"a": 571.94,
+"b": 575.87,
 "en": "You could ask for anything. Money. Health. A house.",
 "ar": "يمكنك أن تسأل أي شيء.",
 "i": 182
 },
 {
-"a": 521.81,
-"b": 523.15,
-"en": "He taught her one line.",
-"ar": "فعلّمها جملة واحدة.",
+"a": 575.89,
+"b": 578.04,
+"en": "The Prophet taught Aishah one line.",
+"ar": "فعلّمها النبي ﷺ جملة واحدة.",
 "i": 183
 },
 {
-"a": 523.41,
-"b": 526.0,
+"a": 578.3,
+"b": 580.89,
 "en": "O God, You are the One who pardons,",
 "ar": "اللهم إنك عفوّ",
 "i": 184
 },
 {
-"a": 525.95,
-"b": 527.38,
+"a": 580.84,
+"b": 582.27,
 "en": "and You love to pardon.",
 "ar": "تحبّ العفو",
 "i": 185
 },
 {
-"a": 527.31,
-"b": 528.34,
+"a": 582.2,
+"b": 583.23,
 "en": "So pardon me.",
 "ar": "فاعفُ عني.",
 "i": 186
 },
 {
-"a": 528.6,
-"b": 529.43,
+"a": 583.49,
+"b": 584.32,
 "en": "That is all.",
 "ar": "هذا كل شيء.",
 "i": 187
 },
 {
-"a": 529.37,
-"b": 539.59,
+"a": 584.26,
+"b": 594.48,
 "en": "Because if He pardons you, you have everything.",
 "ar": "فإن عفا عنك، فقد نلت كل شيء.",
 "i": 188
 },
 {
-"a": 542.23,
-"b": 544.26,
+"a": 597.12,
+"b": 599.15,
 "en": "Maybe you did not have a good Ramadan.",
 "ar": "ربما لم يكن رمضانك كما تمنّيت.",
 "i": 190
 },
 {
-"a": 544.44,
-"b": 547.98,
+"a": 599.33,
+"b": 602.87,
 "en": "You were tired. You missed days. You got angry.",
 "ar": "تعبت، وفاتتك أيام، وغضبت.",
 "i": 191
 },
 {
-"a": 547.83,
-"b": 549.99,
+"a": 602.72,
+"b": 604.88,
 "en": "You think that it is too late now.",
 "ar": "وتظنّ أن الوقت فات.",
 "i": 192
 },
 {
-"a": 550.25,
-"b": 551.59,
+"a": 605.14,
+"b": 606.48,
 "en": "It is not too late.",
 "ar": "لم يفت.",
 "i": 193
 },
 {
-"a": 551.7,
-"b": 553.71,
+"a": 606.59,
+"b": 608.6,
 "en": "You are inside the last ten.",
 "ar": "فأنت في العشر الأواخر.",
 "i": 194
 },
 {
-"a": 553.65,
-"b": 557.2,
+"a": 608.54,
+"b": 612.09,
 "en": "God kept the best for the end, for people like you and me.",
 "ar": "وقد جعل الله خيره في آخره.",
 "i": 195
 },
 {
-"a": 557.46,
-"b": 559.24,
+"a": 612.35,
+"b": 614.13,
 "en": "You don't need to do something huge.",
 "ar": "لا يلزم أن تفعل شيئًا ضخمًا.",
 "i": 196
 },
 {
-"a": 559.21,
-"b": 562.33,
+"a": 614.1,
+"b": 617.22,
 "en": "Wash. Stand up. Two short prayers.",
 "ar": "توضّأ، وقم، وصلّ ركعتين.",
 "i": 197
 },
 {
-"a": 562.28,
-"b": 566.16,
+"a": 617.17,
+"b": 621.05,
 "en": "Read one page, slowly, like a letter that is addressed to you.",
 "ar": "واقرأ صفحة، ببطء، كأنها رسالة إليك.",
 "i": 198
 },
 {
-"a": 566.23,
-"b": 568.61,
+"a": 621.12,
+"b": 623.5,
 "en": "Give something small, every night of the ten.",
 "ar": "وتصدّق بشيء يسير كل ليلة من العشر.",
 "i": 199
 },
 {
-"a": 568.73,
-"b": 569.83,
+"a": 623.62,
+"b": 624.72,
 "en": "Then you can't miss it.",
 "ar": "فلا تفوتك.",
 "i": 200
 },
 {
-"a": 570.09,
-"b": 572.69,
+"a": 624.98,
+"b": 627.58,
 "en": "If you are a mother, and the baby will not sleep,",
 "ar": "وإن كنتِ أمًّا، ورضيعك لا ينام،",
 "i": 201
 },
 {
-"a": 572.62,
-"b": 574.09,
+"a": 627.51,
+"b": 628.98,
 "en": "say it while you rock him.",
 "ar": "فقوليها وأنت تهزّينه.",
 "i": 202
 },
 {
-"a": 574.23,
-"b": 576.36,
+"a": 629.12,
+"b": 631.25,
 "en": "If you are at work, say it at the wheel.",
 "ar": "وإن كنت في عملك، فقلها خلف المقود.",
 "i": 203
 },
 {
-"a": 576.62,
-"b": 577.86,
+"a": 631.51,
+"b": 632.75,
 "en": "And forgive somebody.",
 "ar": "واعفُ عن أحد.",
 "i": 205
 },
 {
-"a": 578.15,
-"b": 580.07,
+"a": 633.04,
+"b": 634.96,
 "en": "You are asking to be pardoned.",
 "ar": "فأنت تسأل العفو.",
 "i": 206
 },
 {
-"a": 580.06,
-"b": 582.59,
+"a": 634.95,
+"b": 637.48,
 "en": "Don't come with your hands full of old anger.",
 "ar": "فلا تأتِ ويداك مليئتان بغضب قديم.",
 "i": 207
 },
 {
-"a": 582.85,
-"b": 585.72,
+"a": 637.74,
+"b": 640.61,
 "en": "Somewhere tonight, someone is awake in a room.",
 "ar": "وفي مكان ما الليلة، شخص مستيقظ في غرفته.",
 "i": 208
 },
 {
-"a": 585.68,
-"b": 587.33,
+"a": 640.57,
+"b": 642.22,
 "en": "They think that nobody knows.",
 "ar": "يظنّ أن أحدًا لا يعلم به.",
 "i": 209
 },
 {
-"a": 587.2,
-"b": 589.31,
+"a": 642.09,
+"b": 644.2,
 "en": "And the angels are coming down.",
 "ar": "والملائكة تتنزّل.",
 "i": 210
 },
 {
-"a": 589.57,
-"b": 590.76,
-"en": "It could be tonight.",
-"ar": "قد تكون الليلة.",
+"a": 644.46,
+"b": 646.56,
+"en": "It could be tonight, the Night of Decree.",
+"ar": "قد تكون الليلة هي ليلة القدر.",
 "i": 211
 },
 {
-"a": 590.73,
-"b": 593.13,
+"a": 646.76,
+"b": 649.18,
 "en": "Peace. Until the first light.",
 "ar": "سلام هي حتى مطلع الفجر.",
 "i": 212
@@ -3139,37 +3139,37 @@
 ],
 "chapters": [
 {
-"at": 73.06,
+"at": 79.47,
 "en": "What comes down",
 "ar": "ما الذي ينزل؟"
 },
 {
-"at": 109.54,
+"at": 118.17,
 "en": "Twenty three years",
 "ar": "ثلاث وعشرون سنة"
 },
 {
-"at": 201.92,
+"at": 218.1,
 "en": "Read it to me",
 "ar": "اقرأ عليّ"
 },
 {
-"at": 267.9,
+"at": 291.75,
 "en": "The heaviest job",
 "ar": "أثقل مهمة"
 },
 {
-"at": 371.05,
+"at": 410.02,
 "en": "The hearts",
 "ar": "الصدور"
 },
 {
-"at": 456.05,
+"at": 500.51,
 "en": "Looking for it",
 "ar": "البحث عنها"
 },
 {
-"at": 539.99,
+"at": 594.88,
 "en": "Until the dawn",
 "ar": "حتى مطلع الفجر"
 }
@@ -3178,41 +3178,41 @@
 {
 "at": 26.25,
 "ref": "97:1-5",
-"secs": 39.33,
-"who": "Ali al-Hudhaify",
+"secs": 45.74,
+"who": "Aaqib Azeez",
 "parts": [
 [
-"hudhaify-097001.mp3",
+"aaqib-097001.flac",
 0,
-8.37
+8.61
 ],
 [
-"hudhaify-097002.mp3",
-0.56,
-6.33
+"aaqib-097002.flac",
+0,
+6.56
 ],
 [
-"hudhaify-097003.mp3",
-0.27,
-5.62
+"aaqib-097003.flac",
+0,
+6.86
 ],
 [
-"hudhaify-097004.mp3",
-0.4,
-11.08
+"aaqib-097004.flac",
+0,
+13.28
 ],
 [
-"hudhaify-097005.mp3",
-0.34,
-4.85
+"aaqib-097005.flac",
+0,
+5.78
 ]
 ],
 "starts": [
 1.4,
-10.12,
-16.24,
-21.94,
-32.97
+10.36,
+17.27,
+24.48,
+38.11
 ],
 "ayahs": [
 [
@@ -3239,37 +3239,37 @@
 "name": "Qur'an 97:1-5"
 },
 {
-"at": 147.69,
+"at": 160.52,
 "ref": "80:1-4",
-"secs": 24.18,
-"who": "Ali al-Hudhaify",
+"secs": 25.29,
+"who": "Aaqib Azeez",
 "parts": [
 [
-"hudhaify-080001.mp3",
+"aaqib-080001.flac",
 0,
-3.69
+3.04
 ],
 [
-"hudhaify-080002.mp3",
+"aaqib-080002.flac",
 0,
-5.52
+5.48
 ],
 [
-"hudhaify-080003.mp3",
-0.29,
-5.26
+"aaqib-080003.flac",
+0,
+6.11
 ],
 [
-"hudhaify-080004.mp3",
+"aaqib-080004.flac",
 0,
-5.7
+6.36
 ]
 ],
 "starts": [
 1.4,
-5.44,
-11.31,
-16.63
+4.79,
+10.62,
+17.08
 ],
 "ayahs": [
 [
@@ -3292,15 +3292,15 @@
 "name": "Qur'an 80:1-4"
 },
 {
-"at": 309.6,
+"at": 343.36,
 "ref": "9:128",
-"secs": 23.72,
-"who": "Ali al-Hudhaify",
+"secs": 23.28,
+"who": "Aaqib Azeez",
 "parts": [
 [
-"hudhaify-009128.mp3",
-0.61,
-21.08
+"aaqib-009128.flac",
+0,
+20.03
 ]
 ],
 "starts": [
@@ -3315,15 +3315,15 @@
 "name": "Qur'an 9:128"
 },
 {
-"at": 422.93,
+"at": 466.48,
 "ref": "67:1",
-"secs": 12.9,
-"who": "Ali al-Hudhaify",
+"secs": 12.37,
+"who": "Aaqib Azeez",
 "parts": [
 [
-"hudhaify-067001.mp3",
-0.63,
-10.28
+"aaqib-067001.flac",
+0,
+9.12
 ]
 ],
 "starts": [
@@ -3338,15 +3338,15 @@
 "name": "Qur'an 67:1"
 },
 {
-"at": 443.34,
+"at": 487.62,
 "ref": "15:9",
-"secs": 11.91,
-"who": "Ali al-Hudhaify",
+"secs": 12.09,
+"who": "Aaqib Azeez",
 "parts": [
 [
-"hudhaify-015009.mp3",
+"aaqib-015009.flac",
 0,
-8.66
+8.84
 ]
 ],
 "starts": [
@@ -3364,13 +3364,13 @@
 "names": [
 {
 "take": "film-ar-dua-v1",
-"at": 529.43,
+"at": 584.32,
 "room": 7.2
 }
 ],
 "title": [
 {
-"at": 69.41,
+"at": 75.82,
 "en": "The Night of Decree",
 "ar": "ليلة القدر"
 }

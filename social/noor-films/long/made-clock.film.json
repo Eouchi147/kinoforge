@@ -1,7 +1,7 @@
 {
 "film": "made-clock",
 "fps": 24,
-"frames": 1577,
+"frames": 1612,
 "fade": 10,
 "shots": [
 {
@@ -12,36 +12,36 @@
 "at": 0.0,
 "pos": 1290,
 "first": 0,
-"frames": 112
+"frames": 125
 },
 {
 "line": "The bird whistles,",
 "set": "made:31",
 "scene": "made",
 "shot": 31,
-"at": 4.469,
+"at": 5.003,
 "pos": 1290,
-"first": 102,
-"frames": 68
+"first": 115,
+"frames": 67
 },
 {
 "line": "A ball rolls",
 "set": "made:32",
 "scene": "made",
 "shot": 32,
-"at": 6.861000000000001,
+"at": 7.395,
 "pos": 1290,
-"first": 160,
-"frames": 85
+"first": 172,
+"frames": 86
 },
 {
 "line": "The dragon is",
 "set": "made:33",
 "scene": "made",
 "shot": 33,
-"at": 10.0,
+"at": 10.533999999999999,
 "pos": 1290,
-"first": 235,
+"first": 248,
 "frames": 62
 },
 {
@@ -49,9 +49,9 @@
 "set": "made:34",
 "scene": "made",
 "shot": 34,
-"at": 12.156,
+"at": 12.69,
 "pos": 1290,
-"first": 287,
+"first": 300,
 "frames": 68
 },
 {
@@ -59,9 +59,9 @@
 "set": "made:35",
 "scene": "made",
 "shot": 35,
-"at": 14.584,
+"at": 15.117999999999999,
 "pos": 1290,
-"first": 345,
+"first": 358,
 "frames": 80
 },
 {
@@ -69,9 +69,9 @@
 "set": "made:36",
 "scene": "made",
 "shot": 36,
-"at": 17.489,
+"at": 18.023,
 "pos": 1290,
-"first": 415,
+"first": 428,
 "frames": 81
 },
 {
@@ -79,9 +79,9 @@
 "set": "made:37",
 "scene": "made",
 "shot": 37,
-"at": 20.467000000000002,
+"at": 21.001,
 "pos": 1290,
-"first": 486,
+"first": 499,
 "frames": 95
 },
 {
@@ -89,9 +89,9 @@
 "set": "made:38",
 "scene": "made",
 "shot": 38,
-"at": 24.004,
+"at": 24.538,
 "pos": 1290,
-"first": 571,
+"first": 584,
 "frames": 66
 },
 {
@@ -99,9 +99,9 @@
 "set": "made:39",
 "scene": "made",
 "shot": 39,
-"at": 26.328000000000003,
+"at": 26.862000000000002,
 "pos": 1290,
-"first": 627,
+"first": 640,
 "frames": 94
 },
 {
@@ -109,9 +109,9 @@
 "set": "made:40",
 "scene": "made",
 "shot": 40,
-"at": 29.844,
+"at": 30.378,
 "pos": 1290,
-"first": 711,
+"first": 724,
 "frames": 88
 },
 {
@@ -119,9 +119,9 @@
 "set": "made:41",
 "scene": "made",
 "shot": 41,
-"at": 33.104,
+"at": 33.638,
 "pos": 1290,
-"first": 789,
+"first": 802,
 "frames": 79
 },
 {
@@ -129,9 +129,9 @@
 "set": "made:42",
 "scene": "made",
 "shot": 42,
-"at": 35.977,
+"at": 36.510999999999996,
 "pos": 1290,
-"first": 858,
+"first": 871,
 "frames": 77
 },
 {
@@ -139,9 +139,9 @@
 "set": "made:43",
 "scene": "made",
 "shot": 43,
-"at": 38.739999999999995,
+"at": 39.273999999999994,
 "pos": 1290,
-"first": 925,
+"first": 938,
 "frames": 105
 },
 {
@@ -149,9 +149,9 @@
 "set": "made:44",
 "scene": "made",
 "shot": 44,
-"at": 42.69599999999999,
+"at": 43.22999999999999,
 "pos": 1290,
-"first": 1020,
+"first": 1033,
 "frames": 77
 },
 {
@@ -159,49 +159,49 @@
 "set": "made:45",
 "scene": "made",
 "shot": 45,
-"at": 45.50599999999999,
+"at": 46.03999999999999,
 "pos": 1290,
-"first": 1087,
-"frames": 55
+"first": 1100,
+"frames": 58
 },
 {
 "line": "There, a bowl",
 "set": "made:46",
 "scene": "made",
 "shot": 46,
-"at": 47.394999999999996,
+"at": 48.03399999999999,
 "pos": 1290,
-"first": 1132,
-"frames": 102
+"first": 1148,
+"frames": 97
 },
 {
 "line": "The dragons are",
 "set": "made:47",
 "scene": "made",
 "shot": 47,
-"at": 51.205,
+"at": 51.675999999999995,
 "pos": 1290,
-"first": 1224,
-"frames": 49
+"first": 1235,
+"frames": 51
 },
 {
 "line": "One engineer,",
 "set": "made:48",
 "scene": "made",
 "shot": 48,
-"at": 52.838,
+"at": 53.37199999999999,
 "pos": 1290,
-"first": 1263,
-"frames": 123
+"first": 1276,
+"frames": 144
 },
 {
 "line": "And the best",
 "set": "made:50",
 "scene": "made",
 "shot": 50,
-"at": 57.542,
+"at": 58.97599999999999,
 "pos": 1290,
-"first": 1376,
+"first": 1410,
 "frames": 67
 },
 {
@@ -209,172 +209,172 @@
 "set": "made:51",
 "scene": "made",
 "shot": 51,
-"at": 59.913000000000004,
+"at": 61.346999999999994,
 "pos": 1290,
-"first": 1433,
-"frames": 144
+"first": 1467,
+"frames": 145
 }
 ],
 "words": [
 {
 "kind": "line",
-"text": "Do not blink. This happens once every half hour.",
-"sub": "لا ترمش. هذا يحدث مرة كل نصف ساعة.",
+"text": "Do not blink. This clock does this once every half hour.",
+"sub": "لا ترمش. هذه الساعة تفعل هذا مرّة كلّ نصف ساعة.",
 "at": 0.0,
-"secs": 4.149
+"secs": 4.683
 },
 {
 "kind": "line",
 "text": "The bird whistles, and spins.",
 "sub": "يصفر الطائر ويدور.",
-"at": 4.469,
+"at": 5.003,
 "secs": 2.392
 },
 {
 "kind": "line",
 "text": "A ball rolls out, and falls into a dragon's mouth.",
 "sub": "وتخرج كرة فتسقط في فم تنّين.",
-"at": 6.861,
+"at": 7.395,
 "secs": 3.139
 },
 {
 "kind": "line",
 "text": "The dragon is heavy now. Down he goes,",
 "sub": "يثقل التنّين فينحني إلى الأسفل،",
-"at": 10.0,
+"at": 10.534,
 "secs": 2.156
 },
 {
 "kind": "line",
 "text": "and drops the ball into a vase.",
 "sub": "ويُلقي الكرة في إناء.",
-"at": 12.156,
+"at": 12.69,
 "secs": 2.428
 },
 {
 "kind": "line",
 "text": "The driver hits the elephant. Bang.",
 "sub": "فيضرب السائق الفيل. طَق!",
-"at": 14.584,
+"at": 15.118,
 "secs": 2.585
 },
 {
 "kind": "line",
 "text": "But who is counting? Open the elephant.",
 "sub": "ولكن من الذي يعُدّ؟ افتح الفيل.",
-"at": 17.489,
+"at": 18.023,
 "secs": 2.978
 },
 {
 "kind": "line",
 "text": "In his belly there is water, and on the water, a bowl.",
 "sub": "في بطنه ماء، وعلى الماء طاسة.",
-"at": 20.467,
+"at": 21.001,
 "secs": 3.537
 },
 {
 "kind": "line",
 "text": "The bowl has one tiny hole.",
 "sub": "وفي الطاسة ثقب صغير جدًّا.",
-"at": 24.004,
+"at": 24.538,
 "secs": 2.324
 },
 {
 "kind": "line",
 "text": "It fills. It sinks. That takes half an hour.",
 "sub": "فتمتلئ، ثم تغرق، وذلك في نصف ساعة.",
-"at": 26.328,
+"at": 26.862,
 "secs": 3.516
 },
 {
 "kind": "line",
 "text": "And as it goes under, it pulls a rope.",
 "sub": "وحين تغوص، تشدّ حبلًا.",
-"at": 29.844,
+"at": 30.378,
 "secs": 2.94
 },
 {
 "kind": "line",
 "text": "Good. But now the bowl is at the bottom.",
 "sub": "حسنًا، لكن الطاسة الآن في القاع.",
-"at": 33.104,
+"at": 33.638,
 "secs": 2.873
 },
 {
 "kind": "line",
 "text": "Who brings it back up?",
 "sub": "فمن يعيدها إلى الأعلى؟",
-"at": 35.977,
+"at": 36.511,
 "secs": 1.382
 },
 {
 "kind": "line",
 "text": "Look at the dragon again.",
 "sub": "انظر إلى التنّين مرة أخرى.",
-"at": 37.359,
+"at": 37.893,
 "secs": 1.381
 },
 {
 "kind": "line",
 "text": "When he bends down with the ball,",
 "sub": "حين ينحني بالكرة،",
-"at": 38.74,
+"at": 39.274,
 "secs": 1.717
 },
 {
 "kind": "line",
 "text": "his weight lifts the bowl out of the water.",
 "sub": "يرفع ثقله الطاسة من الماء.",
-"at": 40.457,
+"at": 40.991,
 "secs": 2.239
 },
 {
 "kind": "line",
 "text": "It floats. It starts to fill.",
 "sub": "فتطفو، وتبدأ تمتلئ من جديد.",
-"at": 42.696,
+"at": 43.23,
 "secs": 2.49
 },
 {
 "kind": "line",
 "text": "The elephant is from India.",
 "sub": "الفيل من الهند،",
-"at": 45.506,
-"secs": 1.889
+"at": 46.04,
+"secs": 1.994
 },
 {
 "kind": "line",
 "text": "There, a bowl with a hole had told the time for centuries.",
 "sub": "وهناك عرف الناس الوقت قبل ذلك بقرون بطاسة مثقوبة.",
-"at": 47.395,
-"secs": 3.81
+"at": 48.034,
+"secs": 3.642
 },
 {
 "kind": "line",
 "text": "The dragons are from China.",
 "sub": "والتنانين من الصين.",
-"at": 51.205,
-"secs": 1.633
+"at": 51.676,
+"secs": 1.696
 },
 {
 "kind": "line",
-"text": "One engineer, eight hundred years ago, put them on one clock.",
-"sub": "وجمعها مهندس واحد، قبل ثمانمئة عام، في ساعة واحدة.",
-"at": 52.838,
-"secs": 4.384
+"text": "One engineer, al-Jazari, eight hundred years ago, put them on one clock.",
+"sub": "ومهندس واحد، الجزري، جمعها قبل ثمانمئة سنة في ساعة واحدة.",
+"at": 53.372,
+"secs": 5.284
 },
 {
 "kind": "line",
 "text": "And the best part nobody sees.",
 "sub": "وأجمل ما فيها لا يراه أحد:",
-"at": 57.542,
+"at": 58.976,
 "secs": 2.371
 },
 {
 "kind": "line",
 "text": "The end of every half hour is what starts the next.",
 "sub": "نهاية كل نصف ساعة هي التي تبدأ ما بعدها.",
-"at": 59.913,
+"at": 61.347,
 "secs": 3.599
 }
 ]
