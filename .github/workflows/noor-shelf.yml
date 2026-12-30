@@ -48,7 +48,7 @@ jobs:
         with: { sparse-checkout: social/noor-launch }
       - working-directory: social/noor-launch
         run: |
-          mkdir -p shelf; for f in shelf/*.mp4 shelf/*.jpg; do [ -e "$f" ] && gh release upload noor-videos "$f" --clobber; done
+          mkdir -p shelf; python3 where.py put
           python3 - <<'P'
           import json, urllib.request
           M = json.load(open('manifest.json'))['videos']; bad = 0
