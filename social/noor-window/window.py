@@ -2,7 +2,7 @@
 window.py <film.json> <out.mp4> [first frame] [last frame] | window.py <film.json> still <out.jpg> <sec>...
 The place is a photograph in full light range (Poly Haven, CC0), so its lamps blur into real discs of light. The glass has fog, the finger's strokes, beads along their edges,
 drops that run down and clear a trail, and rain on the outside. Everything on the glass lives in glass coordinates; the camera only looks at it."""
-import os, sys, json, subprocess, pathlib, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
+import os, sys, json, subprocess, pathlib, itertools, numpy as np, cv2; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'noor-films')); from clock import clock, LONGER
 from PIL import Image, ImageDraw, ImageFont
 H = pathlib.Path(__file__).parent; sys.path.insert(0, str(H / '../noor-kalima')); from pen import order
 cv2.setNumThreads(2); F = json.loads(open(sys.argv[1]).read()); FPS = 30; W, Hh = 1080, 1920; TOTAL = F['total']; GW, GH = 1188, 2112; OX, OY = (GW - W) // 2, (GH - Hh) // 2
@@ -133,6 +133,25 @@ VY, VX = np.mgrid[0:Hh, 0:W].astype(f32); VIG = (1 - .34 * np.clip(np.hypot((VX 
 def film(x): x = x * (2.51 * x + .03) / (x * (2.43 * x + .59) + .14); return np.clip(x, 0, 1) ** (1 / 2.2)
 BR = str(H / '../noor-kalima/Bricolage.ttf'); LOGO = np.array(Image.open(H / 'logo.png').convert('RGBA').resize((560, 263), Image.LANCZOS)).astype(f32) / 255
 _g = ((LOGO[..., 0] > .667) & (LOGO[..., 2] < .47))[..., None]; LOGO[..., :3] = LOGO[..., :3] * _g + np.array([248, 242, 229], f32) / 255 * (1 - _g)  # the light version: only the gold mark keeps its colour
+def first(img, s, al, wide=930, tall=800, big=172, mid=880, _m={}):  # as large as it fits: each line of the text may be broken once, at the end of a sentence if there is one, else where the halves are most alike
+    if s not in _m:
+        face = lambda z: ImageFont.truetype(BR, z); fo = {}
+        def f(z):
+            if z not in fo: fo[z] = face(z); fo[z].set_variation_by_axes([{b'Weight': 780, b'Width': 100}.get(x['name'], 96) for x in fo[z].get_variation_axes()])
+            return fo[z]
+        am = lambda z: ImageFont.truetype(str(H / '../noor-story/Amiri-Bold.ttf'), int(z * .94)); bits = lambda l: [w for w in l.replace('ﷺ', '|ﷺ|').split('|') if w]; ln = lambda l, z: sum((am(z) if w == 'ﷺ' else f(z)).getlength(w) for w in bits(l)); best = None
+        def ways(l):
+            w = l.replace(' ﷺ', '\u00a0ﷺ').split(' '); c = [(' '.join(w[:i]), ' '.join(w[i:])) for i in range(1, len(w))]; dot = [x for x in c if x[0][-1] in '.:?']; yield [l]
+            if c: yield list(min(dot or c, key=lambda x: max(ln(x[0], 100), ln(x[1], 100))))
+        for L in itertools.product(*[list(ways(l)) for l in s.split('|')]):
+            L = [x.replace('\u00a0', ' ') for y in L for x in y]; z = int(min(big, 100 * wide / max(ln(l, 100) for l in L), tall / (len(L) * 1.02)))
+            if best is None or z > best[0] * 1.08: best = (z, L)
+        z, L = best; h = z * 1.02; m = Image.new('L', (W, Hh)); D = ImageDraw.Draw(m)
+        for i, l in enumerate(L):
+            x = W / 2 - ln(l, z) / 2; y = mid + (i - (len(L) - 1) / 2) * h
+            for w in bits(l): g = am(z) if w == 'ﷺ' else f(z); D.text((x, y), w, font=g, fill=255, anchor='lm'); x += g.getlength(w)
+        m = np.array(m, f32) / 255; far, near = blur(m, 90), cv2.GaussianBlur(m, (0, 0), 16); _m[s] = (m[..., None], (1 - .62 * np.clip(far * 2.6, 0, 1))[..., None], (1 - .45 * np.clip(near * 1.6, 0, 1))[..., None])
+    m, far, near = _m[s]; img *= 1 - al * (1 - far * near); img[:] = img * (1 - m * al) + np.array([255, 253, 248], f32) / 255 * m * al
 def words(img, t):
     def put(s, y, size, al, wt=600, c=(248, 242, 229)):
         f = ImageFont.truetype(BR, size); f.set_variation_by_axes([{b'Weight': wt, b'Width': 100}.get(x['name'], min(size, 96)) for x in f.get_variation_axes()]); l = Image.new('L', (W, size * 2)); D = ImageDraw.Draw(l); parts = [(w, ImageFont.truetype(str(H / '../noor-story/Amiri-Bold.ttf'), int(size * 1.12)) if w == 'ﷺ' else f) for w in s.replace('ﷺ', '|ﷺ|').split('|') if w]; x = W / 2 - sum(g.getlength(w) for w, g in parts) / 2
@@ -143,6 +162,9 @@ def words(img, t):
         q = np.s_[y - size * 3 - 20:y + size * 2 - 20]; sh = cv2.GaussianBlur(m[..., 0], (0, 0), 14)[..., None]; img[q] = img[q] * (1 - .55 * np.clip(sh * 1.8, 0, 1)); img[q] = img[q] * (1 - m) + np.array(c, f32) / 255 * m
     for e in F['say']:
         t0, t1, s = e[:3]; al = float(ease((t - t0) / .3) * ease((t1 - t) / .25))
+        if t0 < 1:  # the first line stands large from the first frame: a phone that slides past must be able to read it
+            if t < t1: first(img, s, float(ease((t1 - t) / .3)))
+            continue
         if al > 0:
             L = s.split('|'); y = e[4] if len(e) > 4 else 1440; z = e[5] if len(e) > 5 else 58; h = round(z * 1.276)
             for i, l in enumerate(L): (arabic if l[0] > '\u0600' else put)(l, y + h * i + int(16 * (1 - ease((t - t0) / .4))), z, al)
