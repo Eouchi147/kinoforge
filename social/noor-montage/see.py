@@ -2,7 +2,7 @@
 from paperprops import *
 begin('see')
 # 1. let me see You
-scene(); heaven('#9DB7BE', '#EFD9B0'); ground('SAND', 1280, 460); P(mountain(1.25), 540, 1010, d=-.02, lift=2.6); draw([(540, 700), (520, 800), (560, 880), (535, 980), (570, 1080), (548, 1180)], 'spoke-.2', 1.0, '#4A463C', 9); head('moses|Moses asked God:', size=(118,)); head('let|"Let me', 'see|see You."', size=(180, 220), cols=('WHITE', 'GOLD')); head('day|It was the very day', 'god|God spoke', 'moses|to Moses.', size=(140, 140, 150), cols=('CLAY', 'WHITE', 'WHITE'))
+scene(); heaven('#9DB7BE', '#EFD9B0'); ground('SAND', 1280, 460); P(mountain(1.25), 540, 1010, d=-.02, lift=2.6); draw([(540, 700), (520, 800), (560, 880), (535, 980), (570, 1080), (548, 1180)], 'spoke-.2', 1.0, '#4A463C', 9); head('0|Moses asked God:', size=(118,)); head('let|"Let me', 'see|see You."', size=(180, 220), cols=('WHITE', 'GOLD')); head('day|It was the very day', 'god|God spoke', 'moses|to Moses.', size=(140, 140, 150), cols=('CLAY', 'WHITE', 'WHITE'))
 # 2. not here, not yet
 scene('SKYB'); P(torn(300, 620, hx('#8E8A7E'), 1.2, 9), 70, 1370, d=-.0, lift=2); P(torn(300, 620, hx('#8E8A7E'), 1.2, 9), 1010, 1370, d=-.0, lift=2); t1, tm_n = tm('bear'), tm('not')
 br = lambda b: art(760, 260, (f'M0 40Q380 {40 + b} 760 40L760 62Q380 {62 + b} 0 62Z', '#F7F2E6'), *[(f'M{60 + 80 * i} {48 + b * .5 * (1 - ((60 + 80 * i - 380) / 380) ** 2):.0f}l40 {26 if i % 2 else -4}', '#C9B68E', 5) for i in range(9)], lip=5); P(br(0), 540, 1190, d=.0, lift=1.8, until='bear-.1'); P(br(110), 540, 1190, 'bear-.1', how='', d=.0, lift=1.8, until='not'); P(br(230), 540, 1190, 'not', how='', d=.0, lift=1.8)

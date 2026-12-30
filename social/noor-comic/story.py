@@ -55,7 +55,7 @@ def wrap(t, f, sizes, w, ar=False):
         go(0, lines, [])
         if best and len(best) > 1: return '|'.join(best[1]), s
     raise SystemExit('too long for the page: ' + t)
-def shown(t): t = re.sub(r'([Tt]he Prophet)(, peace be upon him[,.]?| ﷺ)?', r'\1 ﷺ ', t); return re.sub(r'ﷺ +([.,:])', lambda m: 'ﷺ' + (' ' if m[1] in '.,' else ' :'), t).replace('  ', ' ').strip().upper()
+def shown(t): t = re.sub(r'([Tt]he Prophet)(, peace be upon him[,.]?| ﷺ)?', r'\1 ﷺ ', t); return re.sub(r'ﷺ +([.,:])(?=(\s*\S)?)', lambda m: 'ﷺ' + (' ' if m[1] == ',' else ' :' if m[1] == ':' else ' . ' if m[2] else ' '), t).replace('  ', ' ').strip().upper()
 def holy(): return wrap(V['ar'], 'AmiriQuran-Regular.ttf', ((2, 92), (3, 84), (4, 74), (5, 66)), 900, True), wrap(V['en'], 'ComicNeue.ttf', ((2, 46), (3, 44), (4, 42)), 880)
 def words(s, big=((1, 118), (2, 108), (3, 92), (4, 80), (5, 70)), small=((1, 66), (2, 62), (3, 54)), w=930): b, n = map(int, s.split('.')); en, ar = B[b][n]; en = getattr(M, 'SHOWN', {}).get(s, en); return wrap(shown(en), 'Anton.ttf', big, w), wrap(ar.rstrip('.'), 'Lalezar.ttf', small, w, True)
 def line(C, t, s, y, col, off=None, col2=None, late=None, **k):

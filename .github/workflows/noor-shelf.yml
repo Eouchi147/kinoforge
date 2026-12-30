@@ -30,7 +30,7 @@ jobs:
     needs: look
     if: needs.look.outputs.parts != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 150
     strategy: { fail-fast: false, matrix: { k: '${{ fromJSON(needs.look.outputs.parts) }}' } }
     env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
     steps:

@@ -44,8 +44,8 @@ class Cell:
         """words arrive one after the other from t0; off: when they leave"""
         go = 1 - ease(off, off + .35, t) if off else 1.; n = 0
         for r, row in enumerate(rows.split('|')):
-            ws = [row] if ar else row.split(' '); G = [word(w, 'Lalezar.ttf', int(size * .80), True) if w == 'ﷺ' else word(w, name, size, ar) for w in ws]; sp = size * .22; tot = sum(g[1] for g in G) + sp * (len(G) - 1); cx = x - tot / 2; cy = y + r * size * lead
-            for w, (m, wd, p, base) in zip(ws, G):
+            ws = [row] if ar else row.split(' '); G = [word(w, 'Lalezar.ttf', int(size * .80), True) if w == 'ﷺ' else word(w, name, size, ar) for w in ws]; SP = [size * (.03 if b in ('.', ':') else .22) for b in ws[1:]] + [0]; tot = sum(g[1] for g in G) + sum(SP); cx = x - tot / 2; cy = y + r * size * lead
+            for w, (m, wd, p, base), sp in zip(ws, G, SP):
                 k = out(t0 + n * gap, t0 + n * gap + .34, t); n += 1
                 if k * go > .004:
                     z = 1 + .20 * (1 - k); q = m if z < 1.003 else cv2.warpAffine(m, np.float32([[z, 0, (1 - z) * m.shape[1] / 2], [0, z, (1 - z) * base * .7]]), (m.shape[1], m.shape[0])); s.lay(q, col, cx - p, cy - base, min(1, k * 1.5) * go)

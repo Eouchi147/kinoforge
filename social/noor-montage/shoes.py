@@ -5,7 +5,7 @@ pr = lambda k=1., c='#8A5A34': group(300 * k, 230 * k, (shoe(150 * k, c, True), 
 # 1. everybody's sandals move
 scene('DUNE'); P(torn(1010, 1060, SAND, 1., 10), 540, 1090, d=-.05); cs = ['#8A5A34', '#6E4326', '#A8653A', '#5F4A34']; [P(palmtree(k), x, y, d=-.03, mv=sway(1.2, 1.1, x)) for k, x, y in ((.8, 140, 930), (.7, 960, 960))]; P(mudmosque(False, 1.05), 550, 1010, d=-.02, lift=2); P(mudmosque(True, 1.0), 550, 870, d=-.019, lift=2)
 S1 = [P(strip('shoes off', z, c, INK, (24, 14), .4), x, y, w, d=.05 + .004 * i, lift=2, r=r) for i, (z, c, x, y, w, r) in enumerate(((120, GOLD, 540, 1240, 'shoes', -2), (92, WHITE, 270, 1390, 'everyone', 3), (92, WHITE, 770, 1385, 'everyone+.2', -3), (92, WHITE, 330, 1510, 'everyone+.4', -2), (92, WHITE, 760, 1505, 'everyone+.6', 2)))]; P(cards('?', 330, 'CLAY', 340, 400), 540, 1330, 'nobody', d=.09, lift=3, r=4)
-pbuh(540, 650, 'prophet', .54); head('During the prayer,', 'took|the Prophet took off', 'shoes|his shoes.', y=180, size=(104, 120, 130)); head('Everyone', 'did the same.', y=200); head('Nobody', 'knew why.', y=200, cols=('GOLD', 'CLAY'))
+pbuh(540, 650, 'prophet', .54); head('0|During the prayer,', 'took|the Prophet took off', 'shoes|his shoes.', y=180, size=(104, 120, 130)); head('Everyone', 'did the same.', y=200); head('Nobody', 'knew why.', y=200, cols=('GOLD', 'CLAY'))
 # 2. the door today
 scene('TEAL'); P(door(1.02), 540, 900, lift=2.4)
 heap = [(sneaker('#C4552D'), 190, 1430, -6), (sneaker('#3E6E93'), 850, 1440, 8), (flip(sneaker('#EDAD33', .62)), 420, 1480, 4), (sneaker('#2B2D26', .9), 640, 1500, -3), (flip(sneaker('#7BA557', .55)), 270, 1330, 12), (sneaker('#C97B63', .6), 800, 1320, -10), (pr(.8), 960, 1330, 20)]

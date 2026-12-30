@@ -3,9 +3,9 @@ from inkkit import *
 SPOT = '#C02A35'; SOURCE = "Sahih al-Bukhari 4418, Qur'an 9:118"; END = '5.0 5.1'
 @stage
 def road(b, K):
-    s = land(K); s.sand((), ripple=1.4, dunes=2.2, seed=11, n=1000); g = np.random.default_rng(3); D = tone(K, 'rock.30', .30); y = np.linspace(-2, 46, 24)
-    for i, q in enumerate(y):
-        for d in (-1, 1): x = d * (.95 + .02 * q) + 1.8 * math.sin(q * .16) * (q / 20); z = float(s.ground(x, q)); [s.stone((.15 - .03 * j, .12 - .02 * j, .085), i * 5 + j, 'cairn', loc=(x + g.uniform(-.02, .02), q, z + .05 + j * .125), rot=(0, 0, i + j)) for j in range(3 + (i % 3 == 0))]
+    s = land(K); s.sand((), ripple=1.4, dunes=2.2, seed=11, n=1000); g = np.random.default_rng(3)
+    for i in range(34): x, q = float(g.uniform(-9, 9)), float(g.uniform(-1.5, 30)); w = float(g.uniform(.10, .34)); s.stone((w, w * .8, w * .42), i, 'rock', loc=(x, q, float(s.ground(x, q)) + .02), rot=(0, 0, i))  # low stones, never a pile: a pile looks like somebody standing
+    for i, (x, q) in enumerate(((-5.2, 21), (-3.9, 23), (-2.4, 20.5), (-1.2, 24), (3.1, 22), (4.4, 25), (5.9, 21.5))): palm(K, (x, q, float(s.ground(x, q)) - .1), h=3.4 + .5 * (i % 3), seed=i + 1)
     sunlight(K, 214, 62, fill=.10)
 V('road', 'road', ((.1, -4.6, 1.9), (.1, 8, .9)), ((.1, -3.4, 1.8), (.1, 8, .9)), (33, 33), sky='paper', hz=.40)
 def web(K, at, r, n=9, rings=6, rot=(math.pi / 2, 0, 0), a0=math.pi, a1=1.5 * math.pi, m=None, w=.0022):
