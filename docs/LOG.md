@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 30 Dec 2026
+- 00:07 UTC, Noor: the last 788 voice lines go to recording (job 37: The Thread, The Road, Badr, the Night of Decree, Eid, the held calendar films, the rest of You Asked). The ant film, joined, goes into the private YouTube check. Cost 0.
+
 ## 29 Dec 2026
 - 18:49 UTC, Noor: the ant film (31 Jan) gets its new recitation (Aaqib Azeez): old picture to frame 742, then `drawn-3d-lantern2`, joined on the farm; `held` is out of its caption. "Two gifts we sell too cheap" drawn again with the scale below the words. Drafts for four One Line films. 13 new shorts on the owner's films page, part 2. Cost 0.
 - 18:39 UTC, Noor shorts on the farm: 64 films (Last Days, Real Life, Culture, Little Lantern) go on with five films at once instead of two (15 machines), nearly finished ones first; pieces already drawn are used again. A shot that is up to a tenth shorter than its new words now runs that much slower (`noor-films/long/finish.py`), three films had failed on it. Story taif and wind looked for "aisha" where the words say "Aishah", Kalima iqra counted one picture too many: corrected and sent again. Cost 0.
