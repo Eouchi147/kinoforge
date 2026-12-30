@@ -20,7 +20,7 @@ w.trail([(860, 1390), (520, 1800), (560, 2700), (900, 3080), (1400, 3190)], BRAS
 w.add([[*P(498, a), *P(580, a), 10, *hexa((BRASS, BRASS2, BRASS3)[i % 3]), 2.] for i, a in enumerate(an)], t + .8, t + 2.0); [w.row([P(R0, a) for a in np.linspace(0, 6.3, 70)], c, t + 1.8, t + 2.3, 22, -7, z) for R0, c, z in ((584, BRASS2, 12), (496, BRASS2, 10), (330, BRASS3, 7), (170, BRASS3, 7))]; w.add([[*P(540, a), *P(576, a), 6, *hexa(BROWN2), 2.6] for a in np.linspace(0, 6.283, 73)[:-1]], t + 2.2, t + 2.6)
 sat([(DX - 70, DY - 590), (DX, DY - 680), (DX + 70, DY - 590)], BRASS, t + 1.6, t + 1.9, 0, BRASS2); w.row([(DX + 44 * np.cos(a), DY - 712 + 44 * np.sin(a)) for a in np.linspace(0, 6.4, 30)], BRASS2, t + 1.9, t + 2.2, 18, -6, 12)
 Rm = np.zeros((1008, 1008), np.uint8); C0 = 504; ST = [(int(C0 + q * np.cos(a)), int(C0 + q * np.sin(a))) for a, q in zip(np.linspace(.2, 6.3, 15)[:-1] + r.uniform(-.12, .12, 14), r.uniform(200, 440, 14))]
-for a0 in range(4): cv2.line(Rm, (C0, C0), (int(C0 + 462 * np.cos(a0 * 1.571 + .3)), int(C0 + 462 * np.sin(a0 * 1.571 + .3))), 255, 20, cv2.LINE_AA)
+for a0 in range(5): cv2.line(Rm, (C0, C0), (int(C0 + 462 * np.cos(a0 * 1.2566 + .3)), int(C0 + 462 * np.sin(a0 * 1.2566 + .3))), 255, 20, cv2.LINE_AA)
 cv2.circle(Rm, (C0, C0), 466, 255, 26, cv2.LINE_AA); cv2.circle(Rm, (C0, C0 + 120), 270, 255, 24, cv2.LINE_AA); cv2.circle(Rm, (C0, C0), 62, 255, -1, cv2.LINE_AA)
 for i, (x, y) in enumerate(ST): v = np.array([x - C0, y - C0], float); d = np.linalg.norm(v); e = v / d; n = np.array([-e[1], e[0]]); b_ = np.array([C0, C0]) + e * (d + 80 if i % 2 else max(70, d - 110)); cv2.fillPoly(Rm, [np.int32([b_ + n * 26, b_ - n * 26, (x, y)])], 255, cv2.LINE_AA)
 def net(p): p.fill(Rm, (-4, -4), BRASS, 0, 1, .785, 6.4, 40, blend=BRASS2); p.knots([(x, y) for x, y in ST], WHITE, 0, 1, 34); p.knots([(C0, C0)], BRASS3, 0, 1, 60)
@@ -29,6 +29,12 @@ def sky(t_, t=t):
     if t_ < t + 2.2: return
     a = go((t_ - t - 2.2) / .9); bad = go((t_ - T(6, .55)) / .25) * (1 - go((t_ - T.L[7][1] - .2) / .6)); th = .42 * (t_ - t - 2.2) * (1 - 0) if t_ < T(6, .55) else .42 * (T(6, .55) - t - 2.2); th += .42 * max(0, t_ - T.L[7][1] - .5); w.put(rete, DX + 74 * bad, DY + 46 * bad - 900 * (1 - a) ** 2, 1, th + .30 * bad, 2.2 + 10 * (1 - a) + 3 * bad)
 w.move(sky, t + 2.2, 1e9, False); w.lamp(DX, DY, 760, lambda t_: .30 * go((t_ - T(4)) / 1) + .3 * go((t_ - T(6, .55)) / .2) * (1 - go((t_ - T.L[7][1]) / .5)), '#ffd9a0'); [w.lamp(DX, DY, 760, lambda t_: .35 * go((t_ - T(6, .55)) / .2) * (1 - go((t_ - T.L[7][1]) / .5)), '#ff7a5a')]
+def plate(p):  # the finished astrolabe: it lies on the empty page while the first words are said, then slides down to the blue where it is made
+    c = 594; ring = lambda r_: [(c + r_ * np.cos(v), c + r_ * np.sin(v)) for v in np.linspace(0, 6.3, 70)]; p.fill(disc(590), (0, 0), BRASS, 0, 1, .785, 7, 80, blend=BRASS3); p.fill(disc(492), (98, 98), NIGHT, 0, 1, .4, 7.2, 90, blend=NIGHT2)
+    [p.row(ring(r_), c_, 0, 1, 22, -7, z) for r_, c_, z in ((582, BRASS2, 12), (494, BRASS2, 10))]; p.add([[c + 536 * np.cos(v), c + 536 * np.sin(v), c + 572 * np.cos(v), c + 572 * np.sin(v), 7, *hexa(BROWN2), 2.4] for v in np.linspace(0, 6.283, 73)[:-1]], 0, 1)
+first = piece(disc(590), BRASS, plate, bevel=.9); g0 = T.L[0][1] + .15
+def lies(t_): u = go((t_ - g0) / 1.0); y = 1660 + 1900 * u * u; a_ = .16 * t_ + .5 * u; w.put(first, 1400, y, .80, .10 * np.sin(t_ * .5), 3); w.put(rete, 1400, y, .80, a_, 6)
+w.move(lies, -1, g0 + 1.0, False); w.lamp(1400, 1660, 620, lambda t_: .34 * (1 - go((t_ - g0) / .8)), '#ffd9a0')
 # ---- 3 two names, one under the other
 w.text('العجلي', (1400, 1570), 170, BROWN, T(8), T(8, .8), ar=True); w.text('العجلية', (1400, 1800), 196, BRASS, T(9, .3), T(10, .1), ar=True, w=5.4); w.text('al-Ijliyyah', (1400, 1996), 128, BRASS3, T(10, .2), T(10, .9)); w.lamp(1400, 1840, 460, lambda t: .5 * go((t - T(9, .4)) / .8) * (1 - .5 * go((t - B[4]) / 1)), '#ffe3a6')
 w.trail([(1180, 1840), (1060, 1860), (960, 1850)], BRASS, T(11, .2), T(12, .7), 9)

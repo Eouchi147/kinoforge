@@ -1,6 +1,6 @@
 """The Thread: Umm Salamah. A brown wool field with exactly fourteen hundred white knots, a green tent in its middle. The thread passes them three times and nobody stirs; then it leaves her tent in one straight line, without a word, and the white rises row after row like wind over a field."""
 from thread import *
-T = Talk('thread-ummsalamah', [3, 6, 4, 2, 3, 3], hold={0: .5, 1: .3, 3: .7, 4: 1.2}); TOTAL = round(T.end + 5.7, 2); B = T.B + [T.end]
+T = Talk('thread-ummsalamah', [3, 6, 4, 2, 3, 3], hold={0: .5, 1: .3, 3: .7, 4: 1.2}); T.big = {0: (300, 86)}; TOTAL = round(T.end + 5.7, 2); B = T.B + [T.end]
 w = work = Work(3000, 5520, '#5f4433', 'wool', 'oak_veneer_01', (.46, .40, .34), '#a98a72', '#8a6a54', .12); WOOL, GREEN, GREEN2, BLACK, GOLD, SAND, RED, MIL = '#f3ecdf', '#2f6b45', '#4f8f5f', '#1a1715', '#e3a73f', '#c9a57c', '#a8432f', '#b98a5e'
 def heal(z, ta, tb): K_ = [None]; w.at(ta, lambda: K_.__setitem__(0, w.C[z].astype(f32))); [w.at(tb + .06 * k, lambda a=1 / (6 - k): w.C.__setitem__(z, (w.C[z] * (1 - a) + K_[0] * a).astype(np.uint8))) for k in range(6)]  # the cloth closes over the pulled stitches
 rn = np.random.default_rng(14); TX, TY = 1500, 3080  # the tent stands in the middle of them

@@ -349,26 +349,57 @@ def english(d, x, y, l, z):
     """one printed English line, centred; the Arabic honorific after "the Prophet" comes from the Arabic font"""
     f, g, P = lettering(z, weight=600), lettering(z * 1.05, True), re.split('(\ufdfa)', l); n = [(g if p == '\ufdfa' else f).getlength(p) for p in P]; x -= sum(n) / 2
     for p, w in zip(P, n): d.text((x, y + (z * .10 if p == '\ufdfa' else 0)), p, font=g if p == '\ufdfa' else f, fill=255, anchor='lm'); x += w
+def printed(T, i):
+    """one line, English and Arabic, as a mask; the calm ground behind it; how far it has to go up when it is long. T.big = {line: (height, size)}: a first line that is not sewn, but large and there from the first picture on"""
+    en, ar = T.R[i][2:4]
+    if 'peace be upon' not in en + (T.R[i + 1][2][:14] if i + 1 < len(T.R) else ''): en = re.sub("([Tt]he Prophet(?:'s)?)(?! Muhammad)(?![a-z])", '\\1 \ufdfa', en)
+    g = getattr(T, 'big', {}).get(i, (0, 0))[1]; E, z = fit(en, g or 50, 860 if g else 800, most=3 if g else 2); A, za = fit(ar, int(g * .8) or 48, 860 if g else 800, True, 2); m = Image.new('L', (W, 620 if g else 330)); d = ImageDraw.Draw(m); q = 44 + g // 2
+    for l in E: english(d, W / 2 - 10, q, l, z); q += z * 1.18
+    q += 12
+    for l in A: d.text((W / 2 - 10, q), l, font=lettering(za, True), fill=215, anchor='mm', direction='rtl', language='ar'); q += za * 1.36
+    m = np.array(m, f32) / 255; k = np.clip(cv2.GaussianBlur(cv2.dilate(m, np.ones((41, 71), np.uint8)), (0, 0), 24), 0, 1); return m[..., None], k[..., None], 172 - q if len(E) + len(A) > 2 else 0
+def sewnstrip(img, t, T, ink, y, t1):
+    """a strip of the same cloth with a running stitch, sewn on under the printed lines, so that they never lie over something; between two lines it stays and only changes its size"""
+    I = [i for i in range(len(T.R)) if i not in T.sewn and i in T.ys]
+    def span(i): a, b = T.R[i][:2]; a = -1 if i in getattr(T, 'big', {}) and i == 0 else a; return a - .06, min(b + .10, t1, T.R[i + 1][0] - .07 if i + 1 < len(T.R) else 1e9)
+    def rect(i):
+        if i not in T.box: m = printed(T, i)[0][..., 0] > .3; q, x = np.where(m.any(1))[0], np.where(m.any(0))[0]; T.box[i] = np.array([x[0] - 60, T.ys[i][0] + q[0] - 46, x[-1] + 60, T.ys[i][0] + q[-1] + 44], float)
+        return T.box[i]
+    i = next((i for i in reversed(I) if t >= span(i)[0]), None)
+    if i is None: return
+    (a, b), near = span(i), lambda p, n: p in I and n in I and n == p + 1 and span(n)[0] - span(p)[1] < .6
+    e = 1. if near(i, i + 1) else go((b - t) / .15); e = e if near(i - 1, i) else min(e, go((t - a) / .2))
+    if e <= 0: return
+    if ink not in T.box: T.box[ink] = plaincloth(T.work, ink)
+    R = rect(i) if not near(i - 1, i) else rect(i - 1) + (rect(i) - rect(i - 1)) * go((t - a) / .2); x0, y0, x1, y1 = R; w, h = x1 - x0, y1 - y0; Y0, X0 = int(y0) - 40, int(x0) - 40; hh, ww = int(h) + 90, int(w) + 82
+    pts = lambda d, r: np.array([(cx + r * np.cos(v), cy + r * np.sin(v)) for cx, cy, v0 in ((x1 - X0 - d - r, y0 - Y0 + d + r, -1.571), (x1 - X0 - d - r, y1 - Y0 - d - r, 0), (x0 - X0 + d + r, y1 - Y0 - d - r, 1.571), (x0 - X0 + d + r, y0 - Y0 + d + r, 3.1416)) for v in np.linspace(v0, v0 + 1.571, 7)])
+    A = np.zeros((hh, ww), np.uint8); cv2.fillPoly(A, [np.int32(np.round(pts(0, 16) * 16))], 255, cv2.LINE_AA, 4); A = A.astype(f32) / 255; S = cv2.GaussianBlur(np.roll(A, 9, 0), (0, 0), 11) * (1 - A) * .5
+    edge = np.clip(A - np.roll(cv2.GaussianBlur(A, (0, 0), 1.6), 3, 0), 0, 1); G = T.box[ink][:hh, :ww] * (1 + .5 * edge[..., None])
+    P = curve(np.vstack([pts(17, 9), pts(17, 9)[:1]])); L = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; n = max(8, round(L[-1] / 36)); q = lambda s: tuple(int(v * 16) for v in (np.interp(s, L, P[:, 0]), np.interp(s, L, P[:, 1]))); D = np.zeros((hh, ww), np.uint8)
+    for j in range(n): cv2.line(D, q(L[-1] * j / n), q(L[-1] * (j + .6) / n), 255, 5, cv2.LINE_AA, 4)
+    D = (D.astype(f32) / 255)[..., None]; G = G * (1 - .35 * np.roll(D, 2, 0)); G = G * (1 - .62 * D) + hexa(ink) * .62 * D; s0, u0 = max(0, -Y0), max(0, -X0); r = np.s_[max(0, Y0):Y0 + hh, max(0, X0):min(W, X0 + ww)]; Q = img[r]; z = np.s_[s0:s0 + Q.shape[0], u0:u0 + Q.shape[1]]
+    A, S = (A * e)[..., None][z], (S * e)[..., None][z]; img[r] = Q * (1 - S) * (1 - A) + G[z] * A
+def plaincloth(work, ink):
+    """a plain piece of the film's own cloth for the strip, light or dark enough for the ink"""
+    g = hexa(work.col); I = np.mean(hexa(ink)); g = g if abs(np.mean(g) - I) >= 95 else hexa('#efe6d0') if I < 128 else g * .27; h_ = '#%02x%02x%02x' % tuple(int(v) for v in g.clip(0, 255))
+    return cv2.resize(cloth(1600, 980, h_, work.weave).astype(f32), None, fx=.7, fy=.7, interpolation=cv2.INTER_AREA)[:, :W] * WARM[900:900 + 686] * .97
 def subtitle(img, t, T, ink='#2b2430', y=1408, t1=1e9):
     if COVER: return img
     """the lines that are not sewn, printed small and quiet low on the picture, English and Arabic; the cloth goes calm behind them"""
+    if not hasattr(T, 'ys'): import json; f = H / f"films/{T.film.removeprefix('thread-')}.y.json"; T.ys = {int(k): v for k, v in json.loads(f.read_text()).items()} if f.exists() else {}; T.box = {}  # under.py: {line: [height, 1]}: something sewn lies below, so the line stands on its own strip of cloth
+    sewnstrip(img, t, T, ink, y, t1)
     for i, (a, b, en, ar, _) in enumerate(T.R):
-        b = min(b + .10, t1, T.R[i + 1][0] - .07 if i + 1 < len(T.R) else 1e9)
+        b = min(b + .10, t1, T.R[i + 1][0] - .07 if i + 1 < len(T.R) else 1e9); a = -1 if i == 0 and i in getattr(T, 'big', {}) else a
         if i in T.sewn or not a - .06 <= t < b: continue
         if i not in _sub:
-            if 'peace be upon' not in en + (T.R[i + 1][2][:14] if i + 1 < len(T.R) else ''): en = re.sub("([Tt]he Prophet(?:'s)?)(?! Muhammad)(?![a-z])", '\\1 \ufdfa', en)
-            E, z = fit(en, 50, 800, most=2); A, za = fit(ar, 48, 800, True, 2); m = Image.new('L', (W, 330)); d = ImageDraw.Draw(m); q = 44
-            for l in E: english(d, W / 2 - 10, q, l, z); q += z * 1.18
-            q += 12
-            for l in A: d.text((W / 2 - 10, q), l, font=lettering(za, True), fill=215, anchor='mm', direction='rtl', language='ar'); q += za * 1.36
-            m = np.array(m, f32) / 255; k = np.clip(cv2.GaussianBlur(cv2.dilate(m, np.ones((41, 71), np.uint8)), (0, 0), 24), 0, 1); _sub.clear(); _sub[i] = m[..., None], k[..., None], 172 - q if len(E) + len(A) > 2 else 0
-        m, k, up = _sub[i]; e = min(go((t - a + .06) / .2), go((b - t) / .15)); y0 = int(y + min(0, up)); r = np.s_[y0:y0 + 330]; R = img[r]; c = cv2.GaussianBlur(R, (0, 0), 26); l_ = (c.mean(2, keepdims=True) * k).sum() / k.sum(); c = c * (min(1, 74 / l_) if sum(hexa(ink)) > 380 else max(1, min(1.10, 165 / l_))); img[r] = R + (c - R) * k * .88 * e; img[r] = img[r] * (1 - m * e) + hexa(ink) * m * e
+            _sub.clear(); _sub[i] = printed(T, i)
+        m, k, up = _sub[i]; e = min(go((t - a + .06) / .2), go((b - t) / .15)); y0 = int(T.ys[i][0] if i in T.ys else y + min(0, up)); on = i in T.ys; r = np.s_[y0:y0 + len(m)]; R = img[r]; c = cv2.GaussianBlur(R, (0, 0), 26); l_ = (c.mean(2, keepdims=True) * k).sum() / k.sum(); c = c * (min(1, 74 / l_) if sum(hexa(ink)) > 380 else max(1, min(1.10, 165 / l_))); img[r] = R if on else R + (c - R) * k * .88 * e; img[r] = img[r] * (1 - m * e) + hexa(ink) * m * e
     return img
 LOGO = np.array(Image.open(H / 'logo.png').convert('RGBA').resize((430, 202), Image.LANCZOS)).astype(f32)
 if __name__ == '__main__':
     # thread.py films/<film>.py cover out.jpg [second] [size, 1.75] [which line it stands in for, 0]: the first picture with the words of the cover sewn into it
     if sys.argv[2] == 'cover': import json; COVER = json.load(open(H.parent / f'noor-films/scripts/thread-{pathlib.Path(sys.argv[1]).stem}.json'))['cover']
-    sp = importlib.util.spec_from_file_location('film', sys.argv[1]); sys.modules['thread'] = sys.modules['__main__']; F = importlib.util.module_from_spec(sp); sp.loader.exec_module(F); N = round((F.TOTAL + LONGER) * FPS); (print('frames', N), sys.exit()) if sys.argv[2] == 'frames' else None; wk = F.work.begin(); cam = camera(F.CAM)
+    sp = importlib.util.spec_from_file_location('film', sys.argv[1]); sys.modules['thread'] = sys.modules['__main__']; F = importlib.util.module_from_spec(sp); sp.loader.exec_module(F); N = round((F.TOTAL + LONGER) * FPS); (print('frames', N), sys.exit()) if sys.argv[2] == 'frames' else None; wk = F.T.work = F.work.begin(); cam = camera(F.CAM)
     def final(t): wk.upto(t); wk.alive(t); img = look(wk, cam, t); wk.rest(); img = F.over(img, t) if hasattr(F, 'over') else img; return (img + rng.normal(0, 1.3, (Hh, W, 1))).clip(0, 255).astype(np.uint8)
     if sys.argv[2] == 'sheet':  # twelve small frames over the whole film, 270 wide, and the second of each
         import os; T_ = [float(x) for x in sys.argv[4:]] or [.6 + i * (F.TOTAL - .7) / 11 for i in range(12)]; fr = []

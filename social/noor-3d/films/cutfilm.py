@@ -12,18 +12,19 @@ def edl():
     """(first frame, scene, its first frame there, how many are drawn, melt, dip)"""
     E = []; V = {round(v['at'] * FPS) for v in J['verses']}; soft = ('card', 'map')
     for k, p in enumerate(P):
-        s, n = p['shot'].split(':'); s = next((s + z for z in '32' if n in DR.get(s + z, {})), s); L = list(DR.get(s, {}).items()); f = 0  # <scene>2, <scene>3: some of its pictures drawn once more
+        sw = O.get('swap', {}).get(p['shot'], {})  # another picture (or a closer cut of the same one) for this one: {shot, slow: [its first frame, frames shown per frame], crop: [left, top, share]}
+        s, n = sw.get('shot', p['shot']).split(':'); s = next((s + z for z in '32' if n in DR.get(s + z, {})), s); L = list(DR.get(s, {}).items()); f = 0  # <scene>2, <scene>3: some of its pictures drawn once more
         for a, d in L:
             if a == n: break
             f += round(d * FPS)
         have = round(dict(L).get(n, 0) * FPS); before = P[k - 1]['shot'].split(':')[0] if k else ''; ch = 'chapter' in p; m = 0 if not k or ch else 6 if any(abs(p['first'] - v) <= 2 for v in V) else 5 if (s in soft) != (before in soft) else 0
-        E.append(dict(at=p['first'], n=p['frames'], scene=s, shot=n, first=f, have=have, melt=m, dip=ch))
+        E.append(dict(at=p['first'], n=p['frames'], scene=s, shot=n, first=f, have=have, melt=m, dip=ch, **{a: b for a, b in sw.items() if a != 'shot'}))
     return E
 def plan():
     lines = []; T = J['words']; OL = json.load(open(f'{H}/{BASE}.over.json'))['lines'] | O['lines']
     for g in J['names']: [w.update(a=round(g['at'] + g['room'] - .1, 2)) for w in T if g['at'] - .2 <= w['a'] < g['at'] + g['room'] - .3]  # no line stands while the Arabic voice speaks
     for i, w in enumerate(T):
-        en, ar = OL.get(str(w['i']), [None, None]); b = min(w['b'], T[i + 1]['a'] - .02) if i + 1 < len(T) else w['b']; lines.append([w['a'], b, en or w['en'], ar or w['ar']])
+        en, ar, *cut = OL.get(str(w['i']), [None, None]); b = min(w['b'], T[i + 1]['a'] - .02) if i + 1 < len(T) else w['b']; lines += [[w['a'], cut[0], en, ar], [cut[0] + .02, b, *cut[1:]]] if cut else [[w['a'], b, en or w['en'], ar or w['ar']]]  # [en, ar, second, en, ar]: one line shown as two
     V = []
     for v in J['verses']:
         s = [v['at'] + x for x in v['starts']]; e = [x - .25 for x in s[1:]] + [v['at'] + v['secs'] - .15]; r = v['ref'].split(':')[1].split('-'); a0 = int(r[0]); part = v['name'].startswith('From')
@@ -50,11 +51,11 @@ def between(a, b, t):
     p = cv2.remap(a, X - f[..., 0] * t, Y - f[..., 1] * t, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); q = cv2.remap(b, X + f[..., 0] * (1 - t), Y + f[..., 1] * (1 - t), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); return cv2.addWeighted(p, 1 - t, q, t, 0)
 def frames(x, first, n):
     """n frames of a drawn picture from its frame <first>; one that is a little too short for its words runs that much slower (never more than a fifth)"""
-    r = x['have'] / (x['n'] + 6)
-    if not .8 <= r < 1 or x['have'] >= x['n'] or x.get('as_is'): yield from _frames(x, first, n); return
-    at = first * r; k = int(at); src = _frames({**x, 'as_is': 1}, k, x['have'] - k + 2); a = next(src); b = next(src)
+    s0, r = x.get('slow', (0, x['have'] / (x['n'] + 6)))
+    if x.get('as_is') or 'slow' not in x and (not .8 <= r < 1 or x['have'] >= x['n']): yield from _frames(x, first, n); return
+    at = s0 + first * r; k = int(at); src = _frames({**x, 'as_is': 1}, k, x['have'] - k + 2); a = next(src); b = next(src)
     for i in range(n):
-        at = (first + i) * r
+        at = s0 + (first + i) * r
         while int(at) > k: a, b, k = b, next(src, b), k + 1
         yield between(a, b, at - k)
 def _frames(x, first, n):
@@ -62,7 +63,7 @@ def _frames(x, first, n):
     f = f"{C}{PRE}_{x['scene']}.mp4"; last = np.full((SY, SX, 3), 40, np.uint8); k = 0
     g = f"{W}still/{x['scene']}-{x['shot']}.jpg"; last = grade(cv2.resize(cv2.imread(g)[..., ::-1], (SX, SY))) if not os.path.exists(f) and os.path.exists(g) else last  # a single picture stands in while the scene is still being drawn
     if os.path.exists(f):
-        a = x['first'] + first; m = max(1, min(n, x['have'] - first)); p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', *(['-ss', f'{(a - .5) / FPS:.5f}'] if a else []), '-i', f, '-frames:v', str(m), '-vf', f'scale={SX}:{SY}:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
+        a = x['first'] + first; m = max(1, min(n, x['have'] - first)); p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', *(['-ss', f'{(a - .5) / FPS:.5f}'] if a else []), '-i', f, '-frames:v', str(m), '-vf', ('crop=iw*{2}:ih*{2}:iw*{0}:ih*{1},'.format(*x['crop']) if 'crop' in x else '') + f'scale={SX}:{SY}:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
         while k < m and len(b := p.stdout.read(SX * SY * 3)) == SX * SY * 3: last = grade(np.frombuffer(b, np.uint8).reshape(SY, SX, 3)); k += 1; yield last
         p.stdout.close(); p.wait()
     for _ in range(k, n): yield last

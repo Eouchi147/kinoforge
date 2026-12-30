@@ -13,7 +13,7 @@ def coil(t):  # the knot itself, thick thread wound over and over
     for i, (a, l) in enumerate(((.5, 92), (2.2, 88), (1.2, 98), (2.9, 84), (.05, 90), (1.75, 80), (2.55, 66), (.85, 60))): c, s_ = np.cos(a), np.sin(a); n = np.array([-s_, c]); q = np.linspace(-1, 1, 9); P = np.stack([kx + c * q * l + n[0] * 26 * (1 - q * q) * (-1) ** i, ky + s_ * q * l + n[1] * 26 * (1 - q * q) * (-1) ** i], 1); w.strand(curve(P), 27, BRICK if i % 2 else '#a5331f', .8 + i * .14)
 w.move(pull, -1, 2.4)
 w.row([(kx + 40, ky + 66), (kx + 80, ky + 150), (kx + 30, ky + 260)], BRICK, 2.4, 2.6, 26, -8, 15)
-w.words(T, 0, (1300, 200), 104, BONE, t0=-1.7, t1=1.7, col2=SAND, wide=1000)
+w.words(T, 0, (1300, 200), 104, BONE, t0=-1.7, t1=1.7, col2='#f0d9a6', wide=1070, k=.72)
 # ---- 2 a leather waterskin, full; one drop
 P1 = [(kx + 30, ky + 260), (1150, 1300), (700, 1420), (420, 1560), (520, 1700)]; w.trail(P1, BRICK, T(2, .1), B[1] + .2)
 sk = Shape(640, 420).poly([(30, 96), (96, 60), (150, 112), (250, 78), (400, 66), (540, 116), (620, 220), (596, 330), (470, 398), (290, 402), (150, 350), (92, 240), (64, 170)]).m; sx, sy = 480, 1640; t = B[1] - .7
@@ -38,12 +38,12 @@ w.move(army, B[2] - 1, 1e9, False)
 P2 = [(520, 1700), (400, 1900), (360, 2060), (700, 2360), (1180, 2380), (1300, 2520), (1300, 2720), (1300, 2960)]; p0 = w.now(); w.trail(P2[2:], GOLD, brk - .5, brk + 1.1); p1 = w.now()
 # ---- 4 all other stitches run to the left; one goes against them and becomes a sword, and the string of a bow
 t = T(6) - .8; a0 = w.now(); r = np.random.default_rng(8)
-for i in range(64): x, y = r.uniform(180, 2420), r.uniform(3420, 3745); w.row([(x, y), (x - 60, y + r.uniform(-7, 7))], ('#7f97ab', '#5f7a90', '#b9a27c')[i % 3], t - .6 + i * .03, t - .5 + i * .03, 60, 5, 6)
+for i in range(64): x, y = r.uniform(180, 2420), r.uniform(3420, 3760); x = x if not 600 < x < 2000 or y > 3580 else 180 + (x - 600) * .56 if x < 1300 else 2000 + (x - 1300) * .6; w.row([(x, y), (x - 60, y + r.uniform(-7, 7))], ('#7f97ab', '#5f7a90', '#b9a27c')[i % 3], t - .6 + i * .03, t - .5 + i * .03, 60, 5, 6)
 a1 = w.now(); w.words(T, 6, (1300, 3150), 150, BONE, col2=SAND, wide=1240, t0=T(6) - .1, t1=T.L[7][0] + .5)
-bl = Shape(1240, 110).poly([(0, 24), (1090, 14), (1236, 55), (1090, 96), (0, 86)], False).m; bx, by = 760, 3530; t = T(7) - .2; a2 = w.now()
+bl = Shape(1240, 110).poly([(0, 24), (1090, 14), (1236, 55), (1090, 96), (0, 86)], False).m; bx, by = 760, 3596; t = T(7) - .2; a2 = w.now()
 w.fill(bl, (bx, by), IRON, t + .5, t + 2., .03, 6, 80, blend='#6f7a82'); w.row([(bx + 20, by + 58), (bx + 1130, by + 58)], DEEP, t + 1.8, t + 2.2, 34, 4, 5); w.fill(Shape(60, 260).poly([(12, 8), (48, 8), (56, 130), (48, 252), (12, 252), (4, 130)]).m, (bx - 62, by - 72), GOLD, t + .4, t + .9, 0, 5.6, 44, blend='#9c651f'); w.fill(rect(210, 60), (bx - 270, by + 28), LEATHER, t + .1, t + .6, 1.25, 7, 60); w.knots([(bx - 292, by + 59)], GOLD, t + .1, t + .15, 62)
 bow = [(520, 4090), (800, 3960), (1120, 3945), (1300, 3985), (1480, 3945), (1800, 3960), (2080, 4090)]; w.row(bow, LEATHER, t + 1.6, t + 2.6, 30, -10, 26); w.row(bow[2:5], BRICK, t + 2.5, t + 2.8, 16, -6, 32); w.trail([(520, 4090), (1300, 4105), (2080, 4090)], GOLD, t + 2.4, t + 3.5, 8)
-a3 = w.now(); w.trail(P2[-1:] + [(1240, 3010), (500, 3020), (270, 3200), (260, 3440), (440, 3588)], GOLD, T(6) - .6, T(7) + .1); a4 = w.now()
+a3 = w.now(); w.trail(P2[-1:] + [(1240, 3010), (500, 3020), (270, 3200), (260, 3440), (440, 3654)], GOLD, T(6) - .6, T(7) + .1); a4 = w.now()
 w.text('Nusaybah', (885, 3850), 104, GOLD, T(8, .1), T(8, .6)); w.text('نسيبة', (1315, 3846), 108, GOLD, T(8, .3), T(8, .8), ar=True); w.text('رضي الله عنها', (1600, 3846), 62, SAND, T(8, .7), T(8, 1.), ar=True)
 # ---- 5 a spear comes fast; a gold bar lies across its way; sparks fly from two coats of iron rings
 def mail(x0, y0, t0, t1, c, trim='#c0913f', k=.56, n=14, gx=23.5, gy=17.):  # a hauberk laid flat and empty: iron rings, each through its neighbours, over dark felt, brass at the hems

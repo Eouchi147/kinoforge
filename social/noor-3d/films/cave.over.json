@@ -126,10 +126,7 @@
   }
  },
  "lines": {
-  "44": [
-   "A boy. They name him Muhammad ﷺ. It means: the one who is praised.",
-   null
-  ],
+  "44": ["A boy. They name him Muhammad ﷺ.", "ولد. سمّوه محمدًا ﷺ،", 114.7, "It means: the one who is praised.", "ومعناه: الذي يُحمد كثيرًا."],
   "181": [
    "Remember her name: Khadijah.",
    null
@@ -179,5 +176,11 @@
  "end": {
   "next": "Next: The Road"
  },
- "cues": [["valley:birds", 1.9, "flutter"], ["table:scales", 1.25, "tick"], ["cave:still", 2.55, "drip"], ["city:dawn", 1.75, "songbird"], ["night:spread", 1.7, "colour"], ["page:lampon", 1.4, "click"]]
+ "cues": [["valley:birds", 1.9, "flutter"], ["table:scales", 1.25, "tick"], ["cave:still", 2.55, "drip"], ["city:dawn", 1.75, "songbird"], ["night:spread", 1.7, "colour"], ["page:lampon", 1.4, "click"]],
+ "swap": {
+  "home:door": {"shot": "home:bread", "slow": [0, 0.71]},
+  "home:doorlight": {"shot": "home:cloth", "slow": [0, 0.61]},
+  "home:cloth": {"slow": [29.28, 0.61]},
+  "mountain:view": {"slow": [38, 0.67], "crop": [0.185, 0.25, 0.46]}
+ }
 }
