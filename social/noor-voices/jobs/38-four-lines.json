@@ -1,0 +1,48 @@
+{
+ "texts": {
+  "asked-bury-f00": {
+   "text": "Long ago, a dying man told his sons: burn me. Crush what is left, and throw it into the wind. The man had done a lot of wrong, and he was afraid to meet God.",
+   "lang": "en"
+  },
+  "asked-start-f03": {
+   "text": "And the man who could not learn? The Prophet gave him five short lines. Glory to God. Praise to God. No god but God. God is the greatest. No power except from Him.",
+   "lang": "en"
+  },
+  "juz-28-f00": {
+   "text": "Tonight begins with a woman, Khawlah, who had a complaint. Khawlah's husband had treated her unfairly. Khawlah came to the Prophet, and spoke in a low voice. The Prophet's wife was in the same room, and missed some of it. God did not miss any of it. He sent down a chapter.",
+   "lang": "en",
+   "said": "Tonight begins with a woman, Kowla, who had a complaint. Kowla's husband had treated her unfairly. Kowla came to the Prophet, and spoke in a low voice. The Prophet's wife was in the same room, and missed some of it. God did not miss any of it. He sent down a chapter."
+  },
+  "thread-umm-sulaym-f05": {
+   "text": "A man who told Umm Sulaym's story said: I never heard of a more precious dowry. Gold would have been spent long ago. Umm Sulaym asked for something that grows.",
+   "lang": "en",
+   "said": "A man who told Oom Sulaim's story said: I never heard of a more precious dowry. Gold would have been spent long ago. Oom Sulaim asked for something that grows."
+  }
+ },
+ "voices": {
+  "a": {
+   "narrator": "a"
+  },
+  "d": {
+   "narrator": "d"
+  }
+ },
+ "do": [
+  [
+   "d",
+   "asked-bury-f00"
+  ],
+  [
+   "d",
+   "asked-start-f03"
+  ],
+  [
+   "a",
+   "juz-28-f00"
+  ],
+  [
+   "d",
+   "thread-umm-sulaym-f05"
+  ]
+ ]
+}
