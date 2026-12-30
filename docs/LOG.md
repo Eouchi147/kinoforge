@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 30 Dec 2026
+- 15:33 UTC, Noor, Little Lantern: post text of lantern-smile (draft, not approved); its sound (three cues) and cover are in the project files. Cost 0.
 - 15:29 UTC, Noor, Little Lantern: The gift that costs nothing (lantern_smile) goes to the farm again: one bar in every window (no cross), the camera leaves the grandpa before the Prophet is named and shows the street of houses, the toy sun is out of the picture, .85 s more after 'Grandpa laughed.' (59.9 s). Covers of the 29 Juz films, line-best and line-strong renewed from the present pictures (they are in the project files). Cost 0.
 - 15:09 UTC, Noor films: four films that stopped while being drawn repaired and sent again. real-family, days-7, days-9: some pictures of a stopped run were counted as drawn although only some of their pieces were (nine shots drawn again); the ink comic "He owes you money" had a line too long for its page (a fifth, smaller row of words is allowed now). Cost 0.
 - 04:14 UTC, Noor long films: the sound of The Cave, The Road, Badr, The Night of Decree, Eid and their one-minute pieces is mixed before the pictures arrive (black picture, about -15 LUFS, true peak under -1.2). Two finds: cutfilm.py looked for the Arabic names and the prayer of the night without the voice's ending (__weston), so three takes would have been silent; and 13 soft sounds stood on a narrator's first word (moved in the .over.json files). Cost 0.
