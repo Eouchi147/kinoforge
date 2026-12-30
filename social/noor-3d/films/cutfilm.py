@@ -110,8 +110,8 @@ def sound():
         x = T[q['take']][int(q['a'] * S):int(q['b'] * S)].copy(); k = int(.012 * S); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); i = int(q['at'] * S); v[i:i + len(x)] += x[:N - i]
     v = db(v, -19); no = []
     for q in J.get('names', []):
-        f = TK + q['take'] + '.mp3'
-        if not os.path.exists(f): no.append(q['take']); continue
+        f = next((g for g in (TK + q['take'] + '.mp3', TK + q['take'] + '__weston.mp3') if os.path.exists(g)), '')  # the Arabic voice
+        if not f: no.append(q['take']); continue
         x = rd(f); on = np.where(np.abs(x) > .02)[0]; x = db(x[max(0, on[0] - 1500):on[-1] + 4000].copy(), -19); i = int((q['at'] + max(.12, (q['room'] - len(x) / S) / 2)) * S); v[i:i + len(x)] += x
     save(W + 'voice.wav', v); o = np.zeros((N, 2)); R = []
     for i, (a, b) in enumerate(zones()):
