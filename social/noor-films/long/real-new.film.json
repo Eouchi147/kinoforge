@@ -146,9 +146,9 @@
 },
 {
 "line": "And if you",
-"set": "palm",
+"set": "r_palms:12",
 "scene": "r_palms",
-"shot": 5,
+"shot": 12,
 "at": 49.339999999999996,
 "pos": 230,
 "first": 1179,

@@ -136,9 +136,9 @@
 },
 {
 "line": "@verse",
-"set": "lit",
-"scene": "r_rooms",
-"shot": 3,
+"set": "above:14",
+"scene": "above",
+"shot": 14,
 "at": 57.190000000000005,
 "pos": 230,
 "first": 1368,

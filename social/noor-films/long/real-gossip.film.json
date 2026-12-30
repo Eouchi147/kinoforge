@@ -46,9 +46,9 @@
 },
 {
 "line": "Then God speaks",
-"set": "book",
-"scene": "life",
-"shot": 10,
+"set": "above:3",
+"scene": "above",
+"shot": 3,
 "at": 20.770000000000003,
 "pos": 230,
 "first": 493,

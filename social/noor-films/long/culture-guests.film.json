@@ -126,9 +126,9 @@
 },
 {
 "line": "And Jabir,",
-"set": "late",
-"scene": "ways",
-"shot": 602,
+"set": "b_city:5",
+"scene": "b_city",
+"shot": 5,
 "at": 49.13999999999999,
 "pos": 240,
 "first": 1174,

@@ -6,9 +6,9 @@ Jacob was | well | 330 | a well in the desert
 Jacob grieved | shirt | 330 | the small shirt, near
 Jacob's own | dune | 330 | the last light over the dunes
 And nowhere | quiet | 330 | the night over the dunes
-Jacob took | dawn | 240 | dawn: through the open door, the road
+Jacob took | r_land:7 | 240 | a wide old land
 And then | caravan | 330 | loaded camels on the road at first light
-And never lose | steps | 330 | the tracks go on to the horizon
+And never lose | r_land:1 | 330 | the land, first light
 A prayer | ahead | 330 | the road lies open in the morning sun
 People asked | clinic | 240 | a waiting room: two chairs turned to each other, rain on the window
 And the | tissue | 330 | a box of tissues, a lamp

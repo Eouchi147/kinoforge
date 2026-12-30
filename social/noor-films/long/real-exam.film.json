@@ -26,9 +26,9 @@
 },
 {
 "line": "In Egypt,",
-"set": "street",
-"scene": "ways",
-"shot": 2272,
+"set": "r_land:12",
+"scene": "r_land",
+"shot": 12,
 "at": 9.77,
 "pos": 230,
 "first": 229,

@@ -236,9 +236,9 @@
 },
 {
 "line": "and God will shade",
-"set": "omens2:33",
-"scene": "omens2",
-"shot": 33,
+"set": "b_city:4",
+"scene": "b_city",
+"shot": 4,
 "at": 70.609,
 "pos": 330,
 "first": 1690,

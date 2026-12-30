@@ -56,9 +56,9 @@
 },
 {
 "line": "The Prophet, peace",
-"set": "tracks",
-"scene": "b_caravan",
-"shot": 6,
+"set": "r_land:12",
+"scene": "r_land",
+"shot": 12,
 "at": 19.46,
 "pos": 330,
 "first": 462,

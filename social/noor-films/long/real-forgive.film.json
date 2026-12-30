@@ -46,9 +46,9 @@
 },
 {
 "line": "The Prophet",
-"set": "chairs",
-"scene": "ways",
-"shot": 2282,
+"set": "b_city:7",
+"scene": "b_city",
+"shot": 7,
 "at": 22.03,
 "pos": 230,
 "first": 524,

@@ -96,9 +96,9 @@
 },
 {
 "line": "Ali said:",
-"set": "bare",
-"scene": "ways",
-"shot": 212,
+"set": "b_city:7",
+"scene": "b_city",
+"shot": 7,
 "at": 31.210000000000004,
 "pos": 330,
 "first": 744,

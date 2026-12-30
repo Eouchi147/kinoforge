@@ -106,9 +106,9 @@
 },
 {
 "line": "The Prophet",
-"set": "omens:15",
-"scene": "omens",
-"shot": 15,
+"set": "b_city:4",
+"scene": "b_city",
+"shot": 4,
 "at": 28.727999999999998,
 "pos": 330,
 "first": 684,
