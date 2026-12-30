@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 30 Dec 2026
+- 00:30 UTC, Noor: post texts of 52 more shorts; the tomb in "The king who fell" (Delhi) without the lone lamp. Cost 0.
 - 00:19 UTC, Noor: 22 pictures in 19 shorts exchanged before they are drawn (a lone lamp, door, tree, window or pair of chairs stood under words about God, a prophet or a Companion; the window and the bowl in "Must a grieving family feed everyone" made a cross). The big run 52588090903 was stopped for it and sent again without losing what was drawn (61 films, 111,234 frames). The scale film: camera lower again, its words now clear of the beam. The Story is complete (40 of 40), 26 films on page part 2. Cost 0.
 - 00:07 UTC, Noor: the last 788 voice lines go to recording (job 37: The Thread, The Road, Badr, the Night of Decree, Eid, the held calendar films, the rest of You Asked). The ant film, joined, goes into the private YouTube check. Cost 0.
 
