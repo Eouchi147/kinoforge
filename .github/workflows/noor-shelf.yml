@@ -56,7 +56,7 @@ jobs:
               for k in ('video', 'cover'):
                   try: n = int(urllib.request.urlopen(urllib.request.Request(r[k], method='HEAD')).headers['Content-Length'])
                   except Exception as e: n = 0; print(r[k], e)
-                  ok = 100e3 < n < (49e6 if k == 'video' else 8e6); bad += not ok and r['approved']; print('ok ' if ok else 'BAD', n, r[k])
+                  ok = (100e3 if k == 'video' else 30e3) < n < (8e6 if k == 'cover' else 950e6 if r.get('format') == 'long' else 49e6); bad += not ok and r['approved']; print('ok ' if ok else 'BAD', n, r[k])
           raise SystemExit(bad and 'a film or a cover is missing or too big: the list was not changed')
           P
           gh release upload noor-videos manifest.json --clobber; [ -f private.json ] && gh release upload noor-videos private.json --clobber; gh release view noor-videos --json assets --jq '.assets[]|.name+" "+(.size|tostring)'

@@ -259,6 +259,18 @@
     0.75
    ]
   },
+  "market:known": {
+   "shot": "hall:pillars",
+   "slow": [
+    128,
+    0.72
+   ],
+   "crop": [
+    0.15,
+    0,
+    0.7
+   ]
+  },
   "sand:heat": {
    "crop": [
     0.07,
