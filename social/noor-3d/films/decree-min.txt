@@ -4,10 +4,12 @@ homes:night
 palms:asked
 home:ask
 now:list
+now:wishes = now:list+
 homes:stars
 homes:calm
 card:dua = homes:roofs
 now:dishes -1.3
+now:calendar = now:dishes+
 now:late
 street:late
 hold 5

@@ -1,6 +1,6 @@
 {
 "film": "decree-min",
-"frames": 1364,
+"frames": 1513,
 "pictures": [
 {
 "shot": "homes:dusk",
@@ -15,47 +15,47 @@
 {
 "shot": "palms:asked",
 "first": 258,
-"frames": 76
+"frames": 78
 },
 {
 "shot": "home:ask",
-"first": 334,
-"frames": 61
+"first": 336,
+"frames": 63
 },
 {
 "shot": "now:list",
-"first": 395,
-"frames": 86
+"first": 399,
+"frames": 152
 },
 {
 "shot": "homes:stars",
-"first": 481,
-"frames": 102
+"first": 551,
+"frames": 120
 },
 {
 "shot": "homes:calm",
-"first": 583,
-"frames": 83
+"first": 671,
+"frames": 82
 },
 {
 "shot": "homes:roofs",
-"first": 666,
-"frames": 246
+"first": 753,
+"frames": 247
 },
 {
 "shot": "now:dishes",
-"first": 912,
-"frames": 106
+"first": 1000,
+"frames": 167
 },
 {
 "shot": "now:late",
-"first": 1018,
-"frames": 89
+"first": 1167,
+"frames": 88
 },
 {
 "shot": "street:late",
-"first": 1107,
-"frames": 257
+"first": 1255,
+"frames": 258
 }
 ],
 "voice": [
@@ -85,87 +85,99 @@
 },
 {
 "take": "film-decree-050__fd",
-"a": 0,
-"b": 2.68,
-"at": 10.978
+"a": 0.3,
+"b": 2.94,
+"at": 10.955
 },
 {
 "take": "film-decree-050__fd",
-"a": 3.14,
-"b": 5.29,
-"at": 14.118
+"a": 3.57,
+"b": 5.78,
+"at": 14.225
 },
 {
 "take": "film-decree-051__fd",
-"a": 0.18,
-"b": 2.19,
-"at": 16.688
+"a": 0.22,
+"b": 2.36,
+"at": 16.855
 },
 {
 "take": "film-decree-051__fd",
-"a": 6.57,
-"b": 7.75,
-"at": 20.245
+"a": 2.49,
+"b": 6.26,
+"at": 19.125
+},
+{
+"take": "film-decree-051__fd",
+"a": 6.44,
+"b": 8.43,
+"at": 23.075
 },
 {
 "take": "film-decree-052__fd",
 "a": 0.26,
 "b": 2.69,
-"at": 21.845
+"at": 25.485
 },
 {
 "take": "film-decree-052__fd",
 "a": 2.8,
 "b": 4.07,
-"at": 24.385
+"at": 28.025
 },
 {
 "take": "film-decree-052__fd",
 "a": 4.16,
 "b": 5.03,
-"at": 25.745
+"at": 29.385
 },
 {
 "take": "film-decree-053__fd",
 "a": 0.28,
 "b": 0.95,
-"at": 27.035
+"at": 30.675
 },
 {
 "take": "film-decree-053__fd",
 "a": 1.05,
 "b": 3.91,
-"at": 35.005
+"at": 38.645
 },
 {
 "take": "film-decree-054__fd",
 "a": 0.27,
 "b": 2.14,
-"at": 39.373
+"at": 43.013
+},
+{
+"take": "film-decree-054__fd",
+"a": 2.48,
+"b": 5.86,
+"at": 45.223
 },
 {
 "take": "film-decree-054__fd",
 "a": 5.87,
 "b": 7.87,
-"at": 42.432
+"at": 48.613
 },
 {
 "take": "film-decree-055__fd",
 "a": 0.26,
 "b": 1.44,
-"at": 44.852
+"at": 51.033
 },
 {
 "take": "film-decree-055__fd",
 "a": 1.71,
 "b": 3.56,
-"at": 46.302
+"at": 52.483
 },
 {
 "take": "film-decree-055__fd",
 "a": 3.66,
 "b": 7.05,
-"at": 48.252
+"at": 54.433
 }
 ],
 "words": [
@@ -198,113 +210,113 @@
 "i": 11
 },
 {
-"a": 10.918,
-"b": 13.758,
-"en": "And his wife asked him the question that you would ask.",
-"ar": "وسألته عائشة السؤال الذي كنت ستسأله.",
+"a": 10.895,
+"b": 13.695,
+"en": "And his wife Aishah asked him the question that you would ask.",
+"ar": "فسألته زوجته عائشة السؤال الذي قد تسأله أنت:",
 "i": 179
 },
 {
-"a": 14.058,
-"b": 16.368,
-"en": "If I find it, what do I say?",
-"ar": "أرأيت إن علمت أيّ ليلة هي، ما أقول فيها؟",
+"a": 14.165,
+"b": 16.535,
+"en": "If I find that night, what do I say?",
+"ar": "أرأيت إن علمتُ أيّ ليلة ليلة القدر، ما أقول فيها؟",
 "i": 180
 },
 {
-"a": 16.628,
-"b": 18.798,
+"a": 16.795,
+"b": 19.095,
 "en": "One night, worth a whole life.",
 "ar": "ليلة تعدل عمرًا.",
 "i": 181
 },
 {
-"a": 19.018,
-"b": 22.778,
+"a": 19.065,
+"b": 22.995,
 "en": "You could ask for anything. Money. Health. A house.",
 "ar": "يمكنك أن تسأل أي شيء.",
 "i": 182
 },
 {
-"a": 20.185,
-"b": 21.525,
-"en": "He taught her one line.",
-"ar": "فعلّمها جملة واحدة.",
+"a": 23.015,
+"b": 25.165,
+"en": "The Prophet taught Aishah one line.",
+"ar": "فعلّمها النبي ﷺ جملة واحدة.",
 "i": 183
 },
 {
-"a": 21.785,
-"b": 24.375,
+"a": 25.425,
+"b": 28.015,
 "en": "O God, You are the One who pardons,",
 "ar": "اللهم إنك عفوّ",
 "i": 184
 },
 {
-"a": 24.325,
-"b": 25.755,
+"a": 27.965,
+"b": 29.395,
 "en": "and You love to pardon.",
 "ar": "تحبّ العفو",
 "i": 185
 },
 {
-"a": 25.685,
-"b": 26.715,
+"a": 29.325,
+"b": 30.355,
 "en": "So pardon me.",
 "ar": "فاعفُ عني.",
 "i": 186
 },
 {
-"a": 26.975,
-"b": 27.805,
+"a": 30.615,
+"b": 31.445,
 "en": "That is all.",
 "ar": "هذا كل شيء.",
 "i": 187
 },
 {
-"a": 27.745,
-"b": 37.965,
+"a": 31.385,
+"b": 41.605,
 "en": "Because if He pardons you, you have everything.",
 "ar": "فإن عفا عنك، فقد نلت كل شيء.",
 "i": 188
 },
 {
-"a": 39.313,
-"b": 41.343,
+"a": 42.953,
+"b": 44.983,
 "en": "Maybe you did not have a good Ramadan.",
 "ar": "ربما لم يكن رمضانك كما تمنّيت.",
 "i": 190
 },
 {
-"a": 41.523,
-"b": 45.063,
+"a": 45.163,
+"b": 48.703,
 "en": "You were tired. You missed days. You got angry.",
 "ar": "تعبت، وفاتتك أيام، وغضبت.",
 "i": 191
 },
 {
-"a": 42.372,
-"b": 44.532,
+"a": 48.553,
+"b": 50.713,
 "en": "You think that it is too late now.",
 "ar": "وتظنّ أن الوقت فات.",
 "i": 192
 },
 {
-"a": 44.792,
-"b": 46.132,
+"a": 50.973,
+"b": 52.313,
 "en": "It is not too late.",
 "ar": "لم يفت.",
 "i": 193
 },
 {
-"a": 46.242,
-"b": 48.252,
+"a": 52.423,
+"b": 54.433,
 "en": "You are inside the last ten.",
 "ar": "فأنت في العشر الأواخر.",
 "i": 194
 },
 {
-"a": 48.192,
-"b": 51.742,
+"a": 54.373,
+"b": 57.923,
 "en": "God kept the best for the end, for people like you and me.",
 "ar": "وقد جعل الله خيره في آخره.",
 "i": 195
@@ -315,7 +327,7 @@
 "names": [
 {
 "take": "film-ar-dua-v1",
-"at": 27.805,
+"at": 31.445,
 "room": 7.2
 }
 ],

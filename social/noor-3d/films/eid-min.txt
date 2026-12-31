@@ -11,6 +11,7 @@ home:iron
 home:dates
 street:all
 street:gran
+street:pram = street:gran+
 street:above
 field:rows
 work:truck
@@ -19,6 +20,8 @@ field:ground
 table:pack
 keep:mat
 keep:page
+keep:rug = keep:page+
+keep:coin = keep:page+
 keep:plant
 street:happy
 city:end

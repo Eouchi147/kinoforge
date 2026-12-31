@@ -1,336 +1,336 @@
 {
 "film": "cave-min",
-"frames": 1391,
+"frames": 1404,
 "pictures": [
 {
 "shot": "mountain:view",
 "first": 0,
-"frames": 64
+"frames": 60
 },
 {
 "shot": "mountain:down",
-"first": 64,
-"frames": 51
+"first": 60,
+"frames": 47
 },
 {
 "shot": "lane:run",
-"first": 115,
-"frames": 92
+"first": 107,
+"frames": 82
 },
 {
 "shot": "home:doorlight",
-"first": 207,
-"frames": 58
+"first": 189,
+"frames": 48
 },
 {
 "shot": "home:cloth",
-"first": 265,
-"frames": 91
+"first": 237,
+"frames": 104
 },
 {
 "shot": "home:lamp2",
-"first": 356,
-"frames": 74
+"first": 341,
+"frames": 72
 },
 {
 "shot": "street:window",
-"first": 430,
+"first": 413,
 "frames": 102
 },
 {
 "shot": "home:warm2",
-"first": 532,
-"frames": 227
+"first": 515,
+"frames": 234
 },
 {
 "shot": "table:meal",
-"first": 759,
+"first": 749,
 "frames": 39
 },
 {
 "shot": "table:carry",
-"first": 798,
-"frames": 57
+"first": 788,
+"frames": 58
 },
 {
 "shot": "table:give",
-"first": 855,
-"frames": 48
+"first": 846,
+"frames": 45
 },
 {
 "shot": "table:guest",
-"first": 903,
-"frames": 32
+"first": 891,
+"frames": 33
 },
 {
 "shot": "table:stand",
-"first": 935,
-"frames": 66
+"first": 924,
+"frames": 65
 },
 {
 "shot": "home:lamp3",
-"first": 1001,
-"frames": 123
+"first": 989,
+"frames": 124
 },
 {
 "shot": "home:warm",
-"first": 1124,
-"frames": 59
+"first": 1113,
+"frames": 68
 },
 {
 "shot": "city:dawn",
-"first": 1183,
-"frames": 208
+"first": 1181,
+"frames": 223
 }
 ],
 "voice": [
 {
 "take": "film-cave-047__fd",
-"a": 0.32,
-"b": 2.43,
-"at": 0.323
+"a": 0.26,
+"b": 2.63,
+"at": 0.298
 },
 {
 "take": "film-cave-047__fd",
-"a": 2.71,
-"b": 4.58,
-"at": 2.713
+"a": 2.97,
+"b": 4.22,
+"at": 3.008
 },
 {
 "take": "film-cave-048__fd",
-"a": 0.32,
-"b": 3.82,
-"at": 5.003
+"a": 0.16,
+"b": 3.26,
+"at": 4.678
 },
 {
 "take": "film-cave-048__fd",
-"a": 4.16,
-"b": 6.34,
-"at": 8.843
+"a": 3.57,
+"b": 5.3,
+"at": 8.088
 },
 {
 "take": "film-cave-048__fd",
-"a": 6.43,
-"b": 9.96,
-"at": 11.113
+"a": 5.49,
+"b": 9.49,
+"at": 10.008
 },
 {
 "take": "film-cave-049__fd",
-"a": 1.72,
-"b": 4.37,
-"at": 15.063
+"a": 2.32,
+"b": 4.87,
+"at": 14.428
 },
 {
 "take": "film-cave-050__fd",
 "a": 2.12,
 "b": 5.96,
-"at": 18.133
+"at": 17.398
 },
 {
 "take": "film-cave-051__fd",
-"a": 5.28,
-"b": 9.21,
-"at": 22.393
+"a": 5.08,
+"b": 9.2,
+"at": 21.658
 },
 {
 "take": "film-cave-051__fd",
-"a": 9.33,
-"b": 12.7,
-"at": 26.443
+"a": 9.28,
+"b": 12.61,
+"at": 25.858
 },
 {
 "take": "film-cave-052__fd",
 "a": 0.32,
-"b": 1.64,
-"at": 30.233
+"b": 1.82,
+"at": 29.608
 },
 {
 "take": "film-cave-052__fd",
-"a": 1.87,
-"b": 3.26,
-"at": 31.783
+"a": 2.13,
+"b": 3.49,
+"at": 31.418
 },
 {
 "take": "film-cave-052__fd",
-"a": 3.48,
-"b": 5.72,
-"at": 33.393
+"a": 3.63,
+"b": 5.96,
+"at": 32.918
 },
 {
 "take": "film-cave-052__fd",
-"a": 5.75,
-"b": 7.66,
-"at": 35.663
+"a": 6.01,
+"b": 7.83,
+"at": 35.298
 },
 {
 "take": "film-cave-052__fd",
-"a": 7.81,
-"b": 8.96,
-"at": 37.723
+"a": 7.91,
+"b": 9.22,
+"at": 37.198
 },
 {
 "take": "film-cave-052__fd",
-"a": 9.2,
-"b": 11.6,
-"at": 39.113
+"a": 9.22,
+"b": 11.69,
+"at": 38.508
 },
 {
 "take": "film-cave-053__fd",
-"a": 0.28,
-"b": 3.86,
-"at": 41.933
+"a": 0.29,
+"b": 3.99,
+"at": 41.398
 },
 {
 "take": "film-cave-053__fd",
-"a": 4.01,
-"b": 4.99,
-"at": 45.663
+"a": 4.05,
+"b": 5.07,
+"at": 45.158
 },
 {
 "take": "film-cave-054__fd",
-"a": 0.28,
-"b": 1.23,
-"at": 47.063
+"a": 0.27,
+"b": 2.11,
+"at": 46.598
 },
 {
 "take": "film-cave-054__fd",
-"a": 1.59,
-"b": 4.54,
-"at": 49.873
+"a": 2.26,
+"b": 5.52,
+"at": 50.088
 }
 ],
 "words": [
 {
-"a": 0.263,
-"b": 2.533,
-"en": "He does not come down the mountain like a hero.",
-"ar": "لم ينزل من الجبل مزهوًّا.",
+"a": 0.238,
+"b": 2.768,
+"en": "Muhammad does not come down the mountain like a hero.",
+"ar": "لم ينزل محمد ﷺ من الجبل كالأبطال.",
 "i": 160
 },
 {
-"a": 2.653,
-"b": 4.683,
+"a": 2.948,
+"b": 4.358,
 "en": "He comes down shaking.",
 "ar": "نزل وفؤاده يرجف.",
 "i": 161
 },
 {
-"a": 4.943,
-"b": 8.603,
-"en": "He runs through the dark, to the one person he trusts most.",
-"ar": "أسرع في الظلام إلى أحبّ الناس إليه.",
+"a": 4.618,
+"b": 7.878,
+"en": "He runs through the dark, home to his wife Khadijah.",
+"ar": "أسرع في الظلام إلى بيته، إلى زوجته خديجة.",
 "i": 162
 },
 {
-"a": 8.783,
-"b": 11.123,
+"a": 8.028,
+"b": 9.918,
 "en": "Cover me, he says. Cover me.",
 "ar": "قال: زمّلوني، زمّلوني.",
 "i": 163
 },
 {
-"a": 11.053,
-"b": 14.743,
-"en": "And she covers him, and holds on, until the fear goes.",
-"ar": "فزمّلوه حتى ذهب عنه الروع.",
+"a": 9.948,
+"b": 14.108,
+"en": "And Khadijah covers him, and holds on, until the fear goes.",
+"ar": "فزمّلته خديجة حتى ذهب عنه الروع.",
 "i": 164
 },
 {
-"a": 15.003,
-"b": 17.813,
+"a": 14.368,
+"b": 17.078,
 "en": "And he says: I was afraid for myself.",
 "ar": "وقال: لقد خشيت على نفسي.",
 "i": 166
 },
 {
-"a": 18.073,
-"b": 22.073,
+"a": 17.338,
+"b": 21.338,
 "en": "If someone you love came home, and told you this, what would you say?",
 "ar": "لو جاءك من تحبّ وأخبرك بهذا، فماذا تقول؟",
 "i": 168
 },
 {
-"a": 22.333,
-"b": 26.423,
-"en": "She looked at the man she had known for fifteen years, and said:",
-"ar": "نظرت إلى الرجل الذي عرفته خمس عشرة سنة وقالت:",
+"a": 21.598,
+"b": 25.878,
+"en": "Khadijah looked at the man she had known for fifteen years, and said:",
+"ar": "نظرت خديجة إلى الرجل الذي عرفته خمس عشرة سنة وقالت:",
 "i": 171
 },
 {
-"a": 26.383,
-"b": 29.913,
+"a": 25.798,
+"b": 29.288,
 "en": "no. Never. God would never let you down.",
 "ar": "كلّا، والله ما يخزيك الله أبدًا.",
 "i": 172
 },
 {
-"a": 30.173,
-"b": 31.653,
-"en": "And listen to her reasons.",
-"ar": "واسمع أسبابها.",
+"a": 29.548,
+"b": 31.208,
+"en": "And listen to Khadijah's reasons.",
+"ar": "واسمع ما قالت خديجة:",
 "i": 173
 },
 {
-"a": 31.723,
-"b": 33.273,
+"a": 31.358,
+"b": 32.878,
 "en": "You keep your family together.",
 "ar": "إنك لتصل الرحم.",
 "i": 174
 },
 {
-"a": 33.333,
-"b": 35.733,
+"a": 32.858,
+"b": 35.348,
 "en": "You carry the ones who can't carry themselves.",
 "ar": "وتحمل الكلّ.",
 "i": 175
 },
 {
-"a": 35.603,
-"b": 37.673,
+"a": 35.238,
+"b": 37.218,
 "en": "You give to people who have nothing.",
 "ar": "وتكسب المعدوم.",
 "i": 176
 },
 {
-"a": 37.663,
-"b": 38.973,
+"a": 37.138,
+"b": 38.608,
 "en": "You welcome the guest.",
 "ar": "وتقري الضيف.",
 "i": 177
 },
 {
-"a": 39.053,
-"b": 41.613,
+"a": 38.448,
+"b": 41.078,
 "en": "You stand by anyone hit by hard times.",
 "ar": "وتعين على نوائب الحقّ.",
 "i": 178
 },
 {
-"a": 41.873,
-"b": 45.613,
-"en": "She did not talk about miracles. She talked about kindness.",
-"ar": "لم تتحدّث عن معجزات، بل عن الخير الذي يصنعه.",
+"a": 41.338,
+"b": 45.198,
+"en": "Khadijah did not talk about miracles. She talked about kindness.",
+"ar": "لم تتحدّث خديجة عن معجزات، بل عن الخير الذي يصنعه.",
 "i": 179
 },
 {
-"a": 45.603,
-"b": 46.743,
+"a": 45.098,
+"b": 46.278,
 "en": "That was her proof.",
 "ar": "كان ذلك دليلها.",
 "i": 180
 },
 {
-"a": 47.003,
-"b": 48.113,
-"en": "Remember her name.",
+"a": 46.538,
+"b": 48.538,
+"en": "Remember her name: Khadijah.",
 "ar": "تذكّر اسمها: خديجة.",
 "i": 181
 },
 {
-"a": 48.313,
-"b": 52.923,
-"en": "The first person on earth to believe him was a woman.",
-"ar": "أول من آمن به على وجه الأرض امرأة.",
+"a": 48.528,
+"b": 53.448,
+"en": "The first person on earth to believe Muhammad was a woman.",
+"ar": "أوّل من آمن بمحمد ﷺ على وجه الأرض امرأة.",
 "i": 182
 }
 ],
@@ -339,7 +339,7 @@
 "names": [
 {
 "take": "film-ar-khadijah",
-"at": 48.373,
+"at": 48.588,
 "room": 1.5
 }
 ],

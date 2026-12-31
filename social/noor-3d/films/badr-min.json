@@ -1,6 +1,6 @@
 {
 "film": "badr-min",
-"frames": 1274,
+"frames": 1423,
 "pictures": [
 {
 "shot": "valley:left",
@@ -15,37 +15,37 @@
 {
 "shot": "valley:graves",
 "first": 158,
-"frames": 100
+"frames": 115
 },
 {
 "shot": "near:ropes",
-"first": 258,
-"frames": 163
+"first": 273,
+"frames": 188
 },
 {
 "shot": "near:bread",
-"first": 421,
-"frames": 129
+"first": 461,
+"frames": 184
 },
 {
 "shot": "near:bread2",
-"first": 550,
-"frames": 134
+"first": 645,
+"frames": 148
 },
 {
 "shot": "things:money",
-"first": 684,
-"frames": 75
+"first": 793,
+"frames": 79
 },
 {
 "shot": "things:letters",
-"first": 759,
-"frames": 274
+"first": 872,
+"frames": 292
 },
 {
 "shot": "things:bread3",
-"first": 1033,
-"frames": 241
+"first": 1164,
+"frames": 259
 }
 ],
 "voice": [
@@ -53,249 +53,249 @@
 "take": "film-badr-036__fd",
 "a": 0.21,
 "b": 3.09,
-"at": 0.325
+"at": 0.335
 },
 {
 "take": "film-badr-036__fd",
 "a": 3.58,
 "b": 6.26,
-"at": 3.695
+"at": 3.705
 },
 {
 "take": "film-badr-037__fd",
-"a": 0.33,
-"b": 1.29,
-"at": 6.795
+"a": 0.31,
+"b": 1.88,
+"at": 6.805
 },
 {
 "take": "film-badr-037__fd",
-"a": 1.41,
-"b": 4.06,
-"at": 7.875
+"a": 1.96,
+"b": 4.67,
+"at": 8.455
 },
 {
 "take": "film-badr-040__fd",
-"a": 0.3,
-"b": 2.33,
-"at": 10.958
+"a": 0.14,
+"b": 2.74,
+"at": 11.568
 },
 {
 "take": "film-badr-040__fd",
-"a": 2.43,
-"b": 4.93,
-"at": 13.088
+"a": 3.07,
+"b": 5.24,
+"at": 14.498
 },
 {
 "take": "film-badr-040__fd",
-"a": 4.93,
-"b": 6.66,
-"at": 15.588
+"a": 5.47,
+"b": 7.56,
+"at": 16.898
 },
 {
 "take": "film-badr-041__fd",
-"a": 2.64,
-"b": 5.53,
-"at": 17.738
+"a": 3.18,
+"b": 8.38,
+"at": 19.408
 },
 {
 "take": "film-badr-041__fd",
-"a": 5.77,
-"b": 7.79,
-"at": 20.868
+"a": 8.73,
+"b": 10.44,
+"at": 24.958
 },
 {
 "take": "film-badr-041__fd",
-"a": 7.92,
-"b": 11.33,
-"at": 23.018
+"a": 10.84,
+"b": 14.7,
+"at": 27.068
 },
 {
 "take": "film-badr-041__fd",
-"a": 11.46,
-"b": 13.21,
-"at": 26.558
+"a": 15.08,
+"b": 16.6,
+"at": 31.308
 },
 {
 "take": "film-badr-042__fd",
-"a": 0.22,
-"b": 2.39,
-"at": 28.728
+"a": 0.24,
+"b": 2.76,
+"at": 33.248
 },
 {
 "take": "film-badr-042__fd",
-"a": 2.48,
-"b": 4.07,
-"at": 30.988
+"a": 3.2,
+"b": 4.4,
+"at": 36.208
 },
 {
 "take": "film-badr-042__fd",
-"a": 4.38,
-"b": 7.41,
-"at": 32.888
+"a": 4.65,
+"b": 8.15,
+"at": 37.658
 },
 {
 "take": "film-badr-042__fd",
-"a": 7.92,
-"b": 9.01,
-"at": 36.428
+"a": 8.52,
+"b": 9.51,
+"at": 41.528
 },
 {
 "take": "film-badr-043__fd",
-"a": 0.99,
-"b": 3.74,
-"at": 37.938
+"a": 1.21,
+"b": 4.24,
+"at": 42.938
 },
 {
 "take": "film-badr-043__fd",
-"a": 4.11,
-"b": 5.97,
-"at": 41.058
+"a": 4.5,
+"b": 6.58,
+"at": 46.228
 },
 {
 "take": "film-badr-049__fd",
-"a": 14.25,
-"b": 16.24,
-"at": 43.252
+"a": 16.06,
+"b": 18.25,
+"at": 48.707
 },
 {
 "take": "film-badr-050__fd",
 "a": 0.3,
-"b": 2.52,
-"at": 45.662
+"b": 3.07,
+"at": 51.317
 }
 ],
 "words": [
 {
-"a": 0.265,
-"b": 3.305,
+"a": 0.275,
+"b": 3.315,
 "en": "What you do when you lose shows who you are.",
 "ar": "ما تفعله حين تخسر يُظهر من أنت.",
 "i": 144
 },
 {
-"a": 3.635,
-"b": 6.475,
+"a": 3.645,
+"b": 6.485,
 "en": "And what you do when you win shows it even more.",
 "ar": "وما تفعله حين تنتصر يُظهره أكثر.",
 "i": 145
 },
 {
-"a": 6.735,
-"b": 7.855,
-"en": "There was no dancing.",
-"ar": "لم يكن هناك رقص.",
+"a": 6.745,
+"b": 8.475,
+"en": "The Muslims did not dance.",
+"ar": "لم يرقص المسلمون.",
 "i": 146
 },
 {
-"a": 7.815,
-"b": 10.625,
-"en": "They buried the dead. Even the enemy's dead.",
-"ar": "دفنوا الموتى، حتى قتلى العدوّ.",
+"a": 8.395,
+"b": 11.265,
+"en": "They buried the dead. Even the dead of Makkah.",
+"ar": "دفنوا القتلى، حتى قتلى مكة.",
 "i": 147
 },
 {
-"a": 10.898,
-"b": 13.088,
-"en": "And then there are seventy prisoners.",
-"ar": "ثم هناك سبعون أسيرًا.",
+"a": 11.508,
+"b": 14.268,
+"en": "And then there are the seventy prisoners from Makkah.",
+"ar": "ثم هناك الأسرى السبعون من أهل مكة.",
 "i": 163
 },
 {
-"a": 13.028,
-"b": 15.688,
+"a": 14.438,
+"b": 16.768,
 "en": "Everyone knows what usually happens to prisoners.",
 "ar": "والجميع يعلم ما يُفعل بالأسرى عادةً.",
 "i": 164
 },
 {
-"a": 15.528,
-"b": 17.418,
-"en": "He said: treat them well.",
-"ar": "لكنه قال: استوصوا بالأسارى خيرًا.",
+"a": 16.838,
+"b": 19.088,
+"en": "The Prophet said: treat them well.",
+"ar": "قال النبي ﷺ: استوصوا بهم خيرًا.",
 "i": 165
 },
 {
-"a": 17.678,
-"b": 20.728,
-"en": "When it was time to eat, he said, they gave me the bread.",
-"ar": "قال: كانوا إذا أكلوا خصّوني بالخبز.",
+"a": 19.348,
+"b": 24.708,
+"en": "When it was time to eat, said a prisoner named Abu Aziz, the Muslims gave me the bread.",
+"ar": "قال أسير اسمه أبو عزيز: كان المسلمون إذا حضر الطعام خصّوني بالخبز.",
 "i": 167
 },
 {
-"a": 20.808,
-"b": 22.988,
+"a": 24.898,
+"b": 26.768,
 "en": "And they only had dates themselves.",
 "ar": "وأكلوا هم التمر.",
 "i": 168
 },
 {
-"a": 22.958,
-"b": 26.528,
+"a": 27.008,
+"b": 31.028,
 "en": "Bread was the good food. I was ashamed, and I gave it back.",
 "ar": "فأستحيي فأردّه على أحدهم.",
 "i": 169
 },
 {
-"a": 26.498,
-"b": 28.408,
+"a": 31.248,
+"b": 32.928,
 "en": "And they put it in my hand again.",
 "ar": "فيردّه عليّ ما يمسّه.",
 "i": 170
 },
 {
-"a": 28.668,
-"b": 30.998,
-"en": "Some of them had no money to buy their freedom.",
-"ar": "وبعضهم لم يكن له مال يفتدي به نفسه.",
+"a": 33.188,
+"b": 35.868,
+"en": "Some of the prisoners had no money to buy their freedom.",
+"ar": "ولم يكن لبعض الأسرى مال يفتدون به أنفسهم.",
 "i": 171
 },
 {
-"a": 30.928,
-"b": 32.678,
+"a": 36.148,
+"b": 37.508,
 "en": "But they could read and write.",
 "ar": "لكنهم يعرفون الكتابة.",
 "i": 172
 },
 {
-"a": 32.828,
-"b": 36.018,
-"en": "So this was the price: teach our children to write.",
-"ar": "فكان فداؤهم أن يعلّموا أولاد الأنصار الكتابة.",
+"a": 37.598,
+"b": 41.258,
+"en": "So this was the price: teach the children of Madinah to write.",
+"ar": "فكان الفداء: علّموا أولاد المدينة الكتابة.",
 "i": 173
 },
 {
-"a": 36.368,
-"b": 37.618,
+"a": 41.468,
+"b": 42.618,
 "en": "And then you are free.",
 "ar": "ثم هم أحرار.",
 "i": 174
 },
 {
-"a": 37.878,
-"b": 40.788,
-"en": "They came to kill those children's fathers.",
-"ar": "جاؤوا ليقتلوا آباء أولئك الصبيان.",
+"a": 42.878,
+"b": 46.068,
+"en": "These prisoners came to kill those children's fathers.",
+"ar": "جاء هؤلاء الأسرى ليقتلوا آباء أولئك الأولاد.",
 "i": 176
 },
 {
-"a": 40.998,
-"b": 43.018,
+"a": 46.168,
+"b": 48.408,
 "en": "And they stayed to teach them the alphabet.",
 "ar": "ثم بقوا ليعلّموهم الحروف.",
 "i": 177
 },
 {
-"a": 43.192,
-"b": 45.342,
+"a": 48.647,
+"b": 50.997,
 "en": "And when they won, they shared their bread.",
 "ar": "ولما انتصروا، أعطوا خبزهم لأسراهم.",
 "i": 203
 },
 {
-"a": 45.602,
-"b": 47.982,
-"en": "They did all that in their first Ramadan.",
-"ar": "فعلوا كل ذلك في أول رمضان لهم.",
+"a": 51.257,
+"b": 54.187,
+"en": "The Muslims did all that in their first Ramadan.",
+"ar": "فعل المسلمون هذا كلّه في أوّل رمضان لهم.",
 "i": 204
 }
 ],

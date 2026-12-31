@@ -20,7 +20,7 @@ def cut(film):
             if f <= mid * FPS < f + n: return round(t + (to - f) / FPS, 3)
     V = [dict(v, at=m) for v in J['voice'] if (m := move(v['at'], v['at'] + (v['b'] - v['a']) / 2)) is not None]; N = [dict(v, at=m) for v in J['names'] if (m := move(v['at'], v['at'] + .3)) is not None]
     W = [dict(w, a=m, b=round(m + w['b'] - w['a'], 3)) for w in J['words'] if (m := move(w['a'], w['a'] + min(.5, (w['b'] - w['a']) / 2))) is not None]
-    for o in O: s, n = o['shot'].split(':'); need.setdefault(s, {})[n] = max(need.get(s, {}).get(n, 0), round((o['frames'] + 3) / FPS, 4), D[s][n])
+    for o in O: s, n = o['shot'].split(':'); need.setdefault(s, {})[n] = max(need.get(s, {}).get(n, 0), round((o['frames'] + 3) / FPS, 4), D.get(s, {}).get(n, 0))
     json.dump(dict(film=film + '-min', frames=now, pictures=O, voice=V, words=W, chapters=[], verses=[], names=N, title=[]), open(f'{H}/{film}-min.json', 'w'), ensure_ascii=False, indent=0); json.dump(need, open(f'{H}/{film}-min.drawn.json', 'w'), indent=1)
     print(film, f'{now / FPS:.1f} s, {len(O)} pictures, to draw: {sum(sum(x.values()) for x in need.values()):.1f} s'); [print(f"  {w['a']:5.1f} {w['en']}") for w in W] if '-v' in sys.argv else 0
 for f in sys.argv[1:]: f == '-v' or cut(f)
