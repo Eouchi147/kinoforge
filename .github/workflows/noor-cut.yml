@@ -1,0 +1,19 @@
+# The finished file of a long film for YouTube: every drawn scene from the release noor-videos, cut by films/cutfilm.py with its words, the finished sound under it, put into the release noor-films as film-<film>.mp4. Lives on its branch only.
+# Push social/noor-3d/cut/go.json {"film": "cave", "crf": 21, "fill": {"hills": [957, 192]}} and cut/<film>.m4a (the finished sound), cut/<film>.anchors.json (names on the map).
+name: noor-cut
+on:
+  push:
+    branches: ['claude/project-thread-wvf1ax']
+    paths: ['social/noor-3d/cut/go.json']
+permissions: { contents: write }
+concurrency: { group: noor-cut }
+jobs:
+  cut:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', W: '/mnt/w/', C: '/mnt/w/scenes/' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "social/noor-3d/films\nsocial/noor-3d/alive_cut\nsocial/noor-3d/cut\nsocial/noor-films/fonts\nsocial/noor-films/brand\nsocial/noor-voices/heard" }
+      - run: sudo mkdir -p /mnt/w && sudo chown "$USER" /mnt/w && bash social/noor-voices/apt.sh ffmpeg && pip install -q --break-system-packages numpy opencv-python-headless && cd social/noor-films && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - run: NODE_PATH=$PWD/social/noor-films/node_modules python3 social/noor-3d/films/cutfarm.py
