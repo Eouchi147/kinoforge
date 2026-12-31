@@ -2,14 +2,14 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 31 Dec 2026, 03:30 UTC.
+State 31 Dec 2026, 04:04 UTC.
 - **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
 - Posting: one approved film a day, `social/noor-launch/manifest.json`; 290 films approved (6 are out), the calendar in `captions/` is full to 23 Sep 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec; a finished film over a minute with a verse goes through `noor-launch/private.json` first. Finished films go to the release `noor-films` since 30 Dec (`where.py`), drawn pieces stay in `noor-videos`.
 - Finished with sound: about 410 of 540 shorts, all looked at; Sam said yes to every film on the films pages (parts 1, 2, 4, 5: 31 Dec, "Yes all good"). 124 finished ones that Sam has not seen (`noor-launch/waiting.txt`) are in the list as "waiting" for the new admin (after 1 Jan).
 - The Story: the painted storybook look (`social/noor-tales/`) is approved by Sam (28 Dec); the old engraved films are refused and never posted. All 40 films are finished and approved by Sam (31 Dec, "Yes all good") and have their days.
 - Clear telling: all scripts rewritten on 28 Dec (names for everybody) and recorded again; every film has its picture program, voices, sounds and post texts.
 - Verses: every verse on screen was heard against its recitation on 28 Dec; all films with a verse stand on Aaqib Azeez.
-- Being drawn: The Cave's last two pictures (cave_hill3, first in line), then Little Lantern, Made by Muslims, Small World, Real Life and Faith or Culture (noor-long, paused tonight, `rerun-failed-jobs` goes on with them) and lantern_smile (noor-3d). The Cave is whole and with Sam; The Road has 6 of 29 scenes, drawn on Sam's Mac.
+- Being drawn: The Cave's last two pictures (cave_hill3, first in line), then 16 places of The Road on the free machines (noor-3d go.json; the Mac draws hall, shore, idols, table, night, then Badr), then Little Lantern, Made by Muslims, Small World, Real Life and Faith or Culture (noor-long, paused tonight, `rerun-failed-jobs` goes on with them) and lantern_smile (noor-3d). The Cave is whole and with Sam; The Road has 8 of 29 scenes, its first minute is cut and with Sam.
 - Voices: all recorded (job 38 was the last).
 - Long Ramadan films: living look approved 26 Dec; trailer approved for 25 Jan, on the shelf with its new recited word; The Cave 6 Feb, The Road 14 Feb, The Wells of Badr 23 Feb, The Night of Decree 27 Feb, the Eid film 9 Mar. All places built; drawing in that order.
 - Window bars: one bar or upright bars only (a full grid makes crosses, also in its shadow).
