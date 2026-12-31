@@ -5,7 +5,7 @@ approved: no
 day: 2027-02-13
 slot: 16:00
 day_only: yes
-seconds: 66.99
+seconds: 61.67
 reciter: Aaqib Azeez
 tags: Ramadan Quran Juz7 Taraweeh Islam
 [short]

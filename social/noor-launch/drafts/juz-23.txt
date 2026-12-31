@@ -5,7 +5,7 @@ approved: no
 day: 2027-03-01
 slot: 16:00
 day_only: yes
-seconds: 55.59
+seconds: 56.28
 reciter: Aaqib Azeez
 tags: Ramadan Quran Juz23 Taraweeh Islam
 [short]

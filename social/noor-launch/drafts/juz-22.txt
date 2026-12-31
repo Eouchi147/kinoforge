@@ -5,7 +5,7 @@ approved: no
 day: 2027-02-28
 slot: 16:00
 day_only: yes
-seconds: 50.05
+seconds: 51.67
 reciter: Aaqib Azeez
 tags: Ramadan Quran Juz22 Taraweeh Islam
 [short]

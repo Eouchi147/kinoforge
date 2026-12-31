@@ -5,7 +5,7 @@ approved: no
 day: 2027-02-24
 slot: 16:00
 day_only: yes
-seconds: 64.45
+seconds: 69.50
 reciter: Aaqib Azeez
 tags: Ramadan Quran Juz18 Taraweeh Islam
 [short]
