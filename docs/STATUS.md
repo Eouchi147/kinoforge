@@ -2,10 +2,10 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 30 Dec 2026, 22:30 UTC.
+State 31 Dec 2026, 00:18 UTC.
 - **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
-- Posting: one approved film a day, `social/noor-launch/manifest.json`; 103 films approved, the calendar in `captions/` is full to 9 Apr 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec; a finished film over a minute with a verse goes through `noor-launch/private.json` first. Finished films go to the release `noor-films` since 30 Dec (`where.py`), drawn pieces stay in `noor-videos`.
-- Finished with sound: about 270 of 540 shorts, all looked at; Sam marks them on five films pages, part 2 holds 19 new ones since 30 Dec.
+- Posting: one approved film a day, `social/noor-launch/manifest.json`; 127 films approved (6 are out), the calendar in `captions/` is full to 27 Apr 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec; a finished film over a minute with a verse goes through `noor-launch/private.json` first. Finished films go to the release `noor-films` since 30 Dec (`where.py`), drawn pieces stay in `noor-videos`.
+- Finished with sound: about 270 of 540 shorts, all looked at; Sam marks them on five films pages; the 20 new ones of part 2 are marked Good (31 Dec), about 160 wait on parts 1, 4 and 5.
 - The Story: the painted storybook look (`social/noor-tales/`) is approved by Sam (28 Dec); the old engraved films are refused and never posted. All 40 scripts are written in the clear way and the pictures of all 40 are drawn, covers and sound plans are ready; their voices wait for the free limit of 29 Dec, their verses for the reciter test (`tale.py` lays Aaqib Azeez now).
 - Clear telling: all scripts rewritten on 28 Dec (names for everybody) and recorded again; every film has its picture program, voices, sounds and post texts.
 - Verses: every verse on screen was heard against its recitation on 28 Dec; all films with a verse stand on Aaqib Azeez.

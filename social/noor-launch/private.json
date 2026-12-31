@@ -1,26 +1,66 @@
 [
-{
-"id": "check-lantern-ant",
-"video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/lantern-ant.mp4"
-},
-{
-"id": "check-creations-camel-2",
-"video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/creations-camel.mp4"
-},
-{
-"id": "check-real-alone",
-"video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/real-alone.mp4"
-},
-{
-"id": "check-asked-peace",
-"video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/asked-peace.mp4"
-},
-{
-"id": "check-asked-sin",
-"video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/asked-sin.mp4"
-},
-{
-"id": "check-asked-bury",
-"video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/asked-bury.mp4"
-}
+ {
+  "id": "check-lantern-ant",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/lantern-ant.mp4"
+ },
+ {
+  "id": "check-creations-camel-2",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/creations-camel.mp4"
+ },
+ {
+  "id": "check-real-alone",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/real-alone.mp4"
+ },
+ {
+  "id": "check-asked-peace",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/asked-peace.mp4"
+ },
+ {
+  "id": "check-asked-sin",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/asked-sin.mp4"
+ },
+ {
+  "id": "check-asked-bury",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/asked-bury.mp4"
+ },
+ {
+  "id": "check-juz-12",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-films/juz-12.mp4"
+ },
+ {
+  "id": "check-creations-rain",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/creations-rain.mp4"
+ },
+ {
+  "id": "check-names-latif",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/names-latif.mp4"
+ },
+ {
+  "id": "check-names-hafiz",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/names-hafiz.mp4"
+ },
+ {
+  "id": "check-names-sami",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/names-sami.mp4"
+ },
+ {
+  "id": "check-names-wadud",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-videos/names-wadud.mp4"
+ },
+ {
+  "id": "check-creations-stars",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-films/creations-stars.mp4"
+ },
+ {
+  "id": "check-choice-king",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-films/choice-king.mp4"
+ },
+ {
+  "id": "check-names-musawwir",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-films/names-musawwir.mp4"
+ },
+ {
+  "id": "check-real-family",
+  "video": "https://github.com/Eouchi147/kinoforge/releases/download/noor-films/real-family.mp4"
+ }
 ]
