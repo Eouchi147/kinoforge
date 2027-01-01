@@ -138,3 +138,7 @@ lantern-truth
 lantern-anger
 lantern-nughayr
 made-paper
+made-star
+made-zero
+made-robot
+lantern-moon
