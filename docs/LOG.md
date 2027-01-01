@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 1 Jan 2027
+- 23:32 UTC, The horses of the long films have loose tails and manes now (alive/hair.py: 800 strands on the free figure's bones) instead of a stiff bar; The Road's two horse places are drawn again (road_hunt2, road_rider2), then Badr's trail and near with the new horses, all on the free machines. The Road is on Sam's page whole since 23:18, card open for February 14.
 - 23:09 UTC, The Road is whole (run 53210204384: 12:42, 18,294 pictures, -15.0 LUFS) and was looked at picture by picture; one picture changed (the vineyard instead of two bunches of grapes under 'Jonah was a prophet. And I am a prophet.'), so it is cut once more.
 - 22:34 UTC, The Road: its last scene (road_lane2, run 53146909491) is there and looked at; all 35 scenes are long enough; the whole film (12:42, 18,294 pictures) is cut on a free machine (noor-cut).
 - 20:46 UTC, The Wells of Badr: its four outdoor places (valley, rain, trail, near) go to the free machines, ten at a time; the Mac skips them (films/not-mac.txt) and draws the others.
