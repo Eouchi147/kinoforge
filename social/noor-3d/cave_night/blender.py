@@ -1,10 +1,10 @@
-"""Makkah at night, about the year 600 (The Cave): a lamp on a roof goes out and the dark town lies there; washing moves over the sleeping roofs; and later, window after window, a light comes on. Everybody in it is nameless, far away or from behind."""
+"""Makkah at night, about the year 610, with its house of stone built anew (The Cave): a lamp on a roof goes out and the dark town lies there; washing moves over the sleeping roofs; and later, window after window, a light comes on. Everybody in it is nameless, far away or from behind."""
 import math, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'films')); import stage, mount
 import numpy as np
 SHOTS = stage.shots('cave', 'night'); SETTINGS = {'samples': 34, 'look': 'AgX - Medium High Contrast', 'exposure': 1.0, 'max_bounces': 4, 'denoising_prefilter': 'FAST'}; S_ = stage.soft; mix = stage.mix
 def build(bpy, ctx):
-    ns = stage.load('nightset', 'alive_night/blender.py'); import town as T, wear; st = ns.town(bpy, ctx); m = st['m']; w = bpy.context.scene.world; mount.stars(bpy, w, k=.75, rot=mount.milky(52, 30, 35))
+    ns = stage.load('nightset', 'alive_night/blender.py'); import town as T, wear, stonehouse as SH; st = ns.town(bpy, ctx); m = st['m']; bpy.data.objects.remove(m.stone); m.stone = SH.rebuilt(m.ground(0, 0) - .05); T.finish(); w = bpy.context.scene.world; mount.stars(bpy, w, k=.75, rot=mount.milky(52, 30, 35))
     R = [r for r in m.roofs if 40 < math.hypot(r[0], r[1]) < 74 and -2.75 < math.atan2(r[1], r[0]) < -1.55 and math.hypot(r[0] - st['fire'][0], r[1] - st['fire'][1]) > 9 and not any('on' not in a and math.hypot(a['o'].location.x - r[0], a['o'].location.y - r[1]) < 4 and a['o'].location.z > r[2] - .3 for a in m.C.actors)]; bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); free = lambda a, v, far: not bpy.context.scene.ray_cast(dg, tuple(a), tuple(v / np.linalg.norm(v)), distance=far)[0]
     def good(q):  # a roof with nothing over it or in the way
         d = np.array([-q[0], -q[1], 0.]) / math.hypot(q[0], q[1]); n = np.array([d[1], -d[0], 0]); b = np.array(q[:3]) + d * .3 - n * .25; c = b - d * 1.75 + n * .42 + [0, 0, 1.05]; return all(free(c, v, f) for v, f in ((np.array([0, 0, 1.]), 6.), (d, 22.), (d + [0, 0, .12], 60.), (b + [0, 0, .7] - c, 1.7), (n, 1.1), (-n, 1.1), (-d, .6), (d + n * .35, 16.), (d - n * .35, 16.)))

@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 1 Jan 2027
+- 09:34 UTC, NOOR: the Kaaba in The Cave and The Road stands with its roof, twice as high and with a raised door in every picture after the year 605 (Ibn Hisham, al-Azraqi); 1,043 pictures to the free machines (road_night2, cave_hill4, cave_night2).
+
 ## 31 Dec 2026
 - 21:45 UTC, Noor: five more Small World cities are finished and on the shelf (Arafat, Fez, Granada, Makkah, Samarkand; run 52666168547), 130 finished films wait for Sam. The shelf's check lets a long film be up to 950 MB (it had stopped at film-cave.mp4, 451 MB). The Road: hall, shore, Taif and the homes have arrived; at 1:57 the roof of the hall stands instead of a lone camel.
 - 17:38 UTC, Noor: Sam said yes to The Cave (10:35): it stands on the calendar for February 6 at noon, YouTube only, with its cover; its file film-cave.mp4 is in noor-films (15,250 pictures, 451 MB). 163 covers and the last join list, all in the release and compared, are out of the tree. Free machines: five city films of Small World go on beside The Road (run 52666168547).

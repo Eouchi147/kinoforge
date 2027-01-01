@@ -24,6 +24,28 @@ def blocks(H, w=W, q=Q, seed=2, top=None, course=.46, deep=.80):
                 p = a + d * c - n * (deep / 2 + g.uniform(-.025, .035)); out += T.moved([wear.sack((0, 0, 0), (l - .012, deep, h - .008), 'kstone', int(g.integers(1e6)), sag=.0, n=12, m=26, e=.16 + .10 * g.random())], (*p, z + .0), ang + g.normal() * .6)
         if i == DOOR[0]: p = a + d * (DOOR[1] + DOOR[2] / 2) - n * deep / 2; out += T.moved([wear.sack((0, 0, 0), (DOOR[2] + .9, deep + .06, .40), 'kstone', 5, sag=0, n=12, m=26, e=.18)], (*p, DOOR[3] + .22), ang) if not top else []
     return out
+def rebuilt(ground=0., H=8.6):
+    """the same house as the Quraysh built it anew when the Prophet was thirty-five (about the year 605; Ibn Hisham, al-Azraqi): twice as high, a row of wood after every row of stone, a flat roof, one wooden door well above the ground. Every picture of Makkah after that year takes this one."""
+    import cast; stone(); x = cast.Net('kbeam', .9); A = f'{cast.HERE}/../assets/weathered_brown_planks/'; x.l(x.mul(x.mul(x.tex(A + 'diff.jpg', vec=T.pos(x, 1.1), box=True).outputs[0], (.60, .52, .45)), x.ramp(x.n('NewGeometry').outputs['Random Per Island'], [(0, (.72, .70, .70)), (1, (1.16, 1.12, 1.06))])), x.p.inputs['Base Color']); T._t['kbeam'] = x.m
+    n = 15; u = H / n; a, b = u * .70, u * .30; g = np.random.default_rng(6); out = []; C = [(-W, -Q), (W, -Q), (W, Q), (-W, Q)]; sill, d0, dw = 2.05, DOOR[1], 1.9; top = sill + 2.9
+    for i in range(4):
+        p, q = np.array(C[i], float), np.array(C[(i + 1) % 4], float); L = np.linalg.norm(q - p); d = (q - p) / L; m = np.array([d[1], -d[0]]); ang = math.degrees(math.atan2(d[1], d[0]))
+        def row(z, h, lo, hi, kind, r):
+            x = lo; first = g.uniform(.5, .9)
+            while x < hi - .05:
+                l = first or (g.uniform(.72, 1.45) if kind == 'kstone' else g.uniform(2.4, 4.2)); first = 0; l = hi - x if hi - x - l < .45 else l; c = p + d * (x + l / 2) - m * (.40 + (g.uniform(-.02, .03) if kind == 'kstone' else .035)); x += l
+                out.extend(T.moved([wear.sack((0, 0, 0), (l - .012, .80, h - .008), 'kstone', int(g.integers(1e6)), sag=.0, n=12, m=26, e=.13 + .06 * g.random()) if kind == 'kstone' else T.box((0, 0, 0), (l - .006, .80, h), kind)], (*c, z), ang + (g.normal() * .4 if kind == 'kstone' else 0)))
+        for r in range(n):
+            for z, h, kind in ((r * u + a / 2, a, 'kstone'), (r * u + a + b / 2, b, 'kbeam')):
+                if i == DOOR[0] and z + h * .3 > sill and z - h * .3 < top: row(z, h, 0, d0, kind, r); row(z, h, d0 + dw, L, kind, r)
+                else: row(z, h, 0, L, kind, r)
+        if i == DOOR[0]:  # one door of planks, closed, its sill above a man's head
+            c = lambda x, y, z: (*(p + d * x - m * y), z); k = 7
+            out += [x for j in range(k) for x in T.moved([T.box((0, 0, 0), (dw / k - .014, .07, top - sill), 'door')], c(d0 + dw * (j + .5) / k, .30, (sill + top) / 2), ang)]
+            for z in (sill + .45, (sill + top) / 2, top - .45): out += T.moved([T.box((0, 0, 0), (dw - .08, .05, .15), 'door')], c(d0 + dw / 2, .24, z), ang)
+            for x in (d0 + .07, d0 + dw - .07): out += T.moved([T.box((0, 0, 0), (.16, .24, top - sill), 'kbeam')], c(x, .16, (sill + top) / 2), ang)
+            for z in (sill + .06, top - .06): out += T.moved([T.box((0, 0, 0), (dw + .5, .30, .20), 'kbeam')], c(d0 + dw / 2, .10, z), ang)
+    X, Y = np.meshgrid(np.linspace(-W + .5, W - .5, 30), np.linspace(-Q + .5, Q - .5, 26)); out.append(wear.grid(np.stack([X, Y, H - .34 + .03 * T.nz(X, Y, 4)], -1), 'roof')); return T.put(out, 'stonehouse', (0, 0, ground))
 def idol(at, h, seed, kind=0):
     """a rough standing stone, taller than wide, some with a strip of cloth or a string of beads tied round; no face, no figure"""
     g = np.random.default_rng(seed); w = h * g.uniform(.24, .40); x, y, z = at; k = np.linspace(0, 1, 26); a = np.linspace(0, 2 * math.pi, 34, endpoint=False); sh = [np.interp(k, [0, .1, .6, .85, .96, 1], [1.05, 1., .86, .70, .42, .02]), np.interp(k, [0, .3, .8, .93, 1], [.92, 1., .92, .74, .02]), np.interp(k, [0, .2, .7, .90, .97, 1], [1.1, .98, .74, .56, .34, .02])][kind % 3]

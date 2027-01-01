@@ -178,6 +178,10 @@
  },
  "cues": [["valley:birds", 1.9, "flutter"], ["table:scales", 1.25, "tick"], ["cave:still", 2.55, "drip"], ["city:dawn", 1.75, "songbird"], ["night:spread", 1.7, "colour"], ["page:lampon", 1.4, "click"]],
  "swap": {
+  "hill:rise": {"shot": "hill4:rise"},
+  "hill:come": {"shot": "hill4:come"},
+  "hill:leave": {"shot": "hill4:leave"},
+  "hill:empty": {"shot": "hill4:empty"},
   "home:door": {"shot": "home:bread", "slow": [0, 0.71]},
   "home:doorlight": {"shot": "home:cloth", "slow": [0, 0.61]},
   "home:cloth": {"slow": [29.28, 0.61]},

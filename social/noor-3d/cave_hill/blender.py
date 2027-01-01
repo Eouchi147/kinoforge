@@ -8,7 +8,7 @@ MORN = dict(sun=(.30, -.92), high=.34, warm=(1., .74, .48), power=8.8); LATE = d
 LIGHT = {'rise': dict(MORN, high=.26), 'leave': LATE, 'empty': LATE, 'turn': dict(MORN, sun=(.62, -.75), high=.42), 'sky': dict(MORN, sun=(-.70, .55), high=.40)}; AIR = dict(col=(.93, .71, .49), far=420., most=.78, power=.95)
 def build(bpy, ctx):
     cv = stage.load('cv', 'alive_caravan/set.py'); mk = stage.load('mk', 'alive_market/set.py'); mo = stage.load('mo', 'alive_mouth/blender.py'); hls = stage.load('hl', 'cave_hills/blender.py'); import cast, town as T, wear, stonehouse as SH; from kit3d import noise, prop; bpy.context.scene.cycles.transparent_max_bounces = 48
-    m = mk.City(near=(14, -20, 40), stone=False); [bpy.data.objects.remove(o) for o in list(bpy.data.objects) if o.name.startswith('hills') or o.type == 'LIGHT']; hl = stage.hills(150., 1300., .66); G = m.ground; g = np.random.default_rng(7); SH.stone(); T.put(SH.blocks(4.6), 'stonehouse', (0, 0, G(0, 0) - .06))
+    m = mk.City(near=(14, -20, 40), stone=False); [bpy.data.objects.remove(o) for o in list(bpy.data.objects) if o.name.startswith('hills') or o.type == 'LIGHT']; hl = stage.hills(150., 1300., .66); G = m.ground; g = np.random.default_rng(7); SH.rebuilt(G(0, 0) - .06)
     bpy.context.view_layer.update()
     for o in list(bpy.data.objects):  # room for the hill and for the people in front of it
         if o.type != 'MESH' or o.name.startswith(('street', 'hills', 'stonehouse')) or len(o.data.vertices) == 0: continue
@@ -46,12 +46,12 @@ WHO = {'come': 'come', 'crowd': 'listen', 'answer': 'listen', 'sky': 'listen', '
 def cam(n, u, st):
     G, top = st['G'], st['top']; z = G(15, 0)
     if n == 'rise': return dict(a=(14.5, -20.5, z + 1.5), b=(15.4, -19.0, z + 1.7), to=(5.5, 0, z + 2.6), to2=(30.5, -1.5, z + 1.9), lens=26, fs=5.6, sharp=16.)
-    if n == 'come': x, y = 28.5, -4.5; return dict(a=(x + .9, y, top(x, y) + 2.0), b=(x, y + .5, top(x, y) + 2.4), to=(9., -1., z + .6), lens=29)
+    if n == 'come': x, y = 28.5, -4.5; return dict(a=(x + .9, y, top(x, y) + 2.0), b=(x, y + .5, top(x, y) + 2.4), to=(9., -1., z + 2.1), lens=25)
     if n == 'crowd': return dict(a=(9.0, -12.6, z + 2.75), b=(9.8, -11.6, z + 3.05), to=(17.8, 6., z + 1.9), lens=36, fs=4., sharp=8., sharp2=70.)
     if n == 'answer': return dict(a=(11.0, -5.9, z + 1.72), b=(11.5, -5.5, z + 1.70), to=(16.2, -1.0, z + 1.52), lens=42, fs=2.8, sharp=3.4)
     if n == 'sky': return dict(a=(12.0, -10.8, z + 1.45), b=(12.2, -10.4, z + 1.50), to=(16., 4., z + 1.7), to2=(16.5, 4., z + 12.5), lens=28, fs=5.6, sharp=8.)
     if n == 'turn': return dict(a=(10.4, 4.6, z + 1.74), b=(11.2, 3.9, z + 1.70), to=(16., -1.4, z + 1.45), lens=36, fs=2.8, sharp=3.6)
-    if n == 'leave': x, y = 25.5, 3.4; return dict(a=(x, y, top(x, y) + 3.1), b=(x + 1.2, y + .2, top(x, y) + 3.7), to=(9., -.8, z + .7), lens=31)
+    if n == 'leave': x, y = 25.5, 3.4; return dict(a=(x, y, top(x, y) + 3.1), b=(x + 1.2, y + .2, top(x, y) + 3.7), to=(9., -.8, z + 2.3), lens=26)
     if n == 'empty': return dict(a=(22.2, -8.2, z + .72), b=(21.8, -8.6, z + .80), to=(12.5, 1.5, z + .7), lens=30, fs=4., sharp=6.)
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt, T = q['name'], q['u'], q['t'], st['T']

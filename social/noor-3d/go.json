@@ -1,117 +1,26 @@
 {
  "scenes": {
-  "road_taif": {
+  "road_night2": {
    "w": 1440,
    "h": 810,
-   "secs": 88.938,
-   "shards": 63,
+   "secs": 15.1875,
+   "shards": 12,
    "at_once": 7
   },
-  "road_card": {
+  "cave_hill4": {
    "w": 1440,
    "h": 810,
-   "secs": 54.854,
-   "shards": 39,
+   "secs": 18.9375,
+   "shards": 16,
    "at_once": 7
   },
-  "road_mouth": {
+  "cave_night2": {
    "w": 1440,
    "h": 810,
-   "secs": 58.979,
-   "shards": 42,
-   "at_once": 7
-  },
-  "road_home": {
-   "w": 1440,
-   "h": 810,
-   "secs": 31.062,
-   "shards": 22,
-   "at_once": 7
-  },
-  "road_sky": {
-   "w": 1440,
-   "h": 810,
-   "secs": 45.812,
-   "shards": 32,
-   "at_once": 7
-  },
-  "road_rider": {
-   "w": 1440,
-   "h": 810,
-   "secs": 39.729,
-   "shards": 28,
-   "at_once": 7
-  },
-  "road_road": {
-   "w": 1440,
-   "h": 810,
-   "secs": 36.688,
-   "shards": 26,
-   "at_once": 7
-  },
-  "road_palms": {
-   "w": 1440,
-   "h": 810,
-   "secs": 29.229,
-   "shards": 21,
-   "at_once": 7
-  },
-  "road_mosque": {
-   "w": 1440,
-   "h": 810,
-   "secs": 24.979,
-   "shards": 18,
-   "at_once": 7
-  },
-  "road_peaks": {
-   "w": 1440,
-   "h": 810,
-   "secs": 20.479,
-   "shards": 14,
-   "at_once": 7
-  },
-  "road_gorge": {
-   "w": 1440,
-   "h": 810,
-   "secs": 14.646,
-   "shards": 10,
-   "at_once": 7
-  },
-  "road_council": {
-   "w": 1440,
-   "h": 810,
-   "secs": 13.104,
-   "shards": 9,
-   "at_once": 7
-  },
-  "road_hunt": {
-   "w": 1440,
-   "h": 810,
-   "secs": 8.104,
-   "shards": 6,
-   "at_once": 7
-  },
-  "road_now": {
-   "w": 1440,
-   "h": 810,
-   "secs": 5.271,
-   "shards": 4,
-   "at_once": 7
-  },
-  "road_court": {
-   "w": 1440,
-   "h": 810,
-   "secs": 5.229,
-   "shards": 4,
-   "at_once": 7
-  },
-  "road_jerusalem": {
-   "w": 1440,
-   "h": 810,
-   "secs": 2.396,
-   "shards": 2,
+   "secs": 9.2708,
+   "shards": 8,
    "at_once": 7
   }
  },
- "films_at_once": 3
+ "films_at_once": 1
 }
