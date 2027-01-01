@@ -1,0 +1,43 @@
+{
+"voice": "f",
+"text": "He went to another man, the lender.",
+"duration": 2.44,
+"heard": "He went to another man, the lender.",
+"words": [
+[
+0.0,
+0.38,
+"He"
+],
+[
+0.38,
+0.52,
+"went"
+],
+[
+0.52,
+0.64,
+"to"
+],
+[
+0.64,
+0.92,
+"another"
+],
+[
+0.92,
+1.26,
+"man,"
+],
+[
+1.66,
+1.74,
+"the"
+],
+[
+1.74,
+2.04,
+"lender."
+]
+]
+}

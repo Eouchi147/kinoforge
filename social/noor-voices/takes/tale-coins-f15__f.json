@@ -1,0 +1,33 @@
+{
+"voice": "f",
+"text": "And he threw it in.",
+"duration": 1.13,
+"heard": "and he threw it in.",
+"words": [
+[
+0.0,
+0.2,
+"and"
+],
+[
+0.2,
+0.26,
+"he"
+],
+[
+0.26,
+0.46,
+"threw"
+],
+[
+0.46,
+0.62,
+"it"
+],
+[
+0.62,
+0.74,
+"in."
+]
+]
+}

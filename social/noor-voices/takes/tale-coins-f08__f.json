@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "The borrower crossed the sea, and did his business.",
+"duration": 3.27,
+"heard": "The borrower crossed the sea and did his business.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.78,
+"borrower"
+],
+[
+0.78,
+1.14,
+"crossed"
+],
+[
+1.14,
+1.36,
+"the"
+],
+[
+1.36,
+1.64,
+"sea"
+],
+[
+1.64,
+2.1,
+"and"
+],
+[
+2.1,
+2.26,
+"did"
+],
+[
+2.26,
+2.38,
+"his"
+],
+[
+2.38,
+2.68,
+"business."
+]
+]
+}

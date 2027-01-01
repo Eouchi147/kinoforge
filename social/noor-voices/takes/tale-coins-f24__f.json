@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "Did you send me something? asked the lender.",
+"duration": 2.44,
+"heard": "Did you send me something? Asked the lender.",
+"words": [
+[
+0.0,
+0.4,
+"Did"
+],
+[
+0.4,
+0.48,
+"you"
+],
+[
+0.48,
+0.66,
+"send"
+],
+[
+0.66,
+0.78,
+"me"
+],
+[
+0.78,
+1.06,
+"something?"
+],
+[
+1.48,
+1.76,
+"Asked"
+],
+[
+1.76,
+1.84,
+"the"
+],
+[
+1.84,
+2.04,
+"lender."
+]
+]
+}

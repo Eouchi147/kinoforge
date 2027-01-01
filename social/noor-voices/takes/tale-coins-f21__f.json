@@ -1,0 +1,63 @@
+{
+"voice": "f",
+"text": "The story could end here. But one day, a ship arrived.",
+"duration": 3.93,
+"heard": "The story could end here, but one day a ship arrived.",
+"words": [
+[
+0.0,
+0.4,
+"The"
+],
+[
+0.4,
+0.66,
+"story"
+],
+[
+0.66,
+0.82,
+"could"
+],
+[
+0.82,
+0.98,
+"end"
+],
+[
+0.98,
+1.26,
+"here,"
+],
+[
+1.66,
+1.96,
+"but"
+],
+[
+1.96,
+2.2,
+"one"
+],
+[
+2.2,
+2.48,
+"day"
+],
+[
+2.48,
+2.9,
+"a"
+],
+[
+2.9,
+3.14,
+"ship"
+],
+[
+3.14,
+3.52,
+"arrived."
+]
+]
+}

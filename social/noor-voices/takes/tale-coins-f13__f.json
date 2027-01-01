@@ -1,0 +1,53 @@
+{
+"voice": "f",
+"text": "He carried it to the sea, and he prayed.",
+"duration": 2.69,
+"heard": "He carried it to the sea, and he prayed.",
+"words": [
+[
+0.0,
+0.4,
+"He"
+],
+[
+0.4,
+0.74,
+"carried"
+],
+[
+0.74,
+0.88,
+"it"
+],
+[
+0.88,
+1.02,
+"to"
+],
+[
+1.02,
+1.12,
+"the"
+],
+[
+1.12,
+1.44,
+"sea,"
+],
+[
+1.82,
+1.94,
+"and"
+],
+[
+1.94,
+2.04,
+"he"
+],
+[
+2.04,
+2.3,
+"prayed."
+]
+]
+}

@@ -1,0 +1,48 @@
+{
+"voice": "f",
+"text": "The lender took it home. For the fire.",
+"duration": 2.9,
+"heard": "the lender took it home for the fire.",
+"words": [
+[
+0.0,
+0.36,
+"the"
+],
+[
+0.36,
+0.6,
+"lender"
+],
+[
+0.6,
+0.84,
+"took"
+],
+[
+0.84,
+0.96,
+"it"
+],
+[
+0.96,
+1.2,
+"home"
+],
+[
+1.2,
+2.14,
+"for"
+],
+[
+2.14,
+2.24,
+"the"
+],
+[
+2.24,
+2.5,
+"fire."
+]
+]
+}
