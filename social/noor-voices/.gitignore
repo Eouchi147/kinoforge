@@ -1,0 +1,3 @@
+# the read-aloud takes of whole books: book text stays out of this public repo (copies in project files: story-films/src/book-voice)
+takes/bk-*
+jobs/*-book-*

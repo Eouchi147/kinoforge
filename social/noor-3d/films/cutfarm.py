@@ -10,6 +10,7 @@ def fetch(s):
     run('curl', '-sL', '--fail', '--retry', 4, '-o', f, f'{U}drawn-3d-{c.PRE}_{s}-clean.mp4')
     if s in G.get('fill', {}):  # frames the drawn file lacks: the one before stands in their place, so that later pictures lie where they belong
         a, n = G['fill'][s]; run('ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', f, '-vf', f'loop=loop={n}:size=1:start={a - 1},setpts=N/24/TB', '-r', 24, '-c:v', 'libx264', '-crf', 12, '-preset', 'fast', '-pix_fmt', 'yuv420p', f + '.mp4'); os.replace(f + '.mp4', f)
+    if s in G.get('fewstars', {}): run(sys.executable, H + '/fewstars.py', f, f + '.mp4', *G['fewstars'][s]); os.replace(f + '.mp4', f)  # the two brightest stars leave a sky under a line that names two people
 def go(a): D = json.load(open(W + 'words.json')); c.part(a[0], a[1], D); return a
 if __name__ == '__main__':
     E = c.edl(); t0 = time.time(); shutil.copy(f'{H}/../cut/{film}.anchors.json', W + 'anchors.json')

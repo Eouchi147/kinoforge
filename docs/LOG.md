@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 1 Jan 2027
+- 20:27 UTC, Story film 3 (A Thousand Coins, told again): the last two lines are recorded, times laid, film drawn; its sounds (coins, chisel, splash, split) are new makers in noor-crayon/sound.py. The Road: fewstars.py takes the two brightest stars out of the sky under 'the Prophet and Abu Bakr go south'; cutfarm.py does it on the free machine (go.json: fewstars).
 - 20:15 UTC, The Cave is cut once more on a free machine with the Kaaba of its year (cave_hill4, cave_night2; same length, same sound); it replaces film-cave.mp4 before 28 January. Story film 2, My Uncle Is a Castle, is finished (2:38, -15.3 LUFS).
 - 20:11 UTC, Story film 3: the shots of A thousand coins inside a log in the storybook look (social/noor-tales/coins.js, about 60 pictures, large words as they are spoken); two lines asked for again. Film 2: the kite keeps one stick, the added hair has no seam.
 - 20:01 UTC, Story film 2 (My Uncle Is a Castle, Ramadan): text, 54 figures cut from the book paintings, places, 60 shots, sounds (social/noor-crayon/films/uncle.*); whispered lines are lifted more, a dry crunch, silence under the hadith. Story film 3 (A thousand coins inside a log, told again): new text stories-3.txt, 30 takes of narrator f asked for. Free.
