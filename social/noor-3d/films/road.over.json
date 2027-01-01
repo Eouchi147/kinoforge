@@ -285,7 +285,7 @@
     0.86
    ]
   },
-  "taif:play": {
+  "taif:plate~b": {"shot": "taif:vines", "slow": [4, 0.94], "crop": [0, 0.22, 0.78]}, "taif:play": {
    "crop": [
     0.3,
     0.27,

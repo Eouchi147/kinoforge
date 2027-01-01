@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 1 Jan 2027
+- 23:09 UTC, The Road is whole (run 53210204384: 12:42, 18,294 pictures, -15.0 LUFS) and was looked at picture by picture; one picture changed (the vineyard instead of two bunches of grapes under 'Jonah was a prophet. And I am a prophet.'), so it is cut once more.
 - 22:34 UTC, The Road: its last scene (road_lane2, run 53146909491) is there and looked at; all 35 scenes are long enough; the whole film (12:42, 18,294 pictures) is cut on a free machine (noor-cut).
 - 20:46 UTC, The Wells of Badr: its four outdoor places (valley, rain, trail, near) go to the free machines, ten at a time; the Mac skips them (films/not-mac.txt) and draws the others.
 - 20:43 UTC, All three story films are finished and shown to Sam: A Thousand Coins (2:41, -15.1 LUFS) drawn, sounded, looked through; covers (new: noor-crayon/cover.py), post texts in drafts/, posting files. The Cave: corrected film-cave.mp4 is in noor-films (run 53193610320, 15,250 pictures, same sound), page and posting thread up to date.
