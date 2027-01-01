@@ -1,0 +1,63 @@
+{
+"voice": "fb1",
+"text": "[serious little boy, deadpan] My mother is a burglar. [pause] [whispering] You didn't hear it from me.",
+"duration": 4.62,
+"heard": "My mother is a burglar. You didn't hear it from me.",
+"words": [
+[
+0.0,
+0.2,
+"My"
+],
+[
+0.2,
+0.58,
+"mother"
+],
+[
+0.58,
+0.94,
+"is"
+],
+[
+0.94,
+1.04,
+"a"
+],
+[
+1.04,
+1.74,
+"burglar."
+],
+[
+2.42,
+2.98,
+"You"
+],
+[
+2.98,
+3.42,
+"didn't"
+],
+[
+3.42,
+3.62,
+"hear"
+],
+[
+3.62,
+3.78,
+"it"
+],
+[
+3.78,
+4.0,
+"from"
+],
+[
+4.0,
+4.3,
+"me."
+]
+]
+}

@@ -1,0 +1,48 @@
+{
+"voice": "fb1",
+"text": "[hopeful] Now I'm waiting for my date to grow.",
+"duration": 2.46,
+"heard": "Now I'm waiting for my date to grow.",
+"words": [
+[
+0.0,
+0.24,
+"Now"
+],
+[
+0.24,
+0.52,
+"I'm"
+],
+[
+0.52,
+0.76,
+"waiting"
+],
+[
+0.76,
+1.06,
+"for"
+],
+[
+1.06,
+1.22,
+"my"
+],
+[
+1.22,
+1.52,
+"date"
+],
+[
+1.52,
+1.76,
+"to"
+],
+[
+1.76,
+2.02,
+"grow."
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"voice": "fb1",
+"text": "[excited] Then she knocked twice, and she ran. [pause] [proud] She's very fast.",
+"duration": 5.33,
+"heard": "Then she knocked twice and she ran. She's very fast.",
+"words": [
+[
+0.0,
+0.2,
+"Then"
+],
+[
+0.2,
+0.42,
+"she"
+],
+[
+0.42,
+0.72,
+"knocked"
+],
+[
+0.72,
+1.14,
+"twice"
+],
+[
+1.14,
+1.74,
+"and"
+],
+[
+1.74,
+1.96,
+"she"
+],
+[
+1.96,
+2.34,
+"ran."
+],
+[
+3.24,
+3.86,
+"She's"
+],
+[
+3.86,
+4.28,
+"very"
+],
+[
+4.28,
+4.72,
+"fast."
+]
+]
+}
