@@ -1,0 +1,236 @@
+{
+ "texts": {
+  "un-01": "[serious little boy, deadpan] My uncle once ate a candle. [pause] He said it was a small one.",
+  "un-02": "[serious] Put food near my uncle, and it's gone. [pause] But in Ramadan, when the morning comes, he wipes his moustache, and he shuts his mouth, like the gate of a castle.",
+  "un-03": "[serious, counting] Until sunset, nothing goes in. No bread. No water. [pause] Not even a candle.",
+  "un-04": "[determined little boy] So I decided to attack the castle.",
+  "un-05": "[determined] First, I came from the front, with a warm samosa on a stick.",
+  "un-06": "[calm and slow] \"I am fasting,\" said my uncle. [cheerful] \"I know,\" I said. [calm and slow] \"I am fasting,\" said my uncle.",
+  "un-07": "[excited] Then I came from above. Then I came from below. Then I called him Potato.",
+  "un-08": "[deadpan] The gate didn't move. [pause] [whispering] The moustache moved a bit.",
+  "un-09": "[sneaky] So I said, very loudly, [shouting] \"I'M GOING AWAY NOW.\" [whispering] And I hid in the cupboard.",
+  "un-10": "[whispering] My uncle was alone with the samosa. He looked left. He looked right. [pause] [surprised] Then he put a bowl over it, to keep it warm for me.",
+  "un-11": "[puzzled] \"Nobody was looking,\" I said. \"Why didn't you eat it?\"",
+  "un-12": "[calm, gentle] \"Nobody can see a man not eating,\" said my uncle. \"This one is only between me and Allah.\"",
+  "un-13": "[deadpan] \"And the cupboard,\" I said. [pause] \"And the cupboard,\" said my uncle.",
+  "un-14": "[soft] After that, it was hard to attack him. So I sat next to him with my plate, and he mended my kite.",
+  "un-15": "[suspense] And then one of his hands went to my plate, all by itself. [pause] And the gate opened.",
+  "un-16": "[loud] CRUNCH.",
+  "un-17": "[proud] I had won. [pause] [sad] It was the worst thing I have ever seen.",
+  "un-18": "[quiet] \"Uncle,\" I said. \"The gate.\" [pause] He stopped chewing. [pause] \"I forgot,\" he said.",
+  "un-19": "[warm] \"Then finish your day,\" said my grandmother.",
+  "un-20": "[calm, gentle] \"The Prophet, peace be upon him, said that if somebody is fasting, and he forgets, and he eats or drinks, he should finish his fast. It was Allah who fed him.\"",
+  "un-21": "[surprised] Allah fed him? [pause] [offended] But it was MY samosa. [pause] [amused] \"And who sent you?\" said my grandmother.",
+  "un-22": "[soft, excited] At sunset, I stood in front of the gate, with a date in my hand. [pause] I attacked. [pause] [happy] The gate opened.",
+  "un-23": "[amused] My uncle ate until there was only a tablecloth. [pause] [worried] Then he looked at the candle. [shouting] \"NO!\" [normal] said everybody.",
+  "un-24": "[calm, warm] This family is made up. But what the Prophet, peace be upon him, said is true. Send this to the castle in your house."
+ },
+ "voices": {
+  "fb1": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/boy1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "fb1b": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/boy1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  }
+ },
+ "do": [
+  [
+   "fb1",
+   "un-01"
+  ],
+  [
+   "fb1b",
+   "un-01"
+  ],
+  [
+   "fb1",
+   "un-02"
+  ],
+  [
+   "fb1b",
+   "un-02"
+  ],
+  [
+   "fb1",
+   "un-03"
+  ],
+  [
+   "fb1b",
+   "un-03"
+  ],
+  [
+   "fb1",
+   "un-04"
+  ],
+  [
+   "fb1b",
+   "un-04"
+  ],
+  [
+   "fb1",
+   "un-05"
+  ],
+  [
+   "fb1b",
+   "un-05"
+  ],
+  [
+   "fb1",
+   "un-06"
+  ],
+  [
+   "fb1b",
+   "un-06"
+  ],
+  [
+   "fb1",
+   "un-07"
+  ],
+  [
+   "fb1b",
+   "un-07"
+  ],
+  [
+   "fb1",
+   "un-08"
+  ],
+  [
+   "fb1b",
+   "un-08"
+  ],
+  [
+   "fb1",
+   "un-09"
+  ],
+  [
+   "fb1b",
+   "un-09"
+  ],
+  [
+   "fb1",
+   "un-10"
+  ],
+  [
+   "fb1b",
+   "un-10"
+  ],
+  [
+   "fb1",
+   "un-11"
+  ],
+  [
+   "fb1b",
+   "un-11"
+  ],
+  [
+   "fb1",
+   "un-12"
+  ],
+  [
+   "fb1b",
+   "un-12"
+  ],
+  [
+   "fb1",
+   "un-13"
+  ],
+  [
+   "fb1b",
+   "un-13"
+  ],
+  [
+   "fb1",
+   "un-14"
+  ],
+  [
+   "fb1b",
+   "un-14"
+  ],
+  [
+   "fb1",
+   "un-15"
+  ],
+  [
+   "fb1b",
+   "un-15"
+  ],
+  [
+   "fb1",
+   "un-16"
+  ],
+  [
+   "fb1b",
+   "un-16"
+  ],
+  [
+   "fb1",
+   "un-17"
+  ],
+  [
+   "fb1b",
+   "un-17"
+  ],
+  [
+   "fb1",
+   "un-18"
+  ],
+  [
+   "fb1b",
+   "un-18"
+  ],
+  [
+   "fb1",
+   "un-19"
+  ],
+  [
+   "fb1b",
+   "un-19"
+  ],
+  [
+   "fb1",
+   "un-20"
+  ],
+  [
+   "fb1b",
+   "un-20"
+  ],
+  [
+   "fb1",
+   "un-21"
+  ],
+  [
+   "fb1b",
+   "un-21"
+  ],
+  [
+   "fb1",
+   "un-22"
+  ],
+  [
+   "fb1b",
+   "un-22"
+  ],
+  [
+   "fb1",
+   "un-23"
+  ],
+  [
+   "fb1b",
+   "un-23"
+  ],
+  [
+   "fb1",
+   "un-24"
+  ],
+  [
+   "fb1b",
+   "un-24"
+  ]
+ ]
+}
