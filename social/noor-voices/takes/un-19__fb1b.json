@@ -1,0 +1,43 @@
+{
+"voice": "fb1b",
+"text": "[warm] \"Then finish your day,\" said my grandmother.",
+"duration": 2.95,
+"heard": "Then finish your day,\" said my grandmother.",
+"words": [
+[
+0.0,
+0.18,
+"Then"
+],
+[
+0.18,
+0.62,
+"finish"
+],
+[
+0.62,
+0.84,
+"your"
+],
+[
+0.84,
+1.48,
+"day,\""
+],
+[
+1.48,
+1.8,
+"said"
+],
+[
+1.8,
+2.02,
+"my"
+],
+[
+2.02,
+2.4,
+"grandmother."
+]
+]
+}

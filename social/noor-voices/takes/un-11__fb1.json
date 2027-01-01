@@ -1,0 +1,58 @@
+{
+"voice": "fb1",
+"text": "[puzzled] \"Nobody was looking,\" I said. \"Why didn't you eat it?\"",
+"duration": 4.21,
+"heard": "Nobody was looking, I said. Why didn't you eat it?",
+"words": [
+[
+0.0,
+0.36,
+"Nobody"
+],
+[
+0.36,
+0.7,
+"was"
+],
+[
+0.7,
+1.12,
+"looking,"
+],
+[
+1.64,
+1.76,
+"I"
+],
+[
+1.76,
+2.08,
+"said."
+],
+[
+2.64,
+2.9,
+"Why"
+],
+[
+2.9,
+3.24,
+"didn't"
+],
+[
+3.24,
+3.36,
+"you"
+],
+[
+3.36,
+3.62,
+"eat"
+],
+[
+3.62,
+3.76,
+"it?"
+]
+]
+}

@@ -1,0 +1,43 @@
+{
+"voice": "fb1b",
+"text": "[determined little boy] So I decided to attack the castle.",
+"duration": 2.64,
+"heard": "So I decided to attack the castle.",
+"words": [
+[
+0.0,
+0.22,
+"So"
+],
+[
+0.22,
+0.4,
+"I"
+],
+[
+0.4,
+0.84,
+"decided"
+],
+[
+0.84,
+1.14,
+"to"
+],
+[
+1.14,
+1.56,
+"attack"
+],
+[
+1.56,
+1.8,
+"the"
+],
+[
+1.8,
+2.18,
+"castle."
+]
+]
+}

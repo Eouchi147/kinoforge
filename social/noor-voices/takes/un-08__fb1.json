@@ -1,0 +1,53 @@
+{
+"voice": "fb1",
+"text": "[deadpan] The gate didn't move. [pause] [whispering] The moustache moved a bit.",
+"duration": 4.62,
+"heard": "The gate didn't move, the moustache moved a bit.",
+"words": [
+[
+0.0,
+0.14,
+"The"
+],
+[
+0.14,
+0.42,
+"gate"
+],
+[
+0.42,
+0.9,
+"didn't"
+],
+[
+0.9,
+1.32,
+"move,"
+],
+[
+2.56,
+2.72,
+"the"
+],
+[
+2.72,
+3.4,
+"moustache"
+],
+[
+3.4,
+3.78,
+"moved"
+],
+[
+3.78,
+4.0,
+"a"
+],
+[
+4.0,
+4.18,
+"bit."
+]
+]
+}

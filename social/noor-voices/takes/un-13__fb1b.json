@@ -1,0 +1,63 @@
+{
+"voice": "fb1b",
+"text": "[deadpan] \"And the cupboard,\" I said. [pause] \"And the cupboard,\" said my uncle.",
+"duration": 5.15,
+"heard": "And the cupboard, I said. And the cupboard, said my uncle.",
+"words": [
+[
+0.0,
+0.2,
+"And"
+],
+[
+0.2,
+0.34,
+"the"
+],
+[
+0.34,
+0.66,
+"cupboard,"
+],
+[
+1.22,
+1.36,
+"I"
+],
+[
+1.36,
+1.7,
+"said."
+],
+[
+2.34,
+2.98,
+"And"
+],
+[
+2.98,
+3.14,
+"the"
+],
+[
+3.14,
+3.58,
+"cupboard,"
+],
+[
+4.0,
+4.2,
+"said"
+],
+[
+4.2,
+4.4,
+"my"
+],
+[
+4.4,
+4.7,
+"uncle."
+]
+]
+}
