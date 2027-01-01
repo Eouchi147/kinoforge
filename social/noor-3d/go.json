@@ -1,47 +1,33 @@
 {
  "scenes": {
-  "road_mountain2": {
+  "badr_valley": {
    "w": 1440,
    "h": 810,
-   "secs": 6.2708,
-   "shards": 4,
+   "secs": 115.2708,
+   "shards": 82,
    "at_once": 5
   },
-  "road_market2": {
+  "badr_rain": {
    "w": 1440,
    "h": 810,
-   "secs": 4.3958,
-   "shards": 3,
+   "secs": 95.8542,
+   "shards": 68,
    "at_once": 5
   },
-  "road_palms2": {
+  "badr_trail": {
    "w": 1440,
    "h": 810,
-   "secs": 6.4792,
-   "shards": 5,
+   "secs": 74.8542,
+   "shards": 53,
    "at_once": 5
   },
-  "road_lane2": {
+  "badr_near": {
    "w": 1440,
    "h": 810,
-   "secs": 20.5625,
-   "shards": 15,
-   "at_once": 5
-  },
-  "road_card2": {
-   "w": 1440,
-   "h": 810,
-   "secs": 14.1875,
-   "shards": 10,
-   "at_once": 5
-  },
-  "road_map2": {
-   "w": 1440,
-   "h": 810,
-   "secs": 19.2708,
-   "shards": 14,
+   "secs": 64.7292,
+   "shards": 46,
    "at_once": 5
   }
  },
- "films_at_once": 3
+ "films_at_once": 2
 }
