@@ -1,0 +1,52 @@
+{
+ "texts": {
+  "boy-try": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. I questioned the baby. She said nothing. A dog looked at her. She gave it a bone. That's called a bribe. He wasn't fast. And his knees were going crack, crack, crack. I know who it was. But it's a secret.",
+  "boy-tag": "[deadpan, serious little boy] My mother is a burglar. [whispering] You didn't hear it from me. [serious] I have proof. Things disappear in our house. I questioned the baby. [pause] She said nothing. [excited] A dog looked at her. She gave it a bone. [matter-of-fact] That's called a bribe. He wasn't fast. And his knees were going crack, crack, crack. [whispering] I know who it was. But it's a secret."
+ },
+ "voices": {
+  "fb1": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/boy1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "fb2": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/boy2.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "fb3": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/boy3.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  }
+ },
+ "do": [
+  [
+   "fb1",
+   "boy-try"
+  ],
+  [
+   "fb1",
+   "boy-tag"
+  ],
+  [
+   "fb2",
+   "boy-try"
+  ],
+  [
+   "fb2",
+   "boy-tag"
+  ],
+  [
+   "fb3",
+   "boy-try"
+  ],
+  [
+   "fb3",
+   "boy-tag"
+  ]
+ ]
+}
