@@ -128,3 +128,13 @@ world-fez
 world-granada
 world-makkah
 world-samarkand
+world-jerusalem
+world-cordoba
+world-kilwa
+world-delhi
+world-timbuktu
+lantern-camel
+lantern-truth
+lantern-anger
+lantern-nughayr
+made-paper
