@@ -12,21 +12,7 @@
    "h": 810,
    "secs": 29.7084,
    "shards": 21,
-   "at_once": 9
-  },
-  "badr_trail": {
-   "w": 1440,
-   "h": 810,
-   "secs": 74.8542,
-   "shards": 53,
-   "at_once": 5
-  },
-  "badr_near": {
-   "w": 1440,
-   "h": 810,
-   "secs": 64.7292,
-   "shards": 46,
-   "at_once": 5
+   "at_once": 11
   }
  },
  "films_at_once": 2
