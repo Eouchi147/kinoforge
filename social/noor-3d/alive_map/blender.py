@@ -10,6 +10,7 @@ lat_ = lambda a: math.degrees(math.log(math.tan(math.radians(45 + a / 2)))); Y0 
 X0, X1 = 25.3125 - 38.5, 53.4375 - 38.5; n_ = 256.; T_ = lambda y: math.degrees(math.pi * (1 - 2 * y / n_)); YT, YB = T_(100) - Y0, T_(117) - Y0
 ROAD = [(36.48, 32.52), (35.95, 31.2), (35.75, 30.2), (36.1, 29.2), (36.57, 28.4), (37.3, 27.4), (37.95, 26.5), (38.35, 25.6), (38.5, 24.8), (38.78, 23.78), (38.95, 22.9), (39.35, 22.1), (39.83, 21.42)]
 MAKKAH, MADINAH, SYRIA = P(39.83, 21.42), P(39.61, 24.47), P(36.48, 32.52)
+OLD = False  # True for a map of the years before about 605
 def road():
     from scipy.interpolate import CubicSpline
     q = np.array([P(*a) for a in ROAD]); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]; c = CubicSpline(d, q); u = np.linspace(0, d[-1], 2000); w = c(u); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(w, axis=0), axis=1))]; return s, w
@@ -36,7 +37,8 @@ def build(bpy, ctx):
                 a, q = r.uniform(0, 6.28), R * math.sqrt(r.random()); x_, y_ = c[0] + q * math.cos(a) * 1.2, c[1] + q * math.sin(a)
                 if (not stone or math.hypot(x_ - c[0], y_ - c[1]) > .21 * R / .5 + .10) and all(math.hypot(x_ - u, y_ - v) > .155 for u, v in p): break
             p.append((x_, y_)); hh = T.house(-2.8, -2.6, 2.8, 2.6, r.choice([3.2, 3.8, 5.6]), 70 + i, 's', None, False); T.put(T.moved(mini(hh), (x_, y_, float(gz(x_, y_)) - .002), r.uniform(-25, 25), k), 'house')
-        if stone: s_ = []; cc = [(-5.9, -5.2), (5.9, -5.2), (5.9, 5.2), (-5.9, 5.2)]; [s_.extend(T.wall(cc[i], cc[(i + 1) % 4], -.4, 5.2, 'stones', (), 40 + i, .9, .1, .22, .05)) for i in range(4)]; T.put(T.moved(mini(s_), (c[0], c[1], float(gz(*c))), 12, k * .9), 'stonehouse')
+        if stone:  # the Kaaba: low walls without a roof before about 605 (OLD), twice as high and with a flat roof since then
+            hk = 5.2 if OLD else 8.6; s_ = []; cc = [(-5.9, -5.2), (5.9, -5.2), (5.9, 5.2), (-5.9, 5.2)]; [s_.extend(T.wall(cc[i], cc[(i + 1) % 4], -.4, hk, 'stones', (), 40 + i, .9, .1, .22, .05)) for i in range(4)]; OLD or s_.append(wear.grid(np.stack([*np.meshgrid(np.linspace(-5.6, 5.6, 14), np.linspace(-4.9, 4.9, 12)), np.full((12, 14), hk - .30)], -1), 'roof')); T.put(T.moved(mini(s_), (c[0], c[1], float(gz(*c))), 12, k * .9), 'stonehouse')
         for i in range(palms):
             a, q = r.uniform(0, 6.28), R * r.uniform(.75, 1.35); x_, y_ = c[0] + q * math.cos(a) * 1.2, c[1] + q * math.sin(a); z = float(gz(x_, y_)); H = r.uniform(.13, .21); tq = [wear.tube([(x_, y_, z), (x_ + .008, y_, z + H * .5), (x_ + .02, y_ + .005, z + H)], [.007, .0055, .005], 'palmwood', 7)]
             for j in range(11): b = j / 11 * 6.28 + r.uniform(-.2, .2); L = .075 * r.uniform(.85, 1.15); u = np.linspace(0, 1, 7)[:, None]; mid = np.concatenate([x_ + .02 + L * u * math.cos(b), y_ + .005 + L * u * math.sin(b), z + H + .022 * np.sin(u * 2.2) - .055 * u ** 2.4], 1); sd_ = np.array([-math.sin(b), math.cos(b), 0]) * .013; wd = np.sin(np.clip(u * .92 + .08, 0, 1) * math.pi) ** .6; tq.append(wear.grid(np.stack([mid - sd_ * wd - [0, 0, .006], mid, mid + sd_ * wd - [0, 0, .006]], 1), 'palmleaf'))

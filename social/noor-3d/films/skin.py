@@ -3,7 +3,7 @@ import math, os, sys
 import numpy as np
 import stage
 H = os.path.dirname(os.path.abspath(__file__)); W, Q = 1920, 1080; WI = .40  # the width of the written part in metres
-ALOUD = {'five', 'peace', 'years', 'read', 'twice', 'nights', 'ten', 'dua'}  # words about God or the Prophet: the lamp stands outside the picture, so that no flame stands beside them
+ALOUD = {'five', 'pledge', 'peace', 'years', 'read', 'twice', 'nights', 'ten', 'dua'}  # words about God or the Prophet: the lamp stands outside the picture, so that no flame stands beside them
 class Skin:
     def __init__(s, bpy, film):
         import cast, town as T, wear, things as I; from kit3d import Kit, tile; s.b, s.film, s.d = bpy, film, {}; K = s.K = Kit(bpy); I.mats(); ns = stage.load('nightset', 'alive_night/blender.py'); K.world('#1a2036', .10)

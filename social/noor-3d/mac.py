@@ -1,7 +1,7 @@
 """A Mac helps the runners with the living 3D scenes: draws whole scenes on its graphics chip, one after another, and stops safely at any time (start it again and it goes on where it was).
 Usage: python social/noor-3d/mac.py <scene> [<scene> ...] ; "python social/noor-3d/mac.py test <scene>" draws three pictures and says how long one takes. Needs the Python that noor-films/mac/work.py uses (bpy, numpy, scipy, pillow, opencv, imageio-ffmpeg) and `gh`.
 A finished scene goes to the release noor-videos as drawn-3d-<scene>-clean.mp4, the same file the lane noor-3d makes. Nothing is published."""
-import glob, os, re, shutil, subprocess, sys, time
+import glob, os, re, shutil, subprocess, sys, time, urllib.request
 R = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + '/../..'); REPO = 'Eouchi147/kinoforge'; STEP = 96; W, H = 1440, 810
 import imageio_ffmpeg
 ff = imageio_ffmpeg.get_ffmpeg_exe(); dev = 'METAL' if sys.platform == 'darwin' else 'CPU'; test = sys.argv[1] == 'test'
@@ -10,7 +10,11 @@ def draw(scene, a, b, out, log):  # a fresh Blender every 96 pictures: nothing p
     return subprocess.run([sys.executable, R + '/harness/blender_render.py', f'social/noor-3d/{scene}', '--out', out, '--w', str(w), '--h', str(h), '--fps', '24', '--start', str(a), '--end', str(b), '--device', dev], cwd=R, stdout=log, stderr=subprocess.STDOUT).returncode
 def total(scene):  # how many pictures the scene has: the renderer says it itself
     q = subprocess.run([sys.executable, '-c', f"import bpy,sys,importlib.util as u;d='{R}/social/noor-3d/{scene}';sys.path.insert(0,d);s=u.spec_from_file_location('k',d+'/blender.py');m=u.module_from_spec(s);s.loader.exec_module(m);print('PICTURES',round(sum(x['dur'] for x in m.SHOTS)*24))"], capture_output=True, text=True, cwd=R); return int(re.search(r'PICTURES (\d+)', q.stdout).group(1))
+def elsewhere():  # scenes the free machines draw: films/not-mac.txt as it stands on the branch now, so a running list can be changed without touching the Mac
+    try: return set(urllib.request.urlopen(f'https://raw.githubusercontent.com/{REPO}/claude/project-thread-wvf1ax/social/noor-3d/films/not-mac.txt', timeout=20).read().decode().split())
+    except Exception: return set()
 for scene in sys.argv[2:] if test else sys.argv[1:]:
+    if not test and scene in elsewhere(): print(scene, 'is drawn by the free machines', flush=True); continue
     keep = f'{R}/out/mac3d/{scene}'; os.makedirs(keep, exist_ok=True); n = total(scene); t0 = time.time()
     if os.path.exists(keep + '/sent'): continue
     if test:

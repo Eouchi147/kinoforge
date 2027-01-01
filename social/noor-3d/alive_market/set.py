@@ -2,7 +2,7 @@
 import math, os, sys
 import numpy as np
 import bpy
-H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(H, '..', 'alive'), os.path.join(H, '..')]
+H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(H, '..', 'alive'), os.path.join(H, '..')]; sys.path.append(os.path.join(H, '..', 'films'))
 import cast, town as T, wear
 from town import put, moved, house, wall, box, basket, openbag, jar, table, heap, awning, hanging
 from wear import sack
@@ -90,13 +90,12 @@ class Market:
     def set(s, t, cam=None):
         s.C.set(t); s.W.set(t); [f(t, cam) for f in s.S]
 class City:
-    """the whole town in its dry valley: flat roofs, lanes, smoke, the old house of stone in the middle, open to the sky"""
+    """the whole town in its dry valley: flat roofs, lanes, smoke, the old house of stone in the middle"""
     def __init__(s, sun=(-.80, .30), high=.60, power=8.5, warm=(1., .78, .54), sky=(.30, .46, .74), skyp=1.1, near=(-30, -62, 46), stone=True):
         s.K = Kit(bpy); s.W = T.Winds(); s.S = []; s.C = cast.Cast(); g = R(9); s.ground = lambda x, y: float(.5 * T.nz(np.asarray(x) * .02, np.asarray(y) * .02, 8) + .10 * T.nz(np.asarray(x) * .2, np.asarray(y) * .2, 9)); f = lambda X, Y: .5 * T.nz(X * .02, Y * .02, 8) + .10 * T.nz(X * .2, Y * .2, 9)
         a = 260 * np.sinh(3.2 * np.linspace(-1, 1, 420)) / math.sinh(3.2); X, Y = np.meshgrid(a, a); s.K.grid('street', X, Y, f(X, Y), T.mat('street')); hills(3, 150., 1100.).scale.z = .50
-        st = []; Hh = 4.6; w, q = 5.9, 5.2; c = [(-w, -q), (w, -q), (w, q), (-w, q)]
-        for i in range(4): st += wall(c[i], c[(i + 1) % 4], -.4, Hh, 'stones', [(8.4, 9.9, -1, 2.0)] if i == 1 else (), 40 + i, .9, .10, .22, .05)
-        s.stone = put(st, "stonehouse") if stone else None; P = []
+        import stonehouse as SH; w, q = 5.9, 5.2  # the Kaaba as the Quraysh rebuilt it about 605 (films/stonehouse.py); stone='old': the low walls without a roof of the years before
+        s.stone = (T.put(SH.blocks(4.6), 'stonehouse', (0, 0, s.ground(0, 0) - .06)) if stone == 'old' else SH.rebuilt(s.ground(0, 0) - .05)) if stone else None; P = []
         for ring in range(11):
             r = 24 + ring * 8.6; n = int(2 * math.pi * r / 10.2)
             for k in range(n):

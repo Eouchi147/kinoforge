@@ -195,5 +195,27 @@
  },
  "gorge2": {
   "leaves": 1.4166666666666667
+ },
+ "lane2": {
+  "noon": 7.25,
+  "door": 8.0833,
+  "morning": 5.25
+ },
+ "market2": {
+  "listen": 4.4167
+ },
+ "mountain2": {
+  "night2": 6.2917
+ },
+ "map2": {
+  "sea": 6.7083,
+  "jerusalem": 6.875,
+  "south": 5.7083
+ },
+ "card2": {
+  "pledge": 14.2083
+ },
+ "palms2": {
+  "doors": 6.5
  }
 }
