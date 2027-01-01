@@ -1,0 +1,53 @@
+{
+"voice": "fb1b",
+"text": "I know who it was. [whispering] But it's a secret.",
+"duration": 3.37,
+"heard": "I know who it was, but it's a secret.",
+"words": [
+[
+0.0,
+0.16,
+"I"
+],
+[
+0.16,
+0.42,
+"know"
+],
+[
+0.42,
+0.68,
+"who"
+],
+[
+0.68,
+0.82,
+"it"
+],
+[
+0.82,
+1.2,
+"was,"
+],
+[
+1.8,
+2.12,
+"but"
+],
+[
+2.12,
+2.36,
+"it's"
+],
+[
+2.36,
+2.46,
+"a"
+],
+[
+2.46,
+2.84,
+"secret."
+]
+]
+}

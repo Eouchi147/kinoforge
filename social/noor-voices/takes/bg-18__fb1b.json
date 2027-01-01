@@ -1,0 +1,58 @@
+{
+"voice": "fb1b",
+"text": "[playful, warm] So tonight, be a burglar. Do it backwards. [whispering] And run.",
+"duration": 5.2,
+"heard": "So tonight, be a burglar, do it backwards, and run.",
+"words": [
+[
+0.0,
+0.24,
+"So"
+],
+[
+0.24,
+0.64,
+"tonight,"
+],
+[
+1.04,
+1.32,
+"be"
+],
+[
+1.32,
+1.44,
+"a"
+],
+[
+1.44,
+2.1,
+"burglar,"
+],
+[
+2.52,
+2.7,
+"do"
+],
+[
+2.7,
+2.84,
+"it"
+],
+[
+2.84,
+3.32,
+"backwards,"
+],
+[
+3.88,
+4.32,
+"and"
+],
+[
+4.32,
+4.72,
+"run."
+]
+]
+}

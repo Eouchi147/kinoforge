@@ -1,0 +1,53 @@
+{
+"voice": "fb1b",
+"text": "[gentle] This family is made up. But this is true.",
+"duration": 3.53,
+"heard": "This family is made up, but this is true.",
+"words": [
+[
+0.0,
+0.2,
+"This"
+],
+[
+0.2,
+0.66,
+"family"
+],
+[
+0.66,
+0.98,
+"is"
+],
+[
+0.98,
+1.24,
+"made"
+],
+[
+1.24,
+1.5,
+"up,"
+],
+[
+1.92,
+2.24,
+"but"
+],
+[
+2.24,
+2.58,
+"this"
+],
+[
+2.58,
+2.76,
+"is"
+],
+[
+2.76,
+3.08,
+"true."
+]
+]
+}
