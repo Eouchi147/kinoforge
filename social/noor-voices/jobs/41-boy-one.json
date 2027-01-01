@@ -1,0 +1,62 @@
+{
+ "texts": {
+  "boy-open": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+ },
+ "voices": {
+  "ana": {
+   "edge": "en-US-AnaNeural",
+   "rate": "-4%"
+  },
+  "maisie": {
+   "edge": "en-GB-MaisieNeural",
+   "rate": "-4%"
+  },
+  "tabitha": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "tabitha",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "noelle": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "noelle",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "nadine": {
+   "model": "heygen/heygen-voice-1-turbo:free",
+   "voice": "nadine",
+   "format": "pcm",
+   "pcm_rate": 44100
+  },
+  "puck": {
+   "kokoro": "am_puck"
+  }
+ },
+ "do": [
+  [
+   "ana",
+   "boy-open"
+  ],
+  [
+   "maisie",
+   "boy-open"
+  ],
+  [
+   "tabitha",
+   "boy-open"
+  ],
+  [
+   "noelle",
+   "boy-open"
+  ],
+  [
+   "nadine",
+   "boy-open"
+  ],
+  [
+   "puck",
+   "boy-open"
+  ]
+ ]
+}
