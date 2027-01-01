@@ -1,0 +1,251 @@
+{
+ "texts": {
+  "tale-coins-f00": {
+   "text": "This man is about to throw a thousand gold coins into the sea. And they are not his.",
+   "lang": "en"
+  },
+  "tale-coins-f01": {
+   "text": "The Prophet Muhammad, peace be upon him, told this story. It happened long ago, among the Children of Israel.",
+   "lang": "en"
+  },
+  "tale-coins-f02": {
+   "text": "One man needed a thousand gold coins. Let's call him the borrower.",
+   "lang": "en"
+  },
+  "tale-coins-f03": {
+   "text": "He went to another man, the lender.",
+   "lang": "en"
+  },
+  "tale-coins-f04": {
+   "text": "Bring me witnesses, said the lender. Allah is enough as a witness, said the borrower.",
+   "lang": "en"
+  },
+  "tale-coins-f05": {
+   "text": "Then bring me somebody who will pay if you don't. Allah is enough for that too.",
+   "lang": "en"
+  },
+  "tale-coins-f06": {
+   "text": "You are right, said the lender. And he gave him a thousand gold coins.",
+   "lang": "en"
+  },
+  "tale-coins-f07": {
+   "text": "They agreed on a day to pay them back.",
+   "lang": "en"
+  },
+  "tale-coins-f08": {
+   "text": "The borrower crossed the sea, and did his business.",
+   "lang": "en"
+  },
+  "tale-coins-f09": {
+   "text": "Then the day came near. He had the money. He only needed a ship.",
+   "lang": "en"
+  },
+  "tale-coins-f10": {
+   "text": "There was no ship.",
+   "lang": "en"
+  },
+  "tale-coins-f11": {
+   "text": "So the borrower took a piece of wood. He cut a hole in it.",
+   "lang": "en"
+  },
+  "tale-coins-f12": {
+   "text": "He put in the thousand coins, and a letter, and he closed the hole.",
+   "lang": "en"
+  },
+  "tale-coins-f13": {
+   "text": "He carried it to the sea, and he prayed.",
+   "lang": "en"
+  },
+  "tale-coins-f14": {
+   "text": "O Allah, You were my witness. I looked for a ship, and I found none. So I leave this money with You.",
+   "lang": "en"
+  },
+  "tale-coins-f15": {
+   "text": "And he threw it in.",
+   "lang": "en"
+  },
+  "tale-coins-f16": {
+   "text": "Then the borrower went on looking for a ship.",
+   "lang": "en"
+  },
+  "tale-coins-f17": {
+   "text": "On the other side of the sea, the lender came to the shore. Maybe a ship had brought his money.",
+   "lang": "en"
+  },
+  "tale-coins-f18": {
+   "text": "There was no ship. There was only a piece of wood.",
+   "lang": "en"
+  },
+  "tale-coins-f19": {
+   "text": "The lender took it home. For the fire.",
+   "lang": "en"
+  },
+  "tale-coins-f20": {
+   "text": "He split it open. And out came his thousand gold coins, and the letter.",
+   "lang": "en"
+  },
+  "tale-coins-f21": {
+   "text": "The story could end here. But one day, a ship arrived.",
+   "lang": "en"
+  },
+  "tale-coins-f22": {
+   "text": "And on it was the borrower, with another thousand coins.",
+   "lang": "en"
+  },
+  "tale-coins-f23": {
+   "text": "By Allah, said the borrower, I kept looking for a ship. This is the first one I found.",
+   "lang": "en"
+  },
+  "tale-coins-f24": {
+   "text": "Did you send me something? asked the lender.",
+   "lang": "en"
+  },
+  "tale-coins-f25": {
+   "text": "I'm telling you, there was no ship before this one. He didn't say a word about the wood.",
+   "lang": "en"
+  },
+  "tale-coins-f26": {
+   "text": "And the lender could have kept quiet. He could have been paid twice. Nobody would ever have known.",
+   "lang": "en"
+  },
+  "tale-coins-f27": {
+   "text": "But the lender said: Allah has already brought me what you sent in the wood. Take your thousand coins, and go in peace.",
+   "lang": "en"
+  },
+  "tale-coins-f28": {
+   "text": "Nobody was watching either of them. Both of them knew that Somebody was.",
+   "lang": "en"
+  },
+  "tale-coins-f29": {
+   "text": "Who do you still owe something? Send them this, and tell them it's on its way.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "f": {
+   "narrator": "f"
+  }
+ },
+ "do": [
+  [
+   "f",
+   "tale-coins-f00"
+  ],
+  [
+   "f",
+   "tale-coins-f01"
+  ],
+  [
+   "f",
+   "tale-coins-f02"
+  ],
+  [
+   "f",
+   "tale-coins-f03"
+  ],
+  [
+   "f",
+   "tale-coins-f04"
+  ],
+  [
+   "f",
+   "tale-coins-f05"
+  ],
+  [
+   "f",
+   "tale-coins-f06"
+  ],
+  [
+   "f",
+   "tale-coins-f07"
+  ],
+  [
+   "f",
+   "tale-coins-f08"
+  ],
+  [
+   "f",
+   "tale-coins-f09"
+  ],
+  [
+   "f",
+   "tale-coins-f10"
+  ],
+  [
+   "f",
+   "tale-coins-f11"
+  ],
+  [
+   "f",
+   "tale-coins-f12"
+  ],
+  [
+   "f",
+   "tale-coins-f13"
+  ],
+  [
+   "f",
+   "tale-coins-f14"
+  ],
+  [
+   "f",
+   "tale-coins-f15"
+  ],
+  [
+   "f",
+   "tale-coins-f16"
+  ],
+  [
+   "f",
+   "tale-coins-f17"
+  ],
+  [
+   "f",
+   "tale-coins-f18"
+  ],
+  [
+   "f",
+   "tale-coins-f19"
+  ],
+  [
+   "f",
+   "tale-coins-f20"
+  ],
+  [
+   "f",
+   "tale-coins-f21"
+  ],
+  [
+   "f",
+   "tale-coins-f22"
+  ],
+  [
+   "f",
+   "tale-coins-f23"
+  ],
+  [
+   "f",
+   "tale-coins-f24"
+  ],
+  [
+   "f",
+   "tale-coins-f25"
+  ],
+  [
+   "f",
+   "tale-coins-f26"
+  ],
+  [
+   "f",
+   "tale-coins-f27"
+  ],
+  [
+   "f",
+   "tale-coins-f28"
+  ],
+  [
+   "f",
+   "tale-coins-f29"
+  ]
+ ]
+}

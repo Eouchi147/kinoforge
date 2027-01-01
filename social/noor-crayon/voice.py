@@ -45,6 +45,6 @@ for a, b in zip(J, J[1:] + [None]): a['off'] = round(min(b['a'] - .1, a['b'] + 1
 # the same loudness for every sentence, gently
 for a in J: x0, x1 = int((a['a'] - .05) * SR), int((a['b'] + .1) * SR); s = v[x0:x1]; r = np.sqrt((s[np.abs(s) > .01] ** 2).mean()); a['db'] = round(20 * np.log10(r), 1)
 md = np.median([a['db'] for a in J])
-for a in J: g = 10 ** (np.clip((md - a['db']) * .6, -5, 5) / 20); x0, x1 = int((a['a'] - .1) * SR), int((a['b'] + .2) * SR); v[x0:x1] *= g
+for a in J: d = md - a['db']; g = 10 ** (max(np.clip(d * .6, -5, 5), d - 2.5) / 20); x0, x1 = int((a['a'] - .1) * SR), int((a['b'] + .2) * SR); v[x0:x1] *= g
 v *= .5 / np.abs(v).max(); B = f'{ROOT}/{m["BOOK"]}/{name}'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-i', '-', '-ac', '2', B + '-voice.wav'], input=v.astype(np.float32).tobytes(), check=True); json.dump(dict(lines=J, end=round(end, 3)), open(B + '.json', 'w'), ensure_ascii=False, indent=0)
 print(name, len(J), 'lines,', round(end, 1), 's'); [print(a['n'], a['a'], a['b'], ' '.join(w for w, _ in a['show'])) for a in J] if '-v' in sys.argv else None

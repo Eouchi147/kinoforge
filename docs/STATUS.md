@@ -2,14 +2,14 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 1 Jan 2027, 19:27 UTC.
+State 1 Jan 2027, 20:01 UTC.
 - **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
 - Posting: one approved film a day, `social/noor-launch/manifest.json`; 290 films approved (6 are out), the calendar in `captions/` is full to 23 Sep 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec; a finished film over a minute with a verse goes through `noor-launch/private.json` first. Finished films go to the release `noor-films` since 30 Dec (`where.py`), drawn pieces stay in `noor-videos`.
 - Finished with sound: about 410 of 540 shorts, all looked at; Sam said yes to every film on the films pages (parts 1, 2, 4, 5: 31 Dec, "Yes all good"). 144 finished ones that Sam has not seen (`noor-launch/waiting.txt`) are in the list as "waiting" for the new admin (after 1 Jan).
 - The Story: the painted storybook look (`social/noor-tales/`) is approved by Sam (28 Dec); the old engraved films are refused and never posted. All 40 films are finished and approved by Sam (31 Dec, "Yes all good") and have their days.
 - Clear telling: all scripts rewritten on 28 Dec (names for everybody) and recorded again; every film has its picture program, voices, sounds and post texts.
 - Verses: every verse on screen was heard against its recitation on 28 Dec; all films with a verse stand on Aaqib Azeez.
-- Story films from the picture books (`social/noor-crayon/`, Sam's card of 1 Jan): film 1, My Mother Is a Burglar, waits for Sam; the whole book read aloud is being drawn; next My Uncle Is a Castle (before 8 Feb) and A Thousand Coins Inside a Log. Meanwhile the undrawn explainers wait: runs 52781198741, 52645020971, 52194975005 and 52666168547 stay off until Sam says so.
+- Story films from the picture books (`social/noor-crayon/`, Sam's card of 1 Jan): film 1, My Mother Is a Burglar, and the whole book read aloud are finished and wait for Sam; film 2, My Uncle Is a Castle (before 8 Feb), is being drawn; film 3, A Thousand Coins Inside a Log (`social/noor-tales/coins`), has its text, its voice is asked for. Meanwhile the undrawn explainers wait: runs 52781198741, 52645020971, 52194975005 and 52666168547 stay off until Sam says so.
 - Being drawn: The Cave's last two pictures (cave_hill3, first in line), then 16 places of The Road on the free machines (noor-3d go.json; the Mac draws hall, shore, idols, table, night, then Badr), then Little Lantern, Made by Muslims, Small World, Real Life and Faith or Culture (noor-long, paused tonight, `rerun-failed-jobs` goes on with them) and lantern_smile (noor-3d). The Cave is whole and with Sam; The Road has 8 of 29 scenes, its first minute is cut and with Sam.
 - Voices: all recorded (job 38 was the last).
 - Long Ramadan films: living look approved 26 Dec; trailer approved for 25 Jan, on the shelf with its new recited word; The Cave 6 Feb, The Road 14 Feb, The Wells of Badr 23 Feb, The Night of Decree 27 Feb, the Eid film 9 Mar. All places built; drawing in that order.
