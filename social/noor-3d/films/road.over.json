@@ -252,6 +252,13 @@
   ]
  ],
  "swap": {
+  "peaks:light~b": {
+   "crop": [
+    0.05,
+    0,
+    0.87
+   ]
+  },
   "market:poor3~b": {
    "shot": "market:known",
    "slow": [

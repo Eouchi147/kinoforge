@@ -1,25 +1,11 @@
 {
  "scenes": {
-  "road_night2": {
+  "road_gorge2": {
    "w": 1440,
    "h": 810,
-   "secs": 15.1875,
-   "shards": 12,
-   "at_once": 7
-  },
-  "cave_hill4": {
-   "w": 1440,
-   "h": 810,
-   "secs": 18.9375,
-   "shards": 16,
-   "at_once": 7
-  },
-  "cave_night2": {
-   "w": 1440,
-   "h": 810,
-   "secs": 9.2708,
-   "shards": 8,
-   "at_once": 7
+   "secs": 1.3958,
+   "shards": 4,
+   "at_once": 4
   }
  },
  "films_at_once": 1

@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 1 Jan 2027
+- 13:10 UTC, NOOR: The Road, gorge: the bowl and the leaves lie on the ground (road_gorge2, 34 pictures to the free machines), one town picture cropped above the old Kaaba; all 22 private YouTube checks clean, the next 29 films go into the private check; ten finished shorts taken out of the tree.
 - 09:41 UTC, NOOR: ten more shorts finished, looked at, with covers (Jerusalem, Cordoba, Kilwa, Delhi, Timbuktu; lantern camel, truth, anger, nughayr; made-paper), on the shelf; 140 finished films wait for Sam's look; old shelf files out of the tree.
 - 09:34 UTC, NOOR: the Kaaba in The Cave and The Road stands with its roof, twice as high and with a raised door in every picture after the year 605 (Ibn Hisham, al-Azraqi); 1,043 pictures to the free machines (road_night2, cave_hill4, cave_night2).
 
