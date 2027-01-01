@@ -1,6 +1,6 @@
 """Sam's ten approved sounds (dry, close, never a room) and the narrator, laid under a finished film. Runs only where the locked recordings are open (/tmp/box); the recordings themselves are never committed.
 lay.py <film.mp4> <out.mp4> <cues.json: [[second, sound], ...]> [voice.wav] [quiet.json: [[from, to], ...] complete silence, for the Qur'an] [more.json]
-more.json: {"bed": "<48 kHz stereo wav>", "bed_db": -27, "recite": [["<mp3 of a real reciter>", second], ...]}; the bed sinks under the narrator and is gone during the quiet parts; only the recitation plays there."""
+more.json: {"bed": "<48 kHz stereo wav>", "bed_db": -27, "extra": "<48 kHz wav>", "recite": [["<mp3 of a real reciter>", second], ...]}; the bed sinks under the narrator and is gone during the quiet parts; only the recitation plays there."""
 import json, os, subprocess, sys
 import numpy as np
 from scipy.signal import butter, fftconvolve, sosfiltfilt
@@ -19,6 +19,7 @@ for t, k in C:
 if more.get('bed'):
     b = raw(more['bed']); b = np.vstack([b, np.zeros((max(0, len(mix) - len(b)), 2))])[:len(mix)]; b *= 10 ** (more.get('bed_db', -25) / 20) / np.sqrt((b ** 2).mean() + 1e-12); w = int(.5 * S)
     d = fftconvolve(np.pad((fftconvolve((talk > .004).astype(float), np.ones(S), 'same') > .5).astype(float), w, 'edge'), np.hanning(2 * w + 1) / w, 'valid'); g = 10 ** (-6 * np.clip(d[:len(mix)], 0, 1) / 20); n = int(1.2 * S); g[:n] *= np.linspace(0, 1, n) ** .7; n = int(1.5 * S); g[-n:] *= np.linspace(1, 0, n); mix += b * g[:, None]
+if more.get('extra'): v = raw(more['extra'])[:len(mix)]; mix[:len(v)] += v   # sounds of one story only (a knock, a whistle), already at their level
 for a, b in quiet: n = int(.3 * S); i, j = int(a * S), int(b * S); g = np.ones(len(mix)); g[i:j] = 0; g[max(0, i - n):i] = np.linspace(1, 0, min(n, i)); g[j:j + n] = np.linspace(0, 1, len(g[j:j + n])); mix *= g[:, None]
 for p, t in more.get('recite', []): v = raw(p); v *= 10 ** (-19.5 / 20) / np.sqrt((v[np.abs(v).max(1) > .02] ** 2).mean()); i = int(t * S); v = v[:len(mix) - i]; mix[i:i + len(v)] += v
 f = int(.25 * S); mix[-f:] *= np.linspace(1, 0, f)[:, None]; print('peak', round(20 * np.log10(np.abs(mix).max() + 1e-9), 1), 'dB,', len(C), 'sounds,', len({k for _, k in C}), 'different')
