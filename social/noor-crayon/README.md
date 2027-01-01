@@ -17,3 +17,6 @@ Environment: `STORY` = work folder (cut-outs, plates, voice, films), `BOOKS` = c
 | Book: the film with turning pages | `python3 bookturn.py <film> still|film ...` |
 
 Rules learned: the first two seconds show the problem and a real movement; a new picture every 2 to 3 seconds; nothing printed on the page that is being read may be cut off by the camera; the Prophet's words get one calm page, no joke and no sound under them; the book's pages are never changed.
+
+## Cover
+`python3 cover.py <film> <second> "My mother is a *burglar" "the Arabic" out.jpg [size] [top] [ink] [drop]`: a picture of the film without its words, the title large in the same hand; drop slides the picture down so that the title lies on nobody.
