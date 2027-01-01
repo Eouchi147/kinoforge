@@ -1,0 +1,182 @@
+{
+ "texts": {
+  "bg-01": "[serious little boy, deadpan] My mother is a burglar. [whispering] You didn't hear it from me. [serious] I have proof.",
+  "bg-02": "[serious] Things disappear in our house. [counting] The big blanket. My coat. The good rice.",
+  "bg-03": "Every Thursday, my grandmother sends us twenty doughnuts. [suspicious] Every Friday, there are ten. [pause] I questioned the baby. [pause] [deadpan] She said nothing.",
+  "bg-04": "[excited, quiet] Then one night, I saw her. My mother, on the stairs, with her shoes in her hand, and a sack as big as me. [determined] So I followed her.",
+  "bg-05": "A dog looked at her. She gave it a bone. [matter-of-fact] That's called a bribe.",
+  "bg-06": "She stopped at a blue door. She looked left. She looked right. She took out our good rice, [surprised, outraged] and she put it DOWN. [whispering] Then she knocked twice. [excited] And she ran!",
+  "bg-07": "At the green door, she left ten doughnuts. At the next door, the big blanket. [disappointed] My mother is the worst burglar in the world. [amazed] She was doing it backwards.",
+  "bg-08": "[proud] I blew my whistle. [shouting] You're under arrest! [laughing] She jumped so high that she came down in the wrong shoes.",
+  "bg-09": "[curious, soft] But why do you run? I asked.",
+  "bg-10": "[soft, warm] If she sees me, said my mother, she has to say thank you. And then she has to carry that thank you around. [whispering] It's heavier than the rice.",
+  "bg-11": "[quiet, sad] That winter, my father had no work. First, we finished the good rice. Then we finished all the rice. The sack was empty.",
+  "bg-12": "[mysterious] And one night, somebody knocked on our door. [pause] Twice. There was nobody. On the step, there was rice. [surprised] The good one! And a coat, [amazed] exactly my size.",
+  "bg-13": "[whispering] There was another burglar in this town. [excited] I ran into the street. Around the corner, somebody was running. He wasn't fast. And his knees were going crack, crack, crack.",
+  "bg-14": "I know who it was. [whispering] But it's a secret.",
+  "bg-15": "[gentle] This family is made up. But this is true.",
+  "bg-16": "[calm, respectful] The Prophet, peace be upon him, said that on a day with no shade but Allah's, seven kinds of people will be in it.",
+  "bg-17": "[calm, soft] One of them gives so secretly that his left hand doesn't know what his right hand gave.",
+  "bg-18": "[playful, warm] So tonight, be a burglar. Do it backwards. [whispering] And run."
+ },
+ "voices": {
+  "fb1": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/boy1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "fb1b": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/boy1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  }
+ },
+ "do": [
+  [
+   "fb1",
+   "bg-01"
+  ],
+  [
+   "fb1b",
+   "bg-01"
+  ],
+  [
+   "fb1",
+   "bg-02"
+  ],
+  [
+   "fb1b",
+   "bg-02"
+  ],
+  [
+   "fb1",
+   "bg-03"
+  ],
+  [
+   "fb1b",
+   "bg-03"
+  ],
+  [
+   "fb1",
+   "bg-04"
+  ],
+  [
+   "fb1b",
+   "bg-04"
+  ],
+  [
+   "fb1",
+   "bg-05"
+  ],
+  [
+   "fb1b",
+   "bg-05"
+  ],
+  [
+   "fb1",
+   "bg-06"
+  ],
+  [
+   "fb1b",
+   "bg-06"
+  ],
+  [
+   "fb1",
+   "bg-07"
+  ],
+  [
+   "fb1b",
+   "bg-07"
+  ],
+  [
+   "fb1",
+   "bg-08"
+  ],
+  [
+   "fb1b",
+   "bg-08"
+  ],
+  [
+   "fb1",
+   "bg-09"
+  ],
+  [
+   "fb1b",
+   "bg-09"
+  ],
+  [
+   "fb1",
+   "bg-10"
+  ],
+  [
+   "fb1b",
+   "bg-10"
+  ],
+  [
+   "fb1",
+   "bg-11"
+  ],
+  [
+   "fb1b",
+   "bg-11"
+  ],
+  [
+   "fb1",
+   "bg-12"
+  ],
+  [
+   "fb1b",
+   "bg-12"
+  ],
+  [
+   "fb1",
+   "bg-13"
+  ],
+  [
+   "fb1b",
+   "bg-13"
+  ],
+  [
+   "fb1",
+   "bg-14"
+  ],
+  [
+   "fb1b",
+   "bg-14"
+  ],
+  [
+   "fb1",
+   "bg-15"
+  ],
+  [
+   "fb1b",
+   "bg-15"
+  ],
+  [
+   "fb1",
+   "bg-16"
+  ],
+  [
+   "fb1b",
+   "bg-16"
+  ],
+  [
+   "fb1",
+   "bg-17"
+  ],
+  [
+   "fb1b",
+   "bg-17"
+  ],
+  [
+   "fb1",
+   "bg-18"
+  ],
+  [
+   "fb1b",
+   "bg-18"
+  ]
+ ]
+}
