@@ -460,12 +460,12 @@
 {
 "shot": "table:coins",
 "first": 11891,
-"frames": 163
+"frames": 213
 },
 {
 "shot": "lane:guard",
-"first": 12054,
-"frames": 130
+"first": 12104,
+"frames": 80
 },
 {
 "shot": "home:cover",

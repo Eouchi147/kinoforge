@@ -85,8 +85,8 @@ chapter: The empty bed | الفراش الخالي
 200 201 202 : lane:door
 203 204 : home:friend
 206 207 208 209 : table:gold2 | table:bags
-211 212 : table:coins
-213 214 : lane:guard
+211 212 213 : table:coins
+214 : lane:guard
 215 216 : home:cover
 217 218 : night:back
 219 220 : night:back~b

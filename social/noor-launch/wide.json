@@ -1,7 +1,7 @@
 {
  "film-trailer": {"words": ["If they look down"], "foot": "This Ramadan<b>في رمضان</b>", "at": "top center", "zoom": 1.22, "x": 56, "y": 0, "size": 142, "edge": 32, "shade": "90", "shade2": "50"},
  "film-cave": {"words": ["One word", "in the dark"], "foot": "The Cave<b>الغار</b>", "at": "top left", "size": 150, "shade": "c0", "shade2": "70"},
- "film-road": {"words": ["Why did they leave?"], "foot": "The Road<b>الطريق</b>", "at": "top center", "size": 132, "edge": 34, "shade": "a0", "shade2": "60"},
+ "film-road": {"words": ["100 camels to find him"], "foot": "The Road<b>الطريق</b>", "at": "top center", "size": 112, "edge": 34, "shade": "a0", "shade2": "60"},
  "film-badr": {"words": ["300 against", "1,000"], "foot": "The Wells of Badr<b>آبار بدر</b>", "at": "top right", "size": 124, "zoom": 1.14, "x": 100, "y": 60, "shade": "b0", "shade2": "70"},
  "film-decree": {"words": ["Better than", "83 years"], "foot": "The Night of Decree<b>ليلة القدر</b>", "at": "top left", "size": 140, "shade": "d0", "shade2": "90"},
  "film-eid": {"words": ["Something", "is missing"], "foot": "The morning after Ramadan<b>صباح العيد</b>", "at": "top left", "size": 150, "shade": "c0", "shade2": "80"}
