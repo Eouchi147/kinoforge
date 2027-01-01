@@ -1,0 +1,43 @@
+{
+ "texts": {
+  "tale-coins-f06b": {
+   "text": "You are right, said the lender. And he gave him a thousand gold coins.",
+   "lang": "en"
+  },
+  "tale-coins-f06c": {
+   "text": "The lender said: You are right. And he gave him a thousand gold coins.",
+   "lang": "en"
+  },
+  "tale-coins-f22b": {
+   "text": "And on it was the borrower. With another thousand coins.",
+   "lang": "en"
+  },
+  "tale-coins-f22c": {
+   "text": "And on it was the borrower, with another thousand gold coins.",
+   "lang": "en"
+  }
+ },
+ "voices": {
+  "f": {
+   "narrator": "f"
+  }
+ },
+ "do": [
+  [
+   "f",
+   "tale-coins-f06b"
+  ],
+  [
+   "f",
+   "tale-coins-f06c"
+  ],
+  [
+   "f",
+   "tale-coins-f22b"
+  ],
+  [
+   "f",
+   "tale-coins-f22c"
+  ]
+ ]
+}

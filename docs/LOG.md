@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 1 Jan 2027
+- 20:11 UTC, Story film 3: the shots of A thousand coins inside a log in the storybook look (social/noor-tales/coins.js, about 60 pictures, large words as they are spoken); two lines asked for again. Film 2: the kite keeps one stick, the added hair has no seam.
 - 20:01 UTC, Story film 2 (My Uncle Is a Castle, Ramadan): text, 54 figures cut from the book paintings, places, 60 shots, sounds (social/noor-crayon/films/uncle.*); whispered lines are lifted more, a dry crunch, silence under the hadith. Story film 3 (A thousand coins inside a log, told again): new text stories-3.txt, 30 takes of narrator f asked for. Free.
 - 19:27 UTC, Noor, story film 2, My Uncle Is a Castle: the boy reads it (job 45-uncle, 24 passages, two takes each, free model). Cost 0.
 - 19:22 UTC, Noor, story films from the picture books (Sam's card of 1 Jan, 18:03 UTC: "Yes, make the three"; boy voice 1 chosen 18:57): new engine `social/noor-crayon/` (the books' own crayon paintings cut out and moved, every word timed to the boy's reading). The first one, My Mother Is a Burglar (2:28, upright), is finished and on a page for Sam; not posted. Sam's second wish, the whole book read aloud with turning pages, is being drawn. The four paused runs of shorts stay off by the same card. `noor-sound/pro/lay.py` can lay sounds that only one story needs. Cost 0.
