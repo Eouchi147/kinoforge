@@ -72,7 +72,7 @@ SHOW = {'well': ('dungs',), 'dung': ('dungs',), 'stones': ('dungs', 'open'), 'pa
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']
     if st['now'] != n:
-        st['now'] = n; BW.sky(bpy, st, n, LIGHT); alone = n in ('well', 'dung', 'stones'); [setattr(o, 'hide_render', alone) for o in st['camp']]; [setattr(o, 'hide_render', k not in SHOW[n]) for k, L in st['g'].items() for o in L]; st['steam'][1].hide_render = n not in ('bread', 'bread2')
+        st['now'] = n; BW.sky(bpy, st, n, LIGHT); alone = n in ('well', 'dung', 'stones'); [setattr(o, 'hide_render', alone) for o in st['camp']]; [setattr(q_['o'], 'hide_render', True) for q_ in st['C'].actors if n in ('palm', 'palm2', 'hold') and '-stand' in q_['q']['me'].name]; [setattr(o, 'hide_render', True) for o in bpy.data.objects if o.name.startswith(('thatch', 'posts'))]; [setattr(o, 'hide_render', k not in SHOW[n]) for k, L in st['g'].items() for o in L]; st['steam'][1].hide_render = n not in ('bread', 'bread2')
     aim = lambda a, b, to, to2=None, k=u, **w: stage.aim(st['K'], st['cam'], k, a, b, to, to2, **w); st['cam'].data.clip_end = 6000; st['cam'].data.clip_start = .02; wx, wy = B.WELL; z = G(wx, wy)
     if n == 'well': loc = aim((wx - 3.2, wy - 3.3, z + .95), (wx - 2.75, wy - 2.75, z + .88), (wx + .1, wy + .3, z + .95), lens=32, fs=4., sharp=4.)
     if n == 'dung': x, y = SPOT['dung']; g = st['F']['dung'](x, y); loc = aim((x - .42, y - .62, g + .34), (x - .30, y - .50, g + .27), (x + .06, y + .12, g + .03), lens=38, fs=2.8)

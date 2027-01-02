@@ -63,7 +63,7 @@ def frame(bpy, ctx, st, i, t):
     if n == 'dust': loc = aim(at(-6, 200, 1.3), at(-5.2, 201, 1.35), at(22, 214, 2.6), lens=44, fs=4., sharp=24.); k = tt + 7
     if n == 'horse': loc = aim(at(-4, 226, 1.4), at(-3.2, 226, 1.45), at(24, 219, 3.0), lens=62, fs=4., sharp=22.); k = tt + 3
     if n == 'banner': loc = aim(at(-2, 206, 1.2), at(-2, 206.6, 1.25), at(20, 212, 5.2), at(20, 212, 6.4), lens=60, fs=4., sharp=24.); k = tt + 5
-    if n == 'hawks': loc = aim(at(-13, 203, .55), at(-11, 204, .60), at(24, 216, 3.4), lens=70, fs=5.6, sharp=32.); k = tt * 1.6 + 9
+    if n == 'hawks': loc = aim(at(-34, 204, 1.5), at(-22, 206, 1.4), at(24, 215, 3.6), lens=46, fs=5.6, sharp=48.); k = tt * 1.3 + 2  # fast over the sand, the army far off: nobody near the camera, no two men side by side
     if n == 'wind': loc = aim(at(-25.5, 158, .55), at(-25.2, 160, .62), at(-27, 178, 1.0), lens=32, fs=3.5, sharp=4.)
     if n == 'verse': loc = aim(at(-44, 218, 1.9), at(-46, 223, 1.9), at(WELLS[0] - 2, WELLS[1] + 2, 4.2), lens=30, fs=8., sharp=40.)
     if n == 'run': loc = aim(at(-9, 214, 2.4), at(-7.5, 215, 2.7), at(34, 224, 5.4), lens=40, fs=5., sharp=32.); k = (tt + 1.) * 1.75

@@ -1,5 +1,5 @@
 """The night before (The Wells of Badr): the camp sleeps, rain comes, the sand grows dark and hard, wind in the palms, clouds that open over the stars, first light on wet ground.
-Nobody is shown. Under the line about the one who prays there are only trees, grass, sky and water: no light, no shape, no cloth that could stand for him."""
+Nobody is shown. Under the lines about the one who prays there are only many palms, stars, water and mountains: no light, no cloth, no lone tree and no animal that stands awake."""
 import math, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'films')); import stage
 import numpy as np
@@ -23,17 +23,17 @@ def frame(bpy, ctx, st, i, t):
         for o in bpy.data.objects:
             k = o.name.split('.')[0]
             if k in ('tongue', 'fire', 'smoke') or k.startswith('smoke'): o.hide_render = not fire
-        st['wet'](WET.get(n, 1.)); st['rain'].hide(n not in RAIN); st['rings'].o.hide_render = n not in ('drops', 'verse'); [setattr(o, 'hide_render', n in ('asleep', 'drops', 'sand')) for o in st['pud']]; [setattr(a['o'], 'hide_render', n in ('sky', 'cloth')) for a in st['C'].actors]; [setattr(o, 'hide_render', n == 'cloth') for o in bpy.data.objects if o.name.startswith('thatch')]; st['cl'][0].hide_render = n != 'sky'
+        st['wet'](WET.get(n, 1.)); st['rain'].hide(n not in RAIN); st['rings'].o.hide_render = n not in ('drops', 'verse'); [setattr(o, 'hide_render', n in ('asleep', 'drops', 'sand', 'cloth', 'dawn')) for o in st['pud']]; [setattr(a['o'], 'hide_render', n in ('sky', 'grass') or (n in ('trees', 'wind', 'cloth', 'dawn') and '-stand' in a['q']['me'].name)) for a in st['C'].actors]; [setattr(o, 'hide_render', n in ('trees', 'grass', 'wind', 'cloth', 'dawn')) for o in bpy.data.objects if o.name.startswith(('thatch', 'posts'))]; st['cl'][0].hide_render = n != 'sky'
     aim = lambda a, b, to, to2=None, k=u, **w: stage.aim(st['K'], st['cam'], k, a, b, to, to2, **w); st['cam'].data.clip_end = 20000
     if n == 'asleep': loc = aim((-3.6, 5.2, z + .95), (-2.6, 5.0, z + 1.0), (-1.0, 14, z + .75), (1.5, 14, z + .75), lens=30, fs=4., sharp=6.)
     if n == 'drops': loc = aim((-1.55, -1.75, z + .74), (-1.45, -1.66, z + .72), (.35, .55, z + .27), lens=42, fs=2.8, sharp=(.0, .0, z + .27))
     if n == 'sand': loc = aim((1.6, -6.2, G(1.6, -6.2) + .24), (1.5, -6.0, G(1.5, -6.) + .24), (1.0, -3.4, G(1., -3.4) + .10), lens=42, fs=9., sharp=1.8)
     if n == 'verse': loc = aim((-.9, -4.6, z + 1.05), (-.6, -3.5, z + 1.08), (.9, 7., z + 1.55), lens=28, fs=5.6, sharp=5.5)
-    if n == 'trees': loc = aim((x + 5.6, y - 7.6, z + .9), (x + 5.9, y - 7.4, z + .95), (x + 2.2, y + 6., z + 6.6), (x + 2.6, y + 6., z + 6.9), lens=21, fs=5.6, sharp=9.)
-    if n == 'grass': loc = aim((x + 1.4, y - 1.9, G(x + 1.4, y - 1.9) + .20), (x + 1.05, y - 1.75, G(x + 1.05, y - 1.75) + .22), (x - .3, y + .6, G(x, y) + .34), lens=38, fs=2.8, sharp=1.35)
+    if n == 'trees': loc = aim((-10.5, -11., z + 1.5), (-9.9, -10.6, z + 1.6), (5., 24., z + 6.2), (5., 24., z + 6.8), lens=24, fs=5.6, sharp=20.)
+    if n == 'grass': loc = aim((13., -6., z + 1.6), (13.6, -5.5, z + 1.7), (113., 74., z + 24.), (113., 74., z + 27.), lens=34, fs=0)  # stars over the mountains
     if n == 'sky': loc = aim((x + 3.4, y - 3., z + 1.2), (x + 3.4, y - 3., z + 1.2), (x + 7., y + 7., z + 9.5), (x + 8., y + 7., z + 10.5), lens=20, fs=0)
     if n == 'wind': loc = aim((8.4, -8.6, z + 3.4), (8.0, -8.2, z + 3.6), (-2.2, 6., z + 2.7), lens=27, fs=5.6, sharp=11.)
-    if n == 'cloth': loc = aim((.2, -6.8, z + 1.5), (.0, -6.5, z + 1.42), (-1.7, -4.0, z), lens=38, fs=4., sharp=3.2)  # water on the sand, the palms and the sky in it: no animal and no shelter while his prayer is told
+    if n == 'cloth': loc = aim((-10.5, -10., z + 1.7), (-10., -9.6, z + 1.8), (8., 40., z + 8.), (8., 40., z + 8.6), lens=30, fs=0)  # the palms and the mountains at first light; no water here: a bright puddle looked like a cloth on the ground
     if n == 'dawn': loc = aim((-6.8, -6.4, z + 1.0), (-5.6, -6.2, z + 1.25), (4.6, 7.4, z + 1.9), lens=26, fs=5.6, sharp=7.)
     if n == 'wind2': loc = aim((x - 2.4, y - 2.4, z + 4.6), (x - 2.2, y - 2.4, z + 4.7), (x + .2, y + .3, z + 6.9), lens=32, fs=4., sharp=3.2)
     W.alive(st, t, loc); st['gr'](t * 1.4); st['pw'].default_value = t * .7

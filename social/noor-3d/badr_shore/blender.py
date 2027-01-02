@@ -14,6 +14,7 @@ def build(bpy, ctx):
     import cast; st = B.build(bpy, ctx); gz = lambda a, b: st['gz'](a, b); C = st['H'] = cast.Cast(); st['h'] = [C.add('horse2', 'walk', (), at=(x, y, 0), face=f, go=True, phase=p, ground=gz, smooth=1, fur=c) for x, y, f, p, c in ((-.15, 1.6, 176, 0, (1.05, .95, .9)), (1.75, 2.7, 178, 17, (.46, .38, .34)))]; st['spray'] = Spray(); return st
 def frame(bpy, ctx, st, i, t):
     B.frame(bpy, stage.alias(ctx, {'horses': 'hunters'}), st, i, t); q = ctx['timeline'].at(t + 1e-6); tt = q['t']; [setattr(a['o'], 'hide_render', True) for a in st['C'].actors]; C = st['H']; C.set(tt + .3); [setattr(b['o'], 'hide_render', True) for b in st['B']]; [setattr(b['s'], 'hide_render', True) for b in st['B'] if b.get('s')]
+    k = stage.soft((tt - 3.2) / 1.7); import mathutils; cam = bpy.context.scene.camera; cam.rotation_euler = (mathutils.Matrix.Rotation(math.radians(-33 * k), 3, 'Z') @ cam.rotation_euler.to_matrix()).to_euler(); bpy.context.view_layer.update()  # under the last line (the face of the Prophet lit up) only the sea is left
     def feet(k, t0):
         a = st['h'][k // 4]; x, y = C.where(a, t0 + .3)[:2]; return (x + (.17 if k % 2 else -.17), y + (.62 if k % 4 < 2 else -.62), .02)
     st['spray'](tt + 4, lambda k, t0: feet(k, t0 - 4))

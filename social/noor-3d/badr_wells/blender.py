@@ -23,11 +23,11 @@ def alive(st, t, loc):
     if st.get('nr') != st['now']: st['nr'] = st['now']; [setattr(z, 'show_render', math.dist(a['o'].location[:2], loc[:2]) < 6.5) for a in st['C'].actors for z in a['o'].modifiers]
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']
-    if st['now'] != n: st['now'] = n; sky(bpy, st, n, LIGHT)
+    if st['now'] != n: st['now'] = n; sky(bpy, st, n, LIGHT); [setattr(o, 'hide_render', True) for o in bpy.data.objects if o.name.startswith(('thatch', 'posts'))]  # the empty shelter on the hill stays out of every picture
     aim = lambda a, b, to, to2=None, k=u, **w: stage.aim(st['K'], st['cam'], k, a, b, to, to2, **w); z = G(0, 0); st['cam'].data.clip_end = 6000
     if n == 'tired': loc = aim((3.2, 5.2, z + 1.15), (2.0, 5.0, z + 1.30), (6.5, 14.5, z + .75), (3.0, 16., z + .75), lens=32, fs=4., sharp=7.)
     if n == 'fires': g = G(-1., 27.); loc = aim((3.4, 20.6, g + 1.05), (2.7, 21.2, g + 1.05), (-2.6, 25.9, g + .55), lens=36, fs=4., sharp=(-1.6, 25.8, g + .3))
-    if n == 'saddles': x, y = REST; g = G(x, y); loc = aim((x - 1.35, y - 1.75, g + .72), (x - .45, y - 1.95, g + .76), (x + .10, y + .25, g + .26), lens=36, fs=2.8, sharp=(x, y - .2, g + .3))
+    if n == 'saddles': g = G(14., 20.); loc = aim((14.6, 21.5, g + 1.55), (13.6, 22.3, g + 1.60), (3.5, 13., z + .85), (3.0, 14.5, z + .85), lens=30, fs=4., sharp=8.)  # the whole camp from its other side: no single camel and no single bundle where Saad stands up
     if n == 'wide': loc = aim((-27, -20, 15), (-22, -19, 15.8), (4, 26, 0), lens=30, fs=8., sharp=45.)
     if n == 'dark': loc = aim((-3.4, 6.0, z + 2.2), (-3.2, 6.7, z + 2.3), (4.5, 28, z + 1.9), lens=28, fs=4., sharp=16.)
     if n == 'morning': loc = aim((-8.5, -5.5, z + 1.25), (-6.8, -5.7, z + 1.35), (2.2, 8, z + 1.5), lens=30, fs=4., sharp=8.)

@@ -17,7 +17,7 @@ def build(bpy, ctx):
     def add(name, *a, **k): o = C.add(*a, ground=G, **k); st['sets'].setdefault(name, []).append(o); return o
     for i in range(70):  # seventy camels, in a loose line two or three wide
         r, c = divmod(i, 3); y = 62 - r * 4.3 + g.normal() * .8; d = (c - 1) * 3.1 + g.normal() * .6; add('way', 'camel', 'walk', LO[i % 4], phase=int(g.integers(12)) * 7, path=walk(d, y), fur=fur[i % 5], smooth=1 if y > 40 else 0)
-    for d, y, p, f in ((-1.1, 69.5, 0, (1., .92, .86)), (1.5, 71.2, 11, (.46, .38, .34))): add('way', 'horse2', 'walk', (), phase=p, path=walk(d, y, 1.55), fur=f, smooth=1)
+    for d, y, p, f in ((-1.1, 69.5, 0, (1., .92, .86)), (1.5, 71.2, 11, (.46, .38, .34))): add('horses', 'horse2', 'walk', (), phase=p, path=walk(d, y, 1.55), fur=f, smooth=1)
     for i in range(15): y = 196 + i * 5.2 + g.normal() * .5; add('ridge', 'camel', 'walk', LO[(i * 3 + 1) % 4], phase=i * 13 % 90, path=walk(39 + g.normal() * .4, y), fur=fur[(i * 2) % 5], smooth=0)
     # by the last palms, ready to go; and tired, in the evening
     for i, (d, y, f, mv) in enumerate(((-4.2, -13., 118, 'stand'), (-1.0, -10.4, 150, 'stand'), (2.8, -12.0, 205, 'low'), (6.2, -7.0, 235, 'stand'), (-7.2, -5.6, 95, 'low'), (.6, -4.8, 170, 'low'), (9.0, -14., 240, 'low'))): add('grove', 'camel', mv, LO[i % 4] if mv == 'stand' else ('halter',), at=(w(GROVE + y) + d, GROVE + y, 0), face=f, phase=i * 31, fur=fur[i % 5], smooth=1)
@@ -30,9 +30,9 @@ def build(bpy, ctx):
     for i in range(26):
         a = 1.0 + i * 2.4; r = 4.4 + i * 1.05; x, y = x0 + r * math.cos(a), y0 + 3 + abs(r * math.sin(a)) if i > 3 else y0 + r * math.sin(a); f = g.uniform(0, 360)
         if i < 4: x, y, f = [(x0 - 3.3, y0 + 2.2, 300), (x0 + 3.1, y0 + 3.0, 40), (x0 + .4, y0 + 5.6, 95), (x0 - 6.8, y0 + 5.8, 260)][i]
-        add('rest', 'camel', 'low' if i % 5 != 3 else 'stand', ('halter', 'ride') if i % 3 == 1 else ('halter',), at=(x, y, 0), face=f, phase=i * 17, fur=fur[i % 5], smooth=1 if i < 4 else 0)
+        add('rest', 'camel', 'low', ('halter', 'ride') if i % 3 == 1 else ('halter',), at=(x, y, 0), face=f, phase=i * 17, fur=fur[i % 5], smooth=1 if i < 4 else 0)
         if i < 9: aw.goods(K, T, g, (x + 1.9, y - 1.3), g.uniform(0, 360), [3, 0, 7, 4, 1, 9, 6, 3, 0][i]) if i not in (0,) else None
-    # tracks: a fine piece of ground where one camel has passed with two who walked beside it; and two lines that go back to the town
+    # tracks: a fine piece of ground where three camels have passed (no footprints of men: those who walked there are never shown)
     def pads(X, Y, Z, x, y0, y1, seed):  # the round soft foot of a camel
         r = np.random.default_rng(seed); y = y0; i = 0
         while y < y1:
@@ -45,10 +45,10 @@ def build(bpy, ctx):
             y = y0 + r.random() * .5; i = 0
             while y < y1: L.append((w((y0 + y1) / 2) + d + x + (.075 if i % 2 else -.075) + r.normal() * .012, y, math.pi / 2 + r.normal() * .07, .275, i % 2)); y += .70 + r.normal() * .03; i += 1
         Z = sd.press(X, Y, Z, L, .020); [pads(X, Y, Z, w((y0 + y1) / 2) + d + x, y0, y1, 3) for x in camels]; e = np.clip(np.minimum((half - np.abs(X - w((y0 + y1) / 2) - d)) / .35, np.minimum(Y - y0, y1 - Y) / .5), 0, 1); Z += M._g(X, Y) - .05 * M.trail(X, Y) + .022 * e - .012 + .010 * T.nz(X * 3.1, Y * 3.1, 5) * e; o = K.grid(name, X, Y, Z, M.sand()); a = o.data.attributes.new('trail', 'FLOAT', 'POINT'); a.data.foreach_set('value', np.full(X.size, .55, np.float32)); return o
-    patch('tracks', 5.6, 96., 106., (((-.78), 0), (.80, 1)), (0.,)); patch('homeward', -.4, GROVE - 62, GROVE - 50, ((-.34, 0), (.36, 1)), (), 1.4); add('tracks', 'camel', 'walk', ('halter', 'sacks'), phase=20, path=walk(5.6 - (w(101) - w(101)), 103.6), fur=(1, 1, 1), smooth=1)
+    patch('tracks', 5.6, 96., 106., (), (0., -.95, 1.02)); add('tracks', 'camel', 'walk', ('halter', 'sacks'), phase=20, path=walk(5.6 - (w(101) - w(101)), 103.6), fur=(1, 1, 1), smooth=1)
     hg = stage.load('hills_', 'cave_hills/blender.py'); st['gr'] = [hg.Grass(bpy, cast, 420, lambda q, i: (lambda y: (w(y) + (-1) ** i * (2.6 + abs(q.normal()) * 6), y))(q.uniform(GROVE - 74, GROVE - 2)), 3, G), hg.Grass(bpy, cast, 420, lambda q, i: (lambda y: (w(y) + (-1) ** i * (6.8 + abs(q.normal()) * 6), y))(q.uniform(40, 112)), 5, G)]
     r = np.random.default_rng(2); near = [a for a in st['sets']['way'] if a['path'](0)[1] > 34]; Pk = [(near[int(r.integers(len(near)))], r.uniform(-.3, .3), r.uniform(-.8, .9)) for _ in range(300)]; st['dust'] = M.Dust(150, lambda k, t: (lambda a, dx, dy, p: (p[0] + dx, p[1] + dy, G(p[0], p[1])))(*Pk[k % 300], Pk[k % 300][0]['path'](t)), size=(.3, 2.6), dens=.42, life=2.8, seed=1); st['cam'] = K.cam(35, 4.); return st
-SHOW = {'ready': ('grove',), 'start': ('way',), 'tracks': ('tracks',), 'feet': ('way',), 'saddle': ('way',), 'neck': ('ridge',), 'fork': ('way',), 'fire': ('rest',), 'fire2': ('rest',), 'back': ('grove',), 'last': ('grove',), 'back2': ('grove',), 'neck2': ('ridge',)}
+SHOW = {'ready': ('grove',), 'start': ('way', 'horses'), 'tracks': ('tracks',), 'feet': ('way',), 'saddle': ('way',), 'neck': ('ridge',), 'fork': ('way',), 'fire': ('rest',), 'fire2': ('rest',), 'back': ('grove',), 'last': ('grove',), 'back2': ('grove',), 'neck2': ('ridge',)}
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']; M, T, G, w, v = st['M'], st['T'], st['G'], st['w'], st['v']; night = n in ('fire', 'fire2')
     if st['now'] != n:
@@ -59,7 +59,7 @@ def frame(bpy, ctx, st, i, t):
     if n == 'start': loc = aim(at(-12.5, 88, 1.9), at(-11.5, 90, 2.4), at(1.5, 62, 1.4), at(1.0, 58, 1.4), lens=36, fs=5.6, sharp=24.)
     if n == 'tracks': loc = aim(at(5.9, 96.7, 1.05), at(5.8, 98.4, 1.05), at(5.6, 100.6, .10), at(5.6, 102.6, .20), lens=32, fs=3.2, sharp=2.2)
     if n == 'feet': y = 66 + v * tt; loc = aim(at(-8.2, y - 1.0, .42), at(-8.2, y - .2, .40), at(-3., y + 1.2, .66), k=0 if False else u, lens=42, fs=3.2, sharp=5.0); k = tt + 5
-    if n == 'saddle': y = 66.5 + v * tt; loc = aim(at(-7.0, y + 2.4, 1.75), at(-6.6, y + 2.8, 1.85), at(-3., y + 1.0, 1.95), lens=52, fs=2.8, sharp=4.2); k = tt + 5
+    if n == 'saddle': y = 66.5 + v * tt; loc = aim(at(-12.5, y - 7.0, 2.1), at(-11.9, y - 6.0, 2.2), at(.5, y - 25., 1.25), lens=50, fs=5.6, sharp=21.); k = tt + 5  # many camels, no single saddle: the line is about the turn of the Prophet
     if n == 'neck': loc = aim(at(4., 236, 1.6), at(4., 241, 2.0), at(39, 254, 7.2), lens=42, fs=5.6, sharp=36.)
     if n == 'neck2': loc = aim(at(15., 212, 1.5), at(15., 215, 1.6), at(39, 234, 5.4), lens=58, fs=5.6, sharp=30.); k = tt + 9
     if n == 'fork': loc = aim(at(-15., 101, 2.6), at(-14., 104, 2.8), at(1., 66, .8), lens=38, fs=8., sharp=30.); k = tt + 3

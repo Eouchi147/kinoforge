@@ -2,6 +2,9 @@
 
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
+## 2 Jan 2027
+- 00:02 UTC, The Wells of Badr: a small picture of every shot (about 110) was looked at before the full drawing; 17 pictures changed where something could stand for the Prophet or a Companion (two camels that stand awake, a lone tree, one saddle, one bundle, footprints, bright puddles that looked like a cloak, two horses under two names, the empty shelter on the hill, a lamp beside Qur'an words).
+
 ## 1 Jan 2027
 - 23:32 UTC, The horses of the long films have loose tails and manes now (alive/hair.py: 800 strands on the free figure's bones) instead of a stiff bar; The Road's two horse places are drawn again (road_hunt2, road_rider2), then Badr's trail and near with the new horses, all on the free machines. The Road is on Sam's page whole since 23:18, card open for February 14.
 - 23:09 UTC, The Road is whole (run 53210204384: 12:42, 18,294 pictures, -15.0 LUFS) and was looked at picture by picture; one picture changed (the vineyard instead of two bunches of grapes under 'Jonah was a prophet. And I am a prophet.'), so it is cut once more.
