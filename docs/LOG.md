@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 04:47 UTC, - **Read-aloud book video "Find the Crack in the Sky" (4:25): post text drafted** (social/noor-launch/drafts/book-crack.txt, approved: no; it waits for Sam's card) and its YouTube cover made (kept outside the public repo). Cost check of the four Badr scenes: only one shot of badr_trail is near the time limit of a free machine. Cost 0.
 - 04:31 UTC, Noor, Badr: the two armies in the dust took a free machine ten minutes a picture (run 53197284282: piece 13 stopped at its time limit); the dust now carries its own light and half the puffs (set.py Dust.glow), three times faster and the same look beside the old picture. The run is stopped and goes on with the missing pieces; rain from picture 1184 on is drawn in its new form.
 - 04:00 UTC, Noor, the book "Find the Crack in the Sky": whole reading put together (4:25), basmala recited by Aaqib Azeez on its page; three softer takes of "A crack!" are with Sam, the calmest stands in the film meanwhile.
 - 03:53 UTC, Noor, Hana: "A crack!" was still a little robotic for Sam (2 Jan 03:52 UTC), the other lines are right; it is read again, softer and less high, eight ways (job 52-hana-crack, free).
