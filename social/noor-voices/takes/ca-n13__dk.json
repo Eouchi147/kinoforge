@@ -1,0 +1,28 @@
+{
+"voice": "dk",
+"text": "[quiet, mysterious] Then it gets dark.",
+"duration": 1.67,
+"heard": "Then it gets dark.",
+"words": [
+[
+0.0,
+0.24,
+"Then"
+],
+[
+0.24,
+0.42,
+"it"
+],
+[
+0.42,
+0.66,
+"gets"
+],
+[
+0.66,
+1.1,
+"dark."
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "gkb",
+"text": "[old grandfather, warm, slow, reading aloud with care] Look at the sky. [pause] [smiling, curious] Can you see any cracks?",
+"duration": 3.6,
+"heard": "Look at the sky. Can you see any cracks?",
+"words": [
+[
+0.0,
+0.22,
+"Look"
+],
+[
+0.22,
+0.36,
+"at"
+],
+[
+0.36,
+0.52,
+"the"
+],
+[
+0.52,
+0.86,
+"sky."
+],
+[
+1.76,
+2.2,
+"Can"
+],
+[
+2.2,
+2.32,
+"you"
+],
+[
+2.32,
+2.5,
+"see"
+],
+[
+2.5,
+2.64,
+"any"
+],
+[
+2.64,
+2.96,
+"cracks?"
+]
+]
+}

@@ -1,0 +1,53 @@
+{
+"voice": "vincent",
+"text": "Look at the sky. Can you see any cracks?",
+"duration": 2.69,
+"heard": "Look at the sky. Can you see any cracks?",
+"words": [
+[
+0.0,
+0.42,
+"Look"
+],
+[
+0.42,
+0.5,
+"at"
+],
+[
+0.5,
+0.58,
+"the"
+],
+[
+0.58,
+0.82,
+"sky."
+],
+[
+1.34,
+1.5,
+"Can"
+],
+[
+1.5,
+1.6,
+"you"
+],
+[
+1.6,
+1.74,
+"see"
+],
+[
+1.74,
+1.86,
+"any"
+],
+[
+1.86,
+2.14,
+"cracks?"
+]
+]
+}

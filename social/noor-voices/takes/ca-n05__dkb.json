@@ -1,0 +1,48 @@
+{
+"voice": "dkb",
+"text": "[playful] So Hana looks. [pause] [searching the sky] Blue. [pause] Blue. [pause] Blue. [pause] [softly, amused] No crack.",
+"duration": 7.05,
+"heard": "So Hannah looks blue, blue, blue, no crack.",
+"words": [
+[
+0.0,
+0.22,
+"So"
+],
+[
+0.22,
+0.62,
+"Hannah"
+],
+[
+0.62,
+1.04,
+"looks"
+],
+[
+1.04,
+2.4,
+"blue,"
+],
+[
+2.86,
+3.72,
+"blue,"
+],
+[
+4.44,
+5.12,
+"blue,"
+],
+[
+5.98,
+6.26,
+"no"
+],
+[
+6.26,
+6.56,
+"crack."
+]
+]
+}

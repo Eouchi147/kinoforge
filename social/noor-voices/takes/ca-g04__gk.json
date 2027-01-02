@@ -1,0 +1,28 @@
+{
+"voice": "gk",
+"text": "[old grandfather, smiling, gentle] Really. [pause] He says: [tender, inviting] Look.",
+"duration": 3.16,
+"heard": "Really, he says, look.",
+"words": [
+[
+0.0,
+0.46,
+"Really,"
+],
+[
+1.28,
+1.38,
+"he"
+],
+[
+1.38,
+1.62,
+"says,"
+],
+[
+2.34,
+2.64,
+"look."
+]
+]
+}

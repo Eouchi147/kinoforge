@@ -1,0 +1,38 @@
+{
+"voice": "ha4b",
+"text": "[gasps] [shouting with joy, pointing] A crack! [very excited] A long white one!",
+"duration": 3.16,
+"heard": "A crack! A long white one!",
+"words": [
+[
+0.0,
+0.48,
+"A"
+],
+[
+0.48,
+0.88,
+"crack!"
+],
+[
+1.48,
+1.66,
+"A"
+],
+[
+1.66,
+1.98,
+"long"
+],
+[
+1.98,
+2.34,
+"white"
+],
+[
+2.34,
+2.66,
+"one!"
+]
+]
+}

@@ -1,0 +1,28 @@
+{
+"voice": "bram",
+"text": "Really. He says: Look.",
+"duration": 2.36,
+"heard": "Really. He says, look.",
+"words": [
+[
+0.0,
+0.32,
+"Really."
+],
+[
+0.9,
+1.0,
+"He"
+],
+[
+1.0,
+1.22,
+"says,"
+],
+[
+1.54,
+1.86,
+"look."
+]
+]
+}

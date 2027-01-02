@@ -1,0 +1,53 @@
+{
+"voice": "ha2b",
+"text": "[sleepy, tired, small voice] Grandad? [pause] [curious, rubbing her eyes] Did it say my eyes would get tired?",
+"duration": 3.94,
+"heard": "Granddad? Did it say my eyes would get tired?",
+"words": [
+[
+0.0,
+0.58,
+"Granddad?"
+],
+[
+1.22,
+1.84,
+"Did"
+],
+[
+1.84,
+1.96,
+"it"
+],
+[
+1.96,
+2.14,
+"say"
+],
+[
+2.14,
+2.34,
+"my"
+],
+[
+2.34,
+2.68,
+"eyes"
+],
+[
+2.68,
+2.88,
+"would"
+],
+[
+2.88,
+3.06,
+"get"
+],
+[
+3.06,
+3.44,
+"tired?"
+]
+]
+}

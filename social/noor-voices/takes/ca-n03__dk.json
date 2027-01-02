@@ -1,0 +1,63 @@
+{
+"voice": "dk",
+"text": "[warm storyteller, gentle, unhurried] One evening, Grandad reads the Qur'an. [pause] [lowering her voice, curious] He stops at a question.",
+"duration": 5.04,
+"heard": "One evening, Granddad reads the Quran. He stops at a question.",
+"words": [
+[
+0.0,
+0.2,
+"One"
+],
+[
+0.2,
+0.58,
+"evening,"
+],
+[
+0.92,
+1.44,
+"Granddad"
+],
+[
+1.44,
+1.72,
+"reads"
+],
+[
+1.72,
+1.94,
+"the"
+],
+[
+1.94,
+2.22,
+"Quran."
+],
+[
+3.06,
+3.42,
+"He"
+],
+[
+3.42,
+3.74,
+"stops"
+],
+[
+3.74,
+3.98,
+"at"
+],
+[
+3.98,
+4.04,
+"a"
+],
+[
+4.04,
+4.42,
+"question."
+]
+]
+}

@@ -1,0 +1,48 @@
+{
+"voice": "d",
+"text": "It's only the line an airplane leaves behind.",
+"duration": 2.79,
+"heard": "It's only the line an airplane leaves behind.",
+"words": [
+[
+0.0,
+0.44,
+"It's"
+],
+[
+0.44,
+0.62,
+"only"
+],
+[
+0.62,
+0.78,
+"the"
+],
+[
+0.78,
+1.08,
+"line"
+],
+[
+1.08,
+1.24,
+"an"
+],
+[
+1.24,
+1.58,
+"airplane"
+],
+[
+1.58,
+1.96,
+"leaves"
+],
+[
+1.96,
+2.28,
+"behind."
+]
+]
+}
