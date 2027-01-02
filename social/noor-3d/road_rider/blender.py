@@ -42,7 +42,7 @@ def frame(bpy, ctx, st, i, t):
         st['now'] = n
         if n == 'door': r.light('gold', (.96, -.10), .34, 7., 1.); bpy.context.scene.view_settings.exposure = .9
         else: L, A, e = LIGHT[n]; r.sky = st['cv'].heaven(old=r.sky, **L); T.haze(**A, most=.80); T.finish(); st['e'] = e
-        hr([o for o in st['room'] if o.type != 'CAMERA'], n != 'door'); hr(st['desert'], n == 'door'); hr([a['o'] for a in st['yard']], n != 'door'); [setattr(a['o'], 'hide_render', n != k) for a, k in ((st['deep'], 'down'), (st['late'], 'guard'), (st['run'], 'run'))]; hr([o for _, o in st['smoke']], n != 'sand'); hr(st['dust'].o, n not in ('run', 'down')); hr(st['blow'].o, n != 'still'); hr([st['pile']], n != 'down'); hr([st['lying']], n != 'still'); hr([st['planted']], n != 'guard')
+        hr([o for o in st['room'] if o.type != 'CAMERA'], n != 'door'); hr(st['desert'], n == 'door'); hr([a['o'] for a in st['yard']], n != 'door'); [setattr(a['o'], 'hide_render', n != k) for a, k in ((st['deep'], 'down'), (st['late'], 'guard'), (st['run'], 'run'))]; hr([o for _, o in st['smoke']], n != 'sand'); hr(st['dust'].o, n != 'down'); hr(st['blow'].o, n != 'still'); hr([st['pile']], n != 'down'); hr([st['lying']], n != 'still'); hr([st['planted']], n != 'guard')
     if n != 'door': bpy.context.scene.view_settings.exposure = st['e']
     else: bpy.context.scene.view_settings.exposure = 1.65 if tt < 4.6 else 1.15
     aim = lambda a, b, to, to2=None, k=u, **w: stage.aim(K, st['cam'], k, a, b, to, to2, **w); hx, hy = st['hole']; W = R.W; yd = R.Q - (R.DOOR[0] + R.DOOR[1]) / 2; cut = tt >= 4.6
@@ -56,7 +56,7 @@ def frame(bpy, ctx, st, i, t):
     if n == 'sand': loc = aim((hx - 2.0, hy - 2.3, D(hx, hy) + .75), (hx - 1.85, hy - 2.05, D(hx, hy) + .85), (hx, hy, D(hx, hy) + .25), (hx, hy, D(hx, hy) + .95), lens=32, fs=3.5, sharp=2.8); [f(tt + 1.2 + j, loc) for j, (f, _) in enumerate(st['smoke'])]
     if n == 'still': loc = aim((OX - 7.0, 3.9, D(OX - 7, 4) + .42), (OX - 6.7, 4.1, D(OX - 7, 4) + .50), (OX - 5.9, 6.1, D(OX - 6, 6) + .06), lens=34, fs=2.8); st['blow'](tt + 3, loc)
     if n == 'guard': loc = aim((OX - 9.6, 52.2, D(OX - 9, 52) + 1.15), (OX - 9.0, 52.6, D(OX - 9, 52) + 1.25), (OX - 4.4, 63, D(OX - 6, 60) + 1.55), lens=34, fs=4., sharp=8.6)
-    if n in ('run', 'down'): st['dust'](tt + 3, loc)
+    if n == 'down': st['dust'](tt + 3, loc)  # never in 'run': the cloud ran ahead of the horse, like somebody who is followed
     r.set(tt * (3.2 if n == 'run' else 1.) + .3, loc)
     if n == 'run': o = st['run']['o']; o.location = st['pos']; o.rotation_euler.x = .05 * math.sin(tt * 2 * math.pi * 2.1 + .8)
     if n == 'down': o = st['deep']['o']; k = S_(tt / .35); o.location = (hx + .55, hy, D(hx, hy) - .36 - .08 * k + .03 * math.sin(tt * 9) * math.exp(-tt)); o.rotation_euler.y = math.radians(-9 * k)
