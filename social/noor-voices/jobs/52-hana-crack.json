@@ -1,0 +1,206 @@
+{
+ "texts": {
+  "cd-h09a": "[small girl, surprised, pointing] A crack! [pause] A long white one!",
+  "cd-h09b": "[small girl, amazed, in a soft voice] A crack. [pause] [pleased] A long white one!",
+  "cd-h09c": "[small girl, happy, speaking normally] Look! [pause] A crack! [pause] A long white one!",
+  "cd-h09d": "[small girl, proud, speaking normally] I found one. [pause] A crack! [pause] A long white one!",
+  "cd-h09e": "A crack! A long white one!",
+  "cd-h10b": "[small girl, amazed, in a soft voice] A crack. [pause] [surprised] A black one. [pause] [excited] It's moving!",
+  "cd-h10c": "[small girl, happy, speaking normally] Look! [pause] A crack! [pause] A black one! [pause] [amazed] It's moving!",
+  "cd-h10e": "A crack! A black one! It's moving!"
+ },
+ "voices": {
+  "gi1": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/girl1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "gi1b": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/girl1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "gi1c": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/girl1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "hn1": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/hana.mp3",
+   "ref_text": "Grandad? Did it say my eyes would get tired? I know who made this cup. And I know who made this boat. But who can make a whole sky, without one crack? Is Allah really asking us?"
+  },
+  "hn1b": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/hana.mp3",
+   "ref_text": "Grandad? Did it say my eyes would get tired? I know who made this cup. And I know who made this boat. But who can make a whole sky, without one crack? Is Allah really asking us?"
+  }
+ },
+ "do": [
+  [
+   "gi1",
+   "cd-h09a"
+  ],
+  [
+   "gi1b",
+   "cd-h09a"
+  ],
+  [
+   "gi1c",
+   "cd-h09a"
+  ],
+  [
+   "hn1",
+   "cd-h09a"
+  ],
+  [
+   "hn1b",
+   "cd-h09a"
+  ],
+  [
+   "gi1",
+   "cd-h09b"
+  ],
+  [
+   "gi1b",
+   "cd-h09b"
+  ],
+  [
+   "gi1c",
+   "cd-h09b"
+  ],
+  [
+   "hn1",
+   "cd-h09b"
+  ],
+  [
+   "hn1b",
+   "cd-h09b"
+  ],
+  [
+   "gi1",
+   "cd-h09c"
+  ],
+  [
+   "gi1b",
+   "cd-h09c"
+  ],
+  [
+   "gi1c",
+   "cd-h09c"
+  ],
+  [
+   "hn1",
+   "cd-h09c"
+  ],
+  [
+   "hn1b",
+   "cd-h09c"
+  ],
+  [
+   "gi1",
+   "cd-h09d"
+  ],
+  [
+   "gi1b",
+   "cd-h09d"
+  ],
+  [
+   "gi1c",
+   "cd-h09d"
+  ],
+  [
+   "hn1",
+   "cd-h09d"
+  ],
+  [
+   "hn1b",
+   "cd-h09d"
+  ],
+  [
+   "gi1",
+   "cd-h09e"
+  ],
+  [
+   "gi1b",
+   "cd-h09e"
+  ],
+  [
+   "gi1c",
+   "cd-h09e"
+  ],
+  [
+   "hn1",
+   "cd-h09e"
+  ],
+  [
+   "hn1b",
+   "cd-h09e"
+  ],
+  [
+   "gi1",
+   "cd-h10b"
+  ],
+  [
+   "gi1b",
+   "cd-h10b"
+  ],
+  [
+   "gi1c",
+   "cd-h10b"
+  ],
+  [
+   "hn1",
+   "cd-h10b"
+  ],
+  [
+   "hn1b",
+   "cd-h10b"
+  ],
+  [
+   "gi1",
+   "cd-h10c"
+  ],
+  [
+   "gi1b",
+   "cd-h10c"
+  ],
+  [
+   "gi1c",
+   "cd-h10c"
+  ],
+  [
+   "hn1",
+   "cd-h10c"
+  ],
+  [
+   "hn1b",
+   "cd-h10c"
+  ],
+  [
+   "gi1",
+   "cd-h10e"
+  ],
+  [
+   "gi1b",
+   "cd-h10e"
+  ],
+  [
+   "gi1c",
+   "cd-h10e"
+  ],
+  [
+   "hn1",
+   "cd-h10e"
+  ],
+  [
+   "hn1b",
+   "cd-h10e"
+  ]
+ ]
+}

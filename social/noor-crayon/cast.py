@@ -38,7 +38,7 @@ def main(name, show):
             s0 = max(0, tm[a0][0] - .3) if a0 == 0 else quiet(tm[a0 - 1][1] - .04, tm[a0][0] + .06); s1 = min(len(a) / SR, tm[a1 - 1][1] + .45) if a1 == len(txt) else quiet(tm[a1 - 1][1] - .04, tm[a1][0] + .06)
             i0, i1 = int(s0 * 100), int(s1 * 100); on = np.flatnonzero(env[i0:i1] > thr)
             if len(on): s0, s1 = max(s0, (i0 + on[0] - 6) / 100), min(s1, (i0 + on[-1] + 14) / 100)
-            c = a[int(s0 * SR):int(s1 * SR)].copy() * lev; r = int(.008 * SR); q = int(.05 * SR)
+            c = a[int(s0 * SR):int(s1 * SR)].copy() * lev * 10 ** (m.get('LIFT', {}).get(len(J) + 1, 0) / 20); r = int(.008 * SR); q = int(.05 * SR)
             if len(c) > q + r: c[:r] *= np.linspace(0, 1, r); c[-q:] *= np.linspace(1, 0, q)
             pos += (gap if n == 0 else breath) if J else 0; off = pos - s0; out.append((pos, c)); sh = [(w, round(max(pos, t[0] + off), 3)) for w, t in zip(txt[a0:a1], tm[a0:a1])]; pos += len(c) / SR
             J.append(dict(n=len(J) + 1, role=role, take=tid, a=round(sh[0][1], 3), b=round(pos - .1, 3), show=sh))

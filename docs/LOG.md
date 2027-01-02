@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 03:53 UTC, Noor, Hana: "A crack!" was still a little robotic for Sam (2 Jan 03:52 UTC), the other lines are right; it is read again, softer and less high, eight ways (job 52-hana-crack, free).
 - 03:45 UTC, Noor, Badr: card, map and caravan came back from the Mac. The card was drawn from an old copy of the project (an oil lamp beside the four words of Qur'an 22:40, taken out on 2 Jan 00:02 UTC), so it is drawn once more; mac.py now pulls the branch before every scene.
 - 03:40 UTC, Noor, Hana has her voice: girl 1 (Sam, 2 Jan 03:38 UTC: "The girl 1 is the right voice but it is bugging on some words"). The robotic "A crack!" came from our own change after the recording: the pitch reader stopped at 700 Hz and her shout goes to 766. New noor-voices/slow.py plays the recording at .92 of its speed instead, nothing is rebuilt. All her lines go to the free voice lane (job 51-hana-lines).
 - 03:37 UTC, Noor, the book "Find the Crack in the Sky" read aloud: cast.py puts several readers on one track, bookturn.py shows tall pages, turns the first ones by itself and keeps the camera on the book; 50 takes of five girls for Hana came back (job 50-hana-two, free), Sam chooses. Sam, 2 Jan 03:01 UTC: The Road is ready for 14 Feb; animated story films cut from the books are parked; "A Thousand Coins" keeps its old version.
