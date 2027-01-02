@@ -1,0 +1,53 @@
+{
+"voice": "ana",
+"text": "Grandad? Did it say my eyes would get tired?",
+"duration": 4.94,
+"heard": "Granddad, did it say my eyes would get tired?",
+"words": [
+[
+0.0,
+0.8,
+"Granddad,"
+],
+[
+1.66,
+2.02,
+"did"
+],
+[
+2.02,
+2.2,
+"it"
+],
+[
+2.2,
+2.46,
+"say"
+],
+[
+2.46,
+2.68,
+"my"
+],
+[
+2.68,
+3.0,
+"eyes"
+],
+[
+3.0,
+3.2,
+"would"
+],
+[
+3.2,
+3.42,
+"get"
+],
+[
+3.42,
+3.82,
+"tired?"
+]
+]
+}

@@ -1,0 +1,38 @@
+{
+"voice": "gi2b",
+"text": "[gasps] [shouting with joy, pointing] A crack! [very excited] A long white one!",
+"duration": 3.0,
+"heard": "A crack! A long white one!",
+"words": [
+[
+0.0,
+0.54,
+"A"
+],
+[
+0.54,
+0.88,
+"crack!"
+],
+[
+1.38,
+1.58,
+"A"
+],
+[
+1.58,
+1.86,
+"long"
+],
+[
+1.86,
+2.2,
+"white"
+],
+[
+2.2,
+2.5,
+"one!"
+]
+]
+}

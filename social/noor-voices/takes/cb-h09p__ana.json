@@ -1,0 +1,38 @@
+{
+"voice": "ana",
+"text": "A crack! A long white one!",
+"duration": 4.06,
+"heard": "A crack! A long white one!",
+"words": [
+[
+0.0,
+0.44,
+"A"
+],
+[
+0.44,
+0.7,
+"crack!"
+],
+[
+1.66,
+1.98,
+"A"
+],
+[
+1.98,
+2.34,
+"long"
+],
+[
+2.34,
+2.68,
+"white"
+],
+[
+2.68,
+3.02,
+"one!"
+]
+]
+}

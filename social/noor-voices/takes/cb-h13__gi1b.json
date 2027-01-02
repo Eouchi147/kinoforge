@@ -1,0 +1,33 @@
+{
+"voice": "gi1b",
+"text": "[gasps] [shouting, thrilled] Holes! [amazed, louder] Hundreds of holes!",
+"duration": 3.42,
+"heard": "H -holes! Hundreds of holes!",
+"words": [
+[
+0.0,
+0.2,
+"H"
+],
+[
+0.2,
+0.98,
+"-holes!"
+],
+[
+1.62,
+2.08,
+"Hundreds"
+],
+[
+2.08,
+2.4,
+"of"
+],
+[
+2.4,
+2.8,
+"holes!"
+]
+]
+}

@@ -1,0 +1,28 @@
+{
+"voice": "d",
+"text": "Holes! Hundreds of holes!",
+"duration": 2.17,
+"heard": "Holes. Hundreds of holes.",
+"words": [
+[
+0.0,
+0.54,
+"Holes."
+],
+[
+0.84,
+1.2,
+"Hundreds"
+],
+[
+1.2,
+1.42,
+"of"
+],
+[
+1.42,
+1.68,
+"holes."
+]
+]
+}
