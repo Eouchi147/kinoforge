@@ -13,6 +13,7 @@ def build(bpy, ctx):
     return st
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']; K = st['K']
-    if st['now'] != n: st['now'] = n; R.light(st, bpy, *LIGHT[n]); [setattr(o[0], 'hide_render', n != 'lane') for o in st['up'].o]; [setattr(o[0], 'hide_render', n != 'road1') for o in st['over'].o]
+    if st['now'] != n: st['now'] = n; R.light(st, bpy, *LIGHT[n]); [setattr(a['o'], 'hide_render', True) for a in st['C'].actors]; [setattr(o[0], 'hide_render', n != 'lane') for o in st['up'].o]; [setattr(o[0], 'hide_render', n != 'road1') for o in st['over'].o]
     for e, sd, yy, k in st['doors']: e.rotation_euler.z = sd * 1.5708 - sd * 1.05 * (n == 'lane' and k in (3, 6))
-    A = dict(lane=dict(a=(.9, -5.6, .95), b=(.6, -4.2, 1.10), to=(-.5, 14, 2.2), lens=27, fs=5.6, sharp=8.), road1=dict(a=(-1.1, -4.6, 1.5), b=(-.7, -7.6, 1.62), to=(5.5, -60, 1.5), lens=30, fs=5.6, sharp=8.), road2=dict(a=(.4, 27., 1.3), b=(.2, 30., 1.5), to=(-1.5, 70, 2.6), lens=28, fs=5.6, sharp=9.))[n]; loc = stage.aim(K, st['cam'], u, A.pop('a'), A.pop('b'), A.pop('to'), **A); R.alive(st, t, tt, loc)
+    # the two roads are seen from above and the camera only rises: it never walks the way he walked; no animals under his words
+    A = dict(lane=dict(a=(.9, -5.6, .95), b=(.6, -4.2, 1.10), to=(-.5, 14, 2.2), lens=27, fs=5.6, sharp=8.), road1=dict(a=(-2.2, -5.2, 4.0), b=(-1.4, -5.6, 5.2), to=(5.5, -60, 1.5), lens=30, fs=5.6, sharp=8.), road2=dict(a=(.9, 27., 4.0), b=(.1, 27.3, 5.2), to=(-1.5, 70, 1.8), lens=28, fs=5.6, sharp=9.))[n]; loc = stage.aim(K, st['cam'], u, A.pop('a'), A.pop('b'), A.pop('to'), **A); R.alive(st, t, tt, loc)
