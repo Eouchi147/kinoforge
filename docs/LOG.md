@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 03:37 UTC, Noor, the book "Find the Crack in the Sky" read aloud: cast.py puts several readers on one track, bookturn.py shows tall pages, turns the first ones by itself and keeps the camera on the book; 50 takes of five girls for Hana came back (job 50-hana-two, free), Sam chooses. Sam, 2 Jan 03:01 UTC: The Road is ready for 14 Feb; animated story films cut from the books are parked; "A Thousand Coins" keeps its old version.
 - 03:26 UTC, Noor: the voice lane fetches only what it reads (noor-voices.yml, sparse), so a take comes back minutes earlier; The Road's two horse places start again after the voices, with fewer machines at once.
 - 03:25 UTC, Noor: the storyteller and Grandad read the whole of "Find the Crack in the Sky" (job 49-crack-book, free). Sam allowed this book's words and recordings in the public project (2 Jan 03:24 UTC: "So yes then").
 - 03:24 UTC, Noor: none of the three voices for Hana was right (Sam: "All the voices are the same and they sound like an adult woman"). Four new made-up girls, their throat as short as a real child's (measured against the boy's voice Sam liked), read the same five lines, next to a real child voice (job 50-hana-two). New `noor-crayon/cast.py`: a book read by several voices, with about a second of quiet between sentences.

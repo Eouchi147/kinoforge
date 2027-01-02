@@ -13,10 +13,12 @@ class Book:
         g = s.rg.normal(size=(700, 900)).astype(np.float32); g = cv2.GaussianBlur(g, (0, 0), 1.1); s.grain = g / g.std()
         last = m['LAST']; s.spreads = [('end', 1)] + [(p, p + 1) for p in range(2, last, 2)]   # 0 = the cover open on page 1
         # the turns: [from, to, number of the spread that lies open after it]
-        s.turns = []; k = 0
+        s.turns = []; k = 0   # k = number of the spread
         for ln, kind in m['TURN']:
             b = s.L[ln - 1]['b']
-            if kind == 'o': s.turns += [[b + .7, b + 2.3, 0, 'open'], [b + 4.15, b + 5.3, 1, '']]; k = 1
+            if kind == 'o':
+                s.turns.append([b + .7, b + 2.3, 0, 'open'])
+                for a in m.get('OPEN', [4.15]): k += 1; s.turns.append([b + a, b + a + 1.15, k, ''])   # OPEN: when the first pages turn by themselves, seconds after the title is read
             elif kind == 'e': s.turns.append([b + 2.1, b + 3.8, None, 'close'])
             else: k += 1; a = b + (m['WAIT']['g'] - 1.75 if kind == 'g' else s.m['PAUSE'].get(ln, 2.55) - 1.75); s.turns.append([a, a + 1.15, k, ''])
         # every printed word with the second it is said
@@ -112,17 +114,24 @@ class Book:
         last = None
         for l in s.L[m['TITLE']:]:
             p = next(p for t, p in WT if t >= l['a'] - .2)
-            if p != last: ev.append((l['a'] - .35, *fit(p, X0 + (-1 if p % 2 == 0 else 1) * SW * .27, CH / 2, 1.11, True))); last = p
+            if p != last: ev.append((l['a'] - .35, *fit(p, X0 + (-1 if p % 2 == 0 else 1) * SW * m.get('LEAN', .27), CH / 2, m.get('NEAR', 1.11), True))); last = p
         for ln, (p, u, v, z, when) in m['FOCUS'].items(): l = s.L[ln - 1]; ev.append(((l['a'] - .2) if when == 0 else l['b'] - .35 if when == 1 else l['a'] + when, *fit(p, X0 + (u - 1 if p % 2 == 0 else u) * SW, Y0 + v * S, z)))
         ev.sort(key=lambda e: e[0])
         for a, x, y, z in ev: C[T >= a] = (x, y, z)
+        if 'EDGE' in m:   # near a picture the camera stays on the book: at most EDGE of the table beside it
+            for j, half, size in ((0, W / 2, SW), (1, H / 2, S / 2)): e = np.maximum(0, size + m['EDGE'] - half / BASE / C[:, 2]); o = C[:, j] - (X0, CH / 2)[j]; first = s.turns[0][0] if s.turns else 0; C[:, j] = np.where((T > first + .5) & (T < s.turns[-1][0] - .1), np.clip(o, -e, e), o) + (X0, CH / 2)[j]
         # a slow push while a page is read, then everything eased
         C[:, 2] *= 1 + .012 * np.sin(T * .35); sg = .36 * FPS; r = int(4 * sg); k = np.exp(-.5 * (np.arange(-r, r + 1) / sg) ** 2); k /= k.sum(); C = np.stack([np.convolve(np.pad(C[:, j], r, 'edge'), k, 'valid') for j in range(3)], 1); s.C = C
+    def pen(s, page):
+        """one crayon for a whole page: red on light paper, yellow on sky and night"""
+        if not hasattr(s, 'pens'): s.pens = {}
+        if page not in s.pens: b = s.page(page).astype(np.float32); v = s.W[page]; b = b[int((min(w[4] for w in v) - .05) * S):int((max(w[4] for w in v) + .03) * S), int(min(w[2] for w in v) * S):int(max(w[3] for w in v) * S)]; c = np.median(b.reshape(-1, 3), 0); s.pens[page] = np.float32([44, 66, 222]) if c.mean() > 130 and c[2] > 150 else np.float32([40, 205, 255])
+        return s.pens[page]
     def line(s, im, page, w, p, a=1.):
         """the crayon under one word, p of it drawn"""
         t0, t1, x0, x1, y = w; X = X0 - SW if page % 2 == 0 else X0; a0, a1 = int(X + x0 * S) - 2, int(X + x1 * S) + 3; yb = int(Y0 + y * S) + 11; wd = int((a1 - a0) * p)
         if wd < 2: return
-        h = 5; r = np.random.default_rng(int(x0 * 9999) + page); off = (1.6 * np.sin(np.linspace(0, 3, a1 - a0) + r.uniform(0, 6)))[:wd]; yy = np.arange(-7, 8, dtype=np.float32)[:, None]; k = np.clip((h - np.abs(yy - off)) / 1.6, 0, 1); gy, gx = int(r.integers(0, 600)), int(r.integers(0, 500)); k = np.clip(k * (1 + .42 * s.grain[gy:gy + 15, gx:gx + wd]) - .1, 0, 1) if wd <= 400 else k; b = im[yb - 7:yb + 8, a0:a0 + wd]; under = s.page(page); q = under[max(0, yb - Y0 - 7):yb - Y0 + 8, a0 - X:a0 - X + wd].mean(); col = np.float32([44, 66, 222]) if q > 130 else np.float32([58, 196, 255]); k = (k * .95 * a)[..., None]; b *= 1 - k; b += col * k
+        h = 5; r = np.random.default_rng(int(x0 * 9999) + page); off = (1.6 * np.sin(np.linspace(0, 3, a1 - a0) + r.uniform(0, 6)))[:wd]; yy = np.arange(-7, 8, dtype=np.float32)[:, None]; k = np.clip((h - np.abs(yy - off)) / 1.6, 0, 1); gy, gx = int(r.integers(0, 600)), int(r.integers(0, 500)); k = np.clip(k * (1 + .42 * s.grain[gy:gy + 15, gx:gx + wd]) - .1, 0, 1) if wd <= 400 else k; b = im[yb - 7:yb + 8, a0:a0 + wd]; col = s.pen(page); k = (k * .95 * a)[..., None]; b *= 1 - k; b += col * k
     def frame(s, i):
         t = i / FPS; k, air = s.state(t); N = len(s.spreads)
         if air is None:

@@ -15,6 +15,7 @@ Environment: `STORY` = work folder (cut-outs, plates, voice, films), `BOOKS` = c
 | Sounds and background | `python3 sound.py <film> pic.mp4 out.mp4` with `films/<film>-sound.json` |
 | Book: where each printed word stands | `python3 wordbox.py <film> <pages folder> [sheet.jpg]` |
 | Book: the film with turning pages | `python3 bookturn.py <film> still|film ...` |
+| Book read by several voices | `python3 cast.py <film>`: one timed voice track from every reader's takes (ROLE, CAST, PICK, WAIT in the film file); tall pages: RATIO .75, OPEN = first pages that turn by themselves, EDGE = the camera stays on the book |
 
 Rules learned: the first two seconds show the problem and a real movement; a new picture every 2 to 3 seconds; nothing printed on the page that is being read may be cut off by the camera; the Prophet's words get one calm page, no joke and no sound under them; the book's pages are never changed.
 
