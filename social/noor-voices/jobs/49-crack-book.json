@@ -1,0 +1,221 @@
+{
+ "texts": {
+  "ca-g06": "[old grandfather, smiling, slow] It says: [pause] [warm, inviting] Look again.",
+  "ca-g11": "[old grandfather, calling up from far below, cheerful, shouting] Look again!",
+  "ca-n00": "[warm storyteller, inviting] Find the Crack in the Sky. [long pause] [softly] By Zayd Marmalade.",
+  "ca-n01": "[warm storyteller, amused] Hana fixes things. [pause] If it has a crack, she finds it. [pause] [proud] If she finds it, she tapes it.",
+  "ca-n02": "[counting, amused, unhurried] The cup. [pause] The boat. [pause] [smiling] Grandad's glasses.",
+  "ca-n07": "[thoughtful] Hana needs to get closer. [pause] [having an idea] She needs a ladder.",
+  "ca-n07b": "[playful, growing bigger each time] A very, [pause] very, [pause] very long ladder.",
+  "ca-n08": "[climbing, excited, breathless] Up past the washing. [pause] Up past the chimney. [pause] [higher and higher] Up, [pause] up, [pause] up!",
+  "ca-n10": "[calm, smiling] It's only geese, [softly] flying home.",
+  "ca-n12": "[suddenly very loud, startled] CRACK! [long pause] [relieved, quiet] It's only lightning. [pause] [full of wonder] And behind it, the sky is still whole.",
+  "ca-n14": "[tired, slow, quiet] Hana looks, and looks, until her eyes are tired. [pause] [softly] No crack. [long pause] [almost whispering, amazed] Not one.",
+  "ca-n16": "[quiet, full of awe] Allah.",
+  "ca-n17": "[cheerful] Hana still has all her tape. [pause] Good. [pause] [amused, like a secret] The ladder has a crack.",
+  "ca-n18": "[bright, inviting] Your turn. [pause] Go outside. [pause] Look up. [pause] [softly] Look again. [long pause] [kind, careful] Feet on the ground, and never look right at the sun.",
+  "ca-a1": "[warm storyteller] Everything has a crack somewhere, says Hana.",
+  "ca-a2": "[warm storyteller] Is Allah really asking us? says Hana.",
+  "ca-a3": "[warm storyteller] Really, says Grandad.",
+  "ca-a4": "[warm storyteller] What does it say now? Hana calls. [pause] [calm] Grandad reads on.",
+  "ca-a5": "[warm storyteller] And now? calls Hana. [pause] [quiet, amused] Grandad's voice is very small, [pause] and very far down.",
+  "ca-a6": "[warm storyteller] Those are stars, calls Grandad.",
+  "ca-a7": "[warm storyteller] I know who made this cup, says Hana."
+ },
+ "voices": {
+  "dk": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/d-warm.mp3",
+   "ref_text": "Now stand at the back of a mosque. One voice is asking for everybody: guide us along the straight path. Then a short silence. And the whole room says it. Some out loud, some in a whisper. Old men, children, people who have never met. With one word, everybody joins the imam's prayer."
+  },
+  "dkb": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/d-warm.mp3",
+   "ref_text": "Now stand at the back of a mosque. One voice is asking for everybody: guide us along the straight path. Then a short silence. And the whole room says it. Some out loud, some in a whisper. Old men, children, people who have never met. With one word, everybody joins the imam's prayer."
+  },
+  "gk": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/fd-warm.mp3",
+   "ref_text": "So here is what the cave can teach you. You do not have to be ready. Muhammad was not ready. You do not have to be loud, or rich, or known. Be honest, when nobody is checking. Be kind, when nobody will thank you. And find a quiet place, now and then, where it is only you, and the One who made you."
+  },
+  "gkb": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/fd-warm.mp3",
+   "ref_text": "So here is what the cave can teach you. You do not have to be ready. Muhammad was not ready. You do not have to be loud, or rich, or known. Be honest, when nobody is checking. Be kind, when nobody will thank you. And find a quiet place, now and then, where it is only you, and the One who made you."
+  }
+ },
+ "do": [
+  [
+   "gk",
+   "ca-g06"
+  ],
+  [
+   "gkb",
+   "ca-g06"
+  ],
+  [
+   "gk",
+   "ca-g11"
+  ],
+  [
+   "gkb",
+   "ca-g11"
+  ],
+  [
+   "dk",
+   "ca-n00"
+  ],
+  [
+   "dkb",
+   "ca-n00"
+  ],
+  [
+   "dk",
+   "ca-n01"
+  ],
+  [
+   "dkb",
+   "ca-n01"
+  ],
+  [
+   "dk",
+   "ca-n02"
+  ],
+  [
+   "dkb",
+   "ca-n02"
+  ],
+  [
+   "dk",
+   "ca-n07"
+  ],
+  [
+   "dkb",
+   "ca-n07"
+  ],
+  [
+   "dk",
+   "ca-n07b"
+  ],
+  [
+   "dkb",
+   "ca-n07b"
+  ],
+  [
+   "dk",
+   "ca-n08"
+  ],
+  [
+   "dkb",
+   "ca-n08"
+  ],
+  [
+   "dk",
+   "ca-n10"
+  ],
+  [
+   "dkb",
+   "ca-n10"
+  ],
+  [
+   "dk",
+   "ca-n12"
+  ],
+  [
+   "dkb",
+   "ca-n12"
+  ],
+  [
+   "dk",
+   "ca-n14"
+  ],
+  [
+   "dkb",
+   "ca-n14"
+  ],
+  [
+   "dk",
+   "ca-n16"
+  ],
+  [
+   "dkb",
+   "ca-n16"
+  ],
+  [
+   "dk",
+   "ca-n17"
+  ],
+  [
+   "dkb",
+   "ca-n17"
+  ],
+  [
+   "dk",
+   "ca-n18"
+  ],
+  [
+   "dkb",
+   "ca-n18"
+  ],
+  [
+   "dk",
+   "ca-a1"
+  ],
+  [
+   "dkb",
+   "ca-a1"
+  ],
+  [
+   "dk",
+   "ca-a2"
+  ],
+  [
+   "dkb",
+   "ca-a2"
+  ],
+  [
+   "dk",
+   "ca-a3"
+  ],
+  [
+   "dkb",
+   "ca-a3"
+  ],
+  [
+   "dk",
+   "ca-a4"
+  ],
+  [
+   "dkb",
+   "ca-a4"
+  ],
+  [
+   "dk",
+   "ca-a5"
+  ],
+  [
+   "dkb",
+   "ca-a5"
+  ],
+  [
+   "dk",
+   "ca-a6"
+  ],
+  [
+   "dkb",
+   "ca-a6"
+  ],
+  [
+   "dk",
+   "ca-a7"
+  ],
+  [
+   "dkb",
+   "ca-a7"
+  ]
+ ]
+}
