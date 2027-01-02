@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 03:26 UTC, Noor: the voice lane fetches only what it reads (noor-voices.yml, sparse), so a take comes back minutes earlier; The Road's two horse places start again after the voices, with fewer machines at once.
 - 03:25 UTC, Noor: the storyteller and Grandad read the whole of "Find the Crack in the Sky" (job 49-crack-book, free). Sam allowed this book's words and recordings in the public project (2 Jan 03:24 UTC: "So yes then").
 - 03:24 UTC, Noor: none of the three voices for Hana was right (Sam: "All the voices are the same and they sound like an adult woman"). Four new made-up girls, their throat as short as a real child's (measured against the boy's voice Sam liked), read the same five lines, next to a real child voice (job 50-hana-two). New `noor-crayon/cast.py`: a book read by several voices, with about a second of quiet between sentences.
 - 03:10 UTC, Noor, The Road: the two horse places (road_hunt2, road_rider2) are drawn again from the start; run 53217911972 lost about two hours of free machines because both new scene folders had no over.html (the words layer) and the pictures were thrown away at that step. over.mjs now makes the empty layer itself. The Road is approved by Sam for 14 February (card, 2 Jan 03:01 UTC).

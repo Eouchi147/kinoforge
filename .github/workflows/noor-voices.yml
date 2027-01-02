@@ -12,7 +12,15 @@ jobs:
     strategy: { fail-fast: false, matrix: { s: [0, 1, 2, 3] } }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |  # only what the voices read: minutes faster than the whole repository
+            /social/noor-voices/*
+            !/social/noor-voices/takes/
+            /social/busier-stories/voices.json
+            /social/busier-stories/voices/
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: bash social/noor-voices/apt.sh ffmpeg && pip install -q edge-tts faster-whisper
@@ -33,9 +41,10 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with: { filter: 'blob:none', sparse-checkout: social/noor-voices/jobs }
       - uses: actions/download-artifact@v4
         with: { pattern: 'takes-*', path: social/noor-voices/takes, merge-multiple: true }
       - run: |
           git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add social/noor-voices/takes; git commit -qm "Noor voice takes of run ${{ github.run_id }}" || exit 0
+          git add --sparse social/noor-voices/takes; git commit -qm "Noor voice takes of run ${{ github.run_id }}" || exit 0
           for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k * 5)); done; exit 1
