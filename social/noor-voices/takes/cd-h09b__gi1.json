@@ -1,0 +1,38 @@
+{
+"voice": "gi1",
+"text": "[small girl, amazed, in a soft voice] A crack. [pause] [pleased] A long white one!",
+"duration": 3.42,
+"heard": "A crack. A long white one.",
+"words": [
+[
+0.0,
+0.16,
+"A"
+],
+[
+0.16,
+0.5,
+"crack."
+],
+[
+1.54,
+1.9,
+"A"
+],
+[
+1.9,
+2.24,
+"long"
+],
+[
+2.24,
+2.64,
+"white"
+],
+[
+2.64,
+3.0,
+"one."
+]
+]
+}

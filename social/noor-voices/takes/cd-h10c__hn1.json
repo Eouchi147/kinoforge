@@ -1,0 +1,48 @@
+{
+"voice": "hn1",
+"text": "[small girl, happy, speaking normally] Look! [pause] A crack! [pause] A black one! [pause] [amazed] It's moving!",
+"duration": 6.5,
+"heard": "Look! A crack! A black one! It's moving!",
+"words": [
+[
+0.0,
+0.32,
+"Look!"
+],
+[
+1.28,
+1.46,
+"A"
+],
+[
+1.46,
+1.92,
+"crack!"
+],
+[
+2.98,
+3.22,
+"A"
+],
+[
+3.22,
+3.62,
+"black"
+],
+[
+3.62,
+4.06,
+"one!"
+],
+[
+5.0,
+5.4,
+"It's"
+],
+[
+5.4,
+5.9,
+"moving!"
+]
+]
+}

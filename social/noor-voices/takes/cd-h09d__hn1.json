@@ -1,0 +1,53 @@
+{
+"voice": "hn1",
+"text": "[small girl, proud, speaking normally] I found one. [pause] A crack! [pause] A long white one!",
+"duration": 5.43,
+"heard": "I found one, a crack, a long white one.",
+"words": [
+[
+0.0,
+0.14,
+"I"
+],
+[
+0.14,
+0.52,
+"found"
+],
+[
+0.52,
+0.88,
+"one,"
+],
+[
+1.66,
+2.06,
+"a"
+],
+[
+2.06,
+2.5,
+"crack,"
+],
+[
+3.58,
+3.76,
+"a"
+],
+[
+3.76,
+4.16,
+"long"
+],
+[
+4.16,
+4.64,
+"white"
+],
+[
+4.64,
+5.0,
+"one."
+]
+]
+}

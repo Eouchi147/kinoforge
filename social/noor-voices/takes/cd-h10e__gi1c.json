@@ -1,0 +1,43 @@
+{
+"voice": "gi1c",
+"text": "A crack! A black one! It's moving!",
+"duration": 3.24,
+"heard": "A crack! A black one! It's moving!",
+"words": [
+[
+0.0,
+0.12,
+"A"
+],
+[
+0.12,
+0.48,
+"crack!"
+],
+[
+0.98,
+1.1,
+"A"
+],
+[
+1.1,
+1.4,
+"black"
+],
+[
+1.4,
+1.74,
+"one!"
+],
+[
+2.14,
+2.36,
+"It's"
+],
+[
+2.36,
+2.7,
+"moving!"
+]
+]
+}
