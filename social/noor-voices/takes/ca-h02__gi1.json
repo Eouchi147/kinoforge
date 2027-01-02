@@ -1,0 +1,33 @@
+{
+"voice": "gi1",
+"text": "[small girl, seven years old, proud, sure of herself] Everything has a crack somewhere.",
+"duration": 2.12,
+"heard": "Everything has a crack somewhere.",
+"words": [
+[
+0.0,
+0.42,
+"Everything"
+],
+[
+0.42,
+0.72,
+"has"
+],
+[
+0.72,
+0.86,
+"a"
+],
+[
+0.86,
+1.18,
+"crack"
+],
+[
+1.18,
+1.6,
+"somewhere."
+]
+]
+}

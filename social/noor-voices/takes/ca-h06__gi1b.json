@@ -1,0 +1,33 @@
+{
+"voice": "gi1b",
+"text": "[small girl, calling down from a roof, curious, impatient] What does it say now?",
+"duration": 1.57,
+"heard": "What does it say now?",
+"words": [
+[
+0.0,
+0.14,
+"What"
+],
+[
+0.14,
+0.34,
+"does"
+],
+[
+0.34,
+0.48,
+"it"
+],
+[
+0.48,
+0.7,
+"say"
+],
+[
+0.7,
+1.04,
+"now?"
+]
+]
+}

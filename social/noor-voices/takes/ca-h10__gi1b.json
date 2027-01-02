@@ -1,0 +1,43 @@
+{
+"voice": "gi1b",
+"text": "[small girl, gasps] [delighted, out loud] A crack! [excited] A black one! [amazed] It's moving!",
+"duration": 4.41,
+"heard": "A crack! A black one! It's moving!",
+"words": [
+[
+0.0,
+0.56,
+"A"
+],
+[
+0.56,
+0.98,
+"crack!"
+],
+[
+1.54,
+1.78,
+"A"
+],
+[
+1.78,
+2.14,
+"black"
+],
+[
+2.14,
+2.54,
+"one!"
+],
+[
+3.04,
+3.34,
+"It's"
+],
+[
+3.34,
+3.74,
+"moving!"
+]
+]
+}
