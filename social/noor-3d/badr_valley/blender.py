@@ -52,6 +52,7 @@ def frame(bpy, ctx, st, i, t):
         for a, *_ in st['act0']:
             if 'on' in a and n == 'run': a['o'].hide_render = a['on']['o'].hide_render
         for k, ns in (('dust', ('meet', 'horse', 'banner', 'dune', 'hawks')), ('far', ('run',)), ('feet', ()), ('gust', ('sand', 'wind', 'verse', 'sun')), ('cloud', ('meet', 'spears', 'dust', 'horse', 'verse', 'hawks'))): [setattr(o, 'hide_render', n not in ns) for o in st[k].o]
+        for k in ('cloud', 'dust'): st[k].glow(*((.93, 1.9, (1.28, .97, .68)) if n in ('meet', 'spears', 'dust', 'horse') else ()))
         st['left'].hide_render = n not in ('left', 'verse'); st['row'].hide_render = n != 'spears'; st['hl'].hide_render = n in ARMY; [setattr(a['o'], 'hide_render', n in ARMY or n in ('left', 'cups')) for a in st['camels'].actors]; [setattr(o[0], 'hide_render', n != 'sun') for o in st['bird'].o]; [setattr(o[0], 'hide_render', n not in ('sky', 'sky2', 'graves')) for o in st['bird2'].o]; st['feast'].hide_render = n != 'cups'; 
     aim = lambda a, b, to, to2=None, k=u, **v: stage.aim(st['K'], st['cam'], k, a, b, to, to2, **v); st['cam'].data.clip_end = 6000; at = lambda d, y, h: (w(y) + d, y, G(w(y) + d, y) + h); fx, fy = st['f']; cx, cy = st['c']; mx, my = st['m']; k = tt + 2
     if n == 'sun': loc = aim(at(WELLS[0] + 17, WELLS[1] - 25, 1.35), at(WELLS[0] + 13.5, WELLS[1] - 23, 1.5), at(WELLS[0] + 1, WELLS[1], 2.6), lens=30, fs=5.6, sharp=22.)

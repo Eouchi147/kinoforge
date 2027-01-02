@@ -48,7 +48,14 @@ class Dust:
         for i in range(n): o = bpy.data.objects.new('puff', me); bpy.context.scene.collection.objects.link(o); o.visible_shadow = False; o['s'] = float(i * 1.7); o['a'] = 0.; s.o.append(o)
     def __call__(s, t, cam):
         for i, o in enumerate(s.o):
-            k = math.floor((t + s.b[i]) / s.life); born = k * s.life - s.b[i]; age = (t - born) / s.life; x, y, z = s.where(i, born); w = s.size[0] + (s.size[1] - s.size[0]) * age ** .6 * (.6 + .8 * s.r[i, 0]); dt = t - born; o.location = (x + s.wind[0] * dt + (s.r[i, 1] - .5) * .3, y + s.wind[1] * dt, z + w * .30 + .10 * dt); o.scale = (w * 1.5, 1, w); o.rotation_euler = (0, 0, math.atan2(cam[1] - o.location[1], cam[0] - o.location[0]) + math.pi / 2); o['a'] = float(min(1, age * 7) * (1 - age) ** 1.4)
+            k = math.floor((t + s.b[i]) / s.life); born = k * s.life - s.b[i]; age = (t - born) / s.life; x, y, z = s.where(i, born); w = s.size[0] + (s.size[1] - s.size[0]) * age ** .6 * (.6 + .8 * s.r[i, 0]); dt = t - born; o.location = (x + s.wind[0] * dt + (s.r[i, 1] - .5) * .3, y + s.wind[1] * dt, z + w * .30 + .10 * dt); o.scale = (w * 1.5, 1, w); o.rotation_euler = (0, 0, math.atan2(cam[1] - o.location[1], cam[0] - o.location[0]) + math.pi / 2); o['a'] = float(min(1, age * 7) * (1 - age) ** 1.4) * getattr(s, 'mul', 1.)
+    def glow(s, v=None, mul=1., warm=(1., 1., 1.)):
+        """v: the dust gives the light it would get from the sun and sky by itself (no light is worked out on every puff: a picture of two armies in dust is five times faster); every second puff stays away and the others are mul times as thick. None: real light, all puffs"""
+        t = s.o[0].data.materials[0].node_tree; out = [n for n in t.nodes if n.type == 'OUTPUT_MATERIAL' and n.is_active_output][0]; m = out.inputs[0].links[0].from_node; s.mul = mul
+        if not hasattr(s, 'em'): s.real = m.inputs[2].links[0].from_socket; s.em = t.nodes.new('ShaderNodeEmission')
+        k = [n for n in t.nodes if n.type == 'BSDF_DIFFUSE'][0].inputs[0].default_value; s.em.inputs[0].default_value = (k[0] * warm[0], k[1] * warm[1], k[2] * warm[2], 1)
+        s.em.inputs[1].default_value = v or 1.; t.links.new(s.em.outputs[0] if v else s.real, m.inputs[2])
+        for o in s.o[1::2] if v else []: o.hide_render = True
 class Caravan:
     """near: (y from, y to) the stretch that a camera sees from close by is drawn finer"""
     def __init__(s, near=((40, 74),), n=250, men=True, light=None):
