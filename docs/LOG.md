@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 18:49 UTC, - **The Wells of Badr: 11 of 16 places are there** (badr_trail and badr_valley looked at: right; the new dust cost no quality). The Mac sent nothing for 15 hours, so the last four places (army, wells, card, shore: 97 pieces) go to the free machines; they are in films/not-mac.txt now. The Road's row and cover are live in the list. Cost 0.
 - 14:24 UTC, - **The Road is final and on the shelf for February 14** (film-road.mp4, 585,996,980 bytes, 18,294 pictures, cut 53304317069): row, cover and text in the list (Sam's yes by card, 1 Jan). Seven finished covers and sounds of earlier films out of the tree. Cost 0.
 - 13:31 UTC, - **The Road is cut once more** (v 3): riders and the lone rider with loose manes and tails, no cloud of dust ahead of the rider. badr_rain arrived and is right (9 of 16 places of Badr). Cost 0.
 - 12:24 UTC, - **Videos made from the picture books parked** (Sam, 2 Jan: "Let's park the book videos, they are not good enough"): the read-aloud Find the Crack in the Sky loses its proposed day (16 Jan), its card is withdrawn; its words and voice takes and the four post texts left this public repo and are kept in the project's own files. The long Ramadan films and the approved shorts go on. Cost 0.

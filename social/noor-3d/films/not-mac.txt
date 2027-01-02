@@ -4,3 +4,7 @@ badr_trail
 badr_near
 road_hunt2
 road_rider2
+badr_army
+badr_wells
+badr_card
+badr_shore

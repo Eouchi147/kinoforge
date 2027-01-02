@@ -1,21 +1,33 @@
 {
  "scenes": {
-  "road_rider2": {
+  "badr_army": {
    "w": 1440,
    "h": 810,
-   "secs": 29.7084,
-   "shards": 21,
-   "at_once": 6,
-   "only": [
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "also": 53241969631
+   "secs": 30.5,
+   "shards": 24,
+   "at_once": 6
+  },
+  "badr_wells": {
+   "w": 1440,
+   "h": 810,
+   "secs": 60.7917,
+   "shards": 43,
+   "at_once": 7
+  },
+  "badr_card": {
+   "w": 1440,
+   "h": 810,
+   "secs": 33.6666,
+   "shards": 24,
+   "at_once": 5
+  },
+  "badr_shore": {
+   "w": 1440,
+   "h": 810,
+   "secs": 7.1667,
+   "shards": 6,
+   "at_once": 3
   }
  },
- "films_at_once": 1
+ "films_at_once": 4
 }
