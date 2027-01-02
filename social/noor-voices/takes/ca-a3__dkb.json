@@ -1,0 +1,23 @@
+{
+"voice": "dkb",
+"text": "[warm storyteller] Really, says Grandad.",
+"duration": 1.93,
+"heard": "really,\" says Granddad.",
+"words": [
+[
+0.0,
+0.76,
+"really,\""
+],
+[
+0.76,
+1.0,
+"says"
+],
+[
+1.0,
+1.5,
+"Granddad."
+]
+]
+}

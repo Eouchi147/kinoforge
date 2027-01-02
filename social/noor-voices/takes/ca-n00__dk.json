@@ -1,0 +1,53 @@
+{
+"voice": "dk",
+"text": "[warm storyteller, inviting] Find the Crack in the Sky. [long pause] [softly] By Zayd Marmalade.",
+"duration": 4.36,
+"heard": "Find the Crack in the Sky by Zaid Marmalade.",
+"words": [
+[
+0.0,
+0.34,
+"Find"
+],
+[
+0.34,
+0.6,
+"the"
+],
+[
+0.6,
+1.12,
+"Crack"
+],
+[
+1.12,
+1.26,
+"in"
+],
+[
+1.26,
+1.38,
+"the"
+],
+[
+1.38,
+1.72,
+"Sky"
+],
+[
+1.72,
+2.86,
+"by"
+],
+[
+2.86,
+3.34,
+"Zaid"
+],
+[
+3.34,
+3.96,
+"Marmalade."
+]
+]
+}

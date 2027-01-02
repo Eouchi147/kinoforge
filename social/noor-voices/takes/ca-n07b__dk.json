@@ -1,0 +1,38 @@
+{
+"voice": "dk",
+"text": "[playful, growing bigger each time] A very, [pause] very, [pause] very long ladder.",
+"duration": 4.73,
+"heard": "a very, very, very long ladder.",
+"words": [
+[
+0.0,
+0.16,
+"a"
+],
+[
+0.16,
+0.7,
+"very,"
+],
+[
+1.04,
+1.88,
+"very,"
+],
+[
+2.22,
+3.02,
+"very"
+],
+[
+3.02,
+3.76,
+"long"
+],
+[
+3.76,
+4.22,
+"ladder."
+]
+]
+}

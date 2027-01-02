@@ -1,0 +1,58 @@
+{
+"voice": "dk",
+"text": "[warm storyteller] What does it say now? Hana calls. [pause] [calm] Grandad reads on.",
+"duration": 4.31,
+"heard": "What does it say now? Hanna calls. Granddad reads on.",
+"words": [
+[
+0.0,
+0.16,
+"What"
+],
+[
+0.16,
+0.3,
+"does"
+],
+[
+0.3,
+0.42,
+"it"
+],
+[
+0.42,
+0.58,
+"say"
+],
+[
+0.58,
+0.96,
+"now?"
+],
+[
+1.44,
+1.6,
+"Hanna"
+],
+[
+1.6,
+1.94,
+"calls."
+],
+[
+2.84,
+3.32,
+"Granddad"
+],
+[
+3.32,
+3.56,
+"reads"
+],
+[
+3.56,
+3.86,
+"on."
+]
+]
+}

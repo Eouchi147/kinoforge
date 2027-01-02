@@ -1,0 +1,53 @@
+{
+"voice": "dk",
+"text": "[thoughtful] Hana needs to get closer. [pause] [having an idea] She needs a ladder.",
+"duration": 3.76,
+"heard": "Hannah needs to get closer. She needs a ladder.",
+"words": [
+[
+0.0,
+0.28,
+"Hannah"
+],
+[
+0.28,
+0.54,
+"needs"
+],
+[
+0.54,
+0.74,
+"to"
+],
+[
+0.74,
+0.86,
+"get"
+],
+[
+0.86,
+1.36,
+"closer."
+],
+[
+2.26,
+2.62,
+"She"
+],
+[
+2.62,
+2.82,
+"needs"
+],
+[
+2.82,
+2.92,
+"a"
+],
+[
+2.92,
+3.24,
+"ladder."
+]
+]
+}

@@ -1,0 +1,33 @@
+{
+"voice": "dk",
+"text": "[warm storyteller] Those are stars, calls Grandad.",
+"duration": 2.46,
+"heard": "Those are stars, calls granddad.",
+"words": [
+[
+0.0,
+0.2,
+"Those"
+],
+[
+0.2,
+0.38,
+"are"
+],
+[
+0.38,
+0.86,
+"stars,"
+],
+[
+1.4,
+1.54,
+"calls"
+],
+[
+1.54,
+2.06,
+"granddad."
+]
+]
+}

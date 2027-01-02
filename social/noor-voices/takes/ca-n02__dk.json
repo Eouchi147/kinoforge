@@ -1,0 +1,38 @@
+{
+"voice": "dk",
+"text": "[counting, amused, unhurried] The cup. [pause] The boat. [pause] [smiling] Grandad's glasses.",
+"duration": 5.69,
+"heard": "the cup, the boat, Granddad's glasses.",
+"words": [
+[
+0.0,
+0.16,
+"the"
+],
+[
+0.16,
+0.56,
+"cup,"
+],
+[
+1.54,
+1.92,
+"the"
+],
+[
+1.92,
+2.46,
+"boat,"
+],
+[
+3.66,
+4.64,
+"Granddad's"
+],
+[
+4.64,
+5.1,
+"glasses."
+]
+]
+}

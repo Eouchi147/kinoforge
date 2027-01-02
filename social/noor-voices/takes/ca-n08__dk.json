@@ -1,0 +1,63 @@
+{
+"voice": "dk",
+"text": "[climbing, excited, breathless] Up past the washing. [pause] Up past the chimney. [pause] [higher and higher] Up, [pause] up, [pause] up!",
+"duration": 7.0,
+"heard": "up past the washing, up past the chimney, up, up, up!",
+"words": [
+[
+0.0,
+0.24,
+"up"
+],
+[
+0.24,
+0.5,
+"past"
+],
+[
+0.5,
+0.66,
+"the"
+],
+[
+0.66,
+1.02,
+"washing,"
+],
+[
+1.66,
+2.24,
+"up"
+],
+[
+2.24,
+2.56,
+"past"
+],
+[
+2.56,
+2.72,
+"the"
+],
+[
+2.72,
+3.02,
+"chimney,"
+],
+[
+3.8,
+4.5,
+"up,"
+],
+[
+5.08,
+5.46,
+"up,"
+],
+[
+6.02,
+6.48,
+"up!"
+]
+]
+}
