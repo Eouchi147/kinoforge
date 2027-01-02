@@ -70,10 +70,10 @@ def build(bpy, ctx):
         for i in range(46): sd = g.choice([-1, 1]); o = K.add('thrown', me[i % 4]); s = g.uniform(.035, .075); o.scale = (s,) * 3; y1 = g.uniform(1.2, 13); st['fly'].append((o, s, (sd * 1.55, y1 + g.uniform(-1, 2.2), 1.55), (g.uniform(-.75, .75), y1), g.uniform(-1.0, 6.4), g.uniform(.45, .7), g.uniform(-9, 9, 3), g.uniform(0, 6)))
         st['dust'] = cv.Dust(24, lambda k, t: (.7 * math.sin(k * 2.4), 2 + (k * 1.31) % 12, gz(0, 2 + (k * 1.31) % 12) + .02), col=(.95, .76, .54), size=(.06, .55), life=1.5, dens=.40, wind=(.12, .1), seed=3)
     part('stones', stones)
-    def play():  # what the grandchildren will play with: a ball of cloth, small animals of clay on a doorstep, two kids of the goats
+    def play():  # what the grandchildren will play with: a ball of cloth, small animals of clay on a doorstep
         st['ball'] = T.put([wear.sack((0, 0, 0), (.23, .23, .225), 'dye-madder', 3, sag=0, e=.95)] + [wear.tube([(.118 * math.cos(a) * math.cos(q), .118 * math.sin(a), .118 * math.cos(a) * math.sin(q)) for a in np.linspace(0, 6.28, 26)[:-1]], .0055, 'rope', 5, closed=True) for q in (0, 1.05, 2.1)], 'ball'); P = []
         for i, (x, y, a) in enumerate(((2.42, 4.70, 200), (2.46, 4.98, 175), (2.40, 5.30, 160))): P += T.moved([wear.sack((0, 0, .062), (.115, .045, .05), 'clay', i, sag=.1, n=14, m=18), wear.sack((.066, 0, .098), (.046, .030, .032), 'clay', i + 5, sag=0, n=10, m=12)] + [wear.tube([(sx * .036, sy * .013, .05), (sx * .040, sy * .015, 0)], [.009, .008], 'clay', 7) for sx in (-1, 1) for sy in (-1, 1)] + [wear.tube([(.062, sy * .010, .108), (.050, sy * .020, .132)], [.004, .002], 'clay', 5) for sy in (-1, 1)] + [wear.tube([(.045, 0, .072), (.066, 0, .096)], .013, 'clay', 7)], (x, y, z0 := .035 * 5 + .185), a)
-        T.put(P, 'toys'); C.add('goat', 'walk', (), at=(.9, 7.2, 0), face=20, ground=gz, size=.55, smooth=1); C.add('goat2', 'stand', (), at=(-.8, 9.2, 0), face=60, ground=gz, size=.55, smooth=1)
+        T.put(P, 'toys')
     part('play', play)
     # the garden: a wall of stones, a roof of vines with grapes, rows of vines, a flat stone in the shade
     G = st['G'] = lambda x, y: float(.05 * T.nz(np.asarray(x) * .6, np.asarray(y) * .6, 5) + .012 * T.nz(np.asarray(x) * 3., np.asarray(y) * 3., 6))

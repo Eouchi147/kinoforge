@@ -34,10 +34,11 @@ def frame(bpy, ctx, st, i, t):
         a = S_((u - .02) / .30); d = S_((u - .74) / .26); L = blend(blend(SET, MOON, a), DAWN, d); L['sun'] = SET['sun'] if a < .5 else MOON['sun'] if d < .5 else DAWN['sun']; L['power'] = SET['power'] * max(0, 1 - a * 2.4) + .30 * min(1, a * 1.5) * (1 - d) + .5 * d; k = a * (1 - d); light(st, bpy, L, .75 * k, 60 * u, 1.05 + .55 * k, blend(blend(dict(c=(.62, .36, .30)), dict(c=(.040, .034, .046)), a), dict(c=(.30, .22, .25)), d)['c']); C.set(.10 + .52 * S_((u - .06) / .22) - .50 * S_((u - .36) / .22) + .34 * S_((u - .80) / .16), S_((u - .10) / .10) * (1 - .6 * d), S_((u - .10) / .10))
         loc = aim((-1.2, -3.6, Z + 1.75), (.2, -3.3, Z + 2.0), (4, 60, Z + 9.), lens=26, fs=0); day = 1. if a < .4 or d > .6 else 0.
     else:
-        V = {'night': (.42, .8, 0, 1.55, 1.), 'roofs': (.30, .8, 10, 1.6, 1.), 'above': (.34, .6, 0, 1.6, 1.), 'verse': (.16, .85, 24, 1.65, .8), 'stars': (.10, 1., 12, 1.75, .6), 'calm': (.12, .9, 14, 1.7, .7), 'one': (0., .6, 10, 1.7, .55)}
+        V = {'night': (.42, .8, 0, 1.55, 1.), 'roofs': (.30, .8, 46, 1.6, 1.), 'above': (.34, .6, 0, 1.6, 1.), 'verse': (.16, .85, 24, 1.65, .8), 'stars': (.10, 1., 12, 1.75, .6), 'calm': (.12, .9, 14, 1.7, .7), 'one': (0., .6, 10, 1.7, .55)}
         if n == 'dawn': d = S_(u * 1.05); light(st, bpy, blend(MOON, DAWN, d), .7 * (1 - d), 60 + 12 * u, 1.65 - .35 * d, mix((.040, .034, .046), (.34, .24, .26), d)); C.set(.05 + .40 * S_((u - .15) / .7), 1 - .7 * d, 1.)
         else:
             lit, k, turn, e, s = V[n]
+            if new: [setattr(o, 'hide_render', n in ('stars', 'calm')) for o in bpy.data.objects if o.name.startswith(('cushions', 'tray', 'rug'))]  # no seats under his words
             if new or n == 'verse': light(st, bpy, MOON, k, turn + 9 * u * (n == 'verse'), e, (.040, .034, .046))
             C.set(lit - .10 * u if n == 'verse' else lit, s, 1.)
         if n != 'one': C.awake()
