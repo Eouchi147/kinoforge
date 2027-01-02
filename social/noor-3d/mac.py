@@ -14,6 +14,7 @@ def elsewhere():  # scenes the free machines draw: films/not-mac.txt as it stand
     try: return set(urllib.request.urlopen(f'https://raw.githubusercontent.com/{REPO}/claude/project-thread-wvf1ax/social/noor-3d/films/not-mac.txt', timeout=20).read().decode().split())
     except Exception: return set()
 for scene in sys.argv[2:] if test else sys.argv[1:]:
+    subprocess.run(['git', '-C', R, 'pull', '-q', '--ff-only'])  # every scene is drawn as it stands on the branch now (badr_card was drawn from an old copy on 2 Jan)
     if not test and scene in elsewhere(): print(scene, 'is drawn by the free machines', flush=True); continue
     keep = f'{R}/out/mac3d/{scene}'; os.makedirs(keep, exist_ok=True); n = total(scene); t0 = time.time()
     if os.path.exists(keep + '/sent'): continue

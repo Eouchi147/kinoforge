@@ -44,6 +44,8 @@ def main(name, show):
             J.append(dict(n=len(J) + 1, role=role, take=tid, a=round(sh[0][1], 3), b=round(pos - .1, 3), show=sh))
     end = pos + m.get('TAIL', 7.5); v = np.zeros(int((end + .5) * SR))
     for s, c in out: x = int(s * SR); v[x:x + len(c)] += c
+    for ln, after, f in m.get('RECITE', []):   # a real reciter, alone: [line before it, seconds after that line, file]
+        c = raw(f); c = c * .125 / np.sqrt((c[np.abs(c) > .01] ** 2).mean()); x = int((J[ln - 1]['b'] + after) * SR); v[x:x + len(c)] += c; print('recitation', round(x / SR, 2), 'to', round((x + len(c)) / SR, 2))
     v *= .6 / max(1e-6, np.abs(v).max()) if np.abs(v).max() > .6 else 1
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-i', '-', '-ac', '2', B + '-voice.wav'], input=v.astype(np.float32).tobytes(), check=True); json.dump(dict(lines=J, end=round(end, 3), turn=turns, pause=pause), open(B + '.json', 'w'), ensure_ascii=False, indent=0)
     print(name, len(J), 'sentences,', round(end, 1), 's', '| not recorded yet: ' + ' '.join(miss) if miss else ''); show and [print(l['n'], l['role'], l['a'], l['b'], ' '.join(w for w, _ in l['show'])) for l in J]
