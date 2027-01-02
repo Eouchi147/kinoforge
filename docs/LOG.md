@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 04:00 UTC, Noor, the book "Find the Crack in the Sky": whole reading put together (4:25), basmala recited by Aaqib Azeez on its page; three softer takes of "A crack!" are with Sam, the calmest stands in the film meanwhile.
 - 03:53 UTC, Noor, Hana: "A crack!" was still a little robotic for Sam (2 Jan 03:52 UTC), the other lines are right; it is read again, softer and less high, eight ways (job 52-hana-crack, free).
 - 03:45 UTC, Noor, Badr: card, map and caravan came back from the Mac. The card was drawn from an old copy of the project (an oil lamp beside the four words of Qur'an 22:40, taken out on 2 Jan 00:02 UTC), so it is drawn once more; mac.py now pulls the branch before every scene.
 - 03:40 UTC, Noor, Hana has her voice: girl 1 (Sam, 2 Jan 03:38 UTC: "The girl 1 is the right voice but it is bugging on some words"). The robotic "A crack!" came from our own change after the recording: the pitch reader stopped at 700 Hz and her shout goes to 766. New noor-voices/slow.py plays the recording at .92 of its speed instead, nothing is rebuilt. All her lines go to the free voice lane (job 51-hana-lines).

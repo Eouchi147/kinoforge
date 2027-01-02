@@ -2,7 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 2 Jan 2027, 03:53 UTC.
+State 2 Jan 2027, 04:00 UTC.
 - **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
 - Posting: one approved film a day, `social/noor-launch/manifest.json`; 290 films approved (6 are out), the calendar in `captions/` is full to 23 Sep 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec; a finished film over a minute with a verse goes through `noor-launch/private.json` first. Finished films go to the release `noor-films` since 30 Dec (`where.py`), drawn pieces stay in `noor-videos`.
 - Finished with sound: about 410 of 540 shorts, all looked at; Sam said yes to every film on the films pages (parts 1, 2, 4, 5: 31 Dec, "Yes all good"). 144 finished ones that Sam has not seen (`noor-launch/waiting.txt`) are in the list as "waiting" for the new admin (after 1 Jan).
