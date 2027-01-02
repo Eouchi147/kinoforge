@@ -1,0 +1,219 @@
+{
+ "texts": {
+  "ca-h02": "[small girl, seven years old, proud, sure of herself] Everything has a crack somewhere.",
+  "ca-h06": "[small girl, calling down from a roof, curious, impatient] What does it say now?",
+  "ca-h10": "[small girl, gasps] [delighted, out loud] A crack! [excited] A black one! [amazed] It's moving!",
+  "ca-h11": "[small girl, calling down from high up, hopeful] And now?",
+  "cc-h04": "[small girl, amazed, slowly] Is Allah really asking us?",
+  "cc-h09": "[small girl, gasps] [delighted, out loud] A crack! [pause] [very excited] A long white one!",
+  "cc-h13": "[small girl, gasps] [delighted, out loud] Holes! [pause] [amazed] Hundreds of holes!"
+ },
+ "voices": {
+  "gi1": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/girl1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "gi1b": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/girl1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "gi1c": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/girl1.mp3",
+   "ref_text": "My mother is a burglar. You didn't hear it from me. I have proof. Things disappear in our house. The big blanket. My coat. The good rice. Every Thursday my grandmother sends us twenty doughnuts. Every Friday, there are ten. I questioned the baby. She said nothing."
+  },
+  "hn1": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/hana.mp3",
+   "ref_text": "Grandad? Did it say my eyes would get tired? I know who made this cup. And I know who made this boat. But who can make a whole sky, without one crack? Is Allah really asking us?"
+  },
+  "hn1b": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/hana.mp3",
+   "ref_text": "Grandad? Did it say my eyes would get tired? I know who made this cup. And I know who made this boat. But who can make a whole sky, without one crack? Is Allah really asking us?"
+  },
+  "hn1c": {
+   "model": "fish-audio/s3-pro:free",
+   "format": "mp3",
+   "ref_audio": "../noor-voices/ref/hana.mp3",
+   "ref_text": "Grandad? Did it say my eyes would get tired? I know who made this cup. And I know who made this boat. But who can make a whole sky, without one crack? Is Allah really asking us?"
+  }
+ },
+ "do": [
+  [
+   "gi1",
+   "ca-h02"
+  ],
+  [
+   "gi1b",
+   "ca-h02"
+  ],
+  [
+   "gi1c",
+   "ca-h02"
+  ],
+  [
+   "hn1",
+   "ca-h02"
+  ],
+  [
+   "hn1b",
+   "ca-h02"
+  ],
+  [
+   "hn1c",
+   "ca-h02"
+  ],
+  [
+   "gi1",
+   "ca-h06"
+  ],
+  [
+   "gi1b",
+   "ca-h06"
+  ],
+  [
+   "gi1c",
+   "ca-h06"
+  ],
+  [
+   "hn1",
+   "ca-h06"
+  ],
+  [
+   "hn1b",
+   "ca-h06"
+  ],
+  [
+   "hn1c",
+   "ca-h06"
+  ],
+  [
+   "gi1",
+   "ca-h10"
+  ],
+  [
+   "gi1b",
+   "ca-h10"
+  ],
+  [
+   "gi1c",
+   "ca-h10"
+  ],
+  [
+   "hn1",
+   "ca-h10"
+  ],
+  [
+   "hn1b",
+   "ca-h10"
+  ],
+  [
+   "hn1c",
+   "ca-h10"
+  ],
+  [
+   "gi1",
+   "ca-h11"
+  ],
+  [
+   "gi1b",
+   "ca-h11"
+  ],
+  [
+   "gi1c",
+   "ca-h11"
+  ],
+  [
+   "hn1",
+   "ca-h11"
+  ],
+  [
+   "hn1b",
+   "ca-h11"
+  ],
+  [
+   "hn1c",
+   "ca-h11"
+  ],
+  [
+   "gi1",
+   "cc-h04"
+  ],
+  [
+   "gi1b",
+   "cc-h04"
+  ],
+  [
+   "gi1c",
+   "cc-h04"
+  ],
+  [
+   "hn1",
+   "cc-h04"
+  ],
+  [
+   "hn1b",
+   "cc-h04"
+  ],
+  [
+   "hn1c",
+   "cc-h04"
+  ],
+  [
+   "gi1",
+   "cc-h09"
+  ],
+  [
+   "gi1b",
+   "cc-h09"
+  ],
+  [
+   "gi1c",
+   "cc-h09"
+  ],
+  [
+   "hn1",
+   "cc-h09"
+  ],
+  [
+   "hn1b",
+   "cc-h09"
+  ],
+  [
+   "hn1c",
+   "cc-h09"
+  ],
+  [
+   "gi1",
+   "cc-h13"
+  ],
+  [
+   "gi1b",
+   "cc-h13"
+  ],
+  [
+   "gi1c",
+   "cc-h13"
+  ],
+  [
+   "hn1",
+   "cc-h13"
+  ],
+  [
+   "hn1b",
+   "cc-h13"
+  ],
+  [
+   "hn1c",
+   "cc-h13"
+  ]
+ ]
+}
