@@ -2,7 +2,7 @@
 
 
 ## Noor videos (branch `claude/project-thread-wvf1ax`, since 23 Dec 2026)
-State 2 Jan 2027, 13:31 UTC.
+State 2 Jan 2027, 14:24 UTC.
 - **Say It Right (Arabic pronunciation) is dropped by Sam (28 Dec): draw, record and post nothing of it;** its texts lie in `social/noor-launch/dropped/`.
 - Posting: one approved film a day, `social/noor-launch/manifest.json`; 290 films approved (6 are out), the calendar in `captions/` is full to 23 Sep 2027. **Reciter: Aaqib Azeez** (CC0), chosen by Sam on 28 Dec; a finished film over a minute with a verse goes through `noor-launch/private.json` first. Finished films go to the release `noor-films` since 30 Dec (`where.py`), drawn pieces stay in `noor-videos`.
 - Finished with sound: about 410 of 540 shorts, all looked at; Sam said yes to every film on the films pages (parts 1, 2, 4, 5: 31 Dec, "Yes all good"). 144 finished ones that Sam has not seen (`noor-launch/waiting.txt`) are in the list as "waiting" for the new admin (after 1 Jan).
@@ -10,7 +10,7 @@ State 2 Jan 2027, 13:31 UTC.
 - Clear telling: all scripts rewritten on 28 Dec (names for everybody) and recorded again; every film has its picture program, voices, sounds and post texts.
 - Verses: every verse on screen was heard against its recitation on 28 Dec; all films with a verse stand on Aaqib Azeez.
 - Videos made from the picture books (`social/noor-crayon/`) are PARKED by Sam: the animated story films on 1 Jan, the read-aloud book on 2 Jan ("Let's park the book videos, they are not good enough"). None goes out, none is made or proposed until Sam brings them up. Files are kept outside this repo. The undrawn explainers wait (Sam's card of 1 Jan: cities first, once the long Ramadan films are drawn; the others after the numbers of about 7 Jan): runs 52781198741, 52645020971, 52194975005 and 52666168547 stay off.
-- Being drawn: the last place of The Road (road_lane2, run 53146909491), then the whole film is cut by noor-cut (`noor-3d/cut/`: road.m4a and road.anchors.json lie ready; go.json needs "fewstars": {"mountain2": [0, 151, 0.45]}). The Wells of Badr: valley, rain, trail, near on the free machines (run 53197284282, 249 pieces, ten at a time), the Mac draws the rest. The Cave is final (1 Jan, 20:35 UTC).
+- The Cave (1 Jan) and The Road (2 Jan, noor-cut 53304317069) are final and on the shelf for 6 and 14 Feb. Being drawn: The Wells of Badr: valley, trail, near on the free machines (run 53248572244; rain is done), the Mac draws army, wells, shore and card.
 - Voices: all recorded (job 38 was the last).
 - Long Ramadan films: living look approved 26 Dec; trailer approved for 25 Jan, on the shelf with its new recited word; The Cave 6 Feb, The Road 14 Feb, The Wells of Badr 23 Feb, The Night of Decree 27 Feb, the Eid film 9 Mar. All places built; drawing in that order.
 - Window bars: one bar or upright bars only (a full grid makes crosses, also in its shadow).

@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 14:24 UTC, - **The Road is final and on the shelf for February 14** (film-road.mp4, 585,996,980 bytes, 18,294 pictures, cut 53304317069): row, cover and text in the list (Sam's yes by card, 1 Jan). Seven finished covers and sounds of earlier films out of the tree. Cost 0.
 - 13:31 UTC, - **The Road is cut once more** (v 3): riders and the lone rider with loose manes and tails, no cloud of dust ahead of the rider. badr_rain arrived and is right (9 of 16 places of Badr). Cost 0.
 - 12:24 UTC, - **Videos made from the picture books parked** (Sam, 2 Jan: "Let's park the book videos, they are not good enough"): the read-aloud Find the Crack in the Sky loses its proposed day (16 Jan), its card is withdrawn; its words and voice takes and the four post texts left this public repo and are kept in the project's own files. The long Ramadan films and the approved shorts go on. Cost 0.
 - 11:33 UTC, - **The Road, rider shot corrected** (social/noor-3d/road_rider/blender.py): the horse's own dust was laid 34 metres ahead of it, a small cloud running in front like somebody who is followed; gone. Pieces 8 to 13 of road_rider2 are drawn again (the others come from run 53241969631), then the film is cut. Riders (road_hunt2) looked at: right; cover of the film made again with them. Cost 0.
