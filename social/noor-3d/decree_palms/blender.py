@@ -28,13 +28,14 @@ def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']; K, G = st['K'], st['G']; x, y, z = R.TOWER; wx, wy = WELL; wz = st['z']
     D_ = sorted(st['doors'], key=lambda d: d[2])
     if n in DOOR: e, sd, yy, k = D_[DOOR[n]]; st['near'] = (yy,)
-    if st['now'] != n: st['now'] = n; L, A_, X = LIGHT[n]; R.light(st, bpy, dict(L, sun=(-sd * SUN[n][0], SUN[n][1])) if n in DOOR else L, A_, X); [setattr(o[0], 'hide_render', True) for o in st['up'].o]; [setattr(o[0], 'hide_render', n != 'silent') for o in st['over'].o]; [setattr(o, 'hide_render', n != 'well') for o in st['wellset']]; [setattr(o, 'hide_render', n not in DARK) for o in st['lampset']]; [setattr(a['o'], 'hide_render', n in DARK + ('ear', 'cried')) for a in st['C'].actors]; st['share'].default_value = -1.; stars(bpy, st, n)
+    if st['now'] != n: st['now'] = n; L, A_, X = LIGHT[n]; R.light(st, bpy, dict(L, sun=(-sd * SUN[n][0], SUN[n][1])) if n in DOOR else L, A_, X); [setattr(o[0], 'hide_render', True) for o in st['up'].o]; [setattr(o[0], 'hide_render', n != 'silent') for o in st['over'].o]; [setattr(o, 'hide_render', n != 'well') for o in st['wellset']]; [setattr(o, 'hide_render', n not in DARK) for o in st['lampset']]; [setattr(a['o'], 'hide_render', n in DARK + ('ear', 'cried', 'last')) for a in st['C'].actors]; st['share'].default_value = -1.; stars(bpy, st, n)
     for e_, sd_, yy, k in st['doors']: a = {'door1': S_((tt - .55) / .9) * (abs(yy - st['near'][0]) < .5) if 'near' in st else 0., 'last': .35 * (abs(yy - st['near'][0]) < .5) if 'near' in st else 0.}.get(n, 0.); e_.rotation_euler.z = sd_ * math.pi / 2 - sd_ * math.radians(80 * a)
     aim = lambda a, b, to, to2=None, k=u, **w: stage.aim(K, st['cam'], k, a, b, to, to2, **w)
     if n == 'well': h = 1.35 - .95 * S_(tt / 2.3); b = st['bucket']; b.location = (wx + .012 * math.sin(tt * 5), wy, wz + h - .18); b.rotation_euler = (0, .05 * math.sin(tt * 4.4), .4 * tt); r = st['rope']; r.location = (wx, wy, wz + h + .10); r.scale = (1, 1, 1.86 - h - .02); loc = aim((wx - .95, wy - 1.55, wz + 1.75), (wx - .80, wy - 1.35, wz + 1.85), (wx, wy, wz + .75), (wx, wy, wz + .55), lens=30, fs=2.8, sharp=(wx, wy, wz + .8))
     if n == 'silent': loc = aim((-22, -56, 14.), (-18.5, -51, 14.4), (18, 30, 4.), lens=32)
     if n == 'empty': loc = aim((.2, -6.4, .62), (.15, -5.2, .66), (-.1, 14, 1.7), lens=28, fs=4., sharp=7.)
-    if n in DOOR:
+    if n == 'last': loc = aim((.9, -7.2, 1.55), (.7, -6.0, 1.60), (-.3, 14, 2.1), lens=26, fs=4., sharp=8.)  # the street with all its doors, never one door alone under his name
+    elif n in DOOR:
         p = e.location; s = -sd
         yy = D_[DOOR[n]][2]; cy = yy + .55; A = {'door1': ((3.9, -2.6, 1.45), (3.4, -2.2, 1.45), 30), 'door2': ((4.0, 1.9, 1.15), (3.6, 1.6, 1.20), 30), 'door3': ((3.4, -.9, 1.50), (2.9, -.6, 1.46), 32), 'last': ((4.6, -3.4, 1.35), (3.9, -2.9, 1.40), 30)}[n]
         loc = aim((p.x + s * A[0][0], cy + A[0][1], A[0][2]), (p.x + s * A[1][0], cy + A[1][1], A[1][2]), (p.x, cy, 1.15), lens=A[2], fs=4.); print('door', n, round(p.x, 2), round(yy, 1))
@@ -46,6 +47,6 @@ def frame(bpy, ctx, st, i, t):
     if n == 'cried': loc = aim((x + 16, y - 7, 8.2), (x + 15.2, y - 4, 8.5), (x + 7, y + 40, 5.6), (x + 7, y + 40, 6.6), lens=30, fs=5.6, sharp=24.)
     if n == 'wake': loc = aim((-24, -60, 13.), (-21, -56, 13.2), (16, 30, 12.), (17, 30, 14.), lens=28, fs=0)
     if n == 'family': loc = aim((-34, -46, 19.), (-29, -41, 17.6), (12, 40, 1.), lens=34, fs=0)
-    if n == 'asked': loc = aim((-.15, 5.2, 1.35), (.0, 5.9, 1.40), (.2, 17, 2.4), (.2, 17, 8.4), k=S_(u) * .7 + u * .3, lens=26, fs=4., sharp=9.)
+    if n == 'asked': loc = aim((-.15, 5.2, 1.35), (.0, 5.9, 1.40), (-2.6, 17, 4.6), (-3.4, 17, 9.4), k=S_(u) * .7 + u * .3, lens=26, fs=4., sharp=9.)
     if n == 'verse': loc = aim((x + 5., y - 15, 6.2), (x + 6.8, y - 13.6, 6.5), (x + 52, y + 16, 9.6), lens=28, fs=0)
     R.alive(st, t, tt, loc); st['over'](tt)

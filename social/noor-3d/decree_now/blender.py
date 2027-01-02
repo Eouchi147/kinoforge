@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); SHOTS = stage.shots('decree', 'now'); SETTINGS = {'samples': 44, 'look': 'AgX - Medium High Contrast', 'exposure': .7, 'max_bounces': 12, 'denoising_prefilter': 'FAST'}; mix, S_ = stage.mix, stage.soft; P = lambda f: os.path.join(H, f + '.jpg')
 AT = {k: (i * 40., 0.) for i, k in enumerate(('nursery', 'corner', 'hall', 'table', 'kitchen', 'tap', 'mat', 'cab', 'night', 'sill'))}
-SET = dict(cot='nursery', cradle='nursery', read='mat', mat='mat', tissue='corner', page='corner', frame='hall', message='table', list='table', wishes='table', call='night', late='night', dishes='kitchen', calendar='kitchen', sink='tap', coins='sill', wheel='cab')
+SET = dict(cot='nursery', cradle='nursery', read='table', mat='mat', tissue='corner', page='corner', frame='hall', message='table', list='table', wishes='table', call='night', late='night', dishes='kitchen', calendar='kitchen', sink='tap', coins='sill', wheel='cab')
 # colour and strength of the light from everywhere, exposure
 LOOK = dict(nursery=('#2a3a66', .45, 1.1), corner=('#1d2a4c', .35, .95), hall=('#2a3354', .40, .95), table=('#222c4a', .40, .95), kitchen=('#c9a27e', .35, .75), tap=('#22304f', .45, .95), mat=('#1e2c54', .55, 1.15), cab=('#2a3a62', .55, 1.5), night=('#1c2a52', .55, 1.25), sill=('#8a6f86', .55, .85))
 def build(bpy, ctx):
@@ -73,7 +73,7 @@ def cam(n, S):
     x, y = AT[SET[n]]
     if n == 'cot': x, y, z = S['cl']; return dict(a=(x + .74, y - .42, z + .30), b=(x + .64, y - .34, z + .24), to=(x + .03, y - .01, z + .04), lens=42, fs=2.8, sharp=(x + .09, y - .10, z + .04))
     if n == 'cradle': return dict(a=(x + .20, y - 2.20, 1.42), b=(x - .02, y - 1.98, 1.34), to=(x - .46, y - .92, .44), lens=34, fs=2.8, sharp=(x - .55, y - 1.12, .55))
-    if n == 'read': x, y = S['mt']; return dict(a=(x + .10, y - .62, .44), b=(x + .12, y - .50, .34), to=(x + .12, y - .115, .02), lens=42, fs=2.8, sharp=(x + .12, y - .13, .03))
+    if n == 'read': return dict(a=(x - .60, y - 1.60, 1.08), b=(x - .56, y - 1.50, 1.00), to=(x - .425, y - 1.215, .77), lens=44, fs=2.8)
     if n == 'mat': x, y = S['mt']; return dict(a=(x + .95, y - 1.75, 1.20), b=(x + .70, y - 1.60, 1.05), to=(x + .05, y + .10, .30), lens=28, fs=3.2, sharp=(x, y, .02))
     if n == 'tissue': x, y, z = S['ti']; return dict(a=(x - .32, y - .74, z + .34), b=(x - .26, y - .66, z + .29), to=(x + .06, y - .01, z + .035), lens=40, fs=2.8, sharp=(x - .08, y - .08, z + .03))
     if n == 'page': return dict(a=(x - .22, y - 1.30, 1.06), b=(x - .24, y - 1.16, .97), to=(x - .29, y - .80, .53), to2=(x - .34, y - .80, .55), lens=42, fs=4., sharp=(x - .36, y - .84, .56))
@@ -90,9 +90,11 @@ def cam(n, S):
     x, y, z = S['co']; return dict(a=(x - .60, y - .62, z + .20), b=(x + .10, y - .60, z + .17), to=(x - .35, y, z + .045), to2=(x + .33, y, z + .06), lens=38, fs=2.8)
 def frame(bpy, ctx, S, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']; F, K = S['F'], S['K']; k = SET[n]
-    if F.show(k, n, {'cot': .75, 'read': .75, 'tissue': 1.05, 'message': .55, 'call': .6}.get(n)): [setattr(o, 'hide_render', k != 'nursery' or n != 'cot') for o in S['day']]; [setattr(o, 'hide_render', k != 'nursery' or n == 'cot') for o in S['dark']]; K.D.objects  # one light for the morning, one for the night
+    if F.show(k, n, {'cot': .75, 'read': .62, 'tissue': 1.05, 'message': .55, 'call': .6}.get(n)): [setattr(o, 'hide_render', k != 'nursery' or n != 'cot') for o in S['day']]; [setattr(o, 'hide_render', k != 'nursery' or n == 'cot') for o in S['dark']]; K.D.objects  # one light for the morning, one for the night
+    if n == 'mat': [setattr(o, 'visible_glossy', False) for o in bpy.data.objects if o.type == 'LIGHT' and abs(o.matrix_world.translation.x - AT['mat'][0]) < 6]  # no bright patch on the floor beside the mat
     F.W.set(t + 2); s = {'page': 's_c', 'tissue': 's_c', 'message': 's_t', 'list': 's_t', 'wishes': 's_t'}.get(n); stage.aim(K, S['cam'], u, **cam(n, S)); s and S[s].draw(t + 5, 1., cam=tuple(S['cam'].location))
     a = .075 * math.sin(t * 1.9); S['cradle'].rotation_euler.x = a if n == 'cradle' else 0.; S['cradle'].location.y = AT['nursery'][1] - .95 - .62 * a * (n == 'cradle'); S['pic'].rotation_euler.y = .13 + .20 * math.exp(-tt * .9) * math.cos(tt * 5.2) if n == 'frame' else .13
     if n == 'message': b = 1. if tt < .7 or 2.0 < tt < 2.7 else 0.; S['p1'].location.x = AT['table'][0] - .42 + .0006 * math.sin(t * 150) * b
-    S['p_r'].location.z = .0175 if n == 'read' else -5.
+    r = n == 'read'; S['p_r'].location = (AT['table'][0] - .42, -1.24, .764 if r else -5.); S['p_r'].rotation_euler.z = .20; S['p_r'].scale = (.8,) * 3; S['p1'].location.z = -5. if r else .76  # the open Qur'an page on a table, never on the floor
+    if r: [setattr(o, 'hide_render', False) for o in S['p_r'].children_recursive]
     if n == 'coins': b = tt - 1.9; z = .9705 + .004; fz = 1.30 - 4.9 * max(0., b) ** 2; o = S['fall']; o.hide_render = b < 0; o.location.z = max(z, fz); o.rotation_euler = (9. * max(0, b), 5 * max(0, b), 0) if fz > z else (.06, .04, 1.)

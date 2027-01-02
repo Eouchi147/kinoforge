@@ -6,7 +6,7 @@ SHOTS = stage.shots('decree', 'things'); SETTINGS = {'samples': 46, 'look': 'AgX
 # things, light, exposure, door, lamps, sun, its height
 # no lamp stands beside written words of the Qur'an: morning and evening light through the door and window instead
 SHOW = {'leather': ('roll', 'dawn', 1.7, 90, '', DAY, .30), 'pens': ('desk', 'day', .8, 66, '', DAY, .42), 'stones': ('stones', 'gold', .85, 70, '', DAY, .28), 'ribs': ('ribs', 'gold', .85, 70, '', DAY, .28), 'alone': ('desk2', 'gold', .85, 84, '', DAY, .26), 'row': ('rowset', 'dawn', 1.8, 90, '', DAY, .30), 'room': ('room', 'day', 1.15, 92, '', DAY, .50),
-        'pens2': ('cut lampcut', 'dawn', 1.35, 70, 'lampcut', DAY, .13), 'satchel': ('satchel', 'dawn', 1.95, 90, '', DAY, .15), 'ribs2': ('heap', 'gold', .95, 78, '', DAY, .30), 'search': ('search', 'gold', .95, 78, '', DAY, .30), 'look': ('search', 'dawn', 1.8, 90, '', DAY, .30), 'chest': ('chest', 'day', .85, 74, '', DAY, .40), 'key': ('home', 'gold', 1.0, 88, '', DAY, .30)}
+        'pens2': ('cut', 'gold', .95, 76, '', DAY, .28), 'satchel': ('satchel', 'dawn', 1.95, 90, '', DAY, .15), 'ribs2': ('heap', 'gold', .95, 78, '', DAY, .30), 'search': ('search', 'gold', .95, 78, '', DAY, .30), 'look': ('search', 'dawn', 1.8, 90, '', DAY, .30), 'chest': ('chest', 'day', .85, 74, '', DAY, .40), 'key': ('home', 'gold', 1.0, 88, '', DAY, .30)}
 def build(bpy, ctx):
     import room as R; r = R.Room(bpy, 9); import written as Wr, wear; T, I, K = r.T, r.I, r.K; g = np.random.default_rng(21); fl = r.floor; st = dict(r=r, L={}, now=None); mo = R.motes(r); r.S.append(mo); W, Q = R.W, R.Q
     put = lambda name, P: r.group(name, lambda: T.put(P, name)); x, y = .55, .42; z = fl(x, y) + .02; st['o'] = (x, y, z)
@@ -67,7 +67,7 @@ def cam(n, u, st):
     if n == 'ribs': return dict(a=(x + .30, y - .60, z + .40), b=(x + .12, y - .56, z + .38), to=(x + .04, y - .05, z), lens=38, fs=2.8)
     if n == 'alone': return dict(a=(x - .10, y - .46, Z + .24), b=(x - .72, y - .98, Z + .52), to=(x + .05, y - .04, Z), to2=(x + .60, y + .06, Z + .06), lens=36, fs=2.8, sharp=(x + .06, y - .05, Z), sharp2=(x + .06, y - .05, Z))
     if n == 'row': return dict(a=(x - 1.30, y - .86, z + .56), b=(x + .10, y - .84, z + .54), to=(x - .98, y - .02, z), to2=(x + .34, y - .02, z), lens=32, fs=3.5)
-    if n == 'room': return dict(a=(1.45, -1.30, 1.22), b=(1.05, -1.10, 1.12), to=(.25, .95, .64), lens=25, fs=4.)
+    if n == 'room': return dict(a=(1.45, -1.30, 1.22), b=(1.05, -1.10, 1.12), to=(.32, .95, .36), lens=25, fs=4.)
     if n == 'pens2': return dict(a=(x + .30, y - .62, Z + .30), b=(x + .14, y - .52, Z + .25), to=(x + .01, y - .02, Z + .01), lens=40, fs=2.4)
     if n == 'satchel': return dict(a=(s[0] - .72, s[1] - .86, s[2] + .62), b=(s[0] - .50, s[1] - .84, s[2] + .54), to=(s[0] + .06, s[1] + .02, s[2] + .08), lens=32, fs=2.8)
     if n == 'ribs2': return dict(a=(x - .58, y - .60, z + .42), b=(x + .26, y - .62, z + .42), to=(x - .34, y - .02, z + .03), to2=(x + .24, y - .04, z + .04), lens=36, fs=2.8)

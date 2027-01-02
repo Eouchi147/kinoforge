@@ -3,6 +3,7 @@
 Newest first. One line per change or decision, with the date (UTC). Whoever changes the project adds a line here.
 
 ## 2 Jan 2027
+- 00:29 UTC, The Night of Decree: a small picture of every shot (about 130) was looked at before anything is drawn; 21 pictures changed: no bright band of the Milky Way under the angels, no sun disc under a Companion's name, no lone lamp, door or hanging cloth, the crowds of Makkah far off with nobody in front, the class stands before its teacher instead of behind him, one long word on the board of the child instead of a whole chapter, the phone with the Qur'an page on a table, the old leaf shows its own words.
 - 00:02 UTC, The Wells of Badr: a small picture of every shot (about 110) was looked at before the full drawing; 17 pictures changed where something could stand for the Prophet or a Companion (two camels that stand awake, a lone tree, one saddle, one bundle, footprints, bright puddles that looked like a cloak, two horses under two names, the empty shelter on the hill, a lamp beside Qur'an words).
 
 ## 1 Jan 2027

@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import numpy as np
 SHOTS = stage.shots('decree', 'field'); SETTINGS = {'samples': 40, 'look': 'AgX - Medium High Contrast', 'exposure': 1., 'max_bounces': 5, 'denoising_prefilter': 'FAST'}; mix, S_ = stage.mix, stage.soft
 MOON = dict(sun=(-.70, .55), high=.55, warm=(.55, .70, 1.), power=1.35, sky=(.006, .013, .038), low=(.030, .040, .070), mid=(.014, .022, .048), glow=0.); DAWN = dict(sun=(.35, .94), high=.035, warm=(1., .52, .30), power=2.4, sky=(.050, .10, .25), low=(1., .52, .30), mid=(.36, .28, .36), glow=.9); STORM = dict(sun=(-.60, .70), high=.24, warm=(1., .80, .56), power=2.6, sky=(.075, .095, .13), low=(.44, .42, .40), mid=(.20, .22, .26), glow=.3)
-LIGHT = {'waves': (MOON, dict(col=(.040, .056, .10), far=420.), 1.55), 'ears': (dict(MOON, sun=(-.85, .30), power=1.7), dict(col=(.040, .056, .10), far=300.), 1.55), 'dawn': (DAWN, dict(col=(.62, .38, .32), far=420.), 1.35), 'wind': (STORM, dict(col=(.36, .36, .38), far=260.), .95), 'last': (dict(MOON, sun=(.55, .75), high=.35), dict(col=(.040, .056, .10), far=420.), 1.6)}
+LIGHT = {'waves': (MOON, dict(col=(.040, .056, .10), far=420.), 1.55), 'ears': (dict(MOON, sun=(-.85, .30), power=1.7), dict(col=(.040, .056, .10), far=300.), 1.55), 'dawn': (DAWN, dict(col=(.62, .38, .32), far=420.), 1.35), 'wind': (dict(STORM, sun=(.62, -.70)), dict(col=(.36, .36, .38), far=260.), .95), 'last': (dict(MOON, sun=(.55, .75), high=.35), dict(col=(.040, .056, .10), far=420.), 1.6)}
 WIND = {'waves': 1., 'ears': .7, 'dawn': .45, 'wind': 1.75, 'last': 1.}
 def ground(x, y): return .55 * math.sin(x / 19. + .6) * math.cos(y / 23.) + .18 * math.sin(x / 7. + y / 9.)
 def stalk(g, V, F, U, x, y, h, lean, n=5):
@@ -46,7 +46,7 @@ def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt = q['name'], q['u'], q['t']; K = st['K']; T = st['T']
     if st['now'] != n:
         st['now'] = n; L, A, e = LIGHT[n]; st['sky'] = st['cv'].heaven(old=st['sky'], **L); w = st['sky']['w']; T.haze(**dict(most=.76, power=1., **A)); T.finish(); bpy.context.scene.view_settings.exposure = e; [setattr(o[0], 'hide_render', n not in ('dawn', 'wind')) for o in st['bird'].o]
-        if n in ('waves', 'ears', 'last'): st['ns'].night(bpy, w); mount.stars(bpy, w, k=.8, rot=mount.milky(112, 34, 38, {'waves': 0, 'ears': 4, 'last': 10}[n]))
+        if n in ('waves', 'ears', 'last'): st['ns'].night(bpy, w)  # the angels come down: plain stars, never the bright band of the Milky Way
     # wind that goes over the field in waves: every tuft leans as the front passes
     x, y = st['xy'][:, 0], st['xy'][:, 1]; k = WIND[n]; T0 = t + 3; d = x * .86 + y * .50; f = d / 6.4 - T0 * .62 * (1 + .25 * (k - 1)) + .35 * np.sin(y / 9. + x / 13.) ; w = (.5 + .5 * np.sin(2 * math.pi * f)) ** 2.6 * (.75 + .25 * np.sin(x / 5. - y / 8. + T0 * .4)); a = k * (.05 + .40 * w) + .035 * k * np.sin(T0 * 5.3 + st['ph'] * 9); rx, ry = -.50 * a, .86 * a
     for o, p, r in zip(st['o'], rx, ry): o.rotation_euler = (p, r, 0)

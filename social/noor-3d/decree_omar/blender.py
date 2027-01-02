@@ -84,7 +84,7 @@ def cam(n):
     if n == 'table': return dict(a=(.92, .02, 1.36), b=(.66, .10, 1.26), to=(-.02, 1.12, TZ + .02), lens=34, fs=3.5)
     if n == 'pen': return dict(a=(.12, .56, .97), b=(.18, .68, .94), to=(.43, 1.21, .86), lens=40, fs=3.2, sharp=(.42, 1.20, .82))
     if n == 'paper': return dict(a=(.34, .56, 1.04), b=(.26, .66, 1.00), to=(px + .01, py + .01, TZ), lens=42, fs=3.2)
-    if n == 'page': return dict(a=(.13, .44, 1.13), b=(.10, .56, 1.06), to=(px - .01, py + .09, TZ + .04), lens=40, fs=4., sharp=(px, py, TZ))
+    if n == 'page': return dict(a=(.13, .46, 1.10), b=(.11, .54, 1.06), to=(px + .02, py - .012, TZ), lens=54, fs=4., sharp=(px, py, TZ))
     if n == 'page2': return dict(a=(.55, .52, 1.04), b=(.48, .60, 1.00), to=(.22, 1.00, TZ), lens=42, fs=3.2)
 def frame(bpy, ctx, st, i, t):
     q = ctx['timeline'].at(t + 1e-6); n, u, tt, T = q['name'], q['u'], q['t'], st['T']; L, A_, X = LIGHT[n]; new = st['now'] != n
